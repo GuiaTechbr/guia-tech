@@ -15,16 +15,6 @@ const highlights = [
   { tag: "Smart TVs", title: "As melhores Smart TVs", description: "Imagem, som e recursos inteligentes.", category: "Smart TV", x: 1035, width: 170, tone: "orange" },
   { tag: "Games", title: "Consoles e acessórios", description: "Tudo para sua experiência gamer.", category: "Games", x: 1420, width: 145, tone: "purple" },
 ];
-const stores = [
-  { name: "amazon", x: 319, width: 76 },
-  { name: "Magazine Luiza", x: 430, width: 106 },
-  { name: "mercado livre", x: 568, width: 111 },
-  { name: "KaBuM!", x: 706, width: 76 },
-  { name: "americanas", x: 830, width: 105 },
-  { name: "CASAS BAHIA", x: 965, width: 127 },
-  { name: "shopee", x: 1138, width: 100 },
-  { name: "extra", x: 1282, width: 65 },
-];
 
 export default async function HomeHighlights() {
   const products = await prisma.produto.findMany({ where: { categoria: "Smartphone", imagem: { not: null } }, take: 3, orderBy: [{ criadoEm: "desc" }, { id: "desc" }], select: { id: true, nome: true, imagem: true, marca: true } });
@@ -42,9 +32,7 @@ export default async function HomeHighlights() {
           <span className={styles.circle}><ChevronRight size={20} aria-hidden="true" /></span>
         </Link>)}
       </div>
-      <div className={styles.stores} aria-label="Lojas de tecnologia">
-        <p>Encontre tecnologia nas principais lojas:</p>
-        <ul>{stores.map(store => <li key={store.name}><span className="sr-only">{store.name}</span><ReferenceArt x={store.x} y={654} width={store.width} height={38} /></li>)}</ul>
+      <div className={styles.offersShortcut}>
         <Link href="/ofertas">Ver ofertas <ArrowRight size={15} aria-hidden="true" /></Link>
       </div>
       <div className={styles.banners}>
