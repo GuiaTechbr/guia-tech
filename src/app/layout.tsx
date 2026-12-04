@@ -1,5 +1,5 @@
 import ComparisonBar from "@/components/ComparisonBar";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, siteShareImage } from "@/lib/site";
 import type { Metadata } from "next";
 import {
   Geist,
@@ -47,14 +47,7 @@ export const metadata: Metadata = {
     title: "GuiaTech - Compare e escolha melhor",
     description:
       "Compare produtos, veja pontos fortes e fracos e encontre a melhor opção para você.",
-    images: [
-      {
-        url: "/og-guiatech.png",
-        width: 1200,
-        height: 630,
-        alt: "GuiaTech - Tecnologia que te guia",
-      },
-    ],
+    images: [siteShareImage],
   },
 
   twitter: {
@@ -62,7 +55,7 @@ export const metadata: Metadata = {
     title: "GuiaTech - Compare e escolha melhor",
     description:
       "Compare produtos, veja pontos fortes e fracos e encontre a melhor opção para você.",
-    images: ["/og-guiatech.png"],
+    images: [siteShareImage],
   },
 };
 

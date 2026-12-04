@@ -11,7 +11,7 @@ import Footer from "@/components/Footer";
 import prisma from "@/lib/prisma";
 import { caminhoCategoria } from "@/lib/appliances";
 import { safeJsonLd } from "@/lib/product-schema";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, siteShareImage } from "@/lib/site";
 
 const siteName = "GuiaTech";
 const homeTitle = `${siteName} | Produtos, ofertas e comparações`;
@@ -86,6 +86,7 @@ export const metadata: Metadata = {
     siteName,
     locale: "pt_BR",
     type: "website",
+    images: [siteShareImage],
   },
 };
 
