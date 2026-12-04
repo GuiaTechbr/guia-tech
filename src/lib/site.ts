@@ -1,9 +1,9 @@
 export const SITE_URL = "https://guia-tech.vercel.app";
 
 export const siteShareImage = {
-  url: "/og-guiatech-institucional.jpg",
-  width: 1200,
-  height: 630,
-  type: "image/jpeg",
-  alt: "GuiaTech com notebook, fone de ouvido e smartphone sobre uma mesa",
+  url: "/images/topo-guiatech-aprovado.png",
+  width: 1672,
+  height: 941,
+  type: "image/png",
+  alt: "Página inicial do GuiaTech com o banner Encontre a tecnologia certa para você e categorias de produtos",
 };
