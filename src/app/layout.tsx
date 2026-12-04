@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import ComparisonBar from "@/components/ComparisonBar";
 import { SITE_URL, siteShareImage } from "@/lib/site";
 import type { Metadata } from "next";
@@ -73,6 +74,7 @@ export default function RootLayout({
         {children}
 
         <ComparisonBar />
+        <Analytics />
       </body>
     </html>
   );
