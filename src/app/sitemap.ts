@@ -4,7 +4,7 @@ import prisma from "@/lib/prisma";
 import { SITE_URL } from "@/lib/site";
 import { ACCESSORIES, accessoryGroup, accessoryGroups, accessoryPath } from "@/lib/accessories";
 
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const produtos = await prisma.produto.findMany({
     orderBy: { id: "asc" },
