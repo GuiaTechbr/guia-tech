@@ -404,6 +404,7 @@ export default function AdminProdutosPage() {
           <p className="mt-2 text-slate-600">
             Cadastre, edite e exclua os produtos do Guia Tech.
           </p>
+          <Link href="/admin/produtos/auditoria" onClick={(event)=>{if(salvando||!confirmarDescarte())event.preventDefault();}} className="mt-3 inline-block rounded-lg border border-blue-200 px-4 py-2 font-semibold text-blue-700">Auditoria de fichas técnicas</Link>
         </div>
 
         <nav

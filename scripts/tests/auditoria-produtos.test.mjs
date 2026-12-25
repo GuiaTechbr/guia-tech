@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {planejar} from '../../src/lib/auditoria-produtos.ts';
+const base={id:1,nome:'Notebook Lenovo 16 GB RAM 512 GB SSD',categoria:'Notebook',fichaTecnica:'Processador: Intel Core i5',destaques:null,descricao:null,pontosPositivos:null};
+assert.deepEqual(planejar(base).adicionados.map(x=>[x.campo,x.valor]),[['Memória RAM','16 GB'],['Armazenamento','512 GB']]);
+assert.equal(planejar({...base,fichaTecnica:'RAM: 16 GB\nSSD: 512 GB'}).adicionados.length,0);
+assert.equal(planejar({...base,destaques:'RAM: 8 GB'}).adicionados.some(x=>x.campo==='Memória RAM'),false);
+assert.equal(planejar({...base,nome:'Smartphone 8+8 GB RAM virtual',categoria:'Smartphone'}).adicionados.length,0);
+assert.equal(planejar({...base,nome:'Notebook',destaques:'Memória RAM: não informado'}).adicionados.length,0);
+const r=planejar(base); assert.equal(planejar({...base,fichaTecnica:r.ficha}).adicionados.length,0);
+console.log('6 testes de recuperação passaram');
