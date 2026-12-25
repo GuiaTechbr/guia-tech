@@ -1,7 +1,7 @@
 {
   "lote": "004-wearables",
   "data": "2026-12-25",
-  "estado": "preparado_nao_gravado",
+  "estado": "5_gravados_verificados_2_pendentes",
   "catalogo_total": 1024,
   "guardas": "Confirmar ID, nome e ficha anterior exatos. Não atribuir a uma variante valores específicos de outra; registrar pendências e confirmar produção.",
   "itens": [
@@ -15,7 +15,11 @@
         "https://www.samsung.com/br/watches/galaxy-watch/galaxy-watch-ultra2-titanium-silver-lte-sm-l715fzspzto/"
       ],
       "pendencias": [],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 693,
@@ -29,7 +33,11 @@
       "pendencias": [
         "Autonomia com AOD desligado não confirmada na página exata LTE; condições da estimativa de 30 h não especificadas."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 692,
@@ -41,7 +49,11 @@
         "https://www.samsung.com/br/watches/galaxy-watch/galaxy-watch9-44mm-graphite-bluetooth-sm-l350nzkpzto/"
       ],
       "pendencias": [],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 948,
@@ -55,7 +67,11 @@
       "pendencias": [
         "Fontes oficiais divergem nas estimativas de autonomia: ambas apresentadas explicitamente; verificar versão/firmware."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 947,
@@ -94,7 +110,33 @@
         "https://eu.amazfit.com/products/amazfit-helio-ring"
       ],
       "pendencias": [],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     }
-  ]
+  ],
+  "verificacao": {
+    "data": "2026-12-25",
+    "total_catalogo_api": 1024,
+    "atualizados": 5,
+    "impedidos": 0,
+    "api_exata": [
+      695,
+      693,
+      692,
+      948,
+      584
+    ],
+    "comparadores": [
+      "https://guia-tech.vercel.app/comparar?ids=695,693,692",
+      "https://guia-tech.vercel.app/comparar?ids=948,584"
+    ],
+    "pendente": [
+      947,
+      946
+    ],
+    "observacao": "Garmin: tamanho da caixa não confirmado. COROS: confirmar variante/material/pulseira e o papel da interface USB. Polar: divergência oficial de autonomia preservada. Comparador de anel versus relógio inclui campos não aplicáveis; não foram preenchidos artificialmente."
+  }
 }
