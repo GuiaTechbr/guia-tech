@@ -1,7 +1,7 @@
 {
   "lote": "001-samsung",
   "data": "2026-12-25",
-  "estado": "parcialmente_gravado_e_verificado",
+  "estado": "10_gravados_verificados_1_pendente",
   "catalogo_total": 1024,
   "publicacao": {
     "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
@@ -46,13 +46,16 @@
       "fichaAnterior": "Armazenamento: 512 GB\nTela: Interna de 7,6 e externa de 6,3 polegadas\nRAM: 12 GB\nOutros recursos: Painéis Dynamic AMOLED 2X; Câmeras traseiras de 50, 12 e 10 MP",
       "fontes": [
         "https://www.samsung.com/br/smartphones/galaxy-z/galaxy-z-fold6-navy-512gb-sm-f956bdbkzto/",
-        "https://news.samsung.com/br/samsung-galaxy-z-fold6-e-galaxy-z-flip6-elevam-o-galaxy-ai-a-novos-patamares"
+        "https://www.samsung.com/br/campaign/ecosystem/mobile/buying-guide/galaxy-z-fold-7-vs-z-fold-6/",
+        "https://news.samsung.com/my/samsung-galaxy-z-fold6-and-galaxy-z-flip6-elevate-galaxy-ai-to-new-heights"
       ],
-      "fichaProposta": "Armazenamento: 512 GB\nRAM: 12 GB\nProcessador: Snapdragon 8 Gen 3 for Galaxy\nTela: interna de 7,6 polegadas e externa de 6,3 polegadas, Dynamic AMOLED 2X\nResolução: interna 2160 × 1856; externa 2376 × 968\nTaxa de atualização: até 120 Hz na tela principal\nCâmeras traseiras: 50 + 12 + 10 MP, estabilização óptica; zoom óptico 3x\nCâmera frontal: 4 MP interna\nBateria: 4.400 mAh (típica)\nSistema operacional: Android\nConectividade: 5G, Wi-Fi 6E, Bluetooth 5.3, NFC, UWB, eSIM\nPeso: 239 g\nDimensões: aberto 153,5 × 132,6 × 5,6 mm; fechado 153,5 × 68,1 × 12,1 mm",
-      "situacao": "proposta, não gravada",
-      "pendencias": [
-        "Capacidade de carregamento e câmera externa frontal ainda não extraídas."
-      ]
+      "fichaProposta": "Armazenamento: 512 GB\nRAM: 12 GB\nProcessador: Snapdragon 8 Gen 3 for Galaxy\nTela: interna de 7,6 polegadas e externa de 6,3 polegadas, Dynamic AMOLED 2X\nResolução: interna 2160 × 1856; externa 2376 × 968\nTaxa de atualização: 1 a 120 Hz nas duas telas\nCâmeras traseiras: 50 + 12 + 10 MP, estabilização óptica; zoom óptico 3x\nCâmera frontal: 4 MP interna e 10 MP externa\nBateria: 4.400 mAh (típica)\nCarregamento: com fio de até 25 W, sem fio e PowerShare\nSistema operacional: Android\nConectividade: 5G, Wi-Fi 6E, Bluetooth 5.3, NFC, UWB, eSIM\nProteção: IP48\nPeso: 239 g\nDimensões: aberto 153,5 × 132,6 × 5,6 mm; fechado 153,5 × 68,1 × 12,1 mm",
+      "situacao": "gravada e conferida na API pública e no comparador em 2026-12-25",
+      "pendencias": [],
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 1029,
@@ -89,13 +92,15 @@
       "fontes": [
         "https://www.samsung.com/br/smartphones/galaxy-s/galaxy-s26-fe-graphite-128gb-sm-s741bzkjzto/",
         "https://news.samsung.com/br/galaxy-s26-fe-oferecendo-a-mais-recente-experiencia-premium-com-foco-no-que-mais-importa",
-        "https://news.samsung.com/br/samsung-galaxy-s26-fe-chega-ao-brasil-com-one-ui-9-sete-atualizacoes-de-sistema-operacional-e-de-seguranca-camera-avancada-processador-de-alta-performance-e-galaxy-ai"
+        "https://shop.samsung.com/br/galaxy-s26-fe/p?idsku=16125&utmi_cp=hidden_link"
       ],
-      "fichaProposta": "Armazenamento: 128 GB\nRAM: 8 GB\nProcessador: Exynos 2500\nTela: 6,7 polegadas, Dynamic AMOLED 2X\nResolução: 2340 × 1080 (FHD+)\nTaxa de atualização: 60/120 Hz\nCâmeras traseiras: 50 MP principal com OIS + 12 MP ultra grande-angular + 8 MP teleobjetiva 3x com OIS\nCâmera frontal: 12 MP\nBateria: 4.900 mAh (típica)\nCarregamento: com fio de até 45 W; sem fio de até 15 W\nSistema operacional: Android, One UI 9 no lançamento\nPeso: 193 g\nDimensões: 161,6 × 76,9 × 7,4 mm",
-      "situacao": "proposta, não gravada",
-      "pendencias": [
-        "Conectividade e proteção ainda não extraídas."
-      ]
+      "fichaProposta": "Armazenamento: 128 GB\nRAM: 8 GB\nProcessador: Exynos 2500\nTela: 6,7 polegadas, Dynamic AMOLED 2X\nResolução: 2340 × 1080 (FHD+)\nTaxa de atualização: 60/120 Hz\nCâmeras traseiras: 50 MP principal com OIS + 12 MP ultra grande-angular + 8 MP teleobjetiva 3x com OIS\nCâmera frontal: 12 MP\nBateria: 4.900 mAh (típica)\nCarregamento: com fio de até 45 W; sem fio de até 15 W\nSistema operacional: Android, One UI 9 no lançamento\nConectividade: 5G, Wi-Fi 6E, Bluetooth 5.4, NFC\nProteção: IP68\nPeso: 193 g\nDimensões: 161,6 × 76,9 × 7,4 mm",
+      "situacao": "gravada e conferida na API pública e no comparador em 2026-12-25",
+      "pendencias": [],
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 1026,
@@ -117,13 +122,15 @@
       "fichaAnterior": "Armazenamento: 256 GB\nTela: 6,2 polegadas\nRAM: 12 GB\nOutros recursos: Snapdragon 8 Elite for Galaxy; Bateria de 4.000 mAh",
       "fontes": [
         "https://www.samsung.com/br/smartphones/galaxy-s/galaxy-s25-blueblack-256gb-sm-s931bzkkzto/",
-        "https://news.samsung.com/br/samsung-apresenta-galaxy-s25-edge-no-brasil-o-smartphone-mais-fino-da-serie-galaxy-s"
+        "https://news.samsung.com/br/linha-samsung-galaxy-s25-estabelece-o-padrao-de-smartphone-com-ai-como-um-verdadeiro-aliado-ai"
       ],
-      "fichaProposta": "Armazenamento: 256 GB\nRAM: 12 GB\nProcessador: Snapdragon 8 Elite for Galaxy\nTela: 6,2 polegadas, Dynamic AMOLED 2X\nResolução: 2340 × 1080 (FHD+)\nTaxa de atualização: até 120 Hz\nCâmeras traseiras: 50 + 12 + 10 MP, estabilização óptica; zoom óptico 3x\nCâmera frontal: 12 MP\nBateria: 4.000 mAh (típica)\nSistema operacional: Android\nConectividade: 5G, Wi-Fi 7, Bluetooth 5.4, NFC, eSIM\nPeso: 162 g\nDimensões: 146,9 × 70,5 × 7,2 mm",
-      "situacao": "proposta, não gravada",
-      "pendencias": [
-        "Potência de carregamento e proteção ainda não extraídas."
-      ]
+      "fichaProposta": "Armazenamento: 256 GB\nRAM: 12 GB\nProcessador: Snapdragon 8 Elite for Galaxy\nTela: 6,2 polegadas, Dynamic AMOLED 2X\nResolução: 2340 × 1080 (FHD+)\nTaxa de atualização: até 120 Hz\nCâmeras traseiras: 50 + 12 + 10 MP, estabilização óptica; zoom óptico 3x\nCâmera frontal: 12 MP\nBateria: 4.000 mAh (típica)\nCarregamento: com fio de até 25 W, sem fio e PowerShare\nSistema operacional: Android\nConectividade: 5G, Wi-Fi 7, Bluetooth 5.4, NFC, eSIM\nProteção: IP68\nPeso: 162 g\nDimensões: 146,9 × 70,5 × 7,2 mm",
+      "situacao": "gravada e conferida na API pública e no comparador em 2026-12-25",
+      "pendencias": [],
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 694,
@@ -184,5 +191,23 @@
       ],
       "observacao": "Relógios: campos exibidos sem lacunas. Smartphones: lacunas comparativas adicionais mantidas e registradas. Importador modifica exclusivamente fichaTecnica; catálogo permanece 1024. Outros quatro itens do lote ainda não gravados."
     }
-  ]
+  ],
+  "verificacao_complementar": {
+    "data": "2026-12-25",
+    "total_catalogo_api": 1024,
+    "atualizados": 3,
+    "impedidos": 0,
+    "api_exata": [
+      1030,
+      1027,
+      1025
+    ],
+    "comparadores": [
+      "https://guia-tech.vercel.app/comparar?ids=1030,1027,1025"
+    ],
+    "pendente": [
+      1028
+    ],
+    "observacao": "S26+: versão precise de Bluetooth diverge entre fonte comercial geral e ficha técnica regional; manter pendência até confirmação específica brasileira."
+  }
 }
