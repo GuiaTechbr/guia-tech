@@ -1,0 +1,100 @@
+{
+  "lote": "004-wearables",
+  "data": "2026-12-25",
+  "estado": "preparado_nao_gravado",
+  "catalogo_total": 1024,
+  "guardas": "Confirmar ID, nome e ficha anterior exatos. Não atribuir a uma variante valores específicos de outra; registrar pendências e confirmar produção.",
+  "itens": [
+    {
+      "id": 695,
+      "nome": "Samsung Galaxy Ultra2 47mm LTE",
+      "fichaAnterior": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 47 mm\nConectividade: LTE",
+      "fichaProposta": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 47 mm\nTela: Super AMOLED de 1,52 polegada com cristal de safira\nResolução: 498 × 498\nBrilho: até 5.000 nits de pico\nProcessador: Qualcomm SDW6100 (5 núcleos, 3 nm)\nRAM: 2 GB\nArmazenamento: 64 GB\nBateria: 800 mAh (típica)\nAutonomia: até 80 h sem AOD; até 60 h com AOD\nCarregamento: rápido sem fio WPC\nSistema operacional: Wear OS 7, One UI 9 Watch\nConectividade: LTE, Bluetooth 6.0, Wi-Fi 2,4/5 GHz, NFC\nGPS: dupla frequência L1/L5\nSensores: frequência cardíaca óptica, ECG, impedância bioelétrica, temperatura, acelerômetro, barômetro, giroscópio, geomagnético, luz\nProteção: 10 ATM, IP69K, MIL-STD-810H, EN13319\nCompatibilidade: Android 13 ou superior com mais de 1,5 GB de RAM e serviços móveis Google\nPeso: 61,5 g\nDimensões: 47,4 × 47,1 × 10,7 mm",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-lanca-galaxy-watch9-e-galaxy-watch-ultra2-no-brasil-com-novos-recursos-de-saude-e-bem-estar",
+        "https://www.samsung.com/br/watches/galaxy-watch/galaxy-watch-ultra2-titanium-silver-lte-sm-l715fzspzto/"
+      ],
+      "pendencias": [],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 693,
+      "nome": "Samsung Galaxy Watch9 44mm LTE",
+      "fichaAnterior": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 44 mm\nConectividade: LTE",
+      "fichaProposta": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 44 mm\nTela: Super AMOLED de 1,47 polegada com cristal de safira\nResolução: 480 × 480\nBrilho: até 3.000 nits de pico\nProcessador: Qualcomm SDW6100 (5 núcleos, 3 nm)\nRAM: 2 GB\nArmazenamento: 32 GB\nBateria: 445 mAh (típica)\nAutonomia: até 30 h, segundo Samsung Shop (varia conforme uso)\nCarregamento: rápido sem fio WPC\nSistema operacional: Wear OS 7, One UI 9 Watch\nConectividade: LTE, Bluetooth 6.0, Wi-Fi 2,4/5 GHz, NFC\nGPS: dupla frequência L1/L5\nSensores: frequência cardíaca óptica, ECG, impedância bioelétrica, temperatura, acelerômetro, barômetro, giroscópio, geomagnético, luz\nProteção: 5 ATM, IP68, MIL-STD-810H\nCompatibilidade: Android 13 ou superior com mais de 1,5 GB de RAM e serviços móveis Google\nPeso: 34,0 g\nDimensões: 46,0 × 43,7 × 8,6 mm",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-lanca-galaxy-watch9-e-galaxy-watch-ultra2-no-brasil-com-novos-recursos-de-saude-e-bem-estar",
+        "https://shop.samsung.com/br/galaxy-watch9-lte-44mm/p?skuId=15520"
+      ],
+      "pendencias": [
+        "Autonomia com AOD desligado não confirmada na página exata LTE; condições da estimativa de 30 h não especificadas."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 692,
+      "nome": "Samsung Galaxy Watch9 44mm Bluetooth",
+      "fichaAnterior": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 44 mm\nConectividade: Bluetooth",
+      "fichaProposta": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 44 mm\nTela: Super AMOLED de 1,47 polegada com cristal de safira\nResolução: 480 × 480\nBrilho: até 3.000 nits de pico\nProcessador: Qualcomm SDW6100 (5 núcleos, 3 nm)\nRAM: 2 GB\nArmazenamento: 32 GB\nBateria: 445 mAh (típica)\nAutonomia: até 40 h sem AOD; até 30 h com AOD\nCarregamento: rápido sem fio WPC\nSistema operacional: Wear OS 7, One UI 9 Watch\nConectividade: Bluetooth 6.0, Wi-Fi 2,4/5 GHz, NFC; sem LTE nesta variante\nGPS: dupla frequência L1/L5\nSensores: frequência cardíaca óptica, ECG, impedância bioelétrica, temperatura, acelerômetro, barômetro, giroscópio, geomagnético, luz\nProteção: 5 ATM, IP68, MIL-STD-810H\nCompatibilidade: Android 13 ou superior com mais de 1,5 GB de RAM e serviços móveis Google\nPeso: 34,0 g\nDimensões: 46,0 × 43,7 × 8,6 mm",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-lanca-galaxy-watch9-e-galaxy-watch-ultra2-no-brasil-com-novos-recursos-de-saude-e-bem-estar",
+        "https://www.samsung.com/br/watches/galaxy-watch/galaxy-watch9-44mm-graphite-bluetooth-sm-l350nzkpzto/"
+      ],
+      "pendencias": [],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 948,
+      "nome": "Polar Pacer GPS com Monitor Cardíaco",
+      "fichaAnterior": "Tipo de produto: Relógio esportivo com GPS\nModelo: Pacer\nTela: colorida MIP\nGPS: integrado\nAutonomia de treino: até 35 horas com GPS e frequência cardíaca\nConectividade: Bluetooth",
+      "fichaProposta": "Tipo de produto: relógio esportivo com GPS\nModelo: Pacer\nTela: MIP colorida de 1,2 polegada, sempre ligada\nResolução: 240 × 240\nProcessador: 192 MHz\nMemória: 5 MB\nArmazenamento: 32 MB\nGPS: GPS, GLONASS, Galileo e QZSS\nSensores: frequência cardíaca óptica Precision Prime e acelerômetro\nBateria: 265 mAh\nAutonomia de treino: até 35 h com GPS e frequência cardíaca (manual); ficha de produto atual indica 32 h no modo performance\nAutonomia de uso diário: até 7 dias no manual; página de produto indica 6,5 dias\nConectividade: Bluetooth LE, cabo proprietário USB-A\nProteção: WR50\nPeso: 40 g com pulseira; 23 g sem pulseira\nDimensões: 45 × 45 × 11,5 mm",
+      "fontes": [
+        "https://support.polar.com/e_manuals/pacer/polar-pacer-user-manual-portugues-brasileiro/technical-specifications.htm",
+        "https://www.polar.com/br/pacer?sku=900102174"
+      ],
+      "pendencias": [
+        "Fontes oficiais divergem nas estimativas de autonomia: ambas apresentadas explicitamente; verificar versão/firmware."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 947,
+      "nome": "Garmin Forerunner 570 GPS AMOLED",
+      "fichaAnterior": "Tipo de produto: Relógio esportivo com GPS\nModelo: Forerunner 570\nTela: AMOLED\nGPS: integrado\nConectividade: Bluetooth",
+      "fichaProposta": "Tipo de produto: relógio esportivo com GPS\nModelo: Forerunner 570\nTela: AMOLED\nGPS: integrado, GNSS multibanda\nAutonomia GPS: até 18 h em modo somente GPS (ambos os tamanhos); até 9 h com GPS e música\nAutonomia de uso diário: até 10 dias (42 mm) ou 11 dias (47 mm); tamanho da unidade não confirmado\nArmazenamento de mídia: até 8 GB\nProteção: 5 ATM\nConectividade: Bluetooth",
+      "fontes": [
+        "https://www8.garmin.com/manuals/webhelp/GUID-25E3235D-44D2-4384-A591-DD1D71BEBCB1/PT-BR/GUID-6E1935AD-17DC-48E6-8C54-B2FC79917B0B.html",
+        "https://www8.garmin.com/manuals/webhelp/GUID-25E3235D-44D2-4384-A591-DD1D71BEBCB1/PT-BR/GUID-DEC2B782-96E8-4287-8C8A-5907CC9D3B35.html"
+      ],
+      "pendencias": [
+        "ASIN B0F8R2BSKK aponta para 42 mm em páginas de terceiros, mas a oferta oficial não foi confirmada: mantidas somente características comuns ou autonomia explicitada por tamanho; não fechar revisão."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 946,
+      "nome": "COROS Pace 4 GPS AMOLED 1,2 Polegadas",
+      "fichaAnterior": "Tipo de produto: Relógio esportivo com GPS\nModelo: Pace 4\nTela: AMOLED sensível ao toque de 1,2 polegadas\nAutonomia informada: até 19 dias em uso diário; até 41 horas com GPS\nConectividade: Bluetooth, USB e Wi-Fi",
+      "fichaProposta": "Tipo de produto: relógio esportivo com GPS\nModelo: PACE 4\nTela: AMOLED sensível ao toque de 1,2 polegada, AOD\nResolução: 390 × 390\nGPS: integrado com dupla frequência\nAutonomia informada: até 19 dias em uso diário; 6 dias com AOD; até 41 h com todos os sistemas de satélite (30 h com AOD); 31 h em dupla frequência (24 h com AOD)\nConectividade: Bluetooth, Wi-Fi, USB (já consta no cadastro)\nProteção: 5 ATM\nDimensões: 43,4 × 43,4 × 11,8 mm (sem sensor óptico)\nPeso: versão padrão 32 g com nylon ou 40 g com silicone; alumínio 33/41 g\nPulseira: 22 mm",
+      "fontes": [
+        "https://coros.com/pace4/specs",
+        "https://support.coros.com/hc/pt-br/articles/23476623096980-Especifica%C3%A7%C3%B5es-de-Bateria-para-Rel%C3%B3gios-COROS"
+      ],
+      "pendencias": [
+        "Material/pulseira da oferta não confirmados, peso identificado por variante. USB consta na ficha anterior, não foi confirmado como interface de sincronização; não afirmar transferência via USB."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 584,
+      "nome": "Amazfit Helio Ring Tamanho 10",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Helio Ring\nTamanho: 10\nFormato: anel inteligente\nCarregamento: sem fio",
+      "fichaProposta": "Marca: Amazfit\nModelo: Helio Ring\nTamanho: 10\nFormato: anel inteligente\nMaterial: liga de titânio externa; resina interna\nLargura: 8 mm\nEspessura: 2,6 mm\nPeso: 3,75 g\nBateria: 18,5 mAh (nominal)\nAutonomia: até 4 dias em uso típico\nCarregamento: sem fio; cerca de 1 h 40 min\nConectividade: Bluetooth LE\nSensores: PPG de frequência cardíaca, temperatura, EDA, acelerômetro e giroscópio de 3 eixos\nProteção: 10 ATM\nCompatibilidade: Android 7.0 ou superior; iOS 14.0 ou superior (requisitos da ficha oficial)\nAplicativo: Zepp",
+      "fontes": [
+        "https://eu.amazfit.com/products/amazfit-helio-ring"
+      ],
+      "pendencias": [],
+      "situacao": "proposta, não gravada"
+    }
+  ]
+}
