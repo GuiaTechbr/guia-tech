@@ -1,0 +1,88 @@
+{
+  "lote": "002-xiaomi",
+  "data": "2026-12-25",
+  "estado": "preparado_nao_gravado",
+  "catalogo_total": 1024,
+  "guardas": "Conferir ID, nome e ficha anterior exatos. Alterar somente ficha técnica; registrar separadamente correção de descrição/destaque do ID 1023. Não tratar dados regionais como confirmação de SKU da loja. Confirmar produção após gravação.",
+  "itens": [
+    {
+      "id": 1024,
+      "nome": "Xiaomi POCO M8 Pro 5G 256 GB 8 GB RAM",
+      "fichaAnterior": "Processador: Snapdragon 7s Gen 4\nRAM: 8 GB\nArmazenamento: 256 GB\nRede móvel: 5G\nTela: AMOLED de 6,83″, até 120 Hz\nBateria típica: 6.500 mAh\nCarregamento: até 100 W",
+      "fichaProposta": "Processador: Snapdragon 7s Gen 4\nRAM: 8 GB (LPDDR4X)\nArmazenamento: 256 GB (UFS 2.2)\nRede móvel: 5G\nTela: 6,83 polegadas, AMOLED CrystalRes\nResolução: 2772 × 1280\nTaxa de atualização: até 120 Hz\nBrilho: 3200 nits pico\nCâmeras traseiras: 50 MP principal com OIS + 8 MP ultra grande-angular\nCâmera frontal: 32 MP\nBateria típica: 6.500 mAh (típica)\nCarregamento: 100 W; reverso com fio até 22,5 W\nConectividade: Wi-Fi 6/6E (dependente da região), Bluetooth 5.4, NFC\nProteção: IP66/IP68/IP69/IP69K\nSistema operacional: Xiaomi HyperOS 2\nPeso: 205,9 g\nDimensões: 163,34 × 78,31 × 8,31 mm",
+      "fontes": [
+        "https://www.mi.com/global/product/poco-m8-pro-5g/specs/"
+      ],
+      "pendencias": [
+        "Disponibilidade de Wi-Fi 6/6E e acessórios na unidade do vendedor não confirmada; ficha oficial global."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 1023,
+      "nome": "Xiaomi Redmi Note 15 5G 256 GB 8 GB RAM",
+      "fichaAnterior": "Processador: Snapdragon 6 Gen 3\nRAM: 8 GB\nArmazenamento: 256 GB\nRede móvel: 5G\nTela: AMOLED de 6,77″\nBateria típica: 5.520 mAh\nCarregamento: até 45 W",
+      "fichaProposta": "Processador: Snapdragon 6 Gen 3\nRAM: 8 GB (LPDDR4X)\nArmazenamento: 256 GB (UFS 2.2); expansão microSD até 1 TB\nRede móvel: 5G\nTela: 6,67 polegadas, AMOLED\nResolução: 2392 × 1080\nTaxa de atualização: até 120 Hz\nBrilho: 3200 nits pico\nCâmeras traseiras: 108 MP principal + 8 MP ultra grande-angular\nCâmera frontal: 20 MP\nBateria típica: 5.520 mAh (típica)\nCarregamento: 45 W\nConectividade: Wi-Fi 5, Bluetooth 5.1; NFC conforme mercado\nProteção: IP65\nSistema operacional: Xiaomi HyperOS 2\nPeso: 178 g\nDimensões: 164 × 75,42 × 7,35–7,40 mm (conforme cor)",
+      "fontes": [
+        "https://www.mi.com/br/product/redmi-note-15-5g/specs/"
+      ],
+      "pendencias": [
+        "Corrigir também descrição e destaque existentes: 6,77″ contradiz a ficha oficial Brasil e global (6,67″). A importação atual só altera ficha técnica; não declarar registro concluído até alinhar os outros campos. NFC e acessórios da oferta dependem do mercado."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 1022,
+      "nome": "Xiaomi Redmi Note 17 4G 256 GB 8 GB RAM",
+      "fichaAnterior": "Processador: Snapdragon 6s 4G Gen 2\nRAM: 8 GB\nArmazenamento: 256 GB\nRede móvel: 4G\nTela: AMOLED de 6,99″, Full HD+\nBateria típica: 7.700 mAh\nCarregamento: até 45 W",
+      "fichaProposta": "Processador: Snapdragon 6s 4G Gen 2\nRAM: 8 GB (LPDDR4X)\nArmazenamento: 256 GB (UFS 2.2); expansão microSD até 2 TB\nRede móvel: 4G\nTela: 6,99 polegadas, AMOLED\nResolução: 2396 × 1080\nTaxa de atualização: até 120 Hz\nBrilho: 1800 nits pico\nCâmeras traseiras: 50 MP principal\nCâmera frontal: 16 MP\nBateria típica: 7.700 mAh (típica)\nCarregamento: 45 W\nConectividade: Wi-Fi 5, Bluetooth 5.0; NFC conforme mercado\nProteção: IP65\nSistema operacional: Xiaomi HyperOS 3\nPeso: 224 g\nDimensões: 169,70 × 79,14 × 8,45 mm",
+      "fontes": [
+        "https://www.mi.com/global/product/redmi-note-17/specs/"
+      ],
+      "pendencias": [
+        "Ficha global confirma variante 8/256; mercado exato, NFC e adaptador incluído não confirmados para oferta."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 1021,
+      "nome": "Xiaomi Redmi Note 14 Pro 5G 256 GB 8 GB RAM",
+      "fichaAnterior": "Processador: Dimensity 7300-Ultra\nRAM: 8 GB\nArmazenamento: 256 GB\nRede móvel: 5G\nTela: AMOLED de 6,67″, até 120 Hz\nBateria típica: 5.110 mAh\nCarregamento: até 45 W",
+      "fichaProposta": "Processador: Dimensity 7300-Ultra\nRAM: 8 GB (LPDDR4X)\nArmazenamento: 256 GB (UFS 2.2)\nRede móvel: 5G\nTela: 6,67 polegadas, AMOLED CrystalRes\nResolução: 2712 × 1220\nTaxa de atualização: até 120 Hz\nBrilho: 3000 nits pico\nCâmeras traseiras: 200 MP principal com OIS + 8 MP ultra grande-angular + 2 MP macro\nCâmera frontal: 20 MP\nBateria típica: 5.110 mAh (típica)\nCarregamento: 45 W\nConectividade: Wi-Fi 6, Bluetooth 5.4, NFC; eSIM conforme região e operadora\nProteção: IP68\nSistema operacional: Xiaomi HyperOS\nPeso: 190 g\nDimensões: 162,33 × 74,42 × 8,40–8,55 mm (conforme cor)",
+      "fontes": [
+        "https://www.mi.com/br/product/redmi-note-14-pro-5g/specs/"
+      ],
+      "pendencias": [
+        "eSIM e acessórios da oferta específica dependem do vendedor/região."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 1020,
+      "nome": "Xiaomi POCO M8 5G 256 GB 8 GB RAM",
+      "fichaAnterior": "Processador: Snapdragon 6 Gen 3\nRAM: 8 GB\nArmazenamento: 256 GB\nRede móvel: 5G\nTela: AMOLED de 6,77″, até 120 Hz\nBateria típica: 5.520 mAh\nCarregamento: até 45 W",
+      "fichaProposta": "Processador: Snapdragon 6 Gen 3\nRAM: 8 GB (LPDDR4X)\nArmazenamento: 256 GB (UFS 2.2); expansão microSD até 1 TB\nRede móvel: 5G\nTela: 6,77 polegadas, Flow AMOLED\nResolução: 2392 × 1080\nTaxa de atualização: até 120 Hz\nBrilho: 3200 nits pico\nCâmeras traseiras: 50 MP principal + 2 MP profundidade\nCâmera frontal: 20 MP\nBateria típica: 5.520 mAh (típica)\nCarregamento: 45 W; reverso com fio até 18 W\nConectividade: Wi-Fi 5, Bluetooth 5.1, NFC\nProteção: IP65/IP66\nSistema operacional: Xiaomi HyperOS 2\nPeso: 178 g\nDimensões: 164 × 75,42 × 7,35 mm",
+      "fontes": [
+        "https://www.mi.com/br/product/poco-m8-5g/specs/"
+      ],
+      "pendencias": [
+        "Conteúdo da embalagem: página oficial apresenta informação contraditória sobre adaptador; confirmar oferta antes de afirmar."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 1019,
+      "nome": "Xiaomi POCO X7 Pro 5G 512 GB 12 GB RAM",
+      "fichaAnterior": "Processador: Dimensity 8400-Ultra\nRAM: 12 GB\nArmazenamento: 512 GB\nRede móvel: 5G\nTela: AMOLED de 6,67″, até 120 Hz\nBateria típica: 6.000 mAh\nCarregamento: até 90 W",
+      "fichaProposta": "Processador: Dimensity 8400-Ultra\nRAM: 12 GB (LPDDR5X)\nArmazenamento: 512 GB (UFS 4.0)\nRede móvel: 5G\nTela: 6,67 polegadas, AMOLED CrystalRes\nResolução: 2712 × 1220\nTaxa de atualização: até 120 Hz\nBrilho: 3200 nits pico\nCâmeras traseiras: 50 MP principal com OIS + 8 MP ultra grande-angular\nCâmera frontal: 20 MP\nBateria típica: 6.000 mAh (típica)\nCarregamento: 90 W\nConectividade: Wi-Fi 6, Bluetooth 6.0; NFC conforme mercado\nProteção: IP68\nSistema operacional: Xiaomi HyperOS 2\nPeso: 195 g (plástico) ou 198 g (PU)\nDimensões: 160,75 × 75,24 × 8,29–8,43 mm (conforme acabamento)",
+      "fontes": [
+        "https://www.mi.com/br/product/poco-x7-pro/specs/",
+        "https://www.mi.com/br/product/poco-x7-pro/"
+      ],
+      "pendencias": [
+        "Acabamento, NFC e conteúdo da embalagem do SKU do vendedor não confirmados."
+      ],
+      "situacao": "proposta, não gravada"
+    }
+  ]
+}
