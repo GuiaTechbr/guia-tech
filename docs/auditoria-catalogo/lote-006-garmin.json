@@ -24,13 +24,15 @@
       "id": 576,
       "nome": "Garmin Forerunner 165 Music 43mm GPS",
       "fichaAnterior": "Marca: Garmin\nModelo: Garmin Forerunner 165 Music 43mm GPS\nRecursos anunciados: GPS",
-      "fichaProposta": "Marca: Garmin\nModelo: Forerunner 165 Music 43 mm\nTela: AMOLED tátil de 1,2 polegada, AOD opcional\nResolução: 390 × 390\nGPS: GPS integrado (somente GPS ou todos os sistemas)\nAutonomia: até 11 dias\nAutonomia GPS: até 19 h somente GPS; 17 h todos os sistemas; 7 h GPS com música\nMemória/histórico: 4 GB\nCarregamento: conector proprietário Garmin\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline e monitoramento do sono\nPeso: 39 g\nDimensões: 43 × 43 × 11,6 mm\nPulseira: 20 mm",
+      "fichaProposta": "Marca: Garmin\nModelo: Forerunner 165 Music 43 mm\nTela: AMOLED tátil de 1,2 polegada, AOD opcional\nResolução: 390 × 390\nGPS: GPS integrado (somente GPS ou todos os sistemas)\nAutonomia: até 11 dias\nAutonomia GPS: até 19 h somente GPS; 17 h todos os sistemas; 7 h GPS com música\nMemória/histórico: 4 GB\nCarregamento: conector proprietário Garmin\nConectividade: Wi-Fi na variante Music; Bluetooth para fones compatíveis\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline e monitoramento do sono\nPeso: 39 g\nDimensões: 43 × 43 × 11,6 mm\nPulseira: 20 mm",
       "fontes": [
-        "https://www.garmin.com/en-GB/compare/?compareProduct=1611937"
+        "https://www.garmin.com/en-GB/compare/?compareProduct=1611937",
+        "https://www8.garmin.com/manuals/webhelp/GUID-607F08F6-33FC-40BF-9727-84E54043D82D/EN-US/GUID-7089BCD7-BBA9-4AB1-BE0C-3FA4A2FAE861.html",
+        "https://www8.garmin.com/manuals/webhelp/GUID-607F08F6-33FC-40BF-9727-84E54043D82D/EN-US/Forerunner_165_Series_OM_EN-US.pdf#page=74"
       ],
       "pendencias": [
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
-        "Interfaces sem fio ainda não extraídas da documentação exata."
+        "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
       "situacao": "proposta, não gravada"
     },
@@ -38,14 +40,15 @@
       "id": 575,
       "nome": "Garmin Venu 3S 41mm GPS",
       "fichaAnterior": "Marca: Garmin\nModelo: Garmin Venu 3S 41mm GPS\nRecursos anunciados: GPS",
-      "fichaProposta": "Marca: Garmin\nModelo: Venu 3S 41 mm\nTela: AMOLED tátil de 1,2 polegada, AOD opcional\nResolução: 390 × 390\nGPS: GPS integrado (somente GPS ou todos os sistemas)\nAutonomia: até 10 dias; 5 dias com AOD\nAutonomia GPS: até 21 h somente GPS; 15 h todos os sistemas; 8 h todos os sistemas com música\nMemória/histórico: 8 GB\nCarregamento: conector proprietário Garmin\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline, sono e chamadas com smartphone compatível pareado; alto-falante e microfone integrados\nPeso: 27 g sem pulseira; 40 g com pulseira incluída\nDimensões: 41 × 41 × 12 mm\nPulseira: 18 mm",
+      "fichaProposta": "Marca: Garmin\nModelo: Venu 3S 41 mm\nTela: AMOLED tátil de 1,2 polegada, AOD opcional\nResolução: 390 × 390\nGPS: GPS integrado (somente GPS ou todos os sistemas)\nAutonomia: até 10 dias; 5 dias com AOD\nAutonomia GPS: até 21 h somente GPS; 15 h todos os sistemas; 8 h todos os sistemas com música\nMemória/histórico: 8 GB\nCarregamento: conector proprietário Garmin\nConectividade: Wi-Fi e Bluetooth para smartphone compatível\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline, sono e chamadas com smartphone compatível pareado; alto-falante e microfone integrados\nPeso: 27 g sem pulseira; 40 g com pulseira incluída\nDimensões: 41 × 41 × 12 mm\nPulseira: 18 mm",
       "fontes": [
         "https://www.garmin.com/en-US/compare/?compareProduct=873214",
-        "https://www8.garmin.com/manuals/webhelp/GUID-9CC4A873-E034-4A06-B2E0-636DCFE760EE/EN-US/GUID-4A987D5E-C976-4AB3-BD56-77D37ABDB269.html"
+        "https://www8.garmin.com/manuals/webhelp/GUID-9CC4A873-E034-4A06-B2E0-636DCFE760EE/EN-US/GUID-4A987D5E-C976-4AB3-BD56-77D37ABDB269.html",
+        "https://www8.garmin.com/manuals/webhelp/GUID-9CC4A873-E034-4A06-B2E0-636DCFE760EE/EN-GB/Venu_3_OM_EN-US.pdf#page=61"
       ],
       "pendencias": [
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
-        "Interfaces sem fio ainda não extraídas da documentação exata.",
+        "Demais interfaces sem fio não confirmadas nas fontes consultadas.",
         "ECG: disponibilidade regional não confirmada; não acrescentado."
       ],
       "situacao": "proposta, não gravada"
@@ -54,14 +57,15 @@
       "id": 574,
       "nome": "Garmin Vivoactive 6 GPS",
       "fichaAnterior": "Marca: Garmin\nModelo: Garmin Vivoactive 6 GPS\nRecursos anunciados: GPS",
-      "fichaProposta": "Marca: Garmin\nModelo: vívoactive 6\nTela: AMOLED tátil de 1,2 polegada, AOD opcional\nResolução: 390 × 390\nGPS: GPS integrado (somente GPS ou todos os sistemas)\nAutonomia: até 11 dias; 5 dias com AOD\nAutonomia GPS: até 21 h somente GPS; 17 h todos os sistemas; 8 h todos os sistemas com música\nMemória/histórico: 8 GB\nCarregamento: conector proprietário Garmin\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline, monitoramento do sono\nPeso: 23 g sem pulseira; 36 g com pulseira incluída\nDimensões: 42,2 × 42,2 × 10,9 mm\nPulseira: 20 mm",
+      "fichaProposta": "Marca: Garmin\nModelo: vívoactive 6\nTela: AMOLED tátil de 1,2 polegada, AOD opcional\nResolução: 390 × 390\nGPS: GPS integrado (somente GPS ou todos os sistemas)\nAutonomia: até 11 dias; 5 dias com AOD\nAutonomia GPS: até 21 h somente GPS; 17 h todos os sistemas; 8 h todos os sistemas com música\nMemória/histórico: 8 GB\nCarregamento: conector proprietário Garmin\nConectividade: Bluetooth e Wi-Fi\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline, monitoramento do sono\nPeso: 23 g sem pulseira; 36 g com pulseira incluída\nDimensões: 42,2 × 42,2 × 10,9 mm\nPulseira: 20 mm",
       "fontes": [
         "https://www.garmin.com/en-US/compare/?compareProduct=1555457&compareProduct=19700",
-        "https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/EN-US/GUID-A766226E-5A99-42E3-8EC9-DBB0B39CE967.html"
+        "https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/EN-US/GUID-A766226E-5A99-42E3-8EC9-DBB0B39CE967.html",
+        "https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/NL-NL/GUID-8F933BDD-AE3F-447F-9A06-64C4A3257DA5.html"
       ],
       "pendencias": [
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
-        "Interfaces sem fio ainda não extraídas da documentação exata."
+        "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
       "situacao": "proposta, não gravada"
     },
@@ -69,14 +73,15 @@
       "id": 573,
       "nome": "Garmin Lily 2 Sport 35mm",
       "fichaAnterior": "Marca: Garmin\nModelo: Garmin Lily 2 Sport 35mm",
-      "fichaProposta": "Marca: Garmin\nModelo: Lily 2 Sport 35 mm\nTela: LCD tátil monocromático, 25,4 × 21,3 mm\nResolução: 240 × 201\nGPS: GPS conectado ao smartphone; usa antena do telefone\nAutonomia: até 5 dias\nMemória/histórico: 7 atividades cronometradas e 14 dias de histórico\nCarregamento: clipe proprietário Garmin\nProteção: 5 ATM\nRecursos: Pulse Ox, sono e atividade; pulseira de silicone\nPeso: 24,4 g\nDimensões: 35,4 × 35,4 × 10,1 mm",
+      "fichaProposta": "Marca: Garmin\nModelo: Lily 2 Sport 35 mm\nTela: LCD tátil monocromático, 25,4 × 21,3 mm\nResolução: 240 × 201\nGPS: GPS conectado ao smartphone; usa antena do telefone\nAutonomia: até 5 dias\nMemória/histórico: 7 atividades cronometradas e 14 dias de histórico\nCarregamento: clipe proprietário Garmin\nConectividade: Bluetooth para pareamento com smartphone via Garmin Connect\nProteção: 5 ATM\nRecursos: Pulse Ox, sono e atividade; pulseira de silicone\nPeso: 24,4 g\nDimensões: 35,4 × 35,4 × 10,1 mm",
       "fontes": [
         "https://www.garmin.com/en-US/compare/?compareProduct=950157&compareProduct=950277",
-        "https://www8.garmin.com/manuals/webhelp/GUID-C2B794A7-F2FB-456B-B090-69C0111C43CB/PT-BR/GUID-2E905EE0-C3C6-447C-AAE4-DEF5F0E9F9D3.html"
+        "https://www8.garmin.com/manuals/webhelp/GUID-C2B794A7-F2FB-456B-B090-69C0111C43CB/PT-BR/GUID-2E905EE0-C3C6-447C-AAE4-DEF5F0E9F9D3.html",
+        "https://www8.garmin.com/manuals/webhelp/GUID-C2B794A7-F2FB-456B-B090-69C0111C43CB/PT-BR/GUID-22991356-DEDD-4BCD-83D0-B5C1D02E3A57.html"
       ],
       "pendencias": [
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
-        "Interfaces sem fio ainda não extraídas da documentação exata.",
+        "Demais interfaces sem fio não confirmadas nas fontes consultadas.",
         "Não confundir Lily 2 Sport com Lily de 1ª geração, Classic ou Active."
       ],
       "situacao": "proposta, não gravada"
@@ -85,14 +90,15 @@
       "id": 572,
       "nome": "Garmin Forerunner 70 42mm GPS",
       "fichaAnterior": "Marca: Garmin\nModelo: Garmin Forerunner 70 42mm GPS\nRecursos anunciados: GPS",
-      "fichaProposta": "Marca: Garmin\nModelo: Forerunner 70 42 mm\nTela: AMOLED tátil de 1,2 polegada, AOD opcional\nResolução: 390 × 390\nGPS: GPS integrado (somente GPS ou todos os sistemas)\nAutonomia: até 13 dias; 5 dias com AOD\nAutonomia GPS: até 23 h somente GPS; 16 h todos os sistemas\nMemória/histórico: 512 MB\nCarregamento: conector proprietário Garmin\nProteção: 5 ATM\nRecursos: Pulse Ox, sono, prontidão e status de treino\nPeso: 40 g\nDimensões: 42,6 × 42,6 × 11,9 mm\nPulseira: 20 mm",
+      "fichaProposta": "Marca: Garmin\nModelo: Forerunner 70 42 mm\nTela: AMOLED tátil de 1,2 polegada, AOD opcional\nResolução: 390 × 390\nGPS: GPS integrado (somente GPS ou todos os sistemas)\nAutonomia: até 13 dias; 5 dias com AOD\nAutonomia GPS: até 23 h somente GPS; 16 h todos os sistemas\nMemória/histórico: 512 MB\nCarregamento: conector proprietário Garmin\nConectividade: Bluetooth para pareamento com smartphone via Garmin Connect\nProteção: 5 ATM\nRecursos: Pulse Ox, sono, prontidão e status de treino\nPeso: 40 g\nDimensões: 42,6 × 42,6 × 11,9 mm\nPulseira: 20 mm",
       "fontes": [
         "https://www.garmin.com/en-PH/compare/?compareProduct=1941179",
-        "https://www8.garmin.com/manuals/webhelp/GUID-E3AB50C9-691D-4482-8387-7EEB3961CA87/EN-US/GUID-93113D62-2FB6-42AD-A8D5-9F87CF1CB6F8.html"
+        "https://www8.garmin.com/manuals/webhelp/GUID-E3AB50C9-691D-4482-8387-7EEB3961CA87/EN-US/GUID-93113D62-2FB6-42AD-A8D5-9F87CF1CB6F8.html",
+        "https://www8.garmin.com/manuals/webhelp/GUID-E3AB50C9-691D-4482-8387-7EEB3961CA87/PT-BR/GUID-AA356C1E-94FB-4E7E-B7F5-042F134AA86D.html"
       ],
       "pendencias": [
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
-        "Interfaces sem fio ainda não extraídas da documentação exata."
+        "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
       "situacao": "proposta, não gravada"
     },
@@ -100,13 +106,14 @@
       "id": 571,
       "nome": "Garmin Lily 2 Active 38mm",
       "fichaAnterior": "Marca: Garmin\nModelo: Garmin Lily 2 Active 38mm",
-      "fichaProposta": "Marca: Garmin\nModelo: Lily 2 Active 38 mm\nTela: LCD tátil monocromático, 25,4 × 21,3 mm\nResolução: 240 × 201\nGPS: GPS integrado\nAutonomia: até 9 dias\nAutonomia GPS: até 9 h GPS\nMemória/histórico: 7 atividades cronometradas e 14 dias de histórico\nCarregamento: conector proprietário Garmin\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, sono e atividade; pulseira de silicone\nPeso: 29 g\nDimensões: 38 × 38 × 11 mm",
+      "fichaProposta": "Marca: Garmin\nModelo: Lily 2 Active 38 mm\nTela: LCD tátil monocromático, 25,4 × 21,3 mm\nResolução: 240 × 201\nGPS: GPS integrado\nAutonomia: até 9 dias\nAutonomia GPS: até 9 h GPS\nMemória/histórico: 7 atividades cronometradas e 14 dias de histórico\nCarregamento: conector proprietário Garmin\nConectividade: Bluetooth para pareamento com smartphone via Garmin Connect\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, sono e atividade; pulseira de silicone\nPeso: 29 g\nDimensões: 38 × 38 × 11 mm",
       "fontes": [
-        "https://www.garmin.com/en-US/compare/?compareProduct=1196650&compareProduct=719696"
+        "https://www.garmin.com/en-US/compare/?compareProduct=1196650&compareProduct=719696",
+        "https://www8.garmin.com/manuals/webhelp/GUID-FABAD210-C716-48B1-AB1D-A09097F1CED4/EN-US/GUID-D10ADDBE-9911-4EE4-908B-C8B98AEF9D2B.html"
       ],
       "pendencias": [
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
-        "Interfaces sem fio ainda não extraídas da documentação exata."
+        "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
       "situacao": "proposta, não gravada"
     },
@@ -114,14 +121,16 @@
       "id": 570,
       "nome": "Garmin Forerunner 265 Music 46mm GPS",
       "fichaAnterior": "Marca: Garmin\nModelo: Garmin Forerunner 265 Music 46mm GPS\nRecursos anunciados: GPS",
-      "fichaProposta": "Marca: Garmin\nModelo: Forerunner 265 Music 46 mm\nTela: AMOLED tátil de 1,3 polegada, AOD opcional\nResolução: 416 × 416\nGPS: GNSS multibanda\nAutonomia: até 13 dias\nAutonomia GPS: até 20 h somente GPS; 14 h multibanda; 7 h GPS com música\nMemória/histórico: 8 GB\nCarregamento: conector proprietário Garmin\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline, sono, prontidão e status de treino\nPeso: 47 g\nDimensões: 46,1 × 46,1 × 12,9 mm\nPulseira: 22 mm",
+      "fichaProposta": "Marca: Garmin\nModelo: Forerunner 265 Music 46 mm\nTela: AMOLED tátil de 1,3 polegada, AOD opcional\nResolução: 416 × 416\nGPS: GNSS multibanda\nAutonomia: até 13 dias\nAutonomia GPS: até 20 h somente GPS; 14 h multibanda; 7 h GPS com música\nMemória/histórico: 8 GB\nCarregamento: conector proprietário Garmin\nConectividade: Wi-Fi e Bluetooth (pareamento com smartphone via Garmin Connect)\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline, sono, prontidão e status de treino\nPeso: 47 g\nDimensões: 46,1 × 46,1 × 12,9 mm\nPulseira: 22 mm",
       "fontes": [
         "https://www.garmin.com/en-US/compare/?compareProduct=1456&compareProduct=886785",
-        "https://www8.garmin.com/manuals/webhelp/GUID-F41EAFB3-6CC9-42DE-9C6C-9E358DBB0671/EN-US/GUID-1BE364B2-ADAB-4A92-A444-5C13277B4A44.html"
+        "https://www8.garmin.com/manuals/webhelp/GUID-F41EAFB3-6CC9-42DE-9C6C-9E358DBB0671/EN-US/GUID-1BE364B2-ADAB-4A92-A444-5C13277B4A44.html",
+        "https://www8.garmin.com/manuals/webhelp/GUID-F41EAFB3-6CC9-42DE-9C6C-9E358DBB0671/EN-US/GUID-7089BCD7-BBA9-4AB1-BE0C-3FA4A2FAE861.html",
+        "https://www8.garmin.com/manuals/webhelp/GUID-F41EAFB3-6CC9-42DE-9C6C-9E358DBB0671/EN-GB/GUID-E9BE9F99-542F-42DF-9C30-B576E5ADD338.html"
       ],
       "pendencias": [
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
-        "Interfaces sem fio ainda não extraídas da documentação exata."
+        "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
       "situacao": "proposta, não gravada"
     },
@@ -129,14 +138,15 @@
       "id": 569,
       "nome": "Garmin Vivoactive 5 GPS",
       "fichaAnterior": "Marca: Garmin\nModelo: Garmin Vivoactive 5 GPS\nRecursos anunciados: GPS",
-      "fichaProposta": "Marca: Garmin\nModelo: vívoactive 5\nTela: AMOLED tátil de 1,2 polegada, AOD opcional\nResolução: 390 × 390\nGPS: GPS integrado (somente GPS ou todos os sistemas)\nAutonomia: até 11 dias; 5 dias com AOD\nAutonomia GPS: até 21 h somente GPS; 17 h todos os sistemas; 8 h todos os sistemas com música\nMemória/histórico: 4 GB\nCarregamento: conector proprietário Garmin\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline, sono\nPeso: 23 g sem pulseira; 36 g com pulseira incluída\nDimensões: 42,2 × 42,2 × 11,1 mm\nPulseira: 20 mm",
+      "fichaProposta": "Marca: Garmin\nModelo: vívoactive 5\nTela: AMOLED tátil de 1,2 polegada, AOD opcional\nResolução: 390 × 390\nGPS: GPS integrado (somente GPS ou todos os sistemas)\nAutonomia: até 11 dias; 5 dias com AOD\nAutonomia GPS: até 21 h somente GPS; 17 h todos os sistemas; 8 h todos os sistemas com música\nMemória/histórico: 4 GB\nCarregamento: conector proprietário Garmin\nConectividade: Bluetooth e Wi-Fi\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline, sono\nPeso: 23 g sem pulseira; 36 g com pulseira incluída\nDimensões: 42,2 × 42,2 × 11,1 mm\nPulseira: 20 mm",
       "fontes": [
         "https://www.garmin.com/en-US/compare/?compareProduct=1057989&compareProduct=698394",
-        "https://www8.garmin.com/manuals/webhelp/GUID-5D183A14-BB43-4A9B-B441-5F824214CE40/EN-US/GUID-7092FE6E-4BFB-40AD-9C08-5FA8AEBA8AF8.html"
+        "https://www8.garmin.com/manuals/webhelp/GUID-5D183A14-BB43-4A9B-B441-5F824214CE40/EN-US/GUID-7092FE6E-4BFB-40AD-9C08-5FA8AEBA8AF8.html",
+        "https://www8.garmin.com/manuals/webhelp/GUID-5D183A14-BB43-4A9B-B441-5F824214CE40/PT-BR/GUID-3CCB0850-544E-4983-8D61-3CEB91253BCA.html"
       ],
       "pendencias": [
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
-        "Interfaces sem fio ainda não extraídas da documentação exata."
+        "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
       "situacao": "proposta, não gravada"
     },
@@ -155,5 +165,10 @@
       ],
       "situacao": "proposta, não gravada"
     }
-  ]
+  ],
+  "revisao_complementar": {
+    "data": "2026-12-25",
+    "itens": 8,
+    "escopo": "Conectividade documentada por manual Garmin da série/variante; fichas anteriores preservadas; nenhuma gravação em produção nesta revisão."
+  }
 }
