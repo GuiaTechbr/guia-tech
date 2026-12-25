@@ -1,7 +1,7 @@
 {
   "lote": "003-apple",
   "data": "2026-12-25",
-  "estado": "preparado_nao_gravado",
+  "estado": "gravado_verificado_com_pendencias_justificadas",
   "catalogo_total": 1024,
   "guardas": "Confirmar ID, nome e ficha anterior exatos. Alterar somente ficha técnica, validar produção. Autonomia segundo Apple Brasil; adaptador de 60 W não significa potência real de carga de 60 W.",
   "itens": [
@@ -18,7 +18,11 @@
         "RAM e capacidade da bateria em mAh não divulgadas na ficha oficial consultada; manter sem confirmação.",
         "Número de modelo regional e configuração SIM da unidade anunciada não confirmados; não presumir a variante brasileira."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 1017,
@@ -33,7 +37,11 @@
         "RAM e capacidade da bateria em mAh não divulgadas na ficha oficial consultada; manter sem confirmação.",
         "Número de modelo regional e configuração SIM da unidade anunciada não confirmados; não presumir a variante brasileira."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 1016,
@@ -48,7 +56,11 @@
         "RAM e capacidade da bateria em mAh não divulgadas na ficha oficial consultada; manter sem confirmação.",
         "Número de modelo regional e configuração SIM da unidade anunciada não confirmados; não presumir a variante brasileira."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 1015,
@@ -63,7 +75,11 @@
         "RAM e capacidade da bateria em mAh não divulgadas na ficha oficial consultada; manter sem confirmação.",
         "Número de modelo regional e configuração SIM da unidade anunciada não confirmados; não presumir a variante brasileira."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 1014,
@@ -78,7 +94,28 @@
         "RAM e capacidade da bateria em mAh não divulgadas na ficha oficial consultada; manter sem confirmação.",
         "Número de modelo regional e configuração SIM da unidade anunciada não confirmados; não presumir a variante brasileira."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     }
-  ]
+  ],
+  "verificacao": {
+    "data": "2026-12-25",
+    "total_catalogo_api": 1024,
+    "atualizados": 5,
+    "impedidos": 0,
+    "api_exata": [
+      1018,
+      1017,
+      1016,
+      1015,
+      1014
+    ],
+    "comparadores": [
+      "https://guia-tech.vercel.app/comparar?ids=1018,1017,1016",
+      "https://guia-tech.vercel.app/comparar?ids=1015,1014"
+    ]
+  }
 }
