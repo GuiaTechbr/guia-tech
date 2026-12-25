@@ -1,0 +1,94 @@
+{
+  "lote": "005-garmin",
+  "data": "2026-12-25",
+  "estado": "preparado_nao_gravado",
+  "catalogo_total": 1024,
+  "guardas": "Confirmar ID, nome e ficha anterior exatos. Alterar somente ficha técnica. Não tratar ausência de dados como confirmação; registrar lacunas e verificar produção.",
+  "itens": [
+    {
+      "id": 583,
+      "nome": "Garmin Instinct 3 Solar 50mm GPS",
+      "fichaAnterior": "Marca: Garmin\nModelo: Garmin Instinct 3 Solar 50mm GPS\nRecursos anunciados: GPS",
+      "fichaProposta": "Marca: Garmin\nModelo: Instinct 3 Solar 50 mm\nTela: MIP transfletiva monocromática, duas janelas (27 × 27 mm)\nResolução: 176 × 176 pixels\nGPS: GNSS multibanda\nAutonomia: até 40 dias em modo smartwatch; pode ser ilimitada com luz solar adequada (3 h/dia a 50.000 lux)\nAutonomia GPS: até 60 h somente GPS; até 260 h com solar nas condições de teste Garmin\nAutonomia multibanda: até 34 h; até 60 h com solar\nCarregamento: solar e conector proprietário Garmin\nMemória/histórico: 128 MB\nProteção: 10 ATM\nRecursos: lanterna LED, Garmin Pay, monitoramento de sono, Pulse Ox, prontidão e status de treino\nPeso: 58 g\nDimensões: 50 × 50 × 14,4 mm\nPulseira: QuickFit 26 mm",
+      "fontes": [
+        "https://www.garmin.com/en-US/compare/?compareProduct=1316857",
+        "https://www8.garmin.com/manuals/webhelp/GUID-2C274FD2-F0C3-445C-B0AC-700FECCE12E9/PT-BR/GUID-64755EF0-CC50-4E94-B0B8-17D6EBD62A23.html"
+      ],
+      "pendencias": [
+        "Capacidade nominal da bateria, conectividade sem fio e compatibilidade móvel ainda não extraídas da documentação exata."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 580,
+      "nome": "Garmin Instinct 3 Solar 45mm GPS",
+      "fichaAnterior": "Marca: Garmin\nModelo: Garmin Instinct 3 Solar 45mm GPS\nRecursos anunciados: GPS",
+      "fichaProposta": "Marca: Garmin\nModelo: Instinct 3 Solar 45 mm\nTela: MIP transfletiva monocromática, duas janelas (23 × 23 mm)\nResolução: 176 × 176 pixels\nGPS: GNSS multibanda\nAutonomia: até 28 dias em modo smartwatch; pode ser ilimitada com luz solar adequada (3 h/dia a 50.000 lux)\nAutonomia GPS: até 40 h somente GPS; até 130 h com solar nas condições de teste Garmin\nAutonomia multibanda: até 24 h; até 40 h com solar\nCarregamento: solar e conector proprietário Garmin\nMemória/histórico: 128 MB\nProteção: 10 ATM\nRecursos: lanterna LED, Garmin Pay, monitoramento de sono, Pulse Ox, prontidão e status de treino\nPeso: 52 g\nDimensões: 45 × 45 × 14,9 mm\nPulseira: QuickFit 22 mm",
+      "fontes": [
+        "https://www.garmin.com/en-US/compare/?compareProduct=1315317&compareProduct=775421",
+        "https://www8.garmin.com/manuals/webhelp/GUID-2C274FD2-F0C3-445C-B0AC-700FECCE12E9/PT-BR/GUID-64755EF0-CC50-4E94-B0B8-17D6EBD62A23.html"
+      ],
+      "pendencias": [
+        "Capacidade nominal da bateria, conectividade sem fio e compatibilidade móvel ainda não extraídas da documentação exata."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 582,
+      "nome": "Garmin Forerunner 265S Music 42mm GPS",
+      "fichaAnterior": "Marca: Garmin\nModelo: Garmin Forerunner 265S Music 42mm GPS\nRecursos anunciados: GPS",
+      "fichaProposta": "Marca: Garmin\nModelo: Forerunner 265S Music 42 mm\nTela: AMOLED tátil de 1,1 polegada, AOD opcional\nResolução: 360 × 360\nGPS: GNSS multibanda\nAutonomia: até 15 dias em modo smartwatch\nAutonomia GPS: até 24 h somente GPS, 15 h multibanda; 7,5 h GPS com música\nArmazenamento: 8 GB\nCarregamento: conector proprietário Garmin\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline, sono, prontidão e status de treino\nPeso: 39 g\nDimensões: 41,7 × 41,7 × 12,9 mm\nPulseira: 18 mm",
+      "fontes": [
+        "https://www.garmin.com/en-US/compare/?compareProduct=1285545&compareProduct=886689",
+        "https://www8.garmin.com/manuals/webhelp/GUID-F41EAFB3-6CC9-42DE-9C6C-9E358DBB0671/PT-BR/GUID-1BE364B2-ADAB-4A92-A444-5C13277B4A44.html"
+      ],
+      "pendencias": [
+        "Capacidade em mAh, interfaces sem fio e requisitos de compatibilidade ainda não extraídos."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 581,
+      "nome": "Garmin Forerunner 255 Music GPS",
+      "fichaAnterior": "Marca: Garmin\nModelo: Garmin Forerunner 255 Music GPS\nRecursos anunciados: GPS",
+      "fichaProposta": "Marca: Garmin\nModelo: Forerunner 255 Music\nTela: MIP transfletiva colorida de 1,3 polegada, sem toque\nResolução: 260 × 260\nGPS: GNSS multibanda\nAutonomia: até 14 dias em modo smartwatch\nAutonomia GPS: até 30 h somente GPS; 16 h multibanda; 7 h GPS com música\nArmazenamento de mídia: até 4 GB (cerca de 500 músicas)\nCarregamento: conector proprietário Garmin\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, música offline, sono e status de treino\nPeso: 49 g\nDimensões: 45,6 × 45,6 × 12,9 mm\nPulseira: 22 mm",
+      "fontes": [
+        "https://www.garmin.com/en-US/compare/?compareProduct=612476&compareProduct=780196",
+        "https://www8.garmin.com/manuals/webhelp/GUID-676967A0-1B23-4384-9BC9-76F3D643F1C8/PT-BR/GUID-1303C86D-DC13-472B-A168-DE176AEFD1C0.html",
+        "https://support.garmin.com/pt-BR/?ampproductID=780139&amptab=topics&faq=CTuaBhDD4566xreluhWFdA"
+      ],
+      "pendencias": [
+        "Capacidade nominal de bateria, interfaces sem fio e requisitos móveis ainda não extraídos."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 579,
+      "nome": "Garmin Venu 4 41mm",
+      "fichaAnterior": "Marca: Garmin\nModelo: Garmin Venu 4 41mm",
+      "fichaProposta": "Marca: Garmin\nModelo: Venu 4 41 mm\nTela: AMOLED tátil de 1,2 polegada, AOD opcional\nResolução: 390 × 390\nGPS: GNSS multibanda\nAutonomia: até 10 dias em modo smartwatch; até 3 dias com AOD\nAutonomia GPS: até 15 h somente GPS, 12 h multibanda, 6 h multibanda com música\nArmazenamento: 8 GB\nCarregamento: conector proprietário Garmin\nProteção: 5 ATM\nRecursos: Pulse Ox, Garmin Pay, lanterna LED, música offline, sono, prontidão e status de treino\nChamadas: com smartphone compatível pareado; alto-falante e microfone integrados\nPeso: 33 g sem pulseira; 46 g com pulseira fornecida\nDimensões: 41 × 41 × 12 mm\nPulseira: 18 mm",
+      "fontes": [
+        "https://www.garmin.com/en-US/compare/?compareProduct=1613801",
+        "https://www8.garmin.com/manuals/webhelp/GUID-2CF5620C-E585-4E0A-9CC3-9565533EEE4D/PT-BR/GUID-5B48351E-A637-46DE-A737-9A470C5D1B63.html"
+      ],
+      "pendencias": [
+        "ECG sujeito à disponibilidade regional; não confirmado para Brasil. Capacidade nominal da bateria, interfaces sem fio e versões mínimas de sistema móvel ainda não extraídas."
+      ],
+      "situacao": "proposta, não gravada"
+    },
+    {
+      "id": 578,
+      "nome": "Garmin Forerunner 965 AMOLED",
+      "fichaAnterior": "Marca: Garmin\nModelo: Garmin Forerunner 965 AMOLED\nDisplay: AMOLED",
+      "fichaProposta": "Marca: Garmin\nModelo: Forerunner 965 AMOLED\nTela: AMOLED tátil de 1,4 polegada, AOD opcional\nResolução: 454 × 454\nGPS: GNSS multibanda\nAutonomia: até 23 dias em modo smartwatch\nAutonomia GPS: até 31 h somente GPS, 19 h multibanda, 10,5 h GPS com música\nArmazenamento: 32 GB\nCarregamento: conector proprietário Garmin\nProteção: 5 ATM\nRecursos: mapas integrados, Pulse Ox, Garmin Pay, música offline, sono, prontidão e status de treino\nMaterial: aro em titânio\nPeso: 53 g\nDimensões: 47,2 × 47,2 × 13,2 mm (ficha EUA)\nPulseira: 22 mm",
+      "fontes": [
+        "https://www.garmin.com/en-US/compare/?compareProduct=1611937&compareProduct=886725",
+        "https://www8.garmin.com/manuals/webhelp/GUID-0221611A-992D-495E-8DED-1DD448F7A066/PT-BR/GUID-73101B42-D91C-4A0A-A7E3-37E04553473B.html"
+      ],
+      "pendencias": [
+        "Ficha britânica informa 47,1 × 47,1 × 13,2 mm; usar valor explicitamente atribuído à ficha EUA e confirmar regionalmente. Capacidade nominal da bateria e interfaces sem fio ainda não extraídas."
+      ],
+      "situacao": "proposta, não gravada"
+    }
+  ]
+}
