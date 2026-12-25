@@ -1,0 +1,157 @@
+{
+  "lote": "001-samsung",
+  "data": "2026-12-25",
+  "estado": "preparado_nao_gravado",
+  "catalogo_total": 1024,
+  "publicacao": {
+    "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+    "vercel_principal": "success",
+    "api_auditoria_http": 401,
+    "comparador_http": 200
+  },
+  "guardas": "Confirmar ID, nome e fichaTecnica anterior exatos no banco antes de substituir apenas fichaTecnica. Não alterar demais colunas. Confirmar gravação por GET /api/produtos e comparação pública. Não marcar revisão global concluída. Campos específicos do SKU/ASIN não confirmados devem permanecer pendentes.",
+  "itens": [
+    {
+      "id": 1032,
+      "nome": "Samsung Galaxy S25 Edge 5G 512 GB",
+      "fichaAnterior": "Armazenamento: 512 GB\nTela: 6,7 polegadas, de 1 a 120 Hz\nOutros recursos: Estrutura de titânio com 5,8 mm de espessura; Câmera frontal de 12 MP",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-apresenta-galaxy-s25-edge-no-brasil-o-smartphone-mais-fino-da-serie-galaxy-s"
+      ],
+      "fichaProposta": "Armazenamento: 512 GB\nRAM: 12 GB\nProcessador: Snapdragon 8 Elite for Galaxy\nTela: 6,7 polegadas, Dynamic AMOLED 2X\nResolução: QHD+\nTaxa de atualização: 1 a 120 Hz, adaptável\nCâmeras traseiras: 200 MP principal com OIS + 12 MP ultra grande-angular\nCâmera frontal: 12 MP\nBateria: 3.900 mAh (típica)\nCarregamento: com fio de até 25 W; carregamento sem fio e PowerShare\nSistema operacional: Android 15 com One UI 7 no lançamento\nConectividade: 5G, Wi-Fi 7, Bluetooth 5.4\nProteção: IP68\nPeso: 163 g\nDimensões: 158,2 × 75,6 × 5,8 mm\nEstrutura: titânio",
+      "situacao": "proposta, não gravada",
+      "pendencias": []
+    },
+    {
+      "id": 1031,
+      "nome": "Samsung Galaxy A56 5G 256 GB 8 GB RAM",
+      "fichaAnterior": "Armazenamento: 256 GB\nTela: 6,7 polegadas, Super AMOLED\nRAM: 8 GB\nOutros recursos: Bateria de 5.000 mAh; Carregamento com fio de até 45 W",
+      "fontes": [
+        "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a56-5g-awesome-olive-256gb-sm-a566ezgczto/",
+        "https://news.samsung.com/br/o-seu-primeiro-smartphone-galaxy-com-ai-samsung-apresenta-galaxy-a56-a36-e-a26-com-evolucao-da-inteligencia-artificial",
+        "https://news.samsung.com/us/samsung-new-galaxy-a56-a36-a26-5g-marks-step-forward-with-ai-for-everyone/"
+      ],
+      "fichaProposta": "Armazenamento: 256 GB\nRAM: 8 GB\nProcessador: Exynos 1580\nTela: 6,7 polegadas, Super AMOLED\nResolução: 2340 × 1080 (FHD+)\nTaxa de atualização: até 120 Hz\nCâmeras traseiras: 50 + 12 + 5 MP, estabilização óptica\nCâmera frontal: 12 MP\nBateria: 5.000 mAh (típica)\nCarregamento: com fio de até 45 W\nSistema operacional: Android, One UI 7 no lançamento\nConectividade: 5G, Wi-Fi 6, Bluetooth 5.3, eSIM\nPeso: 198 g\nDimensões: 162,2 × 77,5 × 7,4 mm",
+      "situacao": "proposta, não gravada",
+      "pendencias": []
+    },
+    {
+      "id": 1030,
+      "nome": "Samsung Galaxy Z Fold6 5G 512 GB 12 GB RAM",
+      "fichaAnterior": "Armazenamento: 512 GB\nTela: Interna de 7,6 e externa de 6,3 polegadas\nRAM: 12 GB\nOutros recursos: Painéis Dynamic AMOLED 2X; Câmeras traseiras de 50, 12 e 10 MP",
+      "fontes": [
+        "https://www.samsung.com/br/smartphones/galaxy-z/galaxy-z-fold6-navy-512gb-sm-f956bdbkzto/",
+        "https://news.samsung.com/br/samsung-galaxy-z-fold6-e-galaxy-z-flip6-elevam-o-galaxy-ai-a-novos-patamares"
+      ],
+      "fichaProposta": "Armazenamento: 512 GB\nRAM: 12 GB\nProcessador: Snapdragon 8 Gen 3 for Galaxy\nTela: interna de 7,6 polegadas e externa de 6,3 polegadas, Dynamic AMOLED 2X\nResolução: interna 2160 × 1856; externa 2376 × 968\nTaxa de atualização: até 120 Hz na tela principal\nCâmeras traseiras: 50 + 12 + 10 MP, estabilização óptica; zoom óptico 3x\nCâmera frontal: 4 MP interna\nBateria: 4.400 mAh (típica)\nSistema operacional: Android\nConectividade: 5G, Wi-Fi 6E, Bluetooth 5.3, NFC, UWB, eSIM\nPeso: 239 g\nDimensões: aberto 153,5 × 132,6 × 5,6 mm; fechado 153,5 × 68,1 × 12,1 mm",
+      "situacao": "proposta, não gravada",
+      "pendencias": [
+        "Capacidade de carregamento e câmera externa frontal ainda não extraídas."
+      ]
+    },
+    {
+      "id": 1029,
+      "nome": "Samsung Galaxy A27 5G 128 GB",
+      "fichaAnterior": "Armazenamento: 128 GB\nTela: 6,7 polegadas, Super AMOLED de 120 Hz\nOutros recursos: Snapdragon 6 Gen 3; Bateria de 5.000 mAh",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-apresenta-galaxy-a27-5g-no-brasil-com-camera-de-ate-50-mp-performance-absurda-design-premium-e-ai-integrada",
+        "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkkzto/"
+      ],
+      "fichaProposta": "Armazenamento: 128 GB; microSD até 2 TB\nRAM: 6 GB\nProcessador: Snapdragon 6 Gen 3\nTela: 6,7 polegadas, Super AMOLED\nResolução: 2340 × 1080 (FHD+)\nTaxa de atualização: até 120 Hz\nCâmeras traseiras: 50 MP principal com OIS + 5 MP ultra grande-angular + 2 MP macro\nCâmera frontal: 12 MP\nBateria: 5.000 mAh (típica)\nCarregamento: até 25 W\nSistema operacional: Android 16, One UI 8.5 no lançamento\nProteção: IP64\nPeso: 200 g\nDimensões: 162,4 × 78,2 × 7,8 mm",
+      "situacao": "proposta, não gravada",
+      "pendencias": []
+    },
+    {
+      "id": 1028,
+      "nome": "Samsung Galaxy S26+ 5G 256 GB 12 GB RAM",
+      "fichaAnterior": "Armazenamento: 256 GB\nTela: 6,7 polegadas, de 1 a 120 Hz\nRAM: 12 GB\nOutros recursos: Bateria de 4.900 mAh; Suporte a eSIM",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-anuncia-galaxy-s26-o-galaxy-ai-phone-mais-intuitivo"
+      ],
+      "fichaProposta": "Armazenamento: 256 GB\nRAM: 12 GB\nProcessador: Exynos 2600 (versão brasileira)\nTela: 6,7 polegadas, Dynamic AMOLED 2X\nResolução: QHD+\nTaxa de atualização: 1 a 120 Hz, adaptável\nCâmeras traseiras: 50 MP principal + 12 MP ultra grande-angular + 10 MP teleobjetiva 3x\nCâmera frontal: 12 MP\nBateria: 4.900 mAh (típica)\nCarregamento: com fio de até 45 W, sem fio e PowerShare\nSistema operacional: Android 16, One UI 8.5 no lançamento\nConectividade: 5G, Wi-Fi 7, eSIM (consta no cadastro)\nProteção: IP68\nPeso: 190 g\nDimensões: 158,4 × 75,8 × 7,3 mm",
+      "situacao": "proposta, não gravada",
+      "pendencias": [
+        "eSIM consta na ficha anterior; confirmação documental específica da variante pendente; não tratar como novo dado confirmado.",
+        "Verificar versão do Bluetooth na variante S26+."
+      ]
+    },
+    {
+      "id": 1027,
+      "nome": "Samsung Galaxy S26 FE 128 GB 8 GB RAM",
+      "fichaAnterior": "Armazenamento: 128 GB\nTela: 6,7 polegadas, Dynamic AMOLED 2X\nRAM: 8 GB\nOutros recursos: 8 GB de memória RAM; Tela AMOLED para vídeos e leitura",
+      "fontes": [
+        "https://www.samsung.com/br/smartphones/galaxy-s/galaxy-s26-fe-graphite-128gb-sm-s741bzkjzto/",
+        "https://news.samsung.com/br/galaxy-s26-fe-oferecendo-a-mais-recente-experiencia-premium-com-foco-no-que-mais-importa",
+        "https://news.samsung.com/br/samsung-galaxy-s26-fe-chega-ao-brasil-com-one-ui-9-sete-atualizacoes-de-sistema-operacional-e-de-seguranca-camera-avancada-processador-de-alta-performance-e-galaxy-ai"
+      ],
+      "fichaProposta": "Armazenamento: 128 GB\nRAM: 8 GB\nProcessador: Exynos 2500\nTela: 6,7 polegadas, Dynamic AMOLED 2X\nResolução: 2340 × 1080 (FHD+)\nTaxa de atualização: 60/120 Hz\nCâmeras traseiras: 50 MP principal com OIS + 12 MP ultra grande-angular + 8 MP teleobjetiva 3x com OIS\nCâmera frontal: 12 MP\nBateria: 4.900 mAh (típica)\nCarregamento: com fio de até 45 W; sem fio de até 15 W\nSistema operacional: Android, One UI 9 no lançamento\nPeso: 193 g\nDimensões: 161,6 × 76,9 × 7,4 mm",
+      "situacao": "proposta, não gravada",
+      "pendencias": [
+        "Conectividade e proteção ainda não extraídas."
+      ]
+    },
+    {
+      "id": 1026,
+      "nome": "Samsung Galaxy S26 Ultra 5G 256 GB 12 GB RAM",
+      "fichaAnterior": "Armazenamento: 256 GB\nTela: 6,9 polegadas, de 1 a 120 Hz\nRAM: 12 GB\nOutros recursos: Câmera principal de 200 MP; Carregamento com fio de até 60 W",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-anuncia-galaxy-s26-o-galaxy-ai-phone-mais-intuitivo",
+        "https://www.samsung.com/br/business/smartphones/galaxy-s/galaxy-s26-ultra-sm-s948bzkjzto/"
+      ],
+      "fichaProposta": "Armazenamento: 256 GB\nRAM: 12 GB\nProcessador: Snapdragon 8 Elite Gen 5 for Galaxy\nTela: 6,9 polegadas, Dynamic AMOLED 2X\nResolução: 3120 × 1440 (QHD+)\nTaxa de atualização: 1 a 120 Hz, adaptável\nCâmeras traseiras: 200 MP principal + 50 MP ultra grande-angular + 50 MP teleobjetiva 5x + 10 MP teleobjetiva 3x\nCâmera frontal: 12 MP\nBateria: 5.000 mAh (típica)\nCarregamento: com fio de até 60 W, sem fio e PowerShare\nSistema operacional: Android 16, One UI 8.5 no lançamento\nConectividade: 5G, Wi-Fi 7, Bluetooth 6.0, NFC, UWB, eSIM\nProteção: IP68\nS Pen: sim\nPeso: 214 g\nDimensões: 163,6 × 78,1 × 7,9 mm",
+      "situacao": "proposta, não gravada",
+      "pendencias": []
+    },
+    {
+      "id": 1025,
+      "nome": "Samsung Galaxy S25 5G 256 GB 12 GB RAM",
+      "fichaAnterior": "Armazenamento: 256 GB\nTela: 6,2 polegadas\nRAM: 12 GB\nOutros recursos: Snapdragon 8 Elite for Galaxy; Bateria de 4.000 mAh",
+      "fontes": [
+        "https://www.samsung.com/br/smartphones/galaxy-s/galaxy-s25-blueblack-256gb-sm-s931bzkkzto/",
+        "https://news.samsung.com/br/samsung-apresenta-galaxy-s25-edge-no-brasil-o-smartphone-mais-fino-da-serie-galaxy-s"
+      ],
+      "fichaProposta": "Armazenamento: 256 GB\nRAM: 12 GB\nProcessador: Snapdragon 8 Elite for Galaxy\nTela: 6,2 polegadas, Dynamic AMOLED 2X\nResolução: 2340 × 1080 (FHD+)\nTaxa de atualização: até 120 Hz\nCâmeras traseiras: 50 + 12 + 10 MP, estabilização óptica; zoom óptico 3x\nCâmera frontal: 12 MP\nBateria: 4.000 mAh (típica)\nSistema operacional: Android\nConectividade: 5G, Wi-Fi 7, Bluetooth 5.4, NFC, eSIM\nPeso: 162 g\nDimensões: 146,9 × 70,5 × 7,2 mm",
+      "situacao": "proposta, não gravada",
+      "pendencias": [
+        "Potência de carregamento e proteção ainda não extraídas."
+      ]
+    },
+    {
+      "id": 694,
+      "nome": "Samsung Galaxy Watch6 Classic 47mm LTE",
+      "fichaAnterior": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 47 mm\nConectividade: LTE",
+      "fontes": [
+        "https://www.samsung.com/br/watches/galaxy-watch/galaxy-watch6-classic-47mm-black-lte-sm-r965fzkpzto/",
+        "https://news.samsung.com/br/samsung-galaxy-watch6-e-galaxy-watch6-classic-inspirando-o-seu-melhor-dia-e-noite"
+      ],
+      "fichaProposta": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 47 mm\nTela: Super AMOLED de 1,5 polegadas, cristal de safira\nResolução: 480 × 480\nProcessador: Exynos W930\nRAM: 2 GB\nArmazenamento: 16 GB\nBateria: 425 mAh (típica)\nAutonomia: até 40 h sem Always On Display; até 30 h com AOD\nCarregamento: sem fio WPC\nSistema operacional: Wear OS 4 com One UI Watch 5 no lançamento\nConectividade: LTE, Bluetooth 5.3, Wi-Fi 2,4/5 GHz, NFC\nGPS: GPS, GLONASS, BeiDou e Galileo\nProteção: 5 ATM, IP68, MIL-STD-810H\nCompatibilidade: Android 10 ou superior, mais de 1,5 GB RAM (requisito no lançamento)\nPeso: 59 g",
+      "situacao": "proposta, não gravada",
+      "pendencias": []
+    },
+    {
+      "id": 691,
+      "nome": "Samsung Galaxy Watch8 44mm Bluetooth",
+      "fichaAnterior": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 44 mm\nConectividade: Bluetooth",
+      "fontes": [
+        "https://www.samsung.com/br/watches/galaxy-watch/galaxy-watch8-44mm-graphite-bluetooth-sm-l330ndapzto/",
+        "https://www.samsung.com/br/business/watches/galaxy-watch/galaxy-watch8-44mm-silver-bluetooth-sm-l330nzspzto/",
+        "https://news.samsung.com/br/samsung-galaxy-watch8-series-ultra-confortavel-do-sono-ao-treino"
+      ],
+      "fichaProposta": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 44 mm\nTela: Super AMOLED de 1,47 polegada, cristal de safira\nResolução: 480 × 480\nProcessador: Exynos W1000\nRAM: 2 GB\nArmazenamento: 32 GB\nBateria: 435 mAh (típica)\nAutonomia: até 40 h sem Always On Display\nCarregamento: sem fio WPC\nSistema operacional: Wear OS 6, One UI 8 Watch no lançamento\nConectividade: Bluetooth 5.3, Wi-Fi 2,4/5 GHz, NFC; sem LTE nesta versão\nGPS: dupla frequência L1/L5\nProteção: 5 ATM, IP68, MIL-STD-810H\nCompatibilidade: Android 12 ou superior com mais de 1,5 GB RAM\nPeso: 34 g",
+      "situacao": "proposta, não gravada",
+      "pendencias": []
+    },
+    {
+      "id": 690,
+      "nome": "Samsung Galaxy Watch8 Classic 46mm LTE",
+      "fichaAnterior": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 46 mm\nConectividade: LTE",
+      "fontes": [
+        "https://www.samsung.com/br/business/watches/galaxy-watch/galaxy-watch8-classic-46mm-black-lte-sm-l505fzkpzto/",
+        "https://news.samsung.com/br/samsung-galaxy-watch8-series-ultra-confortavel-do-sono-ao-treino"
+      ],
+      "fichaProposta": "Marca: Samsung\nTipo: smartwatch\nTamanho da caixa: 46 mm\nTela: Super AMOLED de 1,34 polegada, cristal de safira\nResolução: 438 × 438\nProcessador: Exynos W1000\nRAM: 2 GB\nArmazenamento: 64 GB\nBateria: 445 mAh (típica)\nAutonomia: até 40 h sem Always On Display; até 30 h com AOD\nCarregamento: sem fio WPC\nSistema operacional: Wear OS 6, One UI 8 Watch no lançamento\nConectividade: LTE, Bluetooth 5.3, Wi-Fi 2,4/5 GHz, NFC\nGPS: dupla frequência L1/L5\nProteção: 5 ATM, IP68, MIL-STD-810H\nCompatibilidade: Android 12 ou superior com mais de 1,5 GB RAM\nPeso: 63,5 g",
+      "situacao": "proposta, não gravada",
+      "pendencias": []
+    }
+  ]
+}
