@@ -5,24 +5,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Battery, Camera, CheckCircle2, CircleDollarSign, Cpu, HardDrive, ImageOff, List, Monitor, Ruler, SlidersHorizontal, Tag, TriangleAlert, Weight, Wifi } from "lucide-react";
 import ComparisonProductSearch from "./ComparisonProductSearch";
-import { normalizarBusca, type ProdutoComparacao, type ProdutoIndice } from "@/lib/comparison-products";
+import { normalizarBusca, especificacoesComparacao, type ProdutoComparacao, type ProdutoIndice } from "@/lib/comparison-products";
 import styles from "./ProductComparison.module.css";
-import { APPLIANCES, eletrosCompativeis, fichaEletro } from "@/lib/appliances";
+import { APPLIANCES, eletrosCompativeis } from "@/lib/appliances";
 
 function linhas(texto: string | null) {
   return texto?.split("\n").map(linha => linha.trim()).filter(Boolean) ?? [];
-}
-function especificacoes(texto: string | null) {
-  const resultado = new Map<string, { titulo: string; valor: string }>();
-  for (const linha of linhas(texto)) {
-    const separador = linha.indexOf(":");
-    const titulo = separador > 0 ? linha.slice(0, separador).trim() : "Outras informações";
-    const valor = separador > 0 ? linha.slice(separador + 1).trim() : linha;
-    const chave = titulo.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-    const anterior = resultado.get(chave);
-    resultado.set(chave, { titulo, valor: anterior ? anterior.valor + "; " + valor : valor });
-  }
-  return resultado;
 }
 function lista(texto: string | null) {
   const itens = linhas(texto);
@@ -91,11 +79,11 @@ export default function ProductComparison({ produtos, initialIds, initialProduto
   const selecionados = selecionadosIndice.flatMap(produto => dados[produto.id] ? [dados[produto.id]] : []);
   const temEletro = selecionados.some(produto => produto.categoria === APPLIANCES);
   const compativeis = eletrosCompativeis(selecionados);
-  const fichas = selecionados.map(produto => produto.categoria === APPLIANCES ? fichaEletro(produto.fichaTecnica) : especificacoes(produto.fichaTecnica));
+  const fichas = selecionados.map(especificacoesComparacao);
   const campos = new Map<string, string>();
   fichas.forEach(ficha => ficha.forEach((campo, chave) => campos.set(chave, campo.titulo)));
   function linha(titulo: string, valores: ReactNode[], comparaveis = valores.map(String), chave = titulo) {
-    if (temEletro && comparaveis.every(valor => !valor.trim())) return null;
+    if (comparaveis.every(valor => !valor.trim())) return null;
     const normalizados = comparaveis.map(valor => valor.trim().replace(/\s+/g, " ").toLocaleLowerCase("pt-BR"));
     if (apenasDiferencas && normalizados.length > 1 && new Set(normalizados).size === 1) return null;
     const Icone = icone(titulo);
@@ -108,7 +96,7 @@ export default function ProductComparison({ produtos, initialIds, initialProduto
     linha("Marca", selecionados.map(produto => produto.marca)),
     linha("Categoria", selecionados.map(produto => produto.categoria)),
     linha("Preço encontrado", selecionados.map(produto => produto.preco === null ? "Consulte na loja" : produto.preco.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }))),
-    ...Array.from(campos).filter(([chave]) => temEletro ? !["marca", "categoria", "nome", "preco", "preço", "preço encontrado"].includes(chave) : !(["marca", "categoria"].includes(chave) && fichas.every((ficha, index) => normalizarBusca(ficha.get(chave)?.valor ?? "") === normalizarBusca(chave === "marca" ? selecionados[index].marca : selecionados[index].categoria)))).map(([chave, titulo]) => linha(titulo, fichas.map(ficha => ficha.get(chave)?.valor || "Não informado"), undefined, `ficha:${chave}`)),
+    ...Array.from(campos).filter(([chave]) => temEletro ? !["marca", "categoria", "nome", "preco", "preço", "preço encontrado"].includes(chave) : !(["marca", "categoria"].includes(chave) && fichas.every((ficha, index) => normalizarBusca(ficha.get(chave)?.valor ?? "") === normalizarBusca(chave === "marca" ? selecionados[index].marca : selecionados[index].categoria)))).map(([chave, titulo]) => linha(titulo, fichas.map(ficha => ficha.get(chave)?.valor || "Não informado"), fichas.map(ficha => ficha.get(chave)?.valor ?? ""), `ficha:${chave}`)),
     linha("Pontos positivos", selecionados.map(produto => lista(produto.pontosPositivos)), selecionados.map(produto => linhas(produto.pontosPositivos).join("\n"))),
     linha("Pontos de atenção", selecionados.map(produto => lista(produto.pontosAtencao)), selecionados.map(produto => linhas(produto.pontosAtencao).join("\n"))),
   ];
@@ -143,7 +131,7 @@ export default function ProductComparison({ produtos, initialIds, initialProduto
           <tbody>{linhasTabela}{linhasTabela.every(linha => linha === null) && <tr><td colSpan={selecionados.length + 1}>Nenhuma diferença nos campos cadastrados. Desmarque a opção para ver todas as informações.</td></tr>}</tbody>
         </table>
       </div>
-      <p className={styles.note}>Informações cadastradas no Guia Tech. Preços e disponibilidade podem mudar; confirme os detalhes na loja antes de comprar.</p>
+      <p className={styles.note}>Informações cadastradas no Guia Tech. “Não informado” indica uma especificação sem confirmação no cadastro, não ausência do recurso. Preços e disponibilidade podem mudar; confirme os detalhes na loja antes de comprar.</p>
     </>}
     {produtos.length < 2 && <p className={styles.note}>Ainda não há produtos suficientes no catálogo para comparar. <Link href="/ofertas">Explorar ofertas</Link></p>}
   </>;
