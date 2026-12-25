@@ -1,7 +1,7 @@
 {
   "lote": "005-garmin",
   "data": "2026-12-25",
-  "estado": "preparado_nao_gravado",
+  "estado": "gravado_verificado_com_pendencias_justificadas",
   "catalogo_total": 1024,
   "guardas": "Confirmar ID, nome e ficha anterior exatos. Alterar somente ficha técnica. Não tratar ausência de dados como confirmação; registrar lacunas e verificar produção.",
   "itens": [
@@ -18,7 +18,11 @@
       "pendencias": [
         "Capacidade nominal da bateria, outras interfaces sem fio e requisitos móveis ainda não confirmados."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 580,
@@ -33,7 +37,11 @@
       "pendencias": [
         "Capacidade nominal da bateria, outras interfaces sem fio e requisitos móveis ainda não confirmados."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 582,
@@ -49,7 +57,11 @@
       "pendencias": [
         "Capacidade nominal em mAh, outras interfaces sem fio e requisitos móveis ainda não confirmados."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 581,
@@ -66,7 +78,11 @@
       "pendencias": [
         "Capacidade nominal da bateria, outras interfaces sem fio e requisitos móveis ainda não confirmados."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 579,
@@ -82,7 +98,11 @@
         "ECG sujeito à disponibilidade regional; não confirmado para Brasil.",
         "Capacidade nominal da bateria e versões mínimas de sistema móvel ainda não confirmadas."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 578,
@@ -99,12 +119,35 @@
         "Ficha britânica informa 47,1 × 47,1 × 13,2 mm; usar valor explicitamente atribuído à ficha EUA e confirmar regionalmente.",
         "Capacidade nominal da bateria, outras interfaces sem fio e requisitos móveis ainda não confirmados."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     }
   ],
   "revisao_complementar": {
     "data": "2026-12-25",
     "itens": 6,
     "escopo": "Conectividade documentada por manual Garmin da série/variante; fichas anteriores preservadas; nenhuma gravação em produção nesta revisão."
+  },
+  "verificacao": {
+    "data": "2026-12-25",
+    "total_catalogo_api": 1024,
+    "atualizados": 6,
+    "impedidos": 0,
+    "api_exata": [
+      583,
+      580,
+      582,
+      581,
+      579,
+      578
+    ],
+    "comparadores": [
+      "https://guia-tech.vercel.app/comparar?ids=583,580,582",
+      "https://guia-tech.vercel.app/comparar?ids=581,579,578"
+    ],
+    "observacao": "Capacidade nominal da bateria e demais lacunas mantidas; ver pendências individuais. Importador exclusivo de fichas técnicas; preços e links não enviados para edição."
   }
 }
