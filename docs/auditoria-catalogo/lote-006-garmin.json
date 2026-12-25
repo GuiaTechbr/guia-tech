@@ -1,7 +1,7 @@
 {
   "lote": "006-garmin",
   "data": "2026-12-25",
-  "estado": "preparado_nao_gravado",
+  "estado": "gravado_verificado_com_pendencias_justificadas",
   "catalogo_total": 1024,
   "guardas": "Confirmar identidade e ficha anterior antes de gravar; não alterar outros campos; verificar comparador após gravação. Preservar lacunas documentadas.",
   "itens": [
@@ -18,7 +18,11 @@
       "pendencias": [
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 576,
@@ -34,7 +38,11 @@
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
         "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 575,
@@ -51,7 +59,11 @@
         "Demais interfaces sem fio não confirmadas nas fontes consultadas.",
         "ECG: disponibilidade regional não confirmada; não acrescentado."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 574,
@@ -67,7 +79,11 @@
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
         "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 573,
@@ -84,7 +100,11 @@
         "Demais interfaces sem fio não confirmadas nas fontes consultadas.",
         "Não confundir Lily 2 Sport com Lily de 1ª geração, Classic ou Active."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 572,
@@ -100,7 +120,11 @@
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
         "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 571,
@@ -115,7 +139,11 @@
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
         "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 570,
@@ -132,7 +160,11 @@
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
         "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 569,
@@ -148,7 +180,11 @@
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas.",
         "Demais interfaces sem fio não confirmadas nas fontes consultadas."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     },
     {
       "id": 568,
@@ -163,12 +199,41 @@
       "pendencias": [
         "Capacidade nominal da bateria em mAh e versões mínimas de sistema móvel ainda não confirmadas nas fontes consultadas."
       ],
-      "situacao": "proposta, não gravada"
+      "situacao": "gravado e verificado em produção",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true
+      }
     }
   ],
   "revisao_complementar": {
     "data": "2026-12-25",
     "itens": 8,
     "escopo": "Conectividade documentada por manual Garmin da série/variante; fichas anteriores preservadas; nenhuma gravação em produção nesta revisão."
+  },
+  "verificacao": {
+    "data": "2026-12-25",
+    "total_catalogo_api": 1024,
+    "atualizados": 10,
+    "impedidos": 0,
+    "api_exata": [
+      577,
+      576,
+      575,
+      574,
+      573,
+      572,
+      571,
+      570,
+      569,
+      568
+    ],
+    "comparadores": [
+      "https://guia-tech.vercel.app/comparar?ids=577,576,575",
+      "https://guia-tech.vercel.app/comparar?ids=574,573,572",
+      "https://guia-tech.vercel.app/comparar?ids=571,570,569",
+      "https://guia-tech.vercel.app/comparar?ids=568,582"
+    ],
+    "observacao": "Capacidade nominal da bateria e demais lacunas mantidas; ver pendências individuais. Importador exclusivo de fichas técnicas; preços e links não enviados para edição."
   }
 }
