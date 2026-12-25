@@ -38,6 +38,7 @@ export default function AuditoriaProdutos(){
   return <main className="mx-auto max-w-6xl p-5 text-slate-900">
     <Link href="/admin/produtos" className="text-blue-700">← Gerenciar produtos</Link>
     <h1 className="mt-4 text-3xl font-bold">Auditoria de fichas técnicas</h1>
+    <Link href="/admin/produtos/auditoria/lote" className="mt-3 inline-block rounded-lg border border-blue-200 px-4 py-2 font-semibold text-blue-700">Importar lote revisado</Link>
     <p className="mt-2 text-slate-600">Revise os dados recuperáveis do próprio cadastro antes de gravar. Os demais campos precisam de confirmação independente; as sugestões não equivalem à verificação do fabricante.</p>
     <div className="my-5 grid gap-3 sm:grid-cols-4">
       {[["Produtos",itens.length],["Com sugestões",itens.filter(i=>i.adicionados.length).length],["Revisão necessária",itens.filter(i=>i.pendentes.length||i.contagem<5||i.semPositivos).length],["Sem pontos positivos",itens.filter(i=>i.semPositivos).length]].map(([nome,n])=><div key={nome} className="rounded-xl border bg-white p-4"><div className="text-sm text-slate-600">{nome}</div><strong className="text-2xl">{n}</strong></div>)}
