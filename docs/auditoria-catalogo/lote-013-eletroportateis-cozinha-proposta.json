@@ -1,0 +1,156 @@
+{
+  "lote": 13,
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "propostas_lote": 5,
+  "propostas_acumuladas_lotes_010_013": 20,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Sessão administrativa autorizada Edge indisponível. Este documento registra somente pesquisa; nenhuma atualização em produção.",
+  "orientacao": "Revalidar a variante exata e a ficha atual antes de aplicar. Alterar somente ficha técnica. Não alterar preço, links ou excluir produto. Marcar campos incertos como pendentes, inclusive inconsistências fora da ficha (destaques), sem alterar outros campos sem autorização. Validar gravação na API e comparador público.",
+  "produtos": [
+    {
+      "id": 940,
+      "modelo": "Passione",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/940",
+      "ficha_publica_observada": "Cafeteira de cápsulas; Passione; 127 V; 700 ml; TRES 3 Corações; multipressão.",
+      "fonte_oficial": "https://www.escolhatres.com.br/produto/maquinas/passione/",
+      "fonte_manual": "https://www.escolhatres.com.br/wp-content/uploads/2021/05/201126_TRES_169_Manual_PASSIONE_210x150_v8.pdf#page=26",
+      "fonte_manual_atualizada": "https://www.escolhatres.com.br/wp-content/uploads/2021/05/220207_TRES_169_Manual_PASSIONE_210x150_v8.pdf#page=14",
+      "dados_propostos": {
+        "Modelo": "Passione",
+        "Tensão": "127 V (não bivolt)",
+        "Frequência": "60 Hz",
+        "Potência": "1260 W na versão 127 V",
+        "Pressão máxima": "15 bar",
+        "Reservatório de água": "700 ml",
+        "Sistema": "TRES 3 Corações",
+        "Extração": "Multipressão, automática",
+        "Recipiente de cápsulas usadas": "Até 4",
+        "Volume programável": "30–250 ml (manual, reprogramação)",
+        "Peso": "Aprox. 3,7 kg",
+        "Ruído": "Inferior a 70 dBA",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Manual mostra dimensões 120, 237 e 321 mm em figuras; confirmar correspondência A/L/P antes de preencher. Confirmar cor/modelo de etiqueta da oferta; não presumir."
+      ]
+    },
+    {
+      "id": 827,
+      "modelo": "PE-28",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/827",
+      "ficha_publica_observada": "Panela elétrica; cozinha; capacidade 3 L; PP; vermelho; antiaderente.",
+      "fonte_oficial": "https://www.mondial.com.br/panela-eletrica-mondial-multicook-red-pe-28/p",
+      "dados_propostos": {
+        "Modelo": "PE-28 MultiCook Red",
+        "Tensão": "127 V (referência PE-28_110; versão comercial 110 V)",
+        "Potência": "1200 W",
+        "Capacidade": "3 L",
+        "Cor": "Vermelho",
+        "Material": "PP conforme fabricante",
+        "Revestimento interno": "Antiaderente Red Ceramic",
+        "Diâmetro da chapa": "30 cm",
+        "Controle de temperatura": "40 a 240 °C",
+        "Tampa": "Vidro temperado com saída de vapor",
+        "Indicador de funcionamento": "Sim",
+        "Acessório de vapor": "Não",
+        "Cabo": "1,50 m",
+        "Peso": "2,3 kg",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Dimensões oficiais 34,5 × 34,7 × 11 cm rotuladas A×L×P parecem incompatíveis com formato horizontal; validar eixo no manual.",
+        "Tomada especificada como 10 A na página; confirmar versão 127 V e etiqueta/manual antes de inserir."
+      ]
+    },
+    {
+      "id": 826,
+      "modelo": "PGR21PI",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/826",
+      "ficha_publica_observada": "Grill, sanduicheira; cinza-inox; aço inoxidável; dimensões 22P x 99L x 26,6A cm.",
+      "fonte_oficial": "https://sac.philco.com.br/catalogos/catalogophilco_cozinha.pdf#page=52",
+      "fonte_potencia": "https://www.philco.com.br/cozinha/grills-e-sanduicheiras/Preto/1100?map=c",
+      "dados_propostos": {
+        "Modelo": "PGR21PI",
+        "Potência": "1000 W",
+        "Tipo": "Grill e sanduicheira 2 em 1",
+        "Acabamento": "Inox",
+        "Chapas": "Onduladas, inclinadas; revestimento antiaderente Ultra Maxx",
+        "Abertura": "180°",
+        "Coletor de gordura": "Sim",
+        "Trava de fechamento": "Sim",
+        "Indicador de funcionamento e aquecimento": "Sim",
+        "Armazenamento vertical": "Sim",
+        "Base antiderrapante": "Sim",
+        "Dimensões (A × L × P)": "10 × 26,5 × 23 cm (catálogo oficial)",
+        "Peso": "1,3 kg"
+      },
+      "pendencias": [
+        "Corrigir dimensão atual incorreta na ficha, e reportar também que está em Destaques (fora do escopo de escrita).",
+        "Tensão da oferta não consta no título/ficha; fabricante lista EAN 7891356098116 (127 V) e 7891356098123 (220 V). Não atribuir tensão/EAN sem verificar anúncio.",
+        "Composição integral do produto, tamanho das chapas e garantia não confirmados na fonte exata."
+      ]
+    },
+    {
+      "id": 825,
+      "modelo": "NPF-53",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/825",
+      "ficha_publica_observada": "Panificadora; 220 V; preto; peso 4,41 g; dimensões 33,5P x 28L x 29,5A cm; PP e metal.",
+      "fonte_oficial": "https://www.mondial.com.br/panificadora-mondial-master-bread-npf-53/p?idsku=856",
+      "dados_propostos": {
+        "Modelo": "NPF-53 Master Bread",
+        "Tensão": "220 V (referência NPF-53_220)",
+        "Potência": "700 W",
+        "Cor": "Preto",
+        "Material": "PP e metal",
+        "Programas": "19",
+        "Capacidade de pão": "500 g, 750 g ou 1 kg",
+        "Controle de tonalidade": "Claro, médio, escuro",
+        "Painel": "Digital",
+        "Timer": "Até 15 horas",
+        "Visor": "Acrílico",
+        "Forma": "Removível com antiaderente",
+        "Cabo": "1,50 m",
+        "Tomada": "10 A",
+        "Acessórios": "Copo medidor e colher dosadora",
+        "Dimensões (A × L × P)": "29,5 × 28 × 33,5 cm",
+        "Peso": "4,3 kg",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "A ficha pública informa 4,41 g, incompatível com os 4,3 kg do fabricante. Corrigir ficha e anotar que os Destaques também exibem erro, sem alterar esses campos neste escopo."
+      ]
+    },
+    {
+      "id": 824,
+      "modelo": "EIB10",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/824",
+      "ficha_publica_observada": "Mixer; Electrolux; cor Cinza (contradiz título preto); multiuso; 600 ml; dimensões 5,5P x 9,1L x 40,1A cm.",
+      "fonte_oficial": "https://loja.electrolux.com.br/mixer_3_em_1_eib10_electrolux/p",
+      "dados_propostos": {
+        "Modelo": "EIB10",
+        "Tensão": "127 V",
+        "Frequência": "60 Hz",
+        "Potência": "400 W",
+        "Cor": "Preto",
+        "Velocidades": "2",
+        "Função turbo": "Sim",
+        "Capacidade do copo": "600 ml",
+        "Lâmina": "Aço inoxidável",
+        "Haste": "Destacável; livre de BPA e parabenos",
+        "Cabo": "1,2 m",
+        "Acessórios": "Copo, mini processador e batedor de claras",
+        "Tecnologia": "TruFlow",
+        "Dimensões (A × L × P)": "40,1 × 5,5 × 9,1 cm",
+        "Peso": "1,05 kg",
+        "Garantia": "1 ano",
+        "EAN da versão 127 V": "7896347181808 (confirmar oferta)"
+      },
+      "pendencias": [
+        "Capacidade do mini processador e temperatura máxima suportada não confirmadas; não inferir. Corrigir cor e eixos de dimensões na ficha e registrar que Destaques também apresentam cópia desse erro."
+      ]
+    }
+  ]
+}
