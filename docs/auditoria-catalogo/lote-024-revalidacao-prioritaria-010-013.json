@@ -1,0 +1,467 @@
+{
+  "lote": "024",
+  "data": "2026-12-26",
+  "estado": "revalidacao_prioritaria_sem_gravacao",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "producao_verificada": 64,
+  "total_restante_producao": 960,
+  "pesquisas_adicionais_unicas_010_023": 115,
+  "propostas_nao_gravadas_001_009": 4,
+  "ids_propostas_anteriores": [
+    1028,
+    1023,
+    947,
+    946
+  ],
+  "total_ids_documentados_disjuntos": 183,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998
+  ],
+  "observacao_totais": "Reconciliadas todas as fichas JSON 001–023: 68 IDs únicos nos lotes 001–009, dos quais 64 gravados/verificados segundo registro e 4 propostas não gravadas. Outros 115 IDs únicos, sem interseção com os 68, nos lotes 010–023. 183 registros distintos à data; 119 pesquisados sem gravação/verificação. Os 20 revalidados neste lote já fazem parte dos 115, sem incremento. O total do catálogo não pôde ser reconsultado pela API pública nesta execução.",
+  "produtos_revalidados": 20,
+  "novos_ids": 0,
+  "gravacoes": 0,
+  "acesso": "Sessão Edge autorizada na execução interativa anterior; ferramenta browser.js retornou Unknown tool nesta execução agendada. Rota ADM não acessível na consulta pública. Não houve tentativa de contorno.",
+  "publicacao": "Código da página de importação e rota autenticada confirmado na main; visualização publicada já registrada em 26/12. Sem nova confirmação autenticada de produção.",
+  "preparacao": "Importador exige id, nome exato, fichaAnterior integral (string ou null), fichaProposta integral e fontes HTTPS; igualdade exata de nome/ficha e prévia pronta antes de gravar. As fichas visíveis abaixo NÃO são backup integral e NÃO devem ser coladas como lote pronto. API pública não acessível por ferramenta de leitura. Reobter backup integral pelo Edge/ADM autorizado e aplicar apenas itens seguros; rever os conflitos identificados, especialmente 1034, 824 e 1035, e pendências anteriores.",
+  "comparadores": "Consulta pública dos comparadores 1041,1035,1034 e 825,826,824 falhou; sem escrita e sem verificação pós-gravação.",
+  "produtos": [
+    {
+      "id": 1041,
+      "lote_origem": 10,
+      "nome_publico": "Geladeira Electrolux IF44S 400 L 110 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1041",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Geladeira\n\nSubcategoria Refrigeração\n\nMarca Electrolux\n\nModelo IF44S\n\nCapacidade 400 L\n\nTensão da oferta 110 V\n\nConfiguração Duplex\n\nDegelo Frost Free\n\nRecursos AutoSense e compressor inverter",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-400l-autosense-inverter-duplex-inox-look--if44s-/p"
+      ],
+      "fonte_principal_reaberta": "Geladeira Electrolux Frost Free 400L AutoSense Inverter Duplex Inox Look (IF44S) (https://loja.electrolux.com.br/geladeira-electrolux-frost-free-400l-autosense-inverter-duplex-inox-look--if44s-/p)",
+      "revalidacao": "Fonte oficial indexada reconfirmou 400/114 L, 183,5 × 60,4 × 71,2 cm, 53 kg, 60 Hz, R600a e Inverter; EAN distintos para 127/220 V. Não aplicar consumo/classe ou tensão nominal sem etiqueta e EAN; não usar ruído incoerente de 463 dB.",
+      "pendencias_originais": [
+        "Oferta diz 110 V; fabricante lista 127 V e 220 V. Confirmar EAN da oferta; 127 V: 7909569522615; 220 V: 7909569522622.",
+        "Classe A e 25,9 kWh/mês informados na página do modelo; confirmar variante antes de gravar.",
+        "Ruído na página apresenta valor aparentemente incorreto; não inserir."
+      ]
+    },
+    {
+      "id": 1037,
+      "lote_origem": 10,
+      "nome_publico": "Geladeira Electrolux TF38S 320 L 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1037",
+      "cache_publico": "3 days ago",
+      "ficha_visivel_publica": "Tipo de produto Geladeira\n\nSubcategoria Refrigeração\n\nMarca Electrolux\n\nModelo TF38S\n\nCapacidade 320 L\n\nTensão da oferta 220 V\n\nConfiguração Duplex\n\nDegelo Frost Free\n\nRecursos Portas separadas para refrigerador e freezer",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-320l-duplex-inox-look-tf38s/p?gclsrc=aw.ds&idsku=310128358",
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-320l-duplex-inox-look-tf38s/p?utmi_cp=saldao&utmi_p=home&utmi_pc=produto-destaque"
+      ],
+      "fonte_principal_reaberta": "Geladeira Electrolux Frost Free 320L TF38S Cor Inox (https://loja.electrolux.com.br/geladeira-electrolux-frost-free-320l-duplex-inox-look-tf38s/p?gclsrc=aw.ds&idsku=310128358)",
+      "revalidacao": "Fabricante reconfirma modelo 320 L e existência de 220 V; segunda fonte oficial indexada confirma 170 × 60,4 × 64,2 cm, 50 kg, prateleiras de vidro, sem Wi-Fi e sem gelo/água na porta. Confirmar EAN da oferta para consumo/classe/ruído.",
+      "pendencias_originais": [
+        "Confirmar identidade da oferta pelo EAN ou ASIN antes de aplicar."
+      ]
+    },
+    {
+      "id": 1035,
+      "lote_origem": 10,
+      "nome_publico": "Geladeira Electrolux IT70S 480 L Bivolt",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1035",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Geladeira\n\nSubcategoria Refrigeração\n\nMarca Electrolux\n\nModelo IT70S\n\nCapacidade 480 L\n\nTensão da oferta Bivolt\n\nConfiguração Duplex\n\nDegelo Frost Free\n\nRecursos SmartBivolt e compressor inverter",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-481l-efficient-com-autosense-smartbivolt-duplex-cor-inox-look--it70s-/p",
+        "https://content.electrolux.com.br/argentina/electrolux/it70s-2/index.html",
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-481l-efficient-com-autosense-smartbivolt-duplex-cor-inox-look--it70s-/p?idsku=310120438"
+      ],
+      "fonte_principal_reaberta": "Geladeira Electrolux Frost Free Inverter 481L Duplex Inox (https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-481l-efficient-com-autosense-smartbivolt-duplex-cor-inox-look--it70s-/p)",
+      "revalidacao": "Fabricante Brasil confirma IT70S SmartBivolt/Inverter 481 L; ficha pública anuncia 480 L. Fonte oficial argentina indica 480 L (352+128), 67 kg; não extrapolar dados de mercado argentino. Revalidar capacidade líquida/subdivisões da variante Brasil antes de substituir os 480 L.",
+      "pendencias_originais": [
+        "Título cadastrado 480 L; fabricante informa 481 L; registrar divergência e não alterar título."
+      ]
+    },
+    {
+      "id": 1034,
+      "lote_origem": 10,
+      "nome_publico": "Geladeira Electrolux IM8S 590 L 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1034",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Geladeira\n\nSubcategoria Refrigeração\n\nMarca Electrolux\n\nModelo IM8S\n\nCapacidade 590 L\n\nTensão da oferta 127 V\n\nConfiguração Três portas\n\nDegelo Frost Free\n\nRecursos AutoSense e gaveta HortiNatura",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-596l-efficient-com-autosense-3-portas-cor-inox-look--im8s-/p",
+        "https://content.electrolux.com.br/brasil/electrolux/bella/im8s/pagina.html"
+      ],
+      "fonte_principal_reaberta": "Geladeira Frost Free Electrolux 596L 3 Portas Inox (https://loja.electrolux.com.br/geladeira-electrolux-frost-free-596l-efficient-com-autosense-3-portas-cor-inox-look--im8s-/p)",
+      "revalidacao": "NOVA divergência: material Electrolux Brasil do próprio IM8S confirma 590 L líquidos (390+200), peso 98 kg, 190 × 83,5 × 74,2 cm; a loja atualmente anuncia 596 L. Não substituir 590 L nem inserir 394/202 L da proposta sem etiqueta/manual da versão ofertada; manter capacidade como oferta e registrar conflito. Dados comuns podem ser preparados após confirmar variante.",
+      "pendencias_originais": [
+        "Título 590 L diverge de 596 L no site oficial.",
+        "Confirmar variante 127 V; EAN, classe energética, potência e consumo dependentes da variante. Página exibe unidade de consumo ambígua; não inserir sem manual ou etiqueta oficial."
+      ]
+    },
+    {
+      "id": 1033,
+      "lote_origem": 10,
+      "nome_publico": "Geladeira Electrolux IM7S 480 L 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1033",
+      "cache_publico": "last week",
+      "ficha_visivel_publica": "Tipo de produto Geladeira\n\nSubcategoria Refrigeração\n\nMarca Electrolux\n\nModelo IM7S\n\nCapacidade 480 L\n\nTensão da oferta 127 V\n\nConfiguração Três portas\n\nDegelo Frost Free\n\nRecursos AutoSense e compressor inverter",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-484l-efficient-autosense-3-portas-inox-look--im7s-/p",
+        "https://secure-projeta.electrolux.com.br/geladeira-electrolux-frost-free-inverter-480l-efficient-autosense-3-portas-inox-look--im7s--569/p"
+      ],
+      "fonte_principal_reaberta": "Geladeira Electrolux Frost Free 484L 3 Portas Inox (https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-484l-efficient-autosense-3-portas-inox-look--im7s-/p)",
+      "revalidacao": "Fonte indexada oficial reconfirma dimensões 189,2 × 69,9 × 74,55 cm, peso 73,4 kg, iluminação nos dois compartimentos e ausência de conexão. Loja anuncia 484 L vs 480 L da ficha. Confirmar EAN e capacidade/etiqueta antes de substituir.",
+      "pendencias_originais": [
+        "Fabricante usa 480 L em página alternativa e 484 L na ficha técnica. Registrar ambos como comercial e capacidade líquida oficial após revalidação.",
+        "Confirmar EAN da oferta 127 V; ficha genérica lista 127/220 V, classe C e consumo 39,1 kWh/mês, não aplicar sem confirmação da variante."
+      ]
+    },
+    {
+      "id": 1042,
+      "lote_origem": 11,
+      "nome_publico": "Geladeira Consul CRD37MB 332 L 110 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1042",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Geladeira\n\nSubcategoria Refrigeração\n\nMarca Consul\n\nModelo CRD37MB\n\nCapacidade 332 L\n\nTensão da oferta 110 V\n\nConfiguração Duplex\n\nDegelo Cycle Defrost\n\nRecursos Prateleiras removíveis",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://www.consul.com.br/geladeira-cycle-defrost-334-litros-prateleiras-removiveis-consul-crd37mb-326196063/p"
+      ],
+      "fonte_principal_reaberta": "Geladeira Cycle Defrost 334L Consul Branca - CRD37MB | Consul (https://www.consul.com.br/geladeira-cycle-defrost-334-litros-prateleiras-removiveis-consul-crd37mb-326196063/p)",
+      "revalidacao": "Página oficial título 334 L e descrição 332 L; não trocar capacidade, freezer ou classe energética enquanto não identificar etiqueta da variante. Revisar demais dados comuns na ficha oficial.",
+      "pendencias_originais": [
+        "A página oficial do SKU 110 V traz simultaneamente 332 L e 334 L, freezer 74 L e 76 L, classe C e A. Não inserir freezer ou classe sem confirmar etiqueta/manual da versão 332 L.",
+        "Consumo indicado 29,3 kWh sem período explícito no campo; confirmar etiqueta.",
+        "Identificar versão exata da oferta e etiqueta."
+      ]
+    },
+    {
+      "id": 1040,
+      "lote_origem": 11,
+      "nome_publico": "Geladeira LG GN-B392PX 395 L 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1040",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Geladeira\n\nSubcategoria Refrigeração\n\nMarca LG\n\nModelo GN-B392PX\n\nCapacidade 395 L\n\nTensão da oferta 127 V\n\nConfiguração Duplex\n\nDegelo Frost Free\n\nRecursos Freezer superior e compressor inverter",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://www.lg.com/br/geladeiras/geladeiras-duplex/gn-b392pxgb/",
+        "https://www.lg.com/br/geladeiras/geladeiras-duplex/gn-b392pxgb-1/"
+      ],
+      "fonte_principal_reaberta": "Geladeira Duplex Top Freezer 395L 110V - GN-B392PXGB | LG Brasil (https://www.lg.com/br/geladeiras/geladeiras-duplex/gn-b392pxgb/)",
+      "revalidacao": "Página LG confirma GN-B392PXGB 395 L 110 V; oferta tem sufixo incompleto GN-B392PX, 127 V. Confirmar código completo e etiqueta; não calcular capacidade de freezer/refrigerador a partir de total comercial.",
+      "pendencias_originais": [
+        "Confirmar sufixo GN-B392PXGB com a oferta antes de aplicar qualquer dado específico da variante. A página oficial descreve 395 L comercial, mas 305 L refrigerador + 84 L freezer = 389 L; verificar etiqueta e manual antes de inserir subdivisões.",
+        "LG informa A+++ no modelo 127 V, mas classe depende da norma/etiqueta vigente; confirmar a etiqueta exata. Consumo não localizado."
+      ]
+    },
+    {
+      "id": 1039,
+      "lote_origem": 11,
+      "nome_publico": "Geladeira Consul CRB39MK 337 L 110 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1039",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Geladeira\n\nSubcategoria Refrigeração\n\nMarca Consul\n\nModelo CRB39MK\n\nCapacidade 337 L\n\nTensão da oferta 110 V\n\nConfiguração Uma porta\n\nDegelo Frost Free\n\nRecursos Compartimento Extra Frio",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://www.consul.com.br/geladeira-frost-free-337-litros-consul-com-espaco-extra--frio-crb39mk/p"
+      ],
+      "fonte_principal_reaberta": "Geladeira Frost Free 337 litros Consul - CRB39MK | Consul (https://www.consul.com.br/geladeira-frost-free-337-litros-consul-com-espaco-extra--frio-crb39mk/p)",
+      "revalidacao": "Página Consul confirma CRB39MK 337 L; divergência sobre compartimento extra frio permanece. Confirmar variante e etiqueta de consumo; não adicionar afirmação contraditória.",
+      "pendencias_originais": [
+        "Compartimento extra frio: descrição e título oficiais afirmam presente, tabela oficial diz não. Não inserir afirmação adicional sem consultar manual.",
+        "Ficha oficial informa classe B e 25,5 kWh sem período explícito. Confirmar a etiqueta vigente 110 V da oferta."
+      ]
+    },
+    {
+      "id": 1038,
+      "lote_origem": 11,
+      "nome_publico": "Geladeira Hisense RB422 417 L 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1038",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Geladeira\n\nSubcategoria Refrigeração\n\nMarca Hisense\n\nModelo RB422\n\nCapacidade 417 L\n\nTensão da oferta 127 V\n\nConfiguração Inverse\n\nDegelo Frost Free\n\nRecursos Freezer inferior e compressor inverter",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://www.hisense.com.br/refrigeradores/geladeiras-bottom-freezer/"
+      ],
+      "fonte_principal_reaberta": "Hisense Refrigerador Bottom Freezer (https://www.hisense.com.br/refrigeradores/geladeiras-bottom-freezer/)",
+      "revalidacao": "Fonte Hisense confirma 417 L (302+115), peso líquido 74 kg, etiqueta separada RB422P3ESA1 127 V e RB422P3ESA 220 V. Confirmar EAN e leitura da etiqueta exata, não aplicar consumo genérico.",
+      "pendencias_originais": [
+        "O fabricante associa etiqueta de 127 V ao RB422P3ESA1; confirmar o EAN na oferta antes de aplicar dados variante-específicos.",
+        "A ficha genérica informa A e 23 kWh/mês; verificar diretamente a etiqueta 127 V para confirmar."
+      ]
+    },
+    {
+      "id": 1036,
+      "lote_origem": 11,
+      "nome_publico": "Geladeira Brastemp BRM46MB 385 L 110 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1036",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Geladeira\n\nSubcategoria Refrigeração\n\nMarca Brastemp\n\nModelo BRM46MB\n\nCapacidade 385 L\n\nTensão da oferta 110 V\n\nConfiguração Duplex\n\nDegelo Frost Free\n\nRecursos Turbo Freezer e Xpert Inverter",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://www.brastemp.com.br/geladeira-brastemp-frost-free-duplex-385l-xpert-inverter/p",
+        "https://www.brastemp.com.br/geladeira-brastemp-frost-free-duplex-385l-xpert-inverter/p?idsku=326199060&utmi_campaign=pla&utmi_cp=pla"
+      ],
+      "fonte_principal_reaberta": "Geladeira Brastemp Frost Free Duplex Branca 385L – Espaço e Economia | Brastemp (https://www.brastemp.com.br/geladeira-brastemp-frost-free-duplex-385l-xpert-inverter/p)",
+      "revalidacao": "Página Brastemp confirma modelo comercial 385 L, duplex, Frost Free e Fresh Zone; confirmar código/EAN 110 V e etiqueta do consumo antes de inserir dados energéticos.",
+      "pendencias_originais": [
+        "Fabricante indica classe A e 25,1 kWh, sem período explícito na tabela. Confirmar etiqueta 110 V e identidade da oferta antes de gravar."
+      ]
+    },
+    {
+      "id": 945,
+      "lote_origem": 12,
+      "nome_publico": "Aspirador Vertical Electrolux Ergorapido ERG21 Sem Fio 460ml",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/945",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Subcategoria Aspiradores e Robôs Aspiradores\n\nTipo de produto Aspirador vertical sem fio\n\nModelo ERG21\n\nCapacidade 460ml\n\nAutonomia até 21 minutos\n\nVelocidades 2\n\nCarregamento bivolt",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://loja.electrolux.com.br/aspirador-de-po-2-em-1-ergorapido-branco-erg21/p",
+        "https://content.electrolux.com.br/brasil/electrolux/erg21/index.html",
+        "https://loja.electrolux.com.br/aspirador-de-po-2-em-1-ergorapido-branco-erg21/p?idsku=2002975"
+      ],
+      "fonte_principal_reaberta": "Aspirador de Pó 2 em 1 Ergorapido Branco (ERG21) (https://loja.electrolux.com.br/aspirador-de-po-2-em-1-ergorapido-branco-erg21/p)",
+      "revalidacao": "Fonte oficial complementar confirma 2 em 1, filtro ciclônico, duas velocidades, base vertical de estacionamento sem saco e bateria de lítio; SKU oficial confirma 21 min na potência mínima. Revalidar 1500 mAh, 79 dB e demais dados ao obter versão completa da ficha.",
+      "pendencias_originais": [
+        "Tensão nominal da bateria e potência em watts não localizadas na fonte oficial consultada. A tabela declara 'Reservatório: Não' mas capacidade, texto e imagens confirmam recipiente de pó; usar capacidade e sem saco, sem repetir erro."
+      ]
+    },
+    {
+      "id": 944,
+      "lote_origem": 12,
+      "nome_publico": "Aspirador Vertical WAP Eco Rápido Sem Fio 700ml",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/944",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Subcategoria Aspiradores e Robôs Aspiradores\n\nTipo de produto Aspirador vertical sem fio\n\nModelo Eco Rápido\n\nCapacidade 700ml\n\nAutonomia até 40 minutos\n\nVelocidades 2\n\nAlimentação bateria; carregador bivolt",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://mais.conteudo.wap.ind.br/wap/produtos/aspirador/sem_fio/aspirador_eco_rapido_fw009445/arquivos/manual/manual_aspirador_eco_rapido.pdf"
+      ],
+      "fonte_principal_reaberta": "ECORÁPIDO - Manual - Rev. 00.indd (https://mais.conteudo.wap.ind.br/wap/produtos/aspirador/sem_fio/aspirador_eco_rapido_fw009445/arquivos/manual/manual_aspirador_eco_rapido.pdf)",
+      "revalidacao": "Manual WAP FW009445 reconfirma 2000 mAh, 40/17 min, reservatório 362 ml útil/700 ml máximo, 27 × 21 × 113 cm e escova 10 W. Peso com/sem base está incoerente. Confirmar código FW009445 da oferta.",
+      "pendencias_originais": [
+        "Confirmar se a oferta corresponde ao FW009445 / ECO23. Manual traz linha de peso contraditória (1 kg com base vertical / 2,4 kg sem base); não adicionar até confirmação.",
+        "Tensão de entrada do carregador e tipo de filtro não confirmados no trecho técnico, não inserir dados novos até validar."
+      ]
+    },
+    {
+      "id": 943,
+      "lote_origem": 12,
+      "nome_publico": "Aspirador Vertical Oster White Duo Clean OASP645 Sem Fio 2 em 1",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/943",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Subcategoria Aspiradores e Robôs Aspiradores\n\nTipo de produto Aspirador vertical sem fio\n\nModelo OASP645\n\nAutonomia até 25 minutos\n\nBateria lítio 11,1V\n\nVelocidades 2\n\nFiltro HEPA",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://www.oster.com.br/aspirador-de-po-vertical-sem-fio-oster-white-duo-clean-2-em-1/p"
+      ],
+      "fonte_principal_reaberta": "Aspirador de pó vertical White Duo Clean 2 em 1 | Oster - Oster (https://www.oster.com.br/aspirador-de-po-vertical-sem-fio-oster-white-duo-clean-2-em-1/p)",
+      "revalidacao": "Oster reconfirma 100 W, 500 ml, 11,1 V, 25 min (texto técnico atribui à velocidade máxima), 110 × 27 × 17 cm e 2,57 kg. Não usar consumo expresso em kW/h; conferir EAN e SKU OASP645-BAT.",
+      "pendencias_originais": [
+        "Capacidade da bateria em mAh, recarga, ruído e tensão do carregador não confirmados. Fabricante usa unidade não convencional no consumo (0,1 kW/h), não reproduzir."
+      ]
+    },
+    {
+      "id": 942,
+      "lote_origem": 12,
+      "nome_publico": "Cafeteira Arno Dolce Gusto Genio S Plus DGS2 110V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/942",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Subcategoria Cafeteiras\n\nTipo de produto Cafeteira de cápsulas\n\nModelo Genio S Plus DGS2\n\nCódigo PJ3408B1\n\nVoltagem 110 V\n\nSistema de cápsulas Nescafé Dolce Gusto\n\nAjustes de temperatura 4\n\nFunções XL, Espresso Boost e Eco",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://www.arno.com.br/nescafe-dolce-gusto-arno-genio-s-plus-multibebidas-digital-automatica-preta-dgs2-8010000936/p",
+        "https://www.nescafe-dolcegusto.com.br/maquinas-cafe/genio-s-plus-preta-110v-new",
+        "https://www.nescafe-dolcegusto.com.br/maquinas-cafe/comparativo",
+        "https://www.nescafe-dolcegusto.com.br/genio-s-plus-preta-110v-new",
+        "https://www.nescafe-dolcegusto.com.br/media/Manual_Genio_S_Plus.pdf"
+      ],
+      "fonte_principal_reaberta": "www.arno.com.br (https://www.arno.com.br/nescafe-dolce-gusto-arno-genio-s-plus-multibebidas-digital-automatica-preta-dgs2-8010000936/p)",
+      "revalidacao": "Dolce Gusto Brasil reconfirma Genio S Plus preta 110 V, 15 bar, 4 temperaturas, XL 300 ml, cápsulas Original e NEO somente com adaptador. Código PJ3408B1 e divergência de altura/potência da proposta exigem identificação de variante.",
+      "pendencias_originais": [
+        "Código PJ3408B1 consta no catálogo, mas não localizado no fabricante consultado; confirmar etiqueta/SKU da oferta.",
+        "Altura 37,3 cm na página 110 V e 27,3 cm no comparativo oficial; não inserir dimensões até verificar manual. Não confundir medida com embalagem da Arno com medida do aparelho."
+      ]
+    },
+    {
+      "id": 941,
+      "lote_origem": 12,
+      "nome_publico": "Cafeteira Nespresso Pixie Redesign de Cápsulas 110V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/941",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Subcategoria Cafeteiras\n\nTipo de produto Cafeteira de cápsulas\n\nModelo Pixie Redesign\n\nVoltagem 110 V conforme oferta\n\nSistema Nespresso\n\nOperação Cápsulas",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://www.nespresso.com/br/en/order/machines/original/pixie-coffee-machine-titan-110v",
+        "https://www.nespresso.com/shared_res/manuals/pixie/2023/15640_MA_WEB_ORIGINAL_PIXIE_Z2_2023_06_15.pdf#page=176",
+        "https://www.nespresso.com/shared_res/manuals/pixie/2023/15640_MA_WEB_ORIGINAL_PIXIE_Z1_2023_06_15.pdf#page=125"
+      ],
+      "fonte_principal_reaberta": "Pixie Titan coffee machine 110v - Nespresso Brazil (https://www.nespresso.com/br/en/order/machines/original/pixie-coffee-machine-titan-110v)",
+      "revalidacao": "Manual Nespresso Brasil confirma 127 V 60 Hz 1350 W para C62/D62, tanque 0,7 L, peso 2,47 kg, coletor 9–11. Oferta comercial só diz 110 V, sem referência ou cor. Confirmar máquina antes de atribuir potência.",
+      "pendencias_originais": [
+        "Catálogo não informa cor ou referência C62/D62; confirmar variante exata e tensão da oferta. Manual diferencia 127 V Brasil e 110 V de outros mercados; não atribuir potência sem confirmação da versão nacional.",
+        "Classe A+ informada na página comercial; validar etiqueta antes de usar como classificação local."
+      ]
+    },
+    {
+      "id": 940,
+      "lote_origem": 13,
+      "nome_publico": "Cafeteira TRES Passione de Cápsulas 700ml 127V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/940",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Subcategoria Cafeteiras\n\nTipo de produto Cafeteira de cápsulas\n\nModelo Passione\n\nVoltagem 127 V\n\nCapacidade 700 ml\n\nSistema de cápsulas TRES 3 Corações\n\nExtração Multipressão",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://www.escolhatres.com.br/produto/maquinas/passione/",
+        "https://www.escolhatres.com.br/wp-content/uploads/2021/05/201126_TRES_169_Manual_PASSIONE_210x150_v8.pdf#page=26",
+        "https://www.escolhatres.com.br/wp-content/uploads/2021/05/220207_TRES_169_Manual_PASSIONE_210x150_v8.pdf#page=14"
+      ],
+      "fonte_principal_reaberta": "Passione – Escolha TRES® (https://www.escolhatres.com.br/produto/maquinas/passione/)",
+      "revalidacao": "Manual oficial confirma 127 V/60 Hz 1260 W, 0,7 L, cerca de 3,7 kg, ruído <70 dBA e garantia 1 ano. Não atribuir eixos das dimensões até ler desenho.",
+      "pendencias_originais": [
+        "Manual mostra dimensões 120, 237 e 321 mm em figuras; confirmar correspondência A/L/P antes de preencher. Confirmar cor/modelo de etiqueta da oferta; não presumir."
+      ]
+    },
+    {
+      "id": 827,
+      "lote_origem": 13,
+      "nome_publico": "MONDIAL Panela Elétrica Redonda, Vermelho, 1200W, 110V - PE-28",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/827",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Panela elétrica\n\nSubcategoria Cozinha\n\nTipo Panela elétrica\n\nMarca MONDIAL\n\nCapacidade 3 Litros\n\nMaterial PP\n\nCor Vermelho\n\nTipo de Acabamento Antiaderente",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://www.mondial.com.br/panela-eletrica-mondial-multicook-red-pe-28/p"
+      ],
+      "fonte_principal_reaberta": "Panela Elétrica Mondial Multicook - Mondial (https://www.mondial.com.br/panela-eletrica-mondial-multicook-red-pe-28/p)",
+      "revalidacao": "Página oficial reconfirma modelo 1200 W; conferir variante 110/127 V comercial e preservar rótulos de capacidade e material; confirmar eixos de dimensões e tomada.",
+      "pendencias_originais": [
+        "Dimensões oficiais 34,5 × 34,7 × 11 cm rotuladas A×L×P parecem incompatíveis com formato horizontal; validar eixo no manual.",
+        "Tomada especificada como 10 A na página; confirmar versão 127 V e etiqueta/manual antes de inserir."
+      ]
+    },
+    {
+      "id": 826,
+      "lote_origem": 13,
+      "nome_publico": "Philco Grill PGR21PI Preto/Inox 1000W",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/826",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Grill\n\nSubcategoria Cozinha\n\nTipo Grill\n\nCaracterística Especial Grill, Sanduicheira\n\nCor CINZA - INOX\n\nMaterial Aço inoxidável\n\nMarca PHILCO\n\nDimensões do produto 22P x 99L x 26,6A centímetros",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://sac.philco.com.br/catalogos/catalogophilco_cozinha.pdf#page=52",
+        "https://www.philco.com.br/cozinha/grills-e-sanduicheiras/Preto/1100?map=c"
+      ],
+      "fonte_principal_reaberta": "Internal Error ()",
+      "revalidacao": "Catálogo oficial indexado reconfirma 10 × 26,5 × 23 cm e 1,3 kg, 2 em 1 e abertura 180°, EAN distintos 127/220 V; página oficial confirma 1000 W. Corrigir largura claramente errada 99 cm somente após backup; tensão da oferta continua ausente. Erro também nos destaques.",
+      "pendencias_originais": [
+        "Corrigir dimensão atual incorreta na ficha, e reportar também que está em Destaques (fora do escopo de escrita).",
+        "Tensão da oferta não consta no título/ficha; fabricante lista EAN 7891356098116 (127 V) e 7891356098123 (220 V). Não atribuir tensão/EAN sem verificar anúncio.",
+        "Composição integral do produto, tamanho das chapas e garantia não confirmados na fonte exata."
+      ]
+    },
+    {
+      "id": 825,
+      "lote_origem": 13,
+      "nome_publico": "Panificadora Automática Master Bread, Mondial, 700W, 220V - NPF-53",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/825",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Panificadora\n\nSubcategoria Cozinha\n\nTipo Panificadora\n\nTensão 220 Volts\n\nCor Preto\n\nPeso do produto 4,41 g\n\nDimensões do produto 33,5P x 28L x 29,5A centímetros\n\nMaterial PP e Metal",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://www.mondial.com.br/panificadora-mondial-master-bread-npf-53/p?idsku=856"
+      ],
+      "fonte_principal_reaberta": "Panificadora Mondial Master Bread - Mondial - Mondial (https://www.mondial.com.br/panificadora-mondial-master-bread-npf-53/p?idsku=856)",
+      "revalidacao": "Página Mondial 220 V reconfirma 19 programas, 700 W e pão 500/750/1000 g. Ficha pública ainda mostra 4,41 g; corrigir peso baseado no valor líquido oficial de 4,3 kg após conferir tabela e backup; erro também nos destaques.",
+      "pendencias_originais": [
+        "A ficha pública informa 4,41 g, incompatível com os 4,3 kg do fabricante. Corrigir ficha e anotar que os Destaques também exibem erro, sem alterar esses campos neste escopo."
+      ]
+    },
+    {
+      "id": 824,
+      "lote_origem": 13,
+      "nome_publico": "Mixer Misturador Multiuso Electrolux 3 em 1 400W 2 velocidades 3 acessórios mini processador capacidade resistente temperatura 600ml livre BPA EIB10 preto 127v",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/824",
+      "cache_publico": "today",
+      "ficha_visivel_publica": "Tipo de produto Mixer\n\nSubcategoria Cozinha\n\nTipo Mixer\n\nMarca Electrolux\n\nCor Cinza\n\nCaracterística Especial Multiuso\n\nCapacidade 600 Millilitros\n\nDimensões do produto 5,5P x 9,1L x 40,1A centímetros",
+      "estado": "aguarda_backup_exato_e_previa_adm",
+      "fontes": [
+        "https://loja.electrolux.com.br/mixer_3_em_1_eib10_electrolux/p",
+        "https://content.electrolux.com.br/brasil/electrolux/eib10adap/index.html"
+      ],
+      "fonte_principal_reaberta": "Mixer 3 Em 1 EIB10 Electrolux (https://loja.electrolux.com.br/mixer_3_em_1_eib10_electrolux/p)",
+      "revalidacao": "NOVA divergência: microsite oficial informa mini processador 600 ml, 400 W, 2 velocidades incluindo turbo, 40,1 A × 5,5 L × 9,1 P cm, cabo 1,2 m e peso 1,16 kg, enquanto proposta anterior cita 1,05 kg. Não gravar peso até resolver diferença de medida/kit; capacidade mini processador exige compatibilidade com exato SKU. Corrigir cor Cinza e eixos da ficha pública após confirmação do SKU; registrar erro também nos destaques.",
+      "pendencias_originais": [
+        "Capacidade do mini processador e temperatura máxima suportada não confirmadas; não inferir. Corrigir cor e eixos de dimensões na ficha e registrar que Destaques também apresentam cópia desse erro."
+      ]
+    }
+  ]
+}
