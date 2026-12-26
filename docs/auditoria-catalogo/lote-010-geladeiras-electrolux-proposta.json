@@ -1,0 +1,142 @@
+{
+  "lote": 10,
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "propostas": 5,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Sessão Edge indisponível; acesso administrativo em outro navegador não autorizado pela verificação de segurança. Não houve alteração do catálogo.",
+  "orientacao": "Revalidar ficha atual, variante exata e fonte oficial antes de gravar. Alterar somente ficha técnica, preservar preços, links e produtos. Campos dependentes da tensão devem ser confirmados na variante. Verificar API pública e comparador após gravação. Não contar estas propostas como revisadas em produção.",
+  "produtos": [
+    {
+      "id": 1041,
+      "modelo": "IF44S",
+      "oferta": "400 L, 110 V",
+      "fonte": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-400l-autosense-inverter-duplex-inox-look--if44s-/p",
+      "dados_confirmados_modelo": {
+        "Capacidade total líquida": "400 L",
+        "Capacidade freezer": "114 L",
+        "Dimensões (A × L × P)": "183,5 × 60,4 × 71,2 cm",
+        "Peso": "53 kg",
+        "Compressor": "Inverter",
+        "Frequência": "60 Hz",
+        "Degelo": "Frost Free",
+        "Refrigerante": "R600a",
+        "Acabamento": "Inox Look",
+        "Portas": "2",
+        "Recursos": "AutoSense, EcoPlus, Turbo Freezer, gaveta HortiFruti",
+        "Iluminação": "LED no refrigerador; sem iluminação no freezer",
+        "Prateleiras": "Vidro e plástico"
+      },
+      "pendencias": [
+        "Oferta diz 110 V; fabricante lista 127 V e 220 V. Confirmar EAN da oferta; 127 V: 7909569522615; 220 V: 7909569522622.",
+        "Classe A e 25,9 kWh/mês informados na página do modelo; confirmar variante antes de gravar.",
+        "Ruído na página apresenta valor aparentemente incorreto; não inserir."
+      ]
+    },
+    {
+      "id": 1037,
+      "modelo": "TF38S",
+      "oferta": "320 L, 220 V",
+      "fonte": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-320l-duplex-inox-look-tf38s/p?gclsrc=aw.ds&idsku=310128358",
+      "dados_confirmados_modelo": {
+        "Capacidade total": "320 L",
+        "Capacidade freezer": "67 L",
+        "Dimensões (A × L × P)": "170 × 60,4 × 64,2 cm",
+        "Peso": "50 kg",
+        "Compressor": "Rotação fixa",
+        "Degelo": "Frost Free",
+        "Refrigerante": "R600a",
+        "Frequência": "60 Hz",
+        "Classe energética": "C",
+        "Consumo": "30,9 kWh/mês",
+        "Ruído": "47,5 dB",
+        "Tensão": "220 V",
+        "EAN": "7909569472200",
+        "Recursos": "Turbo Freezer; iluminação LED no refrigerador; prateleiras de vidro removíveis",
+        "Conectividade": "Sem Wi-Fi",
+        "Dispenser": "Sem água ou gelo automático"
+      },
+      "pendencias": [
+        "Confirmar identidade da oferta pelo EAN ou ASIN antes de aplicar."
+      ]
+    },
+    {
+      "id": 1035,
+      "modelo": "IT70S",
+      "oferta": "480 L, bivolt",
+      "fonte": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-481l-efficient-com-autosense-smartbivolt-duplex-cor-inox-look--it70s-/p",
+      "dados_confirmados_modelo": {
+        "Capacidade total": "481 L",
+        "Capacidade refrigerador": "352 L",
+        "Capacidade freezer": "129 L",
+        "Dimensões (A × L × P)": "189 × 70,5 × 76 cm",
+        "Peso": "67 kg",
+        "Tensão": "SmartBivolt 127/220 V",
+        "Frequência": "60 Hz",
+        "Classe energética": "A",
+        "Consumo": "25 kWh/mês",
+        "Compressor": "Inverter",
+        "Degelo": "Frost Free",
+        "Refrigerante": "R600a",
+        "Recursos": "AutoSense, HortiNatura, Turbo, IceMax, FastAdapt",
+        "Iluminação": "LED no refrigerador; não no freezer"
+      },
+      "pendencias": [
+        "Título cadastrado 480 L; fabricante informa 481 L; registrar divergência e não alterar título."
+      ]
+    },
+    {
+      "id": 1034,
+      "modelo": "IM8S",
+      "oferta": "590 L, 127 V",
+      "fonte": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-596l-efficient-com-autosense-3-portas-cor-inox-look--im8s-/p",
+      "dados_confirmados_modelo": {
+        "Capacidade total": "596 L",
+        "Capacidade refrigerador": "394 L",
+        "Capacidade freezer": "202 L",
+        "Dimensões (A × L × P)": "190 × 83,5 × 74,2 cm",
+        "Peso": "98 kg",
+        "Frequência": "60 Hz",
+        "Compressor": "Inverter",
+        "Degelo": "Frost Free",
+        "Portas": "3",
+        "Acabamento": "Inox Look, aço pintado",
+        "Recursos": "AutoSense, HortiNatura, TasteGuard, IceTwister, FastAdapt",
+        "Iluminação": "LED no refrigerador e freezer"
+      },
+      "pendencias": [
+        "Título 590 L diverge de 596 L no site oficial.",
+        "Confirmar variante 127 V; EAN, classe energética, potência e consumo dependentes da variante. Página exibe unidade de consumo ambígua; não inserir sem manual ou etiqueta oficial."
+      ]
+    },
+    {
+      "id": 1033,
+      "modelo": "IM7S",
+      "oferta": "480 L, 127 V",
+      "fonte": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-484l-efficient-autosense-3-portas-inox-look--im7s-/p",
+      "fonte_alternativa": "https://secure-projeta.electrolux.com.br/geladeira-electrolux-frost-free-inverter-480l-efficient-autosense-3-portas-inox-look--im7s--569/p",
+      "dados_confirmados_modelo": {
+        "Capacidade total líquida": "484 L",
+        "Capacidade refrigerador": "316 L",
+        "Capacidade freezer": "168 L",
+        "Dimensões (A × L × P)": "189,2 × 69,9 × 74,55 cm",
+        "Peso": "73,4 kg",
+        "Frequência": "60 Hz",
+        "Compressor": "Inverter",
+        "Degelo": "Frost Free",
+        "Refrigerante": "R600a",
+        "Portas": "3",
+        "Acabamento": "Inox Look",
+        "Recursos": "AutoSense, EcoPlus, filtro desodorizador, prateleiras reversíveis",
+        "Iluminação": "Refrigerador e freezer",
+        "Conectividade": "Não"
+      },
+      "pendencias": [
+        "Fabricante usa 480 L em página alternativa e 484 L na ficha técnica. Registrar ambos como comercial e capacidade líquida oficial após revalidação.",
+        "Confirmar EAN da oferta 127 V; ficha genérica lista 127/220 V, classe C e consumo 39,1 kWh/mês, não aplicar sem confirmação da variante."
+      ]
+    }
+  ]
+}
