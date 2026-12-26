@@ -1,7 +1,7 @@
 {
   "lote": "008",
   "data": "2026-12-25",
-  "estado": "gravacao_tentada_verificacao_pendente",
+  "estado": "gravado_e_verificado_em_producao",
   "catalogo_total": 1024,
   "itens": [
     {
@@ -17,7 +17,7 @@
         "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação.",
         "ASIN e cor preexistentes, sem nova confirmação independente."
       ],
-      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+      "situacao": "gravado; API pública igual à proposta; demais campos do produto preservados; comparador público conferido"
     },
     {
       "id": 985,
@@ -33,7 +33,7 @@
         "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação.",
         "Dimensões sem base divergentes na LG Brasil; não adicionadas."
       ],
-      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+      "situacao": "gravado; API pública igual à proposta; demais campos do produto preservados; comparador público conferido"
     },
     {
       "id": 986,
@@ -46,7 +46,7 @@
       "pendencias": [
         "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
       ],
-      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+      "situacao": "gravado; API pública igual à proposta; demais campos do produto preservados; comparador público conferido"
     },
     {
       "id": 987,
@@ -64,7 +64,7 @@
         "Alimentação",
         "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
       ],
-      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+      "situacao": "gravado; API pública igual à proposta; demais campos do produto preservados; comparador público conferido"
     },
     {
       "id": 988,
@@ -80,7 +80,7 @@
         "Alimentação",
         "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
       ],
-      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+      "situacao": "gravado; API pública igual à proposta; demais campos do produto preservados; comparador público conferido"
     },
     {
       "id": 994,
@@ -94,7 +94,7 @@
         "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação.",
         "Dimensões sem base repetidas na LG Brasil; não adicionadas."
       ],
-      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+      "situacao": "gravado; API pública igual à proposta; demais campos do produto preservados; comparador público conferido"
     },
     {
       "id": 997,
@@ -107,7 +107,7 @@
       "pendencias": [
         "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
       ],
-      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+      "situacao": "gravado; API pública igual à proposta; demais campos do produto preservados; comparador público conferido"
     },
     {
       "id": 999,
@@ -120,7 +120,7 @@
       "pendencias": [
         "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
       ],
-      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+      "situacao": "gravado; API pública igual à proposta; demais campos do produto preservados; comparador público conferido"
     },
     {
       "id": 1001,
@@ -133,14 +133,23 @@
       "pendencias": [
         "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
       ],
-      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+      "situacao": "gravado; API pública igual à proposta; demais campos do produto preservados; comparador público conferido"
     }
   ],
   "verificacao": {
     "previa": "9 prontos; 0 impedidos",
-    "gravacao": "tentativa realizada; retorno interrompido antes de resultado",
-    "api_exata": null,
-    "comparador_publico": null,
-    "observacao": "Antes de repetir, conferir a API e verificar se fichaProposta já está gravada; se divergência, não sobrescrever automaticamente. Não contar estes nove no total publicado até confirmar."
-  }
+    "gravacao": "9 atualizados; 0 já atualizados; 0 prontos; 0 impedidos",
+    "api_exata": true,
+    "campos_fora_ficha_preservados": true,
+    "catalogo_total_antes_depois": 1024,
+    "comparador_publico": true,
+    "comparadores": [
+      "https://guia-tech.vercel.app/comparar?ids=210,985,986",
+      "https://guia-tech.vercel.app/comparar?ids=987,988,994",
+      "https://guia-tech.vercel.app/comparar?ids=997,999,1001"
+    ],
+    "observacao": "Comparador apresentou os modelos, telas, frequências, resposta e conexões revisados; campos sem confirmação continuam como Não informado (por exemplo, VESA 24GS60F-B e 27GS60F-B). Todos os demais campos dos nove registros, incluindo preços e os dois links de afiliados, foram comparados antes/depois e permaneceram iguais."
+  },
+  "total_revisados_verificados_acumulado": 58,
+  "total_restante": 966
 }
