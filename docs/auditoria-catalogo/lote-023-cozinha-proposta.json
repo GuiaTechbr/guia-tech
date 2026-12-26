@@ -1,0 +1,515 @@
+{
+  "lote": "023",
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ultimo_registro": 64,
+  "produtos_pesquisados_lote": 20,
+  "registros_acumulados_lotes_010_023": 115,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Edge autorizado indisponível nesta execução; sem acesso ao ADM, backup anterior integral, prévia e gravação. Nenhuma gravação por rota alternativa.",
+  "reconciliacao": "Lote 022 relido e confirmado (95 registros de pesquisa, 64 produtos verificados em produção). 115 é soma de entradas de pesquisa, não total de IDs únicos ou verificação em produção; verificar interseção com os 64 anteriores.",
+  "verificacao_publica": "20 páginas individuais consultadas; IDs 747, 744, 740, 737, 733 e 732 com cache anterior. Resumo da ficha pública não substitui backup integral. Não houve verificação pós-gravação, confirmação nova da publicação administrativa ou teste pós-gravação do comparador.",
+  "orientacao": "Priorizar 010–020 em retorno do Edge; revisar variantes e campos conflitantes; preservar links, preços e produtos. Propostas condicionais não prontas para gravar.",
+  "produtos": [
+    {
+      "id": 748,
+      "modelo": "Philips Walita PowerChop 750 RI7301/91",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/748",
+      "ficha_publica_observada": "110 V; 750 W; 22 P×19,5 L×18 A cm; 3,1 kg; 2 velocidades",
+      "fontes_oficiais": [
+        "https://www.philips.com.br/c-p/RI7301_91/5000-series-food-processor",
+        "https://acc.philips.com.br/c-p/RI7301_91/5000-series-food-processor"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Voltagem": "127 V (anunciada como 110 V)",
+        "Potência": "750 W",
+        "Velocidades": 2,
+        "Capacidade do recipiente": "1,5 L",
+        "Acessórios": "lâmina S, copo de 2 L, disco fatiador e disco ralador",
+        "Material": "plástico, sem BPA",
+        "Cor": "preto",
+        "Garantia": "2 anos",
+        "Origem": "Brasil"
+      },
+      "pendencias": [
+        "Peso e dimensões publicados não confirmados pelo fabricante; distinguir capacidade do recipiente e copo acessório."
+      ]
+    },
+    {
+      "id": 747,
+      "modelo": "Oster Bowl Inox III OBAT641-127",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/747",
+      "ficha_publica_observada": "Tipo vazio; 4 L, 850 W, 12 velocidades nos destaques (cache)",
+      "fontes_oficiais": [
+        "https://www.oster.com.br/batedeira-planetaria-oster-bowl-inox-iii/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Tipo de produto": "Batedeira planetária",
+        "Modelo": "OBAT641-127",
+        "Voltagem": "127 V",
+        "Capacidade": "4 L",
+        "Potência": "850 W",
+        "Velocidades": "12, partida suave",
+        "Dimensões": "38,3 L × 34,4 A × 23,8 P cm",
+        "Peso líquido": "3,955 kg",
+        "Acessórios": "3 batedores, medidor, tampa antirrespingos",
+        "Material da tigela": "inox",
+        "Garantia": "12 meses",
+        "EAN": "7898700218626"
+      },
+      "pendencias": [
+        "Capacidade útil para massas pesadas e regime de uso não confirmados; revalidar SKU na oferta."
+      ]
+    },
+    {
+      "id": 746,
+      "modelo": "Mondial BP-03-B 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/746",
+      "ficha_publica_observada": "110 V; 4,5 L; 700 W; 38 P×22 L×33,5 A cm; 12 velocidades",
+      "fontes_oficiais": [
+        "https://paginadeproduto.emondial.com/HTML-BP-03-B/index.html",
+        "https://manuais.emondial.com/Manual-BP-03-B.pdf"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Voltagem": "127 V (anunciada 110 V)",
+        "Dimensões": "33,5 A × 38 L × 22 P cm",
+        "Peso": "3,3 kg",
+        "Capacidade": "4,5 L",
+        "Potência": "700 W",
+        "Velocidades": 12,
+        "Material da tigela": "plástico, conforme ficha de conteúdo da embalagem",
+        "Acessórios": "globo, raquete e gancho; alimentador antirrespingos",
+        "Recursos": "abertura da cabeça e pés com ventosas",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Foto/manual ilustrado pode sugerir inox, mas página específica declara tigela plástica; confirmar variante/embalagem antes de gravar material. Limite de massas pendente."
+      ]
+    },
+    {
+      "id": 745,
+      "modelo": "Electrolux EBL1000 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/745",
+      "ficha_publica_observada": "2,7 L; 1000 W; 19,8 P×19,5 L×40,3 A cm; 1,6 kg; 5 velocidades; portátil",
+      "fontes_oficiais": [
+        "https://loja.electrolux.com.br/liquidificador-electrolux-1000w-2-7l-efficient-com-triforce-5-velocidades-cinza--ebl1000-/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Capacidade total": "2,7 L",
+        "Potência": "1000 W",
+        "Velocidades": "5 + pulsar",
+        "Lâminas": "4 TruFlow de aço inox",
+        "Jarra": "plástico sem BPA",
+        "Recursos": "4 receitas predefinidas; pulsar para preparo, gelo e limpeza"
+      },
+      "pendencias": [
+        "Capacidade útil, peso, dimensões e código comercial não confirmados na fonte acessível. Designação portátil não comprovada; revisar destaque."
+      ]
+    },
+    {
+      "id": 744,
+      "modelo": "Oster 1400 Full OLIQ610-127 preto",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/744",
+      "ficha_publica_observada": "Tipo vazio; 3,2 L, 1400 W, 15 velocidades nos destaques (cache)",
+      "fontes_oficiais": [
+        "https://www.oster.com.br/liquidificador-1400-full-oster-preto/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Tipo de produto": "Liquidificador",
+        "Modelo": "OLIQ610-127",
+        "Voltagem": "127 V",
+        "Capacidade": "3,2 L total",
+        "Potência": "1400 W",
+        "Velocidades": "15 + pulsar",
+        "Dimensões": "205×422×220 mm (L×A×P)",
+        "Peso": "2,3 kg",
+        "Jarra": "plástico",
+        "Tampa medidora": "100 mL",
+        "Garantia": "12 meses",
+        "EAN": "7898615988539"
+      },
+      "pendencias": [
+        "Capacidade útil não confirmada; não usar consumo da página com unidade KW/h."
+      ]
+    },
+    {
+      "id": 743,
+      "modelo": "Electrolux ECM25 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/743",
+      "ficha_publica_observada": "1,2 L; 800 W; 24,9 P×18,3 L×32,9 A cm; 1,7 kg; filtro reutilizável",
+      "fontes_oficiais": [
+        "https://content.electrolux.com.br/brasil/electrolux/ecm25/index.html",
+        "https://loja.electrolux.com.br/cafeteira-eletrica-electrolux-programavel-com-timer-30-xicaras-experience--ecm25-/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Capacidade": "1,2 L (30 cafezinhos)",
+        "Timer": "programação até 24 h",
+        "Desligamento automático": "após 2 h",
+        "Filtro": "permanente removível",
+        "Recursos": "manter aquecido; corta-pingos; placa de aquecimento antiaderente",
+        "Acessórios": "colher dosadora; jarra compatível com lava-louças"
+      },
+      "pendencias": [
+        "Código comercial, material exato do filtro, cabo e garantia pendentes."
+      ]
+    },
+    {
+      "id": 742,
+      "modelo": "Oster OCAF300-220 Inox Compacta",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/742",
+      "ficha_publica_observada": "600 W; 14 P×22 L×25,5 A cm; 1,2 kg; filtro reutilizável",
+      "fontes_oficiais": [
+        "https://www.oster.com.br/cafeteira-oster-inox-compacta-075l/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Capacidade": "0,75 L",
+        "Potência": "600 W",
+        "Dimensões": "14 L × 25,5 A × 22 P cm",
+        "Peso": "1,2 kg",
+        "Jarra": "vidro",
+        "Filtro": "lavável, reutilizável e removível",
+        "Recursos": "base mantém aquecido",
+        "Garantia": "1 ano",
+        "EAN": "7898700210699"
+      },
+      "pendencias": [
+        "Desligamento automático, timer, capacidade em xícaras e cabo não confirmados."
+      ]
+    },
+    {
+      "id": 741,
+      "modelo": "Mondial Dolce Arome C-30-18X-FB 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/741",
+      "ficha_publica_observada": "720 mL; 550 W; 23 P×16,5 L×26 A cm; 910 g; filtro reutilizável",
+      "fontes_oficiais": [
+        "https://www.mondial.com.br/cafeteira-eletrica-dolce-arome-mondial-c-30-18x-fb/p",
+        "https://parceiros.mondial.com.br/cafeteira-eletrica-dolce-arome-mondial-c-30-18x-fb/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Capacidade": "18 xícaras (fabricante não especifica mL por xícara)",
+        "Jarra": "vidro",
+        "Filtro": "permanente; porta-filtro removível",
+        "Cabo": "1,5 m",
+        "Tomada": "10 A",
+        "Luz indicadora": "sim",
+        "Garantia": "12 meses",
+        "Peso": "0,910 kg"
+      },
+      "pendencias": [
+        "720 mL da ficha atual não confirmado em fonte oficial; não converter 18 xícaras para mL arbitrariamente. Timer e desligamento pendentes."
+      ]
+    },
+    {
+      "id": 740,
+      "modelo": "Nespresso Essenza Mini C30-BR3-BK-NE2 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/740",
+      "ficha_publica_observada": "1450 W; 19 bar em destaque (cache)",
+      "fontes_oficiais": [
+        "https://www.nespresso.com/br/en/order/machines/original/coffee-machine-essenza-mini-black-220v"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Tipo de cápsula": "Nespresso Original",
+        "Reservatório de água": "0,6 L removível",
+        "Pressão": "19 bar",
+        "Bebidas": "espresso 40 mL e lungo 110 mL",
+        "Desligamento automático": "9 min",
+        "Modo economia": "sim",
+        "Peso": "2,3 kg",
+        "Cabo": "90 cm",
+        "Aquecimento": "25 s",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Fonte do SKU exato indica 1260 W/12 A, incoerente com 220 V e 1450 W do catálogo; dimensões conflitantes na mesma página (8,4×20,4×33 e 11×20,5×33 cm). Reservatório de cápsulas indicado 6 e 6/7. Confirmar etiqueta/manual específico antes de substituir esses campos."
+      ]
+    },
+    {
+      "id": 739,
+      "modelo": "Electrolux ECM30 4910AOBR403 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/739",
+      "ficha_publica_observada": "1,5 L; 27,5 P×18,5 L×35 A cm; 1,81 kg; programável",
+      "fontes_oficiais": [
+        "https://content.electrolux.com.br/brasil/electrolux/patch/electrolux/ecm30/index.html?v=cajCw2",
+        "https://www.electrolux-ui.com/DocumentDownLoad.aspx?DocURL=2021%5CECM%5C30_REV01umPT.pdf#page=1"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "ECM30 (4910AOBR403 conforme catálogo)",
+        "Potência": "900 W",
+        "Frequência": "60 Hz",
+        "Capacidade": "1,5 L (38 cafezinhos)",
+        "Peso": "1,83 kg",
+        "Jarra": "vidro",
+        "Painel": "digital",
+        "Timer": "24 h",
+        "Filtro": "permanente removível",
+        "Recursos": "AromaStrength, manter aquecido, corta-pingos, indicador do nível de água"
+      },
+      "pendencias": [
+        "Peso diverge 1,81 vs 1,83 kg; revalidar código comercial, garantia, cabo e tempo de desligamento automático no manual."
+      ]
+    },
+    {
+      "id": 738,
+      "modelo": "Oster PrimaLatte Touch BVSTEM6801M-017 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/738",
+      "ficha_publica_observada": "1,5 L; 1170 W; 37 P×31,5 L×21,5 A cm; 5,49 kg",
+      "fontes_oficiais": [
+        "https://www.oster.com.br/cafeteira-espresso-oster-primalatte-touch-para-capsula-po-e-sache/p",
+        "https://www.oster.com.br/kit-cafeteira-primalatte-touch-e-liquidificador-1100-oster/p?lid=95bcf4f4-df80-4b28-a604-91df235a609d"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Potência": "1170 W",
+        "Pressão da bomba": "19 bar",
+        "Dimensões": "21,5 L × 31,5 A × 37 P cm",
+        "Peso líquido": "5,2 kg",
+        "Painel": "touch",
+        "Compatibilidade": "café moído, sachê e cápsulas Nespresso compatíveis",
+        "Recursos": "funções automáticas e limpeza dos tanques",
+        "Garantia": "12 meses",
+        "EAN": "053891169707"
+      },
+      "pendencias": [
+        "Capacidade de água e leite não confirmadas separadamente; não atribuir 1,5 L ao tanque errado. Peso anterior divergente."
+      ]
+    },
+    {
+      "id": 737,
+      "modelo": "Philco PAF65 6,5 L Visor Glass 127 V; candidato PAF65A",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/737",
+      "ficha_publica_observada": "Modelo PAF65; 6,5 L/1700 W apenas destaque (cache)",
+      "fontes_oficiais": [
+        "https://www.philco.com.br/air-fryer-visor-glass-6-5l-1700w-paf65a/p"
+      ],
+      "estado": "condicional_sku",
+      "dados_propostos": {},
+      "pendencias": [
+        "Fabricante apresenta PAF65A, vendedor oficial em marketplace associa PAF65A código 53801091 à variante 110 V. Confirmar ASIN/etiqueta antes de aplicar; dimensões, peso, temperatura e timer não verificados."
+      ]
+    },
+    {
+      "id": 736,
+      "modelo": "Mondial AFN-40-BI 127 V (4012-01 no catálogo)",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/736",
+      "ficha_publica_observada": "4 L; 1500 W; 36,5 P×28,5 L×29,5 A cm; 4,85 kg; 80–200 °C",
+      "fontes_oficiais": [
+        "https://www.mondial.com.br/fritadeira-sem-oleo-air-fryer-4-litros-afn-40-bi-mondial/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "AFN-40-BI",
+        "Voltagem": "127 V (anunciada 110 V)",
+        "Capacidade": "4 L",
+        "Potência": "1500 W",
+        "Peso líquido": "4,59 kg",
+        "Temperatura máxima": "200 °C",
+        "Timer": "60 min",
+        "Revestimento": "antiaderente",
+        "Segurança": "aviso sonoro e desligamento automático",
+        "Tomada": "20 A (127 V)",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Confirmar código 4012-01 e temperatura mínima 80 °C no manual; peso diverge, preserve dimensões já corretas."
+      ]
+    },
+    {
+      "id": 735,
+      "modelo": "Philips Walita Série 1000 NA130/00 110 V anunciado",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/735",
+      "ficha_publica_observada": "6,2 L; 1700 W; 40,3 P×30,9 L×30,8 A cm; 5,35 kg; 80–200 °C",
+      "fontes_oficiais": [
+        "https://www.philips.com.br/c-p/NA130_00/1000-series-airfryer-1000-series-62l",
+        "https://www.documents.philips.com/assets/20240213/fc928e2ec33c4d82920db11500d742fb.pdf#page=3"
+      ],
+      "estado": "condicional_variante",
+      "dados_propostos": {
+        "Capacidade": "6,2 L",
+        "Tecnologia": "RapidAir",
+        "Modos de preparo": "12 métodos de cozimento (não necessariamente programas automáticos)"
+      },
+      "pendencias": [
+        "Página brasileira confirma modelo/capacidade, mas PDF europeu do mesmo código é 220–240 V; não transferir características elétricas, peso, dimensões e timer sem manual Brasil/etiqueta."
+      ]
+    },
+    {
+      "id": 734,
+      "modelo": "Philco PFR2200P 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/734",
+      "ficha_publica_observada": "12 L; 1800 W; 37 P×32,7 L×37,6 A cm; 6,78 kg; 80–200 °C",
+      "fontes_oficiais": [
+        "https://sac.philco.com.br/catalogos/catalogophilco_cozinha.pdf#page=45",
+        "https://sac.philco.com.br/marketing/airfry_PFR2200P/"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Potência": "1800 W",
+        "Capacidade do forno": "12 L",
+        "Timer": "90 min",
+        "Temperatura": "80–200 °C (modo normal)",
+        "Funções": "assar, fritar a ar, reaquecer, desidratar",
+        "Painel": "digital, 9 funções",
+        "Acessórios": "2 assadeiras, cesto antiaderente e bandeja coletora",
+        "Código comercial": "053801058",
+        "EAN": "7891356093258"
+      },
+      "pendencias": [
+        "Catálogo indica 7,05 kg e 370 A×315 L×332 P mm, diferentes da ficha atual; cesto anunciado 4 L no catálogo, 3,5 L na página oficial. Confirmar revisão exata antes de gravar peso/dimensões/capacidade do cesto."
+      ]
+    },
+    {
+      "id": 733,
+      "modelo": "Mondial AFON-12L-BI 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/733",
+      "ficha_publica_observada": "Modelo apenas; 12 L/2000 W em destaque (cache)",
+      "fontes_oficiais": [
+        "https://www.mondial.com.br/fritadeira-air-fryer-oven-mondial-afon-12l-bi/p",
+        "https://parceiros.mondial.com.br/fritadeira-air-fryer-oven-mondial-afon-12l-bi/p",
+        "https://manuais.emondial.com/Manual-AFON-12L-BI.pdf"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Voltagem": "127 V (anunciada 110 V; não bivolt automático)",
+        "Potência": "2000 W na variante 127 V",
+        "Capacidade": "12 L",
+        "Dimensões": "39 A × 32 L × 36 P cm",
+        "Peso": "7,620 kg",
+        "Temperatura máxima": "200 °C",
+        "Timer": "90 min",
+        "Revestimento": "antiaderente",
+        "Funções": "assar, cozinhar, gratinar, fritar a ar e reaquecer",
+        "Segurança": "aviso sonoro e desligamento automático",
+        "Acessórios": "2 assadeiras, assadeira coletora, luva de silicone e livro de receitas",
+        "Tomada": "20 A",
+        "Garantia": "12 meses"
+      },
+      "pendencias": [
+        "Temperatura mínima, capacidade útil de acessórios e EAN pendentes; não confundir sufixo BI com bivolt."
+      ]
+    },
+    {
+      "id": 732,
+      "modelo": "Electrolux EAF90 127 V grafite",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/732",
+      "ficha_publica_observada": "Modelo apenas; 12 L e 1700 W em destaque (cache)",
+      "fontes_oficiais": [
+        "https://content.electrolux.com.br/brasil/electrolux/EAF90-24/index.html",
+        "https://content.electrolux.com.br/brasil/electrolux/eaf90/v3/pagina.html",
+        "https://loja.electrolux.com.br/air-fryer-oven-electrolux-rita-lobo-12l-digital-grafite-c--espeto-e-grelhas-antiaderente--eaf90-/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Voltagem": "127 V",
+        "Potência": "1700 W",
+        "Capacidade do forno": "12 L",
+        "Capacidade do cesto": "3,5 L",
+        "Temperatura": "60–200 °C",
+        "Timer": "90 min (até 24 h desidratar)",
+        "Funções": "air fry, gratinar, reaquecer, desidratar, rotisserie",
+        "Painel": "digital; 7 receitas pré-selecionadas",
+        "Dimensões": "40,9 A × 32,2 L × 37,6 P cm",
+        "Peso": "6,8 kg",
+        "Acessórios": "2 grelhas, espeto giratório, gancho, bandeja coletora, cesto com puxador removível",
+        "Recursos": "luz interna, porta removível, 5 posições de grelha, desligamento automático"
+      },
+      "pendencias": [
+        "Código comercial e consumo de energia da variante 127 V pendentes."
+      ]
+    },
+    {
+      "id": 731,
+      "modelo": "Mondial FRN-52-W Grand Family II 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/731",
+      "ficha_publica_observada": "52 L; 110 V; 41,5 P×57 L×35,5 A cm; 8,48 kg; faixa 2.5E+2 °C",
+      "fontes_oficiais": [
+        "https://www.mondial.com.br/forno-eletrico-52l-grand-family-ii-mondial-branco-inox-1800w-frn-52-w/p",
+        "https://www.mondial.com.br/forno-eletrico-52l-grand-family-ii-mondial-branco-inox-1800w-frn-52-w/p?idsku=1592"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Voltagem": "127 V (anunciada 110 V)",
+        "Potência": "1800 W",
+        "Capacidade": "52 L",
+        "Temperatura": "100–250 °C",
+        "Timer": "90 min; desligamento e aviso sonoro",
+        "Grelha": "3 níveis de altura",
+        "Porta": "vidro",
+        "Dimensões": "35,2 A × 56 L × 40,6 P cm",
+        "Peso": "7,23 kg",
+        "Cabo": "90 cm",
+        "Garantia": "12 meses"
+      },
+      "pendencias": [
+        "Peso/dimensões divergem e ficha detalhada encontrada com seletor 220 V; confirmar mesmas medidas no SKU 127 V antes de substituir. Não usar consumo com unidade ambígua."
+      ]
+    },
+    {
+      "id": 730,
+      "modelo": "Philco PFE44P 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/730",
+      "ficha_publica_observada": "44 L; 1500 W; 39 P×54,5 L×33,5 A cm; 7 kg; 100–250 °C",
+      "fontes_oficiais": [
+        "https://sac.philco.com.br/catalogos/catalogophilco_linhabranca.pdf#page=53",
+        "https://suporte.philco.com.br/sfsites/c/sfc/servlet.shepherd/document/download/069V200000D2iSCIAZ#page=1"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "PFE44P",
+        "Potência": "1500 W (127 V)",
+        "Capacidade": "44 L",
+        "Temperatura": "100–250 °C",
+        "Timer": "60 min",
+        "Resistências": "superior e inferior com controle independente",
+        "Grelha": "inox, 3 alturas",
+        "Porta": "vidro temperado",
+        "Código comercial": "106101001",
+        "EAN": "7891356113420",
+        "Dimensões": "360 A × 570 L × 408 P mm",
+        "Peso": "6,78 kg"
+      },
+      "pendencias": [
+        "Dimensões e peso divergentes da ficha atual; confirmar revisão/etiqueta. Garantia e consumo pendentes."
+      ]
+    },
+    {
+      "id": 729,
+      "modelo": "Electrolux MEO44 10341CBA106 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/729",
+      "ficha_publica_observada": "34 L; 2000 W; 42,4 P×30 L×53,9 A cm; 17,7 kg",
+      "fontes_oficiais": [
+        "https://content.electrolux.com.br/brasil/electrolux/clara/v2/meo44br/index.html",
+        "https://www.electrolux-ui.com/DocumentDownLoad.aspx?DocURL=2019%5CA05%5C938101umPT.pdf#page=1",
+        "https://blog.eletrolar.com.br/manuais/Manual%20105212...pdf#page=2"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "MEO44 (10341CBA106)",
+        "Capacidade total": "34 L",
+        "Capacidade útil": "22 L",
+        "Dimensões": "300 A × 539 L × 424 P mm",
+        "Diâmetro do prato": "325 mm",
+        "Peso sem embalagem": "16 kg",
+        "Peso embalado": "17,7 kg",
+        "Frequência": "60 Hz",
+        "Corrente nominal": "11,5 A (127 V)",
+        "Níveis de potência": 10,
+        "Recursos": "tira odor, manter aquecido, limpa fácil, menus Kids e Dia a Dia, descongelar, trava painel",
+        "EAN": "7896584072785"
+      },
+      "pendencias": [
+        "Ficha comercial Electrolux hospedada em terceiro tem SKU exato, peso e dimensões (revalidar original antes de aplicar). 2000 W da ficha não confirmado; não inferir potência de entrada/saída pela corrente. Confirmar ambas as potências e classe energética."
+      ]
+    }
+  ]
+}
