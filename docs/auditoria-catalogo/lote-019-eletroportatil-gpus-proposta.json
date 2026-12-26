@@ -1,0 +1,143 @@
+{
+  "lote": "019",
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "produtos_pesquisados_lote": 5,
+  "produtos_com_propostas_lote": 3,
+  "produtos_sem_identidade_de_variante_confirmada_lote": 2,
+  "registros_acumulados_lotes_010_019": 50,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Último estado conhecido: sessão administrativa autorizada no Edge indisponível. Nenhuma escrita alternativa iniciada.",
+  "orientacao": "Conferir variante, códigos e valores atuais antes de gravar. Preservar produtos, preço, links de afiliados e lacunas. Não transferir parâmetros de placa de referência a placa de fabricante desconhecido. Confirmar no ADM e comparador público após aplicar.",
+  "verificacao_publica": "Cinco fichas públicas consultadas; a página ID 797 tem leitura indexada do mês anterior. Não há gravação em produção a confirmar neste lote.",
+  "produtos": [
+    {
+      "id": 798,
+      "modelo": "Mondial Turbo Citrus Premium E-02 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/798",
+      "ficha_publica_observada": "Preto, PP, portátil, 24 P × 17,5 L × 22 A cm; título 30 W/220 V; acionamento automático, dupla rotação e 2 cones nos pontos positivos.",
+      "fonte_oficial": [
+        "https://www.mondial.com.br/espremedor-mondial-premium-e-02/p",
+        "https://parceiros.mondial.com.br/espremedor-mondial-premium-e-02/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "E-02",
+        "Tensão": "220 V (variante específica)",
+        "Potência": "30 W",
+        "Cor": "Preto",
+        "Material": "PP",
+        "Capacidade da jarra": "1,25 L",
+        "Acionamento": "Automático por pressão",
+        "Rotação": "Dois sentidos",
+        "Cones": "2",
+        "Peneira": "Sim",
+        "Tampa protetora": "Sim",
+        "Guarda-fio": "Sim",
+        "Desmontável": "Sim",
+        "Cabo": "1,5 m",
+        "Peso": "800 g",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Dimensões do cadastro, frequência, material da peneira e código/EAN da variante 220 V não confirmados oficialmente. Não afirmar que o filtro é de aço, pois a tabela não informa."
+      ]
+    },
+    {
+      "id": 797,
+      "modelo": "Gigabyte Radeon RX 9070 XT GAMING 16G GV-R9070XTGAMING-16GD",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/797",
+      "ficha_publica_observada": "GPU RX 9070 XT, 16 GB, saída DisplayPort; título informa demais parâmetros, mas clock 2970 MHz sem indicar que é boost.",
+      "fonte_oficial": [
+        "https://www.gigabyte.com/Graphics-Card/GV-R9070XTGAMING-16GD/sp"
+      ],
+      "dados_propostos": {
+        "Modelo": "GV-R9070XTGAMING-16GD",
+        "GPU": "AMD Radeon RX 9070 XT",
+        "Memória de vídeo": "16 GB GDDR6",
+        "Barramento de memória": "256 bits",
+        "Velocidade da memória": "20 Gbps",
+        "Processadores de fluxo": "4096",
+        "Clock boost": "Até 2970 MHz",
+        "Clock de jogo": "Até 2400 MHz",
+        "Interface": "PCI Express 5.0",
+        "Saídas de vídeo": "2 × DisplayPort 2.1a; 2 × HDMI 2.1b",
+        "Monitores simultâneos": "4",
+        "Resolução digital máxima": "7680 × 4320",
+        "Dimensões (C × L × A)": "288 × 132 × 56 mm",
+        "PCB": "ATX",
+        "DirectX": "12 API",
+        "OpenGL": "4.6",
+        "Fonte recomendada": "850 W",
+        "Conectores de alimentação": "3 × 8 pinos"
+      },
+      "pendencias": [
+        "Não interpretar clock boost como clock base ou frequência constante. TGP exato da placa, peso, EAN, garantia brasileira e número de slots declarado não confirmados nesta fonte; não importar TGP de referência AMD. Reabrir ficha pública atual antes de aplicar, pois leitura pública indexada não é recente."
+      ]
+    },
+    {
+      "id": 796,
+      "modelo": "NANU SHOP Radeon RX 580 8 GB (fabricante da placa e versão não identificados)",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/796",
+      "ficha_publica_observada": "AMD RX 580, NANU SHOP, 8 GB, DVI/DP/HDMI; título GDDR5 256 bits PCIe 3.0 e RGB.",
+      "fonte_oficial_de_referencia": [
+        "https://www.amd.com/pt/support/downloads/drivers.html/graphics/radeon-600-500-400/radeon-rx-500-series/radeon-rx-580.html"
+      ],
+      "dados_propostos": {},
+      "pendencias": [
+        "NANU SHOP aparece também como loja vendedora; fabricante efetivo, código de placa/part number, revisão e variante 2304 SP ou 2048 SP não confirmados. A AMD confirma apenas características da RX 580 de referência (2304 SP, GDDR5 256 bits, até 8 GB), não a placa anunciada; não publicar esses valores como confirmação da variante. Não preencher clocks, consumo, fonte, conectores, saídas, dimensões, cooler, condição nova/recondicionada, memória, garantia ou desempenho sem documentação exata. Preservar dados existentes com origem do anúncio e indicar falta de validação oficial."
+      ]
+    },
+    {
+      "id": 795,
+      "modelo": "MSI GeForce RTX 5060 8G GAMING TRIO OC (VD9201 informado no cadastro)",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/795",
+      "ficha_publica_observada": "RTX 5060, MSI, 8 GB, DP/HDMI; sem demais parâmetros comparáveis.",
+      "fonte_oficial": [
+        "https://br.msi.com/Graphics-Card/GeForce-RTX-5060-8G-GAMING-TRIO-OC/Specification",
+        "https://storage-asset.msi.com/datasheet/vga/br/GeForce-RTX-5060-8G-GAMING-TRIO-OC.pdf#page=1"
+      ],
+      "dados_propostos": {
+        "Modelo": "GeForce RTX 5060 8G GAMING TRIO OC",
+        "GPU": "NVIDIA GeForce RTX 5060",
+        "Memória de vídeo": "8 GB GDDR7",
+        "Barramento de memória": "128 bits",
+        "Velocidade da memória": "28 Gbps",
+        "Núcleos": "3840",
+        "Clock boost": "2625 MHz",
+        "Modo Extreme Performance": "2640 MHz via MSI Center",
+        "Interface": "PCI Express 5.0 x16 (usa x8)",
+        "Saídas de vídeo": "3 × DisplayPort 2.1b; 1 × HDMI 2.1b",
+        "Monitores simultâneos": "4",
+        "Resolução digital máxima": "7680 × 4320",
+        "G-SYNC": "Sim",
+        "HDCP": "Sim",
+        "Consumo informado": "155 W",
+        "Fonte recomendada": "550 W",
+        "Conector de alimentação": "1 × 8 pinos",
+        "DirectX": "12 Ultimate",
+        "OpenGL": "4.6",
+        "Dimensões": "300 × 125 × 44 mm",
+        "Peso da placa": "797 g",
+        "Refrigeração": "TRI FROZR 4, 3 ventoinhas"
+      },
+      "pendencias": [
+        "Código VD9201 não localizado em documentação MSI; não confirmar como MPN/EAN. Confirmar identificação exata da placa no anúncio antes de aplicar; nome comercial coincide com documentação MSI brasileira. Garantia e número de slots declarado não confirmados. Não prometer desempenho em jogos."
+      ]
+    },
+    {
+      "id": 794,
+      "modelo": "QTHREE Radeon HD 5450 2 GB GDDR3 low profile (variante não confirmada)",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/794",
+      "ficha_publica_observada": "Radeon HD 5450, QTHREE, 2 GB, DVI/HDMI/VGA; título declara 64 bits, GDDR3, PCIe x16, DirectX 11 e dois monitores.",
+      "fonte_oficial_de_referencia": [
+        "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-hd/radeon-hd-5000-series/ati-radeon-hd-5450.html"
+      ],
+      "dados_propostos": {},
+      "pendencias": [
+        "Não localizada fonte oficial da fabricante QTHREE para a variante específica. AMD lista HD 5450 de referência com máximo de 1 GB e DirectX 11; cadastro anuncia 2 GB. A divergência não prova que placa de terceiro seja falsa; exigir documentação do fabricante ou etiqueta para confirmar memória, tipo, barramento e identidade. Não copiar parâmetros de referência para esta placa (clock, interfaces, saídas, monitores, consumo, dimensões ou requisitos). AMD informa suporte legado sem drivers adicionais previstos para GPU de referência; verificar identidade antes de aplicar qualquer informação de compatibilidade. Preservar cadastro e indicar não confirmação; nenhuma alteração proposta como fato."
+      ]
+    }
+  ]
+}
