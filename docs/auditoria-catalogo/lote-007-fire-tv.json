@@ -1,0 +1,239 @@
+{
+  "lote": "007",
+  "data": "2026-12-25",
+  "estado": "gravado_verificado_com_pendencias_justificadas",
+  "catalogo_total": 1024,
+  "guardas": "Apenas fichaTecnica alterada; API pública confirmou todos os demais campos idênticos, inclusive preços e links afiliados/Shopee. Nenhum produto excluído.",
+  "itens": [
+    {
+      "id": 18,
+      "nome": "Fire TV Stick HD 1ª geração 2024",
+      "fontes": [
+        "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvstickhd"
+      ],
+      "campos_adicionados": {
+        "Código de modelo (sistema)": "AFTSS",
+        "GPU": "IMG GE8300",
+        "Ethernet": "10/100 Mbps via adaptador",
+        "Espelhamento": "Miracast (espelhamento com tablet Fire, conforme Amazon)"
+      },
+      "alteracoes_adicionais": {},
+      "pendencias": [
+        "Dimensões, peso, alimentação e ASIN já presentes, não reconfirmados em documentação de desenvolvedor nesta rodada."
+      ],
+      "situacao": "gravado e verificado em produção; lacunas específicas registradas",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true,
+        "preco_inalterado": true,
+        "link_afiliado_inalterado": true,
+        "link_shopee_inalterado": true,
+        "demais_campos_inalterados": true
+      }
+    },
+    {
+      "id": 128,
+      "nome": "Fire TV Stick 4K 3ª geração 2026",
+      "fontes": [
+        "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvstick4k_2026"
+      ],
+      "campos_adicionados": {
+        "Código de modelo (sistema)": "AFTCR001",
+        "GPU": "ARM G310 V2 até 500 MHz",
+        "Ethernet": "via adaptador Ethernet",
+        "Espelhamento": "Miracast (espelhamento com tablet Fire, conforme Amazon)"
+      },
+      "alteracoes_adicionais": {},
+      "pendencias": [
+        "Dimensões, peso, cabo 0,4 m e ASIN já presentes, não reconfirmados em documentação de desenvolvedor nesta rodada."
+      ],
+      "situacao": "gravado e verificado em produção; lacunas específicas registradas",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true,
+        "preco_inalterado": true,
+        "link_afiliado_inalterado": true,
+        "link_shopee_inalterado": true,
+        "demais_campos_inalterados": true
+      }
+    },
+    {
+      "id": 199,
+      "nome": "Fire TV Stick HD 2ª geração 2026",
+      "fontes": [
+        "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvstickhd_2026"
+      ],
+      "campos_adicionados": {
+        "Código de modelo (sistema)": "AFTCL001",
+        "GPU": "ARM G310 V2 até 500 MHz",
+        "Ethernet": "requer adaptador Amazon Ethernet",
+        "Espelhamento": "Miracast (espelhamento com tablet Fire, conforme Amazon)"
+      },
+      "alteracoes_adicionais": {},
+      "pendencias": [
+        "Dimensões, peso, ASIN, conteúdo da caixa e garantia já presentes, não reconfirmados em documentação de desenvolvedor nesta rodada."
+      ],
+      "situacao": "gravado e verificado em produção; lacunas específicas registradas",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true,
+        "preco_inalterado": true,
+        "link_afiliado_inalterado": true,
+        "link_shopee_inalterado": true,
+        "demais_campos_inalterados": true
+      }
+    },
+    {
+      "id": 1050,
+      "nome": "Fire TV Stick 4K Max 2ª geração 2023",
+      "fontes": [
+        "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvstick4kmax_gen2_16"
+      ],
+      "campos_adicionados": {
+        "Código de modelo (sistema)": "AFTKRT",
+        "GPU": "GE9215 até 850 MHz",
+        "Ethernet": "10/100 Mbps via adaptador externo",
+        "Espelhamento": "Miracast (espelhamento com tablet Fire, conforme Amazon)"
+      },
+      "alteracoes_adicionais": {
+        "Conexão à TV": "HDMI 2.1 com suporte a ARC"
+      },
+      "pendencias": [
+        "Dimensões, peso, alimentação, conteúdo da caixa e ASIN não localizados em fonte oficial acessível nesta rodada."
+      ],
+      "situacao": "gravado e verificado em produção; lacunas específicas registradas",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true,
+        "preco_inalterado": true,
+        "link_afiliado_inalterado": true,
+        "link_shopee_inalterado": true,
+        "demais_campos_inalterados": true
+      }
+    },
+    {
+      "id": 1051,
+      "nome": "Fire TV Stick 4K Select 2025",
+      "fontes": [
+        "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvstick4kselect"
+      ],
+      "campos_adicionados": {
+        "Código de modelo (sistema)": "AFTCA002",
+        "GPU": "G310 V2 até 500 MHz",
+        "Ethernet": "requer adaptador Amazon Ethernet",
+        "Espelhamento": "Miracast (espelhamento com tablet Fire, conforme Amazon)"
+      },
+      "alteracoes_adicionais": {
+        "Conexão à TV": "HDMI 2.1, 2.0 e 1.4b"
+      },
+      "pendencias": [
+        "Dimensões, peso, alimentação, conteúdo da caixa e ASIN não localizados em fonte oficial acessível nesta rodada."
+      ],
+      "situacao": "gravado e verificado em produção; lacunas específicas registradas",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true,
+        "preco_inalterado": true,
+        "link_afiliado_inalterado": true,
+        "link_shopee_inalterado": true,
+        "demais_campos_inalterados": true
+      }
+    },
+    {
+      "id": 1052,
+      "nome": "Fire TV Stick 3ª geração 2020",
+      "fontes": [
+        "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvstickgen3"
+      ],
+      "campos_adicionados": {
+        "Código de modelo (sistema)": "AFTSSS",
+        "GPU": "IMG GE8300",
+        "Ethernet": "10/100 Mbps via adaptador",
+        "Espelhamento": "Miracast (espelhamento com tablet Fire, conforme Amazon)"
+      },
+      "alteracoes_adicionais": {},
+      "pendencias": [
+        "Dimensões, peso, alimentação, conteúdo da caixa e ASIN não localizados em fonte oficial acessível nesta rodada."
+      ],
+      "situacao": "gravado e verificado em produção; lacunas específicas registradas",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true,
+        "preco_inalterado": true,
+        "link_afiliado_inalterado": true,
+        "link_shopee_inalterado": true,
+        "demais_campos_inalterados": true
+      }
+    },
+    {
+      "id": 1053,
+      "nome": "Fire TV Stick Lite 1ª geração 2020",
+      "fontes": [
+        "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvsticklite"
+      ],
+      "campos_adicionados": {
+        "Código de modelo (sistema)": "AFTSS",
+        "GPU": "IMG GE8300",
+        "Ethernet": "10/100 Mbps via adaptador",
+        "Espelhamento": "Miracast (espelhamento com tablet Fire, conforme Amazon)"
+      },
+      "alteracoes_adicionais": {},
+      "pendencias": [
+        "Dimensões, peso, alimentação, conteúdo da caixa e ASIN não localizados em fonte oficial acessível nesta rodada."
+      ],
+      "situacao": "gravado e verificado em produção; lacunas específicas registradas",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true,
+        "preco_inalterado": true,
+        "link_afiliado_inalterado": true,
+        "link_shopee_inalterado": true,
+        "demais_campos_inalterados": true
+      }
+    },
+    {
+      "id": 1054,
+      "nome": "Fire TV Stick 4K 2ª geração 2023 ou 4K Plus 2025",
+      "fontes": [
+        "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvstick4k_gen2_8",
+        "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvstick4kplus"
+      ],
+      "campos_adicionados": {
+        "Código de modelo (sistema)": "AFTKM (4K 2023) ou AFTMA08C15 (4K Plus 2025); variante da oferta não confirmada",
+        "GPU": "GE9215 até 650 MHz",
+        "Ethernet": "10/100 Mbps via adaptador externo",
+        "Espelhamento": "Miracast (espelhamento com tablet Fire, conforme Amazon)"
+      },
+      "alteracoes_adicionais": {
+        "Modelo": "Fire TV Stick 4K (2ª geração, 2023) ou 4K Plus (2025); ficha com especificações comuns aos dois modelos, variante da oferta não confirmada",
+        "Conexão à TV": "HDMI 2.1 com suporte a ARC"
+      },
+      "pendencias": [
+        "As duas variantes têm códigos oficiais distintos; não foi possível confirmar qual é vendida no link cadastrado. Título original preservado, ficha exibe explicitamente a ambiguidade e os dados comuns.",
+        "Dimensões, peso, alimentação, conteúdo da caixa e ASIN da unidade ofertada não confirmados."
+      ],
+      "situacao": "gravado e verificado em produção; identificação exata da oferta pendente",
+      "verificacao": {
+        "ficha_api_igual": true,
+        "comparador_publico": true,
+        "preco_inalterado": true,
+        "link_afiliado_inalterado": true,
+        "link_shopee_inalterado": true,
+        "demais_campos_inalterados": true
+      }
+    }
+  ],
+  "verificacao": {
+    "data": "2026-12-25",
+    "atualizados": 8,
+    "impedidos": 0,
+    "total_catalogo_antes": 1024,
+    "total_catalogo_depois": 1024,
+    "comparadores": [
+      "https://guia-tech.vercel.app/comparar?ids=18,128,199",
+      "https://guia-tech.vercel.app/comparar?ids=1050,1051,1054",
+      "https://guia-tech.vercel.app/comparar?ids=1052,1053,18"
+    ]
+  },
+  "observacao": "A documentação oficial Amazon confirma os dados técnicos centrais dos modelos, inclusive RAM e armazenamento. Não contabilizar #1054 como variante exata integralmente confirmada. Não confundir ficha corrigida com revisão de todas as características do catálogo."
+}
