@@ -1,0 +1,146 @@
+{
+  "lote": "008",
+  "data": "2026-12-25",
+  "estado": "gravacao_tentada_verificacao_pendente",
+  "catalogo_total": 1024,
+  "itens": [
+    {
+      "id": 210,
+      "nome": "Monitor LG 24MS500 24 Polegadas IPS Full HD 100Hz com 2 HDMI",
+      "fichaAnterior": "Modelo: LG 24MS500\nTamanho comercial da tela: 24 polegadas\nPainel: IPS\nResolução: Full HD, 1920 x 1080\nProporção: 16:9\nTaxa de atualização: até 100 Hz\nConexões de vídeo: 2 HDMI\nÂngulo de visão anunciado: até 178 graus\nSuperfície: fosca\nAjuste da base: inclinação\nRecursos: Dynamic Action Sync, Crosshair, Black Stabilizer, Reader Mode e Flicker Safe\nCor: preto\nASIN: B0DF2WSGF6",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 24MS500-B\nTela: 24 polegadas (classe comercial)\nPainel: IPS\nResolução: 1920 × 1080 (Full HD)\nProporção: 16:9\nTaxa de atualização: 100 Hz\nTempo de resposta: 5 ms (GtG)\nBrilho típico: 250 cd/m²\nContraste típico: 1000:1\nGama de cores: NTSC 72% (típico)\nConexão: 2 HDMI 1.4; saída para fones\nAjuste da base: -5° a +15°\nMontagem VESA: 75 × 75 mm\nDimensões com base (L × A × P): 539,9 × 414,4 × 190 mm\nPeso com base: 2,6 kg\nConsumo típico: 16 W\nAlimentação: 100–240 V, 50/60 Hz; adaptador externo\nRecursos: Dynamic Action Sync, Crosshair, Black Stabilizer, Reader Mode, Flicker Safe, OnScreen Control\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nCor: preto\nASIN: B0DF2WSGF6",
+      "fontes": [
+        "https://www.lg.com/br/monitores/fhd-qhd/24ms500-b/",
+        "https://www.lg.com/us/monitors/lg-24ms500-b-fhd-monitor"
+      ],
+      "pendencias": [
+        "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação.",
+        "ASIN e cor preexistentes, sem nova confirmação independente."
+      ],
+      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+    },
+    {
+      "id": 985,
+      "nome": "Monitor LG 27MS500 27 Polegadas IPS Full HD 100Hz",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: 27MS500\nTela: 27 polegadas\nPainel: IPS\nResolução: Full HD\nFrequência: 100 Hz\nEntradas: 2 HDMI",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 27MS500-B\nTela: 27 polegadas\nPainel: IPS\nResolução: 1920 × 1080 (Full HD)\nProporção: 16:9\nTaxa de atualização: 100 Hz\nTempo de resposta: 5 ms (GtG)\nBrilho típico: 250 cd/m²\nContraste típico: 1000:1\nGama de cores: NTSC 72% (típico, LG Canadá)\nConexão: 2 HDMI 1.4; saída para fones\nAjuste da base: -5° a +15°\nMontagem VESA: 75 × 75 mm\nDimensões com base (L × A × P): 612 × 454,9 × 190 mm\nPeso com base: 3,5 kg\nConsumo típico: 22 W\nAlimentação: 100–240 V, 50/60 Hz; adaptador externo\nRecursos: Dynamic Action Sync, Crosshair, Black Stabilizer, Reader Mode, Flicker Safe, OnScreen Control\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo",
+      "fontes": [
+        "https://www.lg.com/br/monitores/fhd-qhd/27ms500-b/",
+        "https://www.lg.com/us/monitors/lg-27ms500-b-fhd-monitor",
+        "https://www.lg.com/ca_en/monitors/fhd-qhd/27ms500-b/"
+      ],
+      "pendencias": [
+        "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação.",
+        "Dimensões sem base divergentes na LG Brasil; não adicionadas."
+      ],
+      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+    },
+    {
+      "id": 986,
+      "nome": "Monitor LG 22MP410-B 21,5 Polegadas Full HD 75Hz",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: 22MP410-B\nTela: 21,5 polegadas\nPainel: VA\nResolução: Full HD\nFrequência: 75 Hz\nSincronização: AMD FreeSync",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 22MP410-B\nTela: 21,5 polegadas (21,45 na ficha LG)\nPainel: VA\nResolução: 1920 × 1080 (Full HD)\nProporção: 16:9\nTaxa de atualização: 75 Hz; VGA até 60 Hz\nTempo de resposta: 5 ms (GtG, modo mais rápido)\nBrilho típico: 250 cd/m²\nContraste típico: 3000:1\nGama de cores: NTSC 72% (típico)\nConexão: 1 HDMI; 1 VGA (D-Sub)\nAjuste da base: Inclinação\nMontagem VESA: 75 × 75 mm\nDimensões com base (L × A × P): 511,6 × 383,5 × 190 mm\nPeso com base: 2,6 kg\nConsumo típico: 19 W\nAlimentação: 100–240 V, 50/60 Hz; adaptador externo\nRecursos: AMD FreeSync, Black Stabilizer, Crosshair, Reader Mode, Flicker Safe\nÂngulo de visão anunciado: 178° horizontal/vertical\nSincronização: AMD FreeSync",
+      "fontes": [
+        "https://www.lg.com/br/monitores/monitores-full-hd-qhd/22mp410-b/"
+      ],
+      "pendencias": [
+        "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
+      ],
+      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+    },
+    {
+      "id": 987,
+      "nome": "Monitor LG UltraGear 24GS60F-B 24 Polegadas IPS Full HD 180Hz",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: 24GS60F-B\nTela: 24 polegadas\nPainel: IPS\nResolução: Full HD\nFrequência: 180 Hz\nEntradas: HDMI e DisplayPort",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 24GS60F-B\nTela: 24 polegadas\nPainel: IPS\nResolução: 1920 × 1080 (Full HD)\nProporção: 16:9\nTaxa de atualização: 180 Hz\nTempo de resposta: 1 ms (GtG, modo mais rápido)\nBrilho típico: 300 cd/m²\nContraste típico: 1000:1\nGama de cores: sRGB 99% (típico)\nConexão: HDMI; DisplayPort 1.4\nAjuste da base: Inclinação\nRecursos: HDR10, AMD FreeSync, compatível com NVIDIA G-SYNC, Black Stabilizer, Crosshair, contador FPS, modo leitor\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR10\nSincronização: AMD FreeSync e compatível com NVIDIA G-SYNC",
+      "fontes": [
+        "https://www.lg.com/br/monitores/monitores-ultragear/24gs60f-b/"
+      ],
+      "pendencias": [
+        "Montagem VESA",
+        "Dimensões com base (L × A × P)",
+        "Peso com base",
+        "Consumo típico",
+        "Alimentação",
+        "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
+      ],
+      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+    },
+    {
+      "id": 988,
+      "nome": "Monitor LG UltraGear 27GS60F-B 27 Polegadas IPS Full HD 180Hz",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: 27GS60F-B\nTela: 27 polegadas\nPainel: IPS\nResolução: Full HD\nFrequência: 180 Hz\nEntradas: HDMI e DisplayPort",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 27GS60F-B\nTela: 27 polegadas\nPainel: IPS\nResolução: 1920 × 1080 (Full HD)\nProporção: 16:9\nTaxa de atualização: 180 Hz\nTempo de resposta: 1 ms (GtG, modo mais rápido)\nBrilho típico: 300 cd/m²\nContraste típico: 1000:1\nGama de cores: sRGB 99% (típico)\nConexão: HDMI 2.0; DisplayPort 1.4\nAjuste da base: Inclinação\nDimensões com base (L × A × P): 614,2 × 454,2 × 224,8 mm\nConsumo típico: 22 W\nRecursos: HDR10, AMD FreeSync, compatível com NVIDIA G-SYNC, Black Stabilizer, Crosshair, contador FPS, modo leitor\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR10\nSincronização: AMD FreeSync e compatível com NVIDIA G-SYNC",
+      "fontes": [
+        "https://www.lg.com/br/monitores/monitores-ultragear/27gs60f-b/"
+      ],
+      "pendencias": [
+        "Montagem VESA",
+        "Peso com base",
+        "Alimentação",
+        "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
+      ],
+      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+    },
+    {
+      "id": 994,
+      "nome": "Monitor LG UltraGear 27G411B 27 Polegadas IPS Full HD 144Hz",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: 27G411B\nTela: 27 polegadas\nPainel: IPS\nResolução: 1920 x 1080\nFrequência: 144 Hz nativos\nHDR: HDR10",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 27G411B-B\nTela: 27 polegadas\nPainel: IPS\nResolução: 1920 × 1080 (Full HD)\nProporção: 16:9\nTaxa de atualização: 144 Hz nativos\nTempo de resposta: 1 ms (MBR; não equivale a GtG)\nBrilho típico: 250 cd/m²\nContraste típico: 1500:1\nGama de cores: sRGB 99% (típico)\nConexão: 1 HDMI 2.0; 1 DisplayPort 1.4; saída para fones\nAjuste da base: Inclinação\nMontagem VESA: 100 × 100 mm\nDimensões com base (L × A × P): 611,5 × 452,4 × 220 mm\nPeso com base: 3,8 kg\nConsumo típico: 22 W\nAlimentação: Adaptador externo\nRecursos: HDR10, AMD FreeSync, compatível com NVIDIA G-SYNC, VRR, Black Stabilizer, Crosshair, contador FPS\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR10\nSincronização: AMD FreeSync e compatível com NVIDIA G-SYNC",
+      "fontes": [
+        "https://www.lg.com/br/monitores/monitores-ultragear/27g411b-b/"
+      ],
+      "pendencias": [
+        "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação.",
+        "Dimensões sem base repetidas na LG Brasil; não adicionadas."
+      ],
+      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+    },
+    {
+      "id": 997,
+      "nome": "Monitor LG 22U403A-B 22 Polegadas Full HD 120Hz OC",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: 22U403A-B\nTela: 22 polegadas\nPainel: VA\nResolução: 1920 x 1080\nFrequência: Até 120 Hz em overclock\nEntrada: HDMI",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 22U403A-B\nTela: 22 polegadas\nPainel: VA\nResolução: 1920 × 1080 (Full HD)\nProporção: 16:9\nTaxa de atualização: Até 120 Hz em overclock\nTempo de resposta: 5 ms (GtG)\nBrilho típico: 250 cd/m²\nContraste típico: 3000:1\nGama de cores: sRGB 99% (típico)\nConexão: 2 HDMI 2.0; saída para fones\nAjuste da base: Inclinação\nMontagem VESA: 100 × 100 mm\nDimensões com base (L × A × P): 492,5 × 378,4 × 200,8 mm\nPeso com base: 2,3 kg\nConsumo típico: 13 W\nAlimentação: 100–240 V, 50/60 Hz\nRecursos: HDR10, VRR, Dynamic Action Sync, Black Stabilizer, Crosshair, Reader Mode\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR10\nSincronização: VRR",
+      "fontes": [
+        "https://www.lg.com/br/monitores/monitores-full-hd-qhd/22u403a-b/"
+      ],
+      "pendencias": [
+        "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
+      ],
+      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+    },
+    {
+      "id": 999,
+      "nome": "Monitor LG UltraWide 34WR50QK 34 Polegadas WQHD Curvo 100Hz",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: 34WR50QK\nTela: 34 polegadas curva\nPainel: VA\nResolução: 3440 x 1440\nFrequência: 100 Hz\nRecurso: Picture-by-Picture",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 34WR50QK-B\nTela: 34 polegadas, curvatura 1800R\nPainel: VA\nResolução: 3440 × 1440 (WQHD)\nProporção: 21:9\nTaxa de atualização: 100 Hz\nTempo de resposta: 5 ms (GtG)\nBrilho típico: 300 cd/m²\nContraste típico: 3000:1\nGama de cores: sRGB 99% (típico)\nConexão: 2 HDMI; 1 DisplayPort\nAjuste da base: -5° a +20°\nMontagem VESA: 100 × 100 mm\nDimensões com base (L × A × P): 809 × 483,3 × 223,2 mm\nPeso com base: 5,9 kg\nConsumo típico: 33,2 W\nAlimentação: 100–240 V, 50/60 Hz\nRecursos: HDR10, Picture-by-Picture (2PBP), Black Stabilizer, Super Resolution+\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR10",
+      "fontes": [
+        "https://www.lg.com/br/monitores/monitores-ultrawide/34wr50qk-b/"
+      ],
+      "pendencias": [
+        "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
+      ],
+      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+    },
+    {
+      "id": 1001,
+      "nome": "Monitor LG UltraFine 27U711B 27 Polegadas IPS 4K 60Hz",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: 27U711B\nTela: 27 polegadas\nPainel: IPS\nResolução: 3840 x 2160\nFrequência: 60 Hz\nEntradas: HDMI e DisplayPort",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 27U711B-B\nTela: 27 polegadas\nPainel: IPS\nResolução: 3840 × 2160 (4K UHD)\nProporção: 16:9\nTaxa de atualização: 60 Hz\nTempo de resposta: 5 ms (GtG)\nBrilho típico: 300 cd/m²\nContraste típico: 1000:1\nGama de cores: DCI-P3 90% (típico)\nConexão: 1 HDMI 2.0; 1 DisplayPort 1.4; saída para fones\nAjuste da base: Inclinação\nMontagem VESA: 100 × 100 mm\nDimensões com base (L × A × P): 613,5 × 461,9 × 220 mm\nPeso com base: 5,75 kg\nConsumo típico: 36 W\nAlimentação: Adaptador externo\nRecursos: HDR10, calibração de hardware, Black Stabilizer, Crosshair, contador FPS\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR10",
+      "fontes": [
+        "https://www.lg.com/br/monitores/uhd-4k-e-5k/27u711b-b/"
+      ],
+      "pendencias": [
+        "Características não discriminadas pelas fontes (ex.: potência de alto-falante, quando aplicável) permanecem sem confirmação."
+      ],
+      "situacao": "prévia validada; gravação tentada, sem confirmação por interrupção da conexão"
+    }
+  ],
+  "verificacao": {
+    "previa": "9 prontos; 0 impedidos",
+    "gravacao": "tentativa realizada; retorno interrompido antes de resultado",
+    "api_exata": null,
+    "comparador_publico": null,
+    "observacao": "Antes de repetir, conferir a API e verificar se fichaProposta já está gravada; se divergência, não sobrescrever automaticamente. Não contar estes nove no total publicado até confirmar."
+  }
+}
