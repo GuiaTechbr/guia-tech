@@ -1,0 +1,153 @@
+{
+  "lote": "015",
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "produtos_pesquisados_lote": 5,
+  "propostas_acumuladas_lotes_010_015": 30,
+  "gravacoes_neste_lote": 0,
+  "motivo": "A sessão administrativa autorizada no Edge continua indisponível conforme último estado conhecido. Nenhuma tentativa de escrita por meio alternativo.",
+  "orientacao": "Conferir valores atuais e identidade do modelo/variante antes de aplicar cada proposta; preservar preço, links, produtos e lacunas. Verificar gravação e comparador público após aplicação.",
+  "verificacao_publica": "As cinco páginas individuais estavam acessíveis nesta revisão. Leitura das URLs parametrizadas /comparar?ids=818,821 e /comparar?ids=816,820 não retornou conteúdo pela ferramenta de pesquisa; comparador não verificado neste lote.",
+  "produtos": [
+    {
+      "id": 818,
+      "modelo": "Mondial Bella Massa B-23 NP 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/818",
+      "ficha_publica_observada": "Preta, PP, tigela removível, 33 P × 22 L × 35,5 A cm; título 500 W, 220 V.",
+      "fonte_oficial": [
+        "https://www.mondial.com.br/batedeira-bella-massa-mondial-preto-inox-500w-b-23-np/p",
+        "https://manuais.emondial.com/Manual-B-23NP.pdf"
+      ],
+      "dados_propostos": {
+        "Modelo": "B-23 NP",
+        "Tensão": "220 V (variante específica)",
+        "Cor": "Preto/inox",
+        "Tipo": "Batedeira comum",
+        "Velocidades": "4 + turbo",
+        "Tigelas": "2 (4 L e 2,3 L)",
+        "Tigela maior": "Transparente",
+        "Batedores": "Aço cromado",
+        "Recursos": "Botão ejetor, base com roldanas e sistema de fixação",
+        "Acessórios": "Copo medidor e espátula",
+        "Comprimento do cabo": "1,50 m",
+        "Peso informado pelo fabricante": "2 kg",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Potência: título e descrição oficial indicam 500 W, mas tabela técnica oficial indica 400 W. Não resolver por suposição; confirmar na etiqueta/manual específico de 220 V. Manual disponível é compartilhado e não esclareceu potência.",
+        "Tabela oficial indica 34,6 A × 22 L × 32,4 P cm; divergência pequena em relação ao cadastro. Confirmar medidas exatas e natureza de produto/embalagem antes de substituir."
+      ]
+    },
+    {
+      "id": 817,
+      "modelo": "Electrolux Experience PE12G cinza bivolt",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/817",
+      "ficha_publica_observada": "Plástico, 42 P × 16 L × 35 A cm, característico 'Manual', purificador e bandeja.",
+      "fonte_oficial": [
+        "https://loja.electrolux.com.br/pe12g-pe12g-purif-agua-pelt-bivolt/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "PE12G",
+        "Cor": "Cinza",
+        "Tensão": "Bivolt",
+        "Frequência": "50/60 Hz",
+        "Refrigeração": "Eletrônica",
+        "Temperaturas da água": "Natural, fria e gelada",
+        "Reservatório": "0,8 L",
+        "Estágios de purificação": "3",
+        "Filtro": "Acqua Pure (polipropileno + carvão ativado granular com íons de prata)",
+        "Troca do refil": "3.000 L ou 6 meses",
+        "Painel": "Touch com LED",
+        "Alerta de troca de filtro": "Sim",
+        "Fluxo contínuo": "Sim",
+        "Bandeja": "Removível",
+        "Pés": "Antiderrapantes",
+        "Purificação UV": "Não",
+        "Dimensões (A × L × P)": "35 × 16 × 42 cm",
+        "Peso": "4,5 kg",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Substituir expressão genérica 'Manual' apenas após conferir chaves da ficha, pois fabricante confirma painel touch eletrônico. Pressão oficial listada como 4 a 40 sem unidade; confirmar unidade no manual. Potência, vazão e capacidade de refrigeração por hora não confirmadas nesta consulta."
+      ]
+    },
+    {
+      "id": 816,
+      "modelo": "Cadence Grill Menu GRL810-127",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/816",
+      "ficha_publica_observada": "Preto, plástico, controle de temperatura, 36 P × 51 L × 9 A cm.",
+      "fonte_oficial": [
+        "https://www.cadence.com.br/churrasqueira-eletrica-cadence-grill-menu/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "GRL810-127",
+        "Tensão": "127 V",
+        "Potência": "1800 W",
+        "Temperatura": "Ajustável de 50 a 250 °C, conforme descrição oficial comercial",
+        "Controle": "Termostato contínuo",
+        "Coletor de gordura": "300 mL",
+        "Grelha": "41 × 24 cm; altura ajustável",
+        "Limpeza": "Desmontável",
+        "Dimensões (L × A × P)": "51,3 × 9 × 36 cm",
+        "Peso": "1,7 kg",
+        "EAN": "7898615984036",
+        "Garantia": "12 meses"
+      },
+      "pendencias": [
+        "O texto técnico suplementar indica tolerâncias de mín. 50–100 °C e máx. 210–250 °C; não garantir precisão absoluta de temperatura. Não usar consumo com unidades inconsistentes nem peso de embalagem contraditório. Confirmar eventual suporte com prateleira, amperagem e plugue na documentação específica antes de detalhar."
+      ]
+    },
+    {
+      "id": 815,
+      "modelo": "Black+Decker M150-BR",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/815",
+      "ficha_publica_observada": "Preto, aço inox, multiuso, 6 L × 8 A cm.",
+      "fonte_oficial": [
+        "https://eletro.blackanddecker.com.br/produto/m150-br/misturador-multiuso?tid=592296"
+      ],
+      "dados_propostos": {
+        "Modelo": "M150-BR",
+        "Tipo": "Misturador de bebidas sem fio",
+        "Alimentação": "2 pilhas AAA (não inclusas)",
+        "Haste": "Removível, aço inoxidável",
+        "Comando": "Botão liga/desliga",
+        "Utilização": "Espumar leite e misturar bebidas, vitaminas e molhos",
+        "Dimensões informadas pelo fabricante": "40 × 40 × 230 mm",
+        "Peso": "90 g",
+        "Garantia": "1 ano limitada"
+      },
+      "pendencias": [
+        "Fabricante nomeia 230 mm como largura e 40 mm como altura/comprimento; não rotular a orientação física por inferência. As dimensões do catálogo não correspondem ao fabricante; confirmar orientação antes de corrigir. Aço inox apenas confirmado para haste, não corpo inteiro. Potência e rotação não informadas."
+      ]
+    },
+    {
+      "id": 814,
+      "modelo": "Britânia Pop Time PIP B-02, 127 V, código 062551001",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/814",
+      "ficha_publica_observada": "Branca, plástico e metal, 100 g, bocal direcionador; título 62551001 (sem zero inicial).",
+      "fonte_oficial": [
+        "https://sac.britania.com.br/catalogos/catalogobritania_cozinha.pdf#page=111",
+        "https://www.britania.com.br/pipoqueira-britania-pop-time-b-02/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "PIP B-02 (Pop Time)",
+        "Código comercial": "062551001",
+        "Tensão": "127 V",
+        "EAN": "7891356002656",
+        "Preparo": "Circulação de ar quente, sem necessidade de óleo",
+        "Tampa": "Dosadora de milho e para derreter manteiga",
+        "Bocal direcionador": "Sim",
+        "Comando": "Chave liga/desliga",
+        "Pés": "Antiderrapantes",
+        "Ciclos consecutivos": "Até 5, conforme catálogo oficial",
+        "Dimensões (A × L × P)": "31 × 15,3 × 22,5 cm",
+        "Peso": "860 g"
+      },
+      "pendencias": [
+        "Catálogo oficial confirma código comercial com zero inicial, mas não explicita potência, massa máxima por ciclo (100 g no site), garantia, frequência nem material completo. Não transferir dados de BPI07 ou BPI01VI. Confirmar com manual específico."
+      ]
+    }
+  ]
+}
