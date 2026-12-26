@@ -1,0 +1,350 @@
+{
+  "lote": "025",
+  "etapa": "B e fechamento do lote",
+  "data": "2026-12-26",
+  "estado": "em_andamento_catalogo_parcial",
+  "backup_das_20_fichas": "b82fddce0296ad26f6389208ae7742cc88aefad6",
+  "gravacao_inicial_e_backup_intermediario_do_1037": "415df9ccef9db19d65996b18db39b16b06195426",
+  "acesso": "Painel autorizado no Edge em aba própria. Auditoria e importador publicados em https://guia-tech.vercel.app/admin/produtos/auditoria/lote. PR 8 d24f55ad63d5ad288abe40e6bc6504405e4eea2e e PR 9 c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc com sucesso na Vercel do projeto guia-tech.",
+  "previa": "Quatro prontos, nenhum impedido. Nomes, textos anteriores, propostas e fontes iguais aos da prévia expandida. A primeira confirmação da etapa B ficou sem resposta. Conferidos dados públicos e nova prévia independente de 4 prontos, 0 já atualizados e nenhum impedido antes de repetir. Resultado final de 4 atualizados, 0 já atualizados e 0 impedidos.",
+  "controle": "A resposta de https://guia-tech.vercel.app/api/produtos antes e após mostrou 1024 produtos com 1024 IDs distintos. Conferência dos 20 registros contra o backup. Exatamente os 10 previstos mudaram, exclusivamente no campo fichaTecnica. Todos os demais campos, incluindo preço, linkAfiliado e linkShopee, idênticos. Correspondência literal com as propostas. Checados os textos nas páginas /produtos/{id}. A identificação dos modelos foi feita pelo cadastro e fontes oficiais, sem autenticação de EAN de cada oferta de terceiros.",
+  "comparador": "https://guia-tech.vercel.app/comparar?ids=",
+  "comparacoes_etapa_b": [
+    {
+      "ids": [
+        1039,
+        1038,
+        1037
+      ],
+      "lacunas": 20
+    },
+    {
+      "ids": [
+        1036,
+        1039,
+        1037
+      ],
+      "lacunas": 12
+    }
+  ],
+  "comparacoes_etapa_a": [
+    {
+      "ids": [
+        945,
+        944,
+        943
+      ],
+      "lacunas_antes": 9,
+      "lacunas_depois": 3,
+      "observacao": "Todas as nove lacunas anteriores preenchidas. Permanecem em linhas novas potência do ERG21, peso do WAP e ruído do Oster."
+    },
+    {
+      "ids": [
+        942,
+        941,
+        940
+      ],
+      "lacunas_antes": 15,
+      "lacunas_depois": 31,
+      "observacao": "As novas linhas do 940 expõem pendências nos demais produtos, incluindo potência e pressão máxima."
+    },
+    {
+      "ids": [
+        824,
+        808
+      ],
+      "lacunas_depois": 9,
+      "observacao": "808 somente como controle, sem revisão nem alteração."
+    },
+    {
+      "ids": [
+        825
+      ],
+      "observacao": "Não há segunda panificadora no catálogo. Comparador solicita no mínimo dois produtos. Não contabilizar como conferido no comparador."
+    }
+  ],
+  "nota": "Valores de cada ficha conferidos na respectiva coluna dos comparadores em produção, exceto 825. A comparação de 1039,1038,1037 tinha inicialmente apenas linhas em comum, depois 24 lacunas na etapa A e agora 20 nas linhas ampliadas. As contagens são por comparação, não são somáveis. Em 940, sistema de cápsulas e operação aparecem na ficha como sistema de cápsulas e extração, mas o 941 usa rótulos diferentes. Restam código, ajustes de temperatura e funções sem confirmação equivalente. Destaques de 824 e 825 ainda contêm erros fora da ficha. Manter pendências e conferir em escopo próprio.",
+  "total_lote": {
+    "ids_reconferidos": 20,
+    "novos_ids_de_pesquisa": 0,
+    "gravacoes_confirmadas": 11,
+    "duplicidade": "ID 1037 salvo em A e harmonizado em B, contado uma vez",
+    "produtos_distintos_editados": 10,
+    "ids_editados": [
+      1039,
+      1038,
+      1037,
+      1036,
+      945,
+      944,
+      943,
+      940,
+      825,
+      824
+    ],
+    "linhas_antes": 80,
+    "linhas_atuais": 199,
+    "api_e_paginas_verificadas": 10,
+    "comparador_verificado": 9,
+    "sem_par": [
+      825
+    ],
+    "retidos": 10
+  },
+  "catalogo_total": 1024,
+  "producao_verificada": 73,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824
+  ],
+  "criterio": "64 anteriores conforme lote 024 e 9 novos com verificação também no comparador. 825 gravado e verificado individualmente, separado do acumulado por ausência de par. Nenhuma revisão integral do catálogo declarada.",
+  "total_restante_producao": 951,
+  "pesquisados_sem_gravacao": 109,
+  "gravados_sem_comparador": [
+    825
+  ],
+  "sem_pesquisa_documentada": 841,
+  "total_ids_documentados_disjuntos": 183,
+  "produtos": [
+    {
+      "id": 1039,
+      "nome": "Geladeira Consul CRB39MK 337 L 110 V",
+      "fontes": [
+        "https://www.consul.com.br/geladeira-frost-free-337-litros-consul-com-espaco-extra--frio-crb39mk/p"
+      ],
+      "estado": "atualizado",
+      "fichaPublicada": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Consul\nModelo: CRB39MK\nCapacidade: 337 L\nTensão da oferta: 110 V\nConfiguração: Uma porta\nDegelo: Frost Free\nRecursos: Porta-latas e porta-ovos. A Consul cita o espaço extra frio na descrição e o nega na tabela técnica.\nCapacidade do freezer: 46 L\nCapacidade do refrigerador: 291 L\nCor: Inox\nPrateleiras: Removíveis e ajustáveis em 9 níveis\nFrequência: 60 Hz\nPainel: Externo, com display LED\nNíveis de temperatura: 5\nPorta reversível: Sim\nAlarme de porta aberta: Não\nDispenser de água: Não\nTomada: 10 A\nDimensões do produto: 172 × 63 × 65 cm (A × L × P)\nPeso do produto: 53 kg\nGarantia: 12 meses",
+      "linhas": 23,
+      "pendencias": [
+        "Modelo CRB39MK de 337 L selecionado em 110 V na página da Consul. A divergência sobre espaço extra frio foi explicitada na ficha. Não atribuir consumo ou classe sem confirmar a etiqueta e o período. Sem comprovação de iluminação interna, compressor, gás, Wi-Fi e gelo na porta."
+      ]
+    },
+    {
+      "id": 1038,
+      "nome": "Geladeira Hisense RB422 417 L 127 V",
+      "fontes": [
+        "https://www.hisense.com.br/refrigeradores/geladeiras-bottom-freezer/",
+        "https://www.hisense.com.br/wp-content/uploads/2026/02/etiqueta-inmetro-rb422p3esa1-127v.png",
+        "https://www.hisense.com.br/wp-content/uploads/2026/02/Manual-RB422-110V.pdf"
+      ],
+      "estado": "atualizado",
+      "fichaPublicada": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Hisense\nModelo: RB422\nCapacidade: 417 L\nTensão da oferta: 127 V\nConfiguração: Inverse\nDegelo: Frost Free\nRecursos: Freezer inferior, Super Cool, Super Freeze e modos Eco e Férias\nCapacidade do freezer: 115 L\nCapacidade do refrigerador: 302 L\nPrateleiras: Largas e ajustáveis\nIluminação interna: LED\nCompressor: Inverter\nGás refrigerante: R600a\nPainel: Digital por toque\nPorta reversível: Sim\nAlarme de porta aberta: Sim\nConsumo de energia: 23 kWh/mês (etiqueta RB422P3ESA1, 127 V)\nClasse energética: A (escala 2025 a 2030, versão de 127 V)\nDimensões do produto: 172 × 70,4 × 69,4 cm (A × L × P)\nPeso do produto: 74 kg",
+      "linhas": 22,
+      "pendencias": [
+        "Etiqueta lida visualmente para RB422P3ESA1 127 V, 302/115/417 L, 23 kWh/mês e classe A. Sem atribuição de EAN à oferta. Pendem cor, frequência, níveis de temperatura, dispenser, tomada, garantia, Wi-Fi e gelo na porta."
+      ]
+    },
+    {
+      "id": 1037,
+      "nome": "Geladeira Electrolux TF38S 320 L 220 V",
+      "fontes": [
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-320l-duplex-inox-look-tf38s/p?utmi_cp=saldao&utmi_p=home&utmi_pc=produto-destaque"
+      ],
+      "estado": "atualizado",
+      "fichaPublicada": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Electrolux\nModelo: TF38S\nCapacidade: 320 L\nTensão da oferta: 220 V\nConfiguração: Duplex\nDegelo: Frost Free\nRecursos: Portas separadas para refrigerador e freezer e função Turbo Freezer\nCapacidade do freezer: 67 L (líquida)\nCor: Inox Look na porta e branco no gabinete\nPrateleiras: Removíveis, com vidro temperado no gabinete\nIluminação interna: No refrigerador, sem luz no freezer\nCompressor: Rotação fixa\nGás refrigerante: R600a\nFrequência: 60 Hz\nWi-Fi: Não\nGelo na porta: Não\nDimensões do produto: 170 × 60,4 × 64,2 cm (A × L × P)\nPeso do produto: 50 kg\nGarantia: 12 meses\nPainel: Sem painel digital\nPorta reversível: Não\nAlarme de porta aberta: Sim\nDispenser de água: Não",
+      "linhas": 25,
+      "pendencias": [
+        "Modelo TF38S de 320 L, 220 V. Mesma fonte da etapa A. Rótulos harmonizados com capacidade líquida preservada. Não inferir volume líquido do refrigerador por subtração. Aguardam confirmação níveis de temperatura, tomada, consumo, classe energética, ruído e EAN da oferta."
+      ]
+    },
+    {
+      "id": 1036,
+      "nome": "Geladeira Brastemp BRM46MB 385 L 110 V",
+      "fontes": [
+        "https://www.brastemp.com.br/geladeira-brastemp-frost-free-duplex-385l-xpert-inverter/p"
+      ],
+      "estado": "atualizado",
+      "fichaPublicada": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Brastemp\nModelo: BRM46MB\nCapacidade: 385 L\nTensão da oferta: 110 V\nConfiguração: Duplex\nDegelo: Frost Free\nRecursos: Turbo Freezer, Smart Cold, gaveta Fresh Zone e compartimento extra frio\nCapacidade do freezer: 94 L\nCapacidade do refrigerador: 291 L\nCor: Branco\nPrateleiras: Removíveis, de vidro temperado\nIluminação interna: LED\nCompressor: Xpert Inverter\nPainel: Interno, com display LED\nNíveis de temperatura: 5\nPorta reversível: Não\nAlarme de porta aberta: Não\nDispenser de água: Não\nTomada: 10 A\nDimensões do produto: 176,6 × 62,1 × 72,1 cm (A × L × P)\nPeso do produto: 55 kg\nGarantia: 12 meses",
+      "linhas": 24,
+      "pendencias": [
+        "BRM46MB de 385 L, opção de 110 V exibida na página. Pendente conferir etiqueta, classe, consumo e período da medida, frequência, gás, Wi-Fi e gelo na porta."
+      ]
+    }
+  ],
+  "pendentes_sem_gravacao": [
+    {
+      "id": 1041,
+      "nome": "Geladeira Electrolux IF44S 400 L 110 V",
+      "loteOrigem": 10,
+      "estado": "sem_gravacao",
+      "fontes_anteriores": [
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-400l-autosense-inverter-duplex-inox-look--if44s-/p"
+      ],
+      "justificativa": "Fonte oficial indexada reconfirmou 400/114 L, 183,5 × 60,4 × 71,2 cm, 53 kg, 60 Hz, R600a e Inverter; EAN distintos para 127/220 V. Não aplicar consumo/classe ou tensão nominal sem etiqueta e EAN; não usar ruído incoerente de 463 dB."
+    },
+    {
+      "id": 1035,
+      "nome": "Geladeira Electrolux IT70S 480 L Bivolt",
+      "loteOrigem": 10,
+      "estado": "sem_gravacao",
+      "fontes_anteriores": [
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-481l-efficient-com-autosense-smartbivolt-duplex-cor-inox-look--it70s-/p",
+        "https://content.electrolux.com.br/argentina/electrolux/it70s-2/index.html",
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-481l-efficient-com-autosense-smartbivolt-duplex-cor-inox-look--it70s-/p?idsku=310120438"
+      ],
+      "justificativa": "Fabricante Brasil confirma IT70S SmartBivolt/Inverter 481 L; ficha pública anuncia 480 L. Fonte oficial argentina indica 480 L (352+128), 67 kg; não extrapolar dados de mercado argentino. Revalidar capacidade líquida/subdivisões da variante Brasil antes de substituir os 480 L."
+    },
+    {
+      "id": 1034,
+      "nome": "Geladeira Electrolux IM8S 590 L 127 V",
+      "loteOrigem": 10,
+      "estado": "sem_gravacao",
+      "fontes_anteriores": [
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-596l-efficient-com-autosense-3-portas-cor-inox-look--im8s-/p",
+        "https://content.electrolux.com.br/brasil/electrolux/bella/im8s/pagina.html"
+      ],
+      "justificativa": "NOVA divergência: material Electrolux Brasil do próprio IM8S confirma 590 L líquidos (390+200), peso 98 kg, 190 × 83,5 × 74,2 cm; a loja atualmente anuncia 596 L. Não substituir 590 L nem inserir 394/202 L da proposta sem etiqueta/manual da versão ofertada; manter capacidade como oferta e registrar conflito. Dados comuns podem ser preparados após confirmar variante."
+    },
+    {
+      "id": 1033,
+      "nome": "Geladeira Electrolux IM7S 480 L 127 V",
+      "loteOrigem": 10,
+      "estado": "sem_gravacao",
+      "fontes_anteriores": [
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-484l-efficient-autosense-3-portas-inox-look--im7s-/p",
+        "https://secure-projeta.electrolux.com.br/geladeira-electrolux-frost-free-inverter-480l-efficient-autosense-3-portas-inox-look--im7s--569/p"
+      ],
+      "justificativa": "Fonte indexada oficial reconfirma dimensões 189,2 × 69,9 × 74,55 cm, peso 73,4 kg, iluminação nos dois compartimentos e ausência de conexão. Loja anuncia 484 L vs 480 L da ficha. Confirmar EAN e capacidade/etiqueta antes de substituir."
+    },
+    {
+      "id": 1042,
+      "nome": "Geladeira Consul CRD37MB 332 L 110 V",
+      "loteOrigem": 11,
+      "estado": "sem_gravacao",
+      "fontes_anteriores": [
+        "https://www.consul.com.br/geladeira-cycle-defrost-334-litros-prateleiras-removiveis-consul-crd37mb-326196063/p"
+      ],
+      "justificativa": "Página oficial título 334 L e descrição 332 L; não trocar capacidade, freezer ou classe energética enquanto não identificar etiqueta da variante. Revisar demais dados comuns na ficha oficial."
+    },
+    {
+      "id": 1040,
+      "nome": "Geladeira LG GN-B392PX 395 L 127 V",
+      "loteOrigem": 11,
+      "estado": "sem_gravacao",
+      "fontes_anteriores": [
+        "https://www.lg.com/br/geladeiras/geladeiras-duplex/gn-b392pxgb/",
+        "https://www.lg.com/br/geladeiras/geladeiras-duplex/gn-b392pxgb-1/"
+      ],
+      "justificativa": "Página LG confirma GN-B392PXGB 395 L 110 V; oferta tem sufixo incompleto GN-B392PX, 127 V. Confirmar código completo e etiqueta; não calcular capacidade de freezer/refrigerador a partir de total comercial."
+    },
+    {
+      "id": 942,
+      "nome": "Cafeteira Arno Dolce Gusto Genio S Plus DGS2 110V",
+      "loteOrigem": 12,
+      "estado": "sem_gravacao",
+      "fontes_anteriores": [
+        "https://www.arno.com.br/nescafe-dolce-gusto-arno-genio-s-plus-multibebidas-digital-automatica-preta-dgs2-8010000936/p",
+        "https://www.nescafe-dolcegusto.com.br/maquinas-cafe/genio-s-plus-preta-110v-new",
+        "https://www.nescafe-dolcegusto.com.br/maquinas-cafe/comparativo",
+        "https://www.nescafe-dolcegusto.com.br/genio-s-plus-preta-110v-new",
+        "https://www.nescafe-dolcegusto.com.br/media/Manual_Genio_S_Plus.pdf"
+      ],
+      "justificativa": "Dolce Gusto Brasil reconfirma Genio S Plus preta 110 V, 15 bar, 4 temperaturas, XL 300 ml, cápsulas Original e NEO somente com adaptador. Código PJ3408B1 e divergência de altura/potência da proposta exigem identificação de variante."
+    },
+    {
+      "id": 941,
+      "nome": "Cafeteira Nespresso Pixie Redesign de Cápsulas 110V",
+      "loteOrigem": 12,
+      "estado": "sem_gravacao",
+      "fontes_anteriores": [
+        "https://www.nespresso.com/br/en/order/machines/original/pixie-coffee-machine-titan-110v",
+        "https://www.nespresso.com/shared_res/manuals/pixie/2023/15640_MA_WEB_ORIGINAL_PIXIE_Z2_2023_06_15.pdf#page=176",
+        "https://www.nespresso.com/shared_res/manuals/pixie/2023/15640_MA_WEB_ORIGINAL_PIXIE_Z1_2023_06_15.pdf#page=125"
+      ],
+      "justificativa": "Manual Nespresso Brasil confirma 127 V 60 Hz 1350 W para C62/D62, tanque 0,7 L, peso 2,47 kg, coletor 9–11. Oferta comercial só diz 110 V, sem referência ou cor. Confirmar máquina antes de atribuir potência."
+    },
+    {
+      "id": 827,
+      "nome": "MONDIAL Panela Elétrica Redonda, Vermelho, 1200W, 110V - PE-28",
+      "loteOrigem": 13,
+      "estado": "sem_gravacao",
+      "fontes_anteriores": [
+        "https://www.mondial.com.br/panela-eletrica-mondial-multicook-red-pe-28/p"
+      ],
+      "justificativa": "Página oficial reconfirma modelo 1200 W; conferir variante 110/127 V comercial e preservar rótulos de capacidade e material; confirmar eixos de dimensões e tomada."
+    },
+    {
+      "id": 826,
+      "nome": "Philco Grill PGR21PI Preto/Inox 1000W",
+      "loteOrigem": 13,
+      "estado": "sem_gravacao",
+      "fontes_anteriores": [
+        "https://sac.philco.com.br/catalogos/catalogophilco_cozinha.pdf#page=52",
+        "https://www.philco.com.br/cozinha/grills-e-sanduicheiras/Preto/1100?map=c"
+      ],
+      "justificativa": "Catálogo oficial indexado reconfirma 10 × 26,5 × 23 cm e 1,3 kg, 2 em 1 e abertura 180°, EAN distintos 127/220 V; página oficial confirma 1000 W. Corrigir largura claramente errada 99 cm somente após backup; tensão da oferta continua ausente. Erro também nos destaques."
+    }
+  ],
+  "proximos": "Priorizar as pendências de variante e os produtos ainda sem gravação dos lotes 014–020. Não somar os IDs deste lote às pesquisas inéditas. Checar se surgiram outras panificadoras e se os destaques divergentes foram corrigidos. O comparador ainda exibe lacunas sem evidência oficial."
+}
