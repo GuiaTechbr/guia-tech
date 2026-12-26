@@ -1,0 +1,158 @@
+{
+  "lote": "025",
+  "etapa": "A",
+  "data": "2026-12-26",
+  "estado": "gravacao_verificada_com_pendencias",
+  "backup": "b82fddce0296ad26f6389208ae7742cc88aefad6",
+  "rota": "https://guia-tech.vercel.app/admin/produtos/auditoria/lote",
+  "previa": "7 prontos e 0 impedidos. Verificados individualmente nome, textos anterior e proposto e URLs na prévia expandida.",
+  "gravacoes": 7,
+  "resultado": "7 atualizados, 0 já atualizados, 0 impedidos",
+  "verificacao": "https://guia-tech.vercel.app/api/produtos relida com 1.024 IDs únicos antes e depois. Entre os 20, apenas fichaTecnica dos 7 autorizados mudou. Conteúdo literal igual ao previsto. Todos os outros campos, incluindo preços, links de afiliado e Shopee, idênticos. Confirmados os 126 pares de campos e valores nas 7 páginas /produtos/{id}. Os demais campos do cadastro não foram editados.",
+  "comparadores": [
+    {
+      "ids": [
+        945,
+        944,
+        943
+      ],
+      "lacunas_antes": 9,
+      "lacunas_depois": 3,
+      "observacao": "Todas as nove lacunas anteriores preenchidas. Permanecem em linhas novas potência do ERG21, peso do WAP e ruído do Oster."
+    },
+    {
+      "ids": [
+        942,
+        941,
+        940
+      ],
+      "lacunas_antes": 15,
+      "lacunas_depois": 31,
+      "observacao": "As novas linhas do 940 expõem pendências nos demais produtos, incluindo potência e pressão máxima."
+    },
+    {
+      "ids": [
+        1039,
+        1038,
+        1037
+      ],
+      "lacunas_antes": 0,
+      "lacunas_depois": 24,
+      "observacao": "Estado intermediário após atualizar só o 1037. Ficha serve como backup para harmonização de rótulos do grupo."
+    },
+    {
+      "ids": [
+        824,
+        808
+      ],
+      "lacunas_depois": 9,
+      "observacao": "808 somente como controle, sem revisão nem alteração."
+    },
+    {
+      "ids": [
+        825
+      ],
+      "observacao": "Não há segunda panificadora no catálogo. Comparador solicita no mínimo dois produtos. Não contabilizar como conferido no comparador."
+    }
+  ],
+  "producao_verificada": 70,
+  "politica_contagem": "64 anteriores e 6 novos com valores confirmados também no comparador. 825 separado. Nenhum ID de pesquisa inédito. Verificação técnica não encerra pendências de outros campos.",
+  "produtos": [
+    {
+      "id": 945,
+      "nome": "Aspirador Vertical Electrolux Ergorapido ERG21 Sem Fio 460ml",
+      "fontes": [
+        "https://cuida.electrolux.com.br/produtos/aspirador-de-po/ERG21",
+        "https://content.electrolux.com.br/brasil/electrolux/erg21/index.html"
+      ],
+      "estado": "atualizado",
+      "fichaPublicada": "Subcategoria: Aspiradores e Robôs Aspiradores\nTipo de produto: Aspirador vertical sem fio\nModelo: ERG21\nCapacidade: 460 ml\nAutonomia: Até 21 min na potência mínima e 12 min na máxima\nVelocidades: 2\nCarregamento: Bivolt, 50–60 Hz, cerca de 3 h\nAlimentação: Bateria recarregável\nBateria: Íons de lítio, 1.500 mAh\nFiltro: HEPA, com filtragem tripla e tecnologia ciclônica\nUso: Vertical e portátil (2 em 1)\nIluminação frontal: Não\nIndicador de bateria: Sim\nAcessórios: Bocal para cantos e frestas com escova\nDimensões do produto: 107 × 26,3 × 15 cm (A × L × P)\nPeso do produto: 2,26 kg\nRuído: 79 dB\nGarantia: 12 meses",
+      "linhas": 18,
+      "pendencias": [
+        "Potência de aspiração em W e tensão da bateria ausentes na ficha oficial. A página de suporte confirma 460 ml em dois campos apesar do indicador genérico de reservatório inconsistente."
+      ]
+    },
+    {
+      "id": 944,
+      "nome": "Aspirador Vertical WAP Eco Rápido Sem Fio 700ml",
+      "fontes": [
+        "https://loja.wap.ind.br/aspirador-de-po-2-em-1-sem-fio-wap-eco-rapido/p",
+        "https://blog.wap.ind.br/aspirador-de-po-wap/",
+        "https://mais.conteudo.wap.ind.br/wap/produtos/aspirador/sem_fio/aspirador_eco_rapido_fw009445/arquivos/manual/manual_aspirador_eco_rapido.pdf"
+      ],
+      "estado": "atualizado",
+      "fichaPublicada": "Subcategoria: Aspiradores e Robôs Aspiradores\nTipo de produto: Aspirador vertical sem fio\nModelo: Eco Rápido\nCapacidade: 700 ml de capacidade máxima e 362 ml de capacidade útil\nAutonomia: Até 40 min no modo Eco e 17 min no Turbo\nVelocidades: 2\nAlimentação: Bateria recarregável\nCarregamento: Bivolt, até 3 h 30 min\nBateria: Íons de lítio, 14,4 V, 2.000 mAh\nFiltro: HEPA, ciclônico e de espuma\nUso: Vertical e portátil (2 em 1)\nIluminação frontal: LED\nIndicador de bateria: Sim\nAcessórios: Bicos de canto, escova e múltiplo\nDimensões do produto: 113 × 21 × 27 cm (A × L × P)\nRuído: 83 dB(A)\nPotência: 85 W\nGarantia: 12 meses para o aparelho e 6 meses para a bateria",
+      "linhas": 18,
+      "pendencias": [
+        "Loja WAP identifica o Eco Rápido com carregador bivolt como FW009445. O manual ECO23 desse código coincide em 700 ml, 40 min, dois modos, LED e escova. A identificação usou modelo e atributos cadastrados. Não foi possível verificar de forma independente o código do exemplar vendido pelo afiliado, por isso não publicar EAN ou SKU. Peso retido por valores incompatíveis com e sem base no manual."
+      ]
+    },
+    {
+      "id": 943,
+      "nome": "Aspirador Vertical Oster White Duo Clean OASP645 Sem Fio 2 em 1",
+      "fontes": [
+        "https://www.oster.com.br/aspirador-de-po-vertical-sem-fio-oster-white-duo-clean-2-em-1/p"
+      ],
+      "estado": "atualizado",
+      "fichaPublicada": "Subcategoria: Aspiradores e Robôs Aspiradores\nTipo de produto: Aspirador vertical sem fio\nModelo: OASP645\nAutonomia: Até 25 min\nBateria: Íons de lítio, 11,1 V\nVelocidades: 2\nFiltro: HEPA, com três níveis de filtragem\nCapacidade: 500 ml\nAlimentação: Bateria recarregável\nCarregamento: Bivolt\nUso: Vertical e portátil (2 em 1)\nIluminação frontal: LED na base\nIndicador de bateria: Sim\nAcessórios: Bocal para cantos e frestas e escova para uso portátil\nDimensões do produto: 110 × 27 × 17 cm (A × L × P)\nPeso do produto: 2,57 kg\nPotência: 100 W\nGarantia: 12 meses",
+      "linhas": 18,
+      "pendencias": [
+        "Página vincula OASP645 a OASP645-BAT, descreve bivolt e 0,5 L. Faltam ruído, mAh, tempo de recarga e tensão numérica do carregador. Consumo descartado pela unidade inconsistente."
+      ]
+    },
+    {
+      "id": 940,
+      "nome": "Cafeteira TRES Passione de Cápsulas 700ml 127V",
+      "fontes": [
+        "https://www.escolhatres.com.br/produto/maquinas/passione/",
+        "https://www.escolhatres.com.br/wp-content/uploads/2021/05/220207_TRES_169_Manual_PASSIONE_210x150_v8.pdf#page=14"
+      ],
+      "estado": "atualizado",
+      "fichaPublicada": "Subcategoria: Cafeteiras\nTipo de produto: Cafeteira de cápsulas\nModelo: Passione\nVoltagem: 127 V\nCapacidade: 700 ml\nSistema de cápsulas: TRES 3 Corações\nExtração: Automática, multipressão\nPressão máxima: 15 bar\nFrequência: 60 Hz\nPotência: 1.260 W (127 V)\nRecipiente de cápsulas usadas: Até 4 cápsulas\nVolume programável: 30 a 250 ml\nPeso do produto: Aproximadamente 3,7 kg\nRuído: Inferior a 70 dB(A)\nGarantia: 12 meses",
+      "linhas": 15,
+      "pendencias": [
+        "Manual da Passione 127 V. Não atribuir os eixos das medidas sem desenho legível nem presumir cor."
+      ]
+    },
+    {
+      "id": 1037,
+      "nome": "Geladeira Electrolux TF38S 320 L 220 V",
+      "fontes": [
+        "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-320l-duplex-inox-look-tf38s/p?utmi_cp=saldao&utmi_p=home&utmi_pc=produto-destaque"
+      ],
+      "estado": "atualizado",
+      "fichaPublicada": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Electrolux\nModelo: TF38S\nCapacidade: 320 L\nTensão da oferta: 220 V\nConfiguração: Duplex\nDegelo: Frost Free\nRecursos: Portas separadas para refrigerador e freezer, Turbo Freezer e alarme de porta aberta\nCapacidade líquida do freezer: 67 L\nCor: Inox Look na porta e branco no gabinete\nPrateleiras: Removíveis, com vidro temperado no gabinete\nIluminação interna: No refrigerador, sem luz no freezer\nCompressor: Rotação fixa\nGás refrigerante: R600a\nFrequência: 60 Hz\nWi-Fi: Não\nÁgua e gelo na porta: Não\nDimensões do produto: 170 × 60,4 × 64,2 cm (A × L × P)\nPeso do produto: 50 kg\nGarantia: 12 meses",
+      "linhas": 21,
+      "pendencias": [
+        "Modelo TF38S, 320 L e opção explícita de 220 V. EAN da oferta, consumo, ruído e classe de eficiência dependem de identificação adicional da etiqueta."
+      ]
+    },
+    {
+      "id": 825,
+      "nome": "Panificadora Automática Master Bread, Mondial, 700W, 220V - NPF-53",
+      "fontes": [
+        "https://www.mondial.com.br/panificadora-mondial-master-bread-npf-53/p?idsku=856"
+      ],
+      "estado": "atualizado",
+      "fichaPublicada": "Tipo de produto: Panificadora\nSubcategoria: Cozinha\nTipo: Panificadora\nTensão: 220 V\nCor: Preto\nPeso do produto: 4,3 kg\nDimensões do produto: 29,5 × 28 × 33,5 cm (A × L × P)\nMaterial: PP e Metal\nModelo: NPF-53\nPotência: 700 W\nProgramas: 19\nTamanhos de pão: 500 g, 750 g ou 1 kg\nTimer: Até 15 h\nPainel: Digital\nAjuste de tonalidade: Sim\nForma removível: Sim\nComprimento do cabo: 1,5 m\nTomada: 10 A\nGarantia: 12 meses",
+      "linhas": 19,
+      "pendencias": [
+        "Referência NPF-53_220 confirmada. Destaques ainda exibem 4,41 g fora da ficha. Única panificadora identificada. O comparador exige um segundo produto compatível."
+      ]
+    },
+    {
+      "id": 824,
+      "nome": "Mixer Misturador Multiuso Electrolux 3 em 1 400W 2 velocidades 3 acessórios mini processador capacidade resistente temperatura 600ml livre BPA EIB10 preto 127v",
+      "fontes": [
+        "https://loja.electrolux.com.br/mixer_3_em_1_eib10_electrolux/p",
+        "https://content.electrolux.com.br/brasil/electrolux/eib10adap/index.html"
+      ],
+      "estado": "atualizado",
+      "fichaPublicada": "Tipo de produto: Mixer\nSubcategoria: Cozinha\nTipo: Mixer\nMarca: Electrolux\nCor: Preto\nCaracterística Especial: Multiuso\nCapacidade: Copo de 600 ml\nDimensões do produto: 40,1 × 5,5 × 9,1 cm (A × L × P)\nModelo: EIB10\nTensão: 127 V\nFrequência: 60 Hz\nPotência: 400 W\nVelocidades: 2, incluindo turbo\nMaterial: Lâmina de aço inoxidável\nComprimento do cabo: 1,2 m\nAcessórios: Copo, mini processador e batedor de claras\nGarantia: 12 meses",
+      "linhas": 17,
+      "pendencias": [
+        "EIB10 preto, 127 V. Loja indica 1,05 kg e microsite indica 1,16 kg. Não publicar peso, limite térmico ou capacidade do mini processador sem confirmar kit. Destaques ainda invertem os eixos da medida."
+      ]
+    }
+  ]
+}
