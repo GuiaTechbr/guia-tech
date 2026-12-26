@@ -1,0 +1,167 @@
+{
+  "lote": "018",
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "produtos_pesquisados_lote": 5,
+  "propostas_acumuladas_lotes_010_018": 45,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Último estado conhecido: sessão administrativa autorizada no Edge indisponível. Nenhuma escrita alternativa iniciada.",
+  "orientacao": "Conferir variante, códigos e valores atuais antes de gravar. Preservar produtos, preço, links de afiliados e lacunas. Confirmar no ADM e comparador público após aplicar.",
+  "verificacao_publica": "Cinco páginas individuais acessíveis nesta revisão. Não há gravação em produção a confirmar neste lote.",
+  "produtos": [
+    {
+      "id": 803,
+      "modelo": "Mondial Personal Blender DG-01_110, 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/803",
+      "ficha_publica_observada": "Título 300 W/110 V, mas característica especial e pontos positivos dizem 500 W; dois copos, 750 mL, 34 A × 11,5 L × 13,5 P cm.",
+      "fonte_oficial": [
+        "https://www.mondial.com.br/personal-blender-mondial-preto-prata-300w-dg-01-1/p",
+        "https://parceiros.mondial.com.br/personal-blender-mondial-preto-prata-300w-dg-01-1/p",
+        "https://manuais.emondial.com/Manual-DG-01.pdf"
+      ],
+      "dados_propostos": {
+        "Modelo": "DG-01",
+        "Tensão": "127 V",
+        "Cor": "Preto/prata",
+        "Quantidade de copos": "2",
+        "Capacidade por copo": "750 mL",
+        "Material do copo": "San Cristal",
+        "Lâminas": "Aço inox",
+        "Velocidades": "2",
+        "Função pulsar": "Sim",
+        "Autolimpeza": "Sim",
+        "Filtro": "Não",
+        "Pés": "Antiderrapantes",
+        "Corpo": "Desmontável",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Potência: página oficial principal título e tabela indicam 300 W, descrição indica 500 W; portal oficial parceiros confirma 300 W em título, descrição e tabela. Recomenda-se confirmar etiqueta da versão DG-01_110 antes de gravar 300 W como valor único. Até então explicitar divergência, inclusive nos destaques e pontos positivos, sem perpetuar 500 W como certo. Dimensões e peso também divergem: imagem comercial 34 × 11,5 × 13,5 cm, 1,3 kg; tabela 23 × 31,3 × 13,6 cm, 1,47 kg. Confirmar produto montado vs. embalagem. Frequência/EAN exatos não confirmados."
+      ]
+    },
+    {
+      "id": 802,
+      "modelo": "Mondial Turbo Power L-99 FB 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/802",
+      "ficha_publica_observada": "Preto, 2,2 L, alça ergonômica, velocidades ajustáveis, 40 A × 21 L × 20 P cm; potência e tensão só título.",
+      "fonte_oficial": [
+        "https://www.mondial.com.br/liquidificador-mondial-turbo-power-l-99-fb/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "L-99 FB",
+        "Tensão": "127 V (referência L-99-FB_110)",
+        "Potência": "550 W",
+        "Cor": "Preto",
+        "Capacidade total": "2,2 L",
+        "Capacidade útil": "1,6 L",
+        "Material da jarra": "San Cristal, sem BPA",
+        "Lâminas": "Aço inox",
+        "Filtro": "Sim, inox",
+        "Velocidades": "3 + pulsar",
+        "Autolimpeza": "Sim",
+        "Tampa": "Copo dosador",
+        "Encaixe": "Rápido",
+        "Dimensões (A × L × P)": "40 × 21 × 20 cm",
+        "Peso": "1,35 kg",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Quantidade de lâminas, frequência, EAN, comprimento de cabo não confirmados. Evitar confundir capacidade total e útil."
+      ]
+    },
+    {
+      "id": 801,
+      "modelo": "Elgin Turbo Chef MIX20 110 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/801",
+      "ficha_publica_observada": "Preto, plástico, multiuso, 35 P × 5 L × 5 A cm; título 200 W/110 V.",
+      "fonte_oficial": [
+        "https://www.elgin.com.br/Mixer-Turbo-Chef-3-em-1-Preto-Mistura-Tritura-e-Bate-200W/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "MIX20",
+        "Tensão": "110 V (denominação oficial)",
+        "Potência": "200 W",
+        "Funções": "Misturar, triturar e bater",
+        "Copo dosador": "700 mL",
+        "Haste": "Plástico",
+        "Lâminas": "Aço inox",
+        "Acessórios": "Fouet, copo e miniprocessador",
+        "Velocidades": "1",
+        "Cor": "Preto",
+        "Corpo": "Desmontável",
+        "Empunhadura": "Ergonômica",
+        "Alça para pendurar": "Sim",
+        "Garantia": "1 ano, troca expressa"
+      },
+      "pendencias": [
+        "Capacidade do processador diverge na própria página: 300 mL na descrição e 400 mL na tabela. Não preencher sem confirmação. SKU 1432 e EAN 7908412505645 não associados explicitamente à variante na tabela; conferir etiqueta. Desligamento automático consta da tabela, mas sem descrição de funcionamento ou indicação explícita de variante; validar no manual. Dimensões, peso, frequência e cabo não confirmados."
+      ]
+    },
+    {
+      "id": 800,
+      "modelo": "Agratto CE-02 220 V, SKU 784",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/800",
+      "ficha_publica_observada": "1,8 L, aço inox, preto/inox, luz indicadora, trava da tampa, base separada e desligamento automático; texto residual 'Ver mais'.",
+      "fonte_oficial": [
+        "https://www.agratto.com.br/chaleira-eletrica-agratto-inox-ce",
+        "https://assistencia.agratto.com.br/loja/cozinha/chaleira-eletrica/chaleira-eletrica-inox-agratto/"
+      ],
+      "fonte_documento_fabricante_espelho": "https://www.primerep.com.br/catalogos/Cat%C3%A1logo%20-%20Agratto%20Eletro%202025.pdf#page=6",
+      "dados_propostos": {
+        "Modelo": "CE-02",
+        "Código comercial": "784",
+        "Tensão": "220 V",
+        "Potência": "1500 W",
+        "Frequência": "60 Hz",
+        "Capacidade": "1,8 L",
+        "Jarra": "Aço inoxidável",
+        "Alça": "Isotérmica",
+        "Trava da tampa": "Sim",
+        "Desligamento automático": "Ao ferver",
+        "Base de contato": "Separada, com guarda-fio",
+        "Luz de funcionamento": "Sim",
+        "Dimensões montada (A × L × C)": "22,5 × 16 × 22 cm",
+        "Peso líquido": "0,7 kg",
+        "EAN": "7898461964534",
+        "Garantia": "12 meses"
+      },
+      "pendencias": [
+        "Dados específicos SKU 784/potência/EAN/peso/frequência vêm do catálogo de fabricante Agratto 2025 hospedado no representante PrimeRep; guardar indicação da procedência e conferir etiqueta se necessário. Loja oficial contém menção isolada e contraditória a 2,2 L; título e ficha do código exato confirmam 1,8 L. Medidas de 195 × 188 × 205 mm no quadro logístico não devem substituir dimensões montadas sem comprovação. Seletor de temperatura e proteção contra funcionamento a seco não confirmados. Não repetir texto residual 'Ver mais'."
+      ]
+    },
+    {
+      "id": 799,
+      "modelo": "Mondial Prática B-44-B 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/799",
+      "ficha_publica_observada": "Preto, PP, tigela removível, 29 P × 21,5 L × 32 A cm; título 400 W/110 V.",
+      "fonte_oficial": [
+        "https://www.mondial.com.br/batedeira-pratica-mondial-preto-400w-b-44-b/p",
+        "https://parceiros.mondial.com.br/batedeira-pratica-mondial-preto-400w-b-44-b/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "B-44-B",
+        "Tensão": "127 V (referência B-44-B_110)",
+        "Potência": "400 W",
+        "Cor": "Preto",
+        "Tipo": "Batedeira comum",
+        "Velocidades": "3 + turbo",
+        "Quantidade de tigelas": "1",
+        "Capacidade da tigela": "3,6 L",
+        "Material": "PP e metal",
+        "Batedores": "Aço cromado",
+        "Botão ejetor": "Sim",
+        "Sistema de fixação": "Sim",
+        "Comprimento do cabo": "1,5 m",
+        "Tomada": "10 A",
+        "Peso": "1,8 kg",
+        "Dimensões (A × L × P)": "33 × 21 × 27 cm",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Dimensões oficiais diferem das atuais; registrar divergência e confirmar medidas de produto montado vs. embalagem antes da alteração. Frequência e código/EAN 127 V não confirmados."
+      ]
+    }
+  ]
+}
