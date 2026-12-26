@@ -1,0 +1,151 @@
+{
+  "lote": "020",
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "produtos_pesquisados_lote": 5,
+  "registros_acumulados_lotes_010_020": 55,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Sessão autorizada do ADM no Edge indisponível; manter propostas em branch documental sem alterar produção.",
+  "orientacao": "Revalidar produto e variante antes da aplicação; preservar preços, links e produtos. Usar apenas dados oficiais confirmados; campos sem confirmação permanecem explícitos. Para candidatos vinculados por ASIN em fonte secundária, conferir etiqueta/SKU na oferta antes da gravação.",
+  "verificacao_publica": "Cinco páginas individuais consultadas; IDs 793 e 792 com cache anterior. Não foi possível abrir o comparador ?ids=793,789 pelo mecanismo de consulta pública; nem a rota administrativa. Sem verificação pós-gravação neste lote.",
+  "produtos": [
+    {
+      "id": 793,
+      "modelo": "ASRock Radeon RX 6400 Challenger ITX 4GB (RX6400 CLI 4G)",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/793",
+      "ficha_publica_observada": "GPU RX 6400, memória 4 GB, HDMI/DP; ficha incompleta",
+      "fonte_oficial": [
+        "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%206400%20Challenger%20ITX%204GB/",
+        "https://asrock.com/news/index.asp?iD=4930"
+      ],
+      "dados_propostos": {
+        "Modelo": "RX6400 CLI 4G",
+        "GPU": "AMD Radeon RX 6400",
+        "Memória de vídeo": "4 GB GDDR6",
+        "Interface da memória": "64 bits",
+        "Velocidade da memória": "16 Gbps",
+        "Interface PCIe": "PCIe 4.0 x4",
+        "Arquitetura": "RDNA 2",
+        "Processadores de fluxo": "768",
+        "Clock base": "1923 MHz",
+        "Clock de jogo": "até 2039 MHz",
+        "Clock boost": "até 2321 MHz",
+        "Saídas": "1 HDMI 2.1 VRR; 1 DisplayPort 1.4 DSC",
+        "Resolução máxima digital": "7680 × 4320",
+        "Fonte recomendada": "350 W",
+        "Dimensões": "162 × 112 × 39 mm; 2 slots",
+        "Peso líquido": "275 g",
+        "Ventoinhas": "1"
+      },
+      "pendencias": [
+        "Consumo efetivo e garantia local não confirmados na ficha do fabricante; não inferir."
+      ]
+    },
+    {
+      "id": 792,
+      "modelo": "Biostar Radeon RX 580 8 GB GDDR5; candidato VA5815RQ82 (2048SP)",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/792",
+      "ficha_publica_observada": "RX 580, 8 GB, HDMI e DisplayPort; sem sufixo de variante",
+      "identificacao": {
+        "asin": "B0CVSCP5MR",
+        "fonte_secundaria": "https://www.desertcart.ae/products/820161547-biostar-amd-radeon-rx-580-8gb-2048sp-gddr5-graphics-card",
+        "observacao": "ASIN e código constam na mesma ficha secundária; Amazon Brasil inacessível na consulta."
+      },
+      "fonte_oficial": [
+        "https://www.biostar.com.tw/app/en/vga/introduction.php?S_ID=319",
+        "https://www.biostar.com.tw/app/kr/vga/export/spec_export.php?S_ID=319#page=1"
+      ],
+      "dados_propostos_condicionados_confirmacao_sku": {
+        "Modelo": "VA5815RQ82",
+        "GPU": "Radeon RX 580 2048SP",
+        "Memória de vídeo": "8 GB GDDR5",
+        "Interface da memória": "256 bits",
+        "Processadores de fluxo": "2048",
+        "Velocidade da memória": "7 Gbps",
+        "Interface PCIe": "PCIe 3.0 x16",
+        "Saídas": "2 DisplayPort 1.4a; 1 HDMI 2.0b",
+        "Fonte recomendada": "450 W",
+        "Alimentação": "1 conector de 8 pinos",
+        "Dimensões": "224 × 125 × 46 mm"
+      },
+      "pendencias": [
+        "Confirmar código exato da placa vinculada à oferta e cor; não confundir VA5815RQ82 com VA5815RV82, de saídas diferentes. Não aplicar os campos condicionais até confirmação; clock do motor não proposto por nomenclatura ambígua do PDF."
+      ]
+    },
+    {
+      "id": 791,
+      "modelo": "ASUS Dual GeForce RTX 3060 12 GB; candidato DUAL-RTX3060-O12G-V2",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/791",
+      "ficha_publica_observada": "Dual RTX 3060; memória '12' sem unidade; HDMI; título RGB/LHR",
+      "identificacao": {
+        "asin": "B096658ZWP",
+        "fontes_secundarias": [
+          "https://pricehistory.app/p/asus-pci-e-x4-dual-geforce-rtx-L0dLqvyp",
+          "https://www.desertcart.in/products/577569693-asus-gaming-graphics-card-geforce-dual-rtx-3060-12gb-gddr6"
+        ],
+        "observacao": "Duas fontes associam ASIN ao modelo OC V2 e P/N 90YV0GB2-M0NA10; Amazon Brasil inacessível."
+      },
+      "fonte_oficial": [
+        "https://www.asus.com/br/motherboards-components/graphics-cards/dual/dual-rtx3060-o12g-v2/techspec/",
+        "https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rtx3060-12g-v2/techspec/"
+      ],
+      "dados_propostos_condicionados_confirmacao_sku": {
+        "Modelo": "DUAL-RTX3060-O12G-V2",
+        "GPU": "NVIDIA GeForce RTX 3060",
+        "Memória de vídeo": "12 GB GDDR6",
+        "CUDA cores": "3584",
+        "Interface da memória": "192 bits",
+        "Velocidade da memória": "15 Gbps",
+        "Interface PCIe": "PCIe 4.0",
+        "Clock boost (OC)": "1867 MHz",
+        "Clock boost (gaming)": "1837 MHz",
+        "Saídas": "1 HDMI 2.1; 3 DisplayPort 1.4a",
+        "Resolução máxima digital": "7680 × 4320",
+        "Telas simultâneas": "4",
+        "Fonte recomendada": "650 W",
+        "Alimentação": "1 conector de 8 pinos",
+        "Dimensões": "200 × 123 × 38 mm; 2 slots"
+      },
+      "pendencias": [
+        "Confirmar SKU na oferta antes da gravação. RGB/LHR não confirmados pela tabela oficial consultada; não ampliar alegações."
+      ]
+    },
+    {
+      "id": 790,
+      "modelo": "GeForce GT 730 genérica 4 GB DDR3 128 bits (título)",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/790",
+      "ficha_publica_observada": "GT 730, marca Genérico, memória '4' sem unidade, HDMI",
+      "fonte_oficial": [
+        "https://uk.pforce.nvidia.com/EN/GeForce_Desktop/Linecard/GeForce_700_Series_Linecard.pdf#page=1"
+      ],
+      "dados_propostos": {},
+      "pendencias": [
+        "Não identificados fabricante da placa e código de peça; documentação NVIDIA confirma variantes com 384/96 CUDA e diferentes configurações de memória, mas não confirma esta placa de 4 GB/128 bits. Não extrapolar clock, arquitetura, CUDA, barramento, conectividade, consumo, dimensões ou garantia. Conferir SKU ou documentação do fabricante."
+      ]
+    },
+    {
+      "id": 789,
+      "modelo": "PCYES GeForce RTX 3050 Projeto Edge Black PVRTX30508BLPE",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/789",
+      "ficha_publica_observada": "ERRO: GPU RTX 3060 em ficha e destaques, divergente do título RTX 3050; memória '8' sem unidade",
+      "prioridade": "alta",
+      "fonte_oficial": [
+        "https://dev.pcyes.com.br/placa-de-video-nvidia-geforce-rtx-3050-8gb-gddr6-128bit-projeto-edge-pvrtx30508blpe-268909-pcyes"
+      ],
+      "observacao_fonte": "Resultado indexado do domínio do fabricante identifica código, GPU, memória, interface da memória e 2560 núcleos; página integral inacessível na abertura. Não usar informações conflitantes de varejistas.",
+      "dados_propostos": {
+        "Modelo": "PVRTX30508BLPE",
+        "GPU": "NVIDIA GeForce RTX 3050",
+        "Memória de vídeo": "8 GB GDDR6",
+        "Interface da memória": "128 bits",
+        "CUDA cores": "2560",
+        "Destaques": "Corrigir referência incorreta a RTX 3060 para RTX 3050; destacar 8 GB GDDR6 e interface de 128 bits, sem alegações de performance não verificadas."
+      },
+      "pendencias": [
+        "Confirmar página integral oficial antes de gravação; saídas (varejistas divergem), clock, PCIe, alimentação, dimensões, consumo, garantia, iluminação e quantidade de ventoinhas não confirmados na fonte oficial acessível."
+      ]
+    }
+  ]
+}
