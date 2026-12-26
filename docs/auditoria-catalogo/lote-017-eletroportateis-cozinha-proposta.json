@@ -1,0 +1,153 @@
+{
+  "lote": "017",
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "produtos_pesquisados_lote": 5,
+  "propostas_acumuladas_lotes_010_017": 40,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Último estado conhecido: sessão administrativa autorizada no Edge indisponível. Nenhuma escrita alternativa iniciada.",
+  "orientacao": "Conferir variante, códigos e valores atuais antes de gravar. Preservar produtos, preço, links de afiliados e lacunas. Confirmar no ADM e comparador público após aplicar.",
+  "verificacao_publica": "Cinco páginas individuais acessíveis nesta revisão. Não há gravação em produção a confirmar neste lote.",
+  "produtos": [
+    {
+      "id": 808,
+      "modelo": "Elgin Mixer Power Inox Lunar MIX3G 110 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/808",
+      "ficha_publica_observada": "Cor Lunar, aço inoxidável, 37 P × 5,3 L × 8 A cm, leve; título 600 W/110 V.",
+      "fonte_oficial": [
+        "https://www.elgin.com.br/Mixer-Power-Inox-Lunar-3-em-1-Mistura-Tritura-e-Bate-600W/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "MIX3G (Power Inox Lunar)",
+        "Tensão": "110 V (denominação oficial da variante)",
+        "Potência": "600 W",
+        "Funções": "Misturar, triturar e bater",
+        "Velocidades": "2",
+        "Material da lâmina": "Aço inoxidável",
+        "Haste": "Aço inox",
+        "Acessórios": "Fouet, copo dosador e processador",
+        "Capacidade do processador": "400 mL",
+        "Cor": "Cinza, acabamento inox",
+        "Corpo": "Desmontável",
+        "Empunhadura": "Ergonômica",
+        "Garantia": "1 ano, troca expressa"
+      },
+      "pendencias": [
+        "Descrição da fabricante identifica 110 V mas tabela técnica exibe 220 V. Não atribuir SKU 1428, EAN 7908412519475 ou desligamento automático à versão 110 V; confirmar no manual/etiqueta. Capacidade de 700 mL do copo consta apenas da tabela 220 V; não transferir sem confirmação. Dimensões, peso, frequência e comprimento do cabo não confirmados."
+      ]
+    },
+    {
+      "id": 807,
+      "modelo": "Electrolux Efficient Inox ESG20 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/807",
+      "ficha_publica_observada": "Inox, aço inox/plástico, 22 P × 23 L × 9 A cm; 'lightweight, scratch_resistant' e revestimento antiaderente.",
+      "fonte_oficial": [
+        "https://loja.electrolux.com.br/sanduicheira-electrolux-efficient-inox--esg20-/p?skuId=310120432",
+        "https://content.electrolux.com.br/brasil/electrolux/esg20/pagina.html"
+      ],
+      "dados_propostos": {
+        "Modelo": "ESG20",
+        "Tensão": "127 V",
+        "Chapas": "2, aquecimento dos dois lados, antiaderentes",
+        "Acabamento": "Aço inox escovado",
+        "Indicadores": "Luzes brancas de funcionamento e temperatura",
+        "Alça": "Isolamento térmico",
+        "Armazenamento vertical": "Sim",
+        "Pés": "Antiderrapantes",
+        "Enrolador de cabo": "Com trava",
+        "Peso do produto": "1,42 kg"
+      },
+      "pendencias": [
+        "Fonte brasileira de divulgação lista 22 A × 9 L × 23 P cm, mesmo conjunto numérico do cadastro, mas eixos trocados. Não substituir até confirmação da orientação em ficha brasileira. Não transformar 'scratch_resistant' ou 'lightweight' em característica comprovada. Potência, capacidade simultânea, frequência, garantia, EAN e código comercial da variante 127 V não confirmados na fonte oficial acessível."
+      ]
+    },
+    {
+      "id": 806,
+      "modelo": "Britânia Grill Press BGR27I 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/806",
+      "ficha_publica_observada": "Inox, aço inoxidável, revestimento antiaderente, 22 P × 26 L × 8 A cm; título 850 W/220 V.",
+      "fonte_oficial": [
+        "https://www.britania.com.br/sanduicheira-e-grill-press-bgr27i-127v-066701176/p",
+        "https://suporte.britania.com.br/sfsites/c/sfc/servlet.shepherd/document/download/069V200000CrIxdIAF#page=2"
+      ],
+      "dados_propostos": {
+        "Modelo": "BGR27I Press",
+        "Tensão": "220 V",
+        "Potência": "850 W",
+        "Funções": "Grill e sanduicheira",
+        "Chapa superior": "Grill, placa ajustável à espessura",
+        "Chapa inferior": "Lisa",
+        "Revestimento": "Antiaderente Dura Mais",
+        "Trava de segurança": "Sim",
+        "Alça": "Toque frio",
+        "Dimensões fechada (A × L × P)": "8 × 26 × 22 cm",
+        "Dimensões aberta (A × L × P)": "24,5 × 26 × 22 cm",
+        "Código comercial": "066702176",
+        "EAN": "7891356103544",
+        "Plugue": "10 A, 3 pinos (ficha 220 V)"
+      },
+      "pendencias": [
+        "Ficha técnica Rev. 01 de 22/12/2021 traz peso líquido 0,242 kg e embalagem 0,418 kg, valores atípicos e inconsistentes com master; confirmar peso antes de publicar. Campo garantia vazio. Material integral não confirmado; não confundir acabamento com chapa. Frequência e controle de temperatura não informados."
+      ]
+    },
+    {
+      "id": 805,
+      "modelo": "Mondial Easy Omelet OM-02 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/805",
+      "ficha_publica_observada": "Preto, PP, antiaderente, 22,5 P × 19 L × 10,5 A cm; título 800 W/110 V.",
+      "fonte_oficial": [
+        "https://www.mondial.com.br/omeleteira-eletrica-mondial-easy-omelet-om-02/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "OM-02",
+        "Tensão": "127 V (variante específica, referência OM-02_110)",
+        "Potência": "800 W",
+        "Capacidade": "2 omeletes simultâneos",
+        "Cor": "Preto",
+        "Material": "PP",
+        "Chapas": "Antiaderentes",
+        "Controle de temperatura": "Automático",
+        "Luz indicadora": "Sim",
+        "Alça": "Fria",
+        "Acessório": "Espátula",
+        "Comprimento do cabo": "1,5 m",
+        "Tomada": "10 A",
+        "Dimensões (A × L × P)": "10,1 × 22,7 × 18,4 cm",
+        "Peso": "880 g",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Dimensões oficiais divergem do cadastro, especialmente a ordem largura/profundidade. Confirmar que as medidas cadastradas não são embalagem e registrar origem antes de substituir. Frequência, código comercial e EAN da versão 127 V não confirmados."
+      ]
+    },
+    {
+      "id": 804,
+      "modelo": "Britânia BMX400 preto 220 V — provável BMX400P",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/804",
+      "ficha_publica_observada": "Preto, multiuso, 1,05 L, 5,5 P × 5,5 L × 42 A cm; título BMX400, 500 W, 2 velocidades, 220 V.",
+      "fonte_oficial": [
+        "https://www.britania.com.br/mixer-britania-3-em-1-500w-laminas-inox-bmx400p/p",
+        "https://sac.britania.com.br/catalogos/catalogobritania_cozinha.pdf#page=83"
+      ],
+      "dados_propostos_condicionais": {
+        "Modelo": "BMX400P",
+        "Tensão": "220 V",
+        "Potência": "500 W",
+        "Funções": "Mixer, triturador/processador e batedor de claras",
+        "Velocidades": "2 + turbo (como descrito no catálogo oficial)",
+        "Lâminas": "4 Pro Maxx, aço inox",
+        "Haste": "Inox",
+        "Copo": "1,05 L total; 800 mL útil; alça e tampa",
+        "Jarra do processador": "1,2 L total; 600 mL útil",
+        "Suporte de acessórios": "Sim",
+        "Código comercial": "063202022",
+        "EAN": "7891356087493"
+      },
+      "pendencias": [
+        "Cadastro usa BMX400 sem sufixo; confirmar identidade da variante preta BMX400P pelo código/EAN do anúncio antes de aplicar qualquer campo condicional. Catálogo oficial informa 39 A × 5 L × 9 P cm e peso 1,34 kg; cadastro tem dimensões divergentes; identificar componentes medidos e se peso inclui acessórios. Garantia, frequência e comprimento do cabo não confirmados."
+      ]
+    }
+  ]
+}
