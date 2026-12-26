@@ -1,0 +1,172 @@
+{
+  "lote": "016",
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "produtos_pesquisados_lote": 5,
+  "propostas_acumuladas_lotes_010_016": 35,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Último estado conhecido: sessão administrativa autorizada no Edge indisponível. Nenhuma escrita alternativa iniciada.",
+  "orientacao": "Conferir versão e valores atuais antes de gravar. Preservar produtos, preço, links de afiliados, lacunas não resolvidas. Confirmar o ADM e comparador público após aplicação.",
+  "verificacao_publica": "Cinco páginas individuais consultadas em 26/12; dados ainda não aplicados, sem verificação pós-gravação.",
+  "produtos": [
+    {
+      "id": 813,
+      "modelo": "Mondial Popflix PP-03 vermelha 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/813",
+      "ficha_publica_observada": "Capacidade 100 g, PP, bocal direcionador; 1200 W e 220 V informados somente no título.",
+      "fonte_oficial": [
+        "https://parceiros.mondial.com.br/pipoqueira-mondial-popflix-pp-03/p",
+        "https://www.mondial.com.br/pipoqueira-mondial-popflix-pp-03/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "PP-03",
+        "Tensão": "220 V (variante específica)",
+        "Potência": "1200 W",
+        "Cor": "Vermelho",
+        "Capacidade": "100 g de milho por preparo",
+        "Sistema": "Circulação de ar quente, sem adição de óleo",
+        "Dosador": "Sim, também pode derreter manteiga",
+        "Bocal direcionador": "Sim",
+        "Proteção contra superaquecimento": "Sim",
+        "Guarda-fio": "Sim",
+        "Dimensões (A × L × P)": "31 × 23,7 × 16,5 cm",
+        "Peso": "0,95 kg",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Material PP do cadastro não explicitado na tabela oficial; confirmar antes de marcar como verificado. Tempo inferior a 3 min é alegação comercial e tabela informa tempo médio não aplicável; não garantir tempo. Frequência, código comercial e EAN 220 V ainda não confirmados."
+      ]
+    },
+    {
+      "id": 812,
+      "modelo": "Cadence SAN260-127 Toast & Grill",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/812",
+      "ficha_publica_observada": "Preta, plástico, 'Aspecto Tranquilo', 7,5 P × 21,5 L × 21,5 A cm; título 110 V/750 W.",
+      "fonte_oficial": [
+        "https://www.cadence.com.br/sanduicheira-eletrica-cadence-toast-grill/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "SAN260-127",
+        "Tensão": "127 V",
+        "Potência": "750 W",
+        "Capacidade": "2 sanduíches",
+        "Chapas": "Antiaderentes, aquecimento dos dois lados",
+        "Dimensões da chapa": "21,2 × 11,8 cm",
+        "Luz indicadora": "Sim",
+        "Alça": "Isotérmica com trava",
+        "Pés": "Antiderrapantes",
+        "Porta-fio": "Sim",
+        "Dimensões (L × A × P)": "21,5 × 7,5 × 21,5 cm",
+        "Peso": "0,85 kg",
+        "EAN": "7898700211788",
+        "Garantia": "12 meses"
+      },
+      "pendencias": [
+        "Cadastro trocou altura e profundidade; correção proposta usa ordem explícita do fabricante. 'Aspecto Tranquilo' não é especificação técnica; substituir por recursos concretos confirmados, preservando registro do texto anterior. Material exato das chapas e do corpo e frequência não confirmados. Não publicar consumo na unidade incorreta KW/h."
+      ]
+    },
+    {
+      "id": 811,
+      "modelo": "Mondial Super Power VSP-30-B 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/811",
+      "ficha_publica_observada": "Preto/prata, mesa, 49 A × 35 L × 24,5 P cm, inclinação ajustável, montagem no chão, 'Adequação do controle por rádio'; 60 W/220 V no título.",
+      "fonte_oficial": [
+        "https://www.mondial.com.br/ventilador-de-mesa-mondial-6-pas-vsp-30-b/p",
+        "https://parceiros.mondial.com.br/ventilador-de-mesa-mondial-6-pas-vsp-30-b/p",
+        "https://manuais.emondial.com/Manual-VSP-30-B.pdf"
+      ],
+      "dados_propostos": {
+        "Modelo": "VSP-30-B",
+        "Tensão": "220 V (variante específica)",
+        "Tipo": "Ventilador de mesa",
+        "Diâmetro": "30 cm",
+        "Pás": "6",
+        "Velocidades": "3",
+        "Oscilação": "Lateral contínua",
+        "Inclinação": "Vertical regulável",
+        "Coluna ajustável": "Não",
+        "Grade frontal": "Removível",
+        "Alça de transporte": "Sim",
+        "Porta-fio": "Sim",
+        "Dimensões (A × L × P)": "49 × 35 × 24,5 cm",
+        "Peso": "1,67 kg (tabela técnica)",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Título da loja oficial indica 55 W na referência 110; ficha técnica informa 60 W mas não separa tensões. Confirmar potência exata de 220 V antes de preencher; não transferir potência 127 V. Cor oficial preto, cadastro preto/prata: confirmar variante visual antes de mudar. 'Montagem no chão' contradiz tipo mesa; 'Adequação do controle por rádio' não indica controle remoto. Não afirmar ruído em dB, vazão, frequência ou eficiência sem etiqueta da variante."
+      ]
+    },
+    {
+      "id": 810,
+      "modelo": "Electrolux STK12 220 V Carbon Black",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/810",
+      "ficha_publica_observada": "HEPA, todos os pisos, energia elétrica; potência, capacidade, cabo e tensão somente no título.",
+      "fonte_oficial": [
+        "https://loja.electrolux.com.br/aspirador-de-po-vertical-1100w-electrolux-2-em-1-filtro-hepa-cabo-eletrico-5m--stk12-/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "STK12",
+        "Tensão": "220 V",
+        "Potência": "1100 W",
+        "Frequência": "50–60 Hz",
+        "Cor": "Preto",
+        "Tipo": "Vertical com unidade de mão removível (2 em 1)",
+        "Filtro": "HEPA Allergy Protect",
+        "Capacidade do reservatório": "1,2 L total",
+        "Alimentação": "Com fio",
+        "Cabo": "5 m",
+        "Velocidades": "1",
+        "Ajuste de potência": "Não",
+        "Acessórios": "Bocal para pisos 180° e para cantos/frestas",
+        "Protetor térmico": "Sim",
+        "Posição de estacionamento": "Vertical",
+        "Função sopro": "Não",
+        "Passa pano": "Não",
+        "Dimensões (A × L × P)": "104,6 × 25,5 × 17,1 cm",
+        "Peso": "2 kg",
+        "Código comercial": "3015AKG0501",
+        "EAN": "7896347162104",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Tabela contém erros internos em 'Reservatório' (não) e 'Tecnologia bagless' (protetor térmico), mas capacidade 1,2 L confirmada em descrição e campo dedicado. Não importar campos inconsistentes; confirmar tipo de coletor, sucção em Pa e nível sonoro no manual. Não reproduzir alegações de saúde sem base técnica."
+      ]
+    },
+    {
+      "id": 809,
+      "modelo": "Electrolux ECM10 Efficient 127 V, código informado 4910ANBR405",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/809",
+      "ficha_publica_observada": "Granite Gray, 27,2 P × 15 L × 22,6 A cm, filtro permanente, cafeteira por gotejamento; 110 V no título.",
+      "fonte_oficial": [
+        "https://loja.electrolux.com.br/cafeteira-eletrica-electrolux-15-xicaras-efficient--ecm10-/p",
+        "https://loja.electrolux.com.br/kit-cafeteira-e-torradeira-eletrica-electrolux-efficient--ect10-/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "ECM10",
+        "Tensão": "127 V",
+        "Frequência": "60 Hz",
+        "Potência": "600 W",
+        "Capacidade": "600 mL (15 xícaras de 40 mL)",
+        "Jarra": "Vidro, lavável em lava-louças",
+        "Filtro": "Permanente, lavável e removível",
+        "Corta-pingos": "Sim",
+        "Manter aquecido": "Sim, placa aquecedora",
+        "Indicador de nível de água": "Sim",
+        "Painel": "Manual",
+        "Programável": "Não",
+        "Timer": "Não",
+        "Display digital": "Não",
+        "Reservatório removível": "Não",
+        "Dimensões (A × L × P)": "26,2 × 14,6 × 22,2 cm",
+        "Peso": "0,94 kg",
+        "Cabo": "0,65 m",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Código 4910ANBR405 não localizado em fonte oficial, validar com etiqueta antes de confirmar código comercial e EAN do SKU 127 V. Fabricante confirma preto na página individual e Granite Gray no kit; preservar identidade até confirmação. Dimensões oficiais diferem do cadastro; distinguir embalagem de produto, e registrar origem. Não usar código do kit ECT10 nem EAN genérico sem associar à variante."
+      ]
+    }
+  ]
+}
