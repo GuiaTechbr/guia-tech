@@ -1,0 +1,102 @@
+{
+  "lote": "009",
+  "data": "2026-12-25",
+  "estado": "gravado_e_verificado_em_producao",
+  "catalogo_total": 1024,
+  "total_revisados_verificados_acumulado": 64,
+  "total_restante": 960,
+  "itens": [
+    {
+      "id": 923,
+      "nome": "Monitor AOC 24B35HM2 24 Polegadas Full HD 100Hz",
+      "fichaAnterior": "Tipo: Monitor de escritório\nModelo: 24B35HM2\nTela: 24 polegadas\nResolução: Full HD\nPainel: VA\nFrequência: 100 Hz\nTempo de resposta anunciado: 1 ms MPRT",
+      "fichaProposta": "Subcategoria: Monitores\nTipo: Monitor de escritório\nModelo: 24B35HM2\nTela: 23,8 polegadas\nPainel: VA\nResolução: 1920 × 1080 (Full HD)\nProporção: 16:9\nTaxa de atualização: 100 Hz via HDMI; VGA até 75 Hz\nTempo de resposta: 1 ms MPRT\nBrilho típico: 250 cd/m²\nContraste típico: 4000:1\nGama de cores: sRGB 105% (valor anunciado)\nConexão: 1 HDMI 1.4; 1 VGA\nAjuste da base: Inclinação -5° a 23°\nMontagem VESA: 100 × 100 mm\nDimensões com base (L × A × P): 540,6 × 415,4 × 185,9 mm\nPeso com base: 2,47 kg\nConsumo típico: inferior a 20 W\nAlimentação: 100–240 V, 50/60 Hz; fonte externa\nRecursos: Adaptive-Sync, Low Blue Mode, Flicker-Free\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR Mode (não confirmado como HDR10)\nSincronização: Adaptive-Sync\nÁudio: Sem alto-falantes integrados",
+      "fontes": [
+        "https://aoc.portaltpv.com.br/uploads/specifications/2024/10/24b35hm2.pdf"
+      ],
+      "pendencias": [
+        "HDR10 não confirmado; ficha Brasil difere do folheto europeu em brilho, cor e inclinação. GtG não informado pela ficha Brasil."
+      ],
+      "situacao": "gravado; API pública igual à proposta; demais campos preservados; comparador conferido"
+    },
+    {
+      "id": 928,
+      "nome": "Monitor Gamer AOC AGON Q27G4F 27 Polegadas QHD IPS 180Hz",
+      "fichaAnterior": "Tipo: Monitor gamer\nModelo: Q27G4F\nTela: 27 polegadas\nResolução: QHD 1440p\nPainel: IPS\nFrequência: 180 Hz\nResposta anunciada: 0,5 ms MPRT\nHDR: HDR10",
+      "fichaProposta": "Subcategoria: Monitores\nTipo: Monitor gamer\nModelo: Q27G4F\nTela: 27 polegadas\nPainel: IPS\nResolução: 2560 × 1440 (QHD)\nProporção: 16:9\nTaxa de atualização: 180 Hz via DisplayPort; HDMI até 144 Hz\nTempo de resposta: 0,5 ms MPRT\nBrilho típico: 300 cd/m²\nContraste típico: 1000:1\nGama de cores: sRGB 120% (valor anunciado)\nConexão: 1 HDMI 2.0; 1 DisplayPort 1.4; saída de áudio\nAjuste da base: Altura 130 mm; giro ±30°; inclinação -5° a 23°; pivô ±90°\nMontagem VESA: 100 × 100 mm\nDimensões com base (L × A × P): 613,9 × 385,6–515,6 × 239,7 mm\nPeso com base: 4,89 kg\nConsumo típico: 23 W\nAlimentação: 100–240 V, 50/60 Hz; fonte interna\nRecursos: MBR Sync, Low Blue Light, Flicker-Free, Shadow Control, modo mira, Sniper Scope, Low Input Lag, Screen+, G-Menu\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR10\nSincronização: Compatível com NVIDIA G-SYNC\nÁudio: Sem alto-falantes integrados",
+      "fontes": [
+        "https://aoc.portaltpv.com.br/uploads/specifications/2025/11/q27g4f.pdf"
+      ],
+      "pendencias": [
+        "Ficha Brasil tem divergência interna na varredura DP; resolução máxima e conectores indicam DP 1.4/180 Hz. Não usado GtG de página internacional com descrição de outro modelo."
+      ],
+      "situacao": "gravado; API pública igual à proposta; demais campos preservados; comparador conferido"
+    },
+    {
+      "id": 991,
+      "nome": "Monitor AOC 22B30HM23 Full HD 120Hz",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: 22B30HM23\nTela nominal: 21 polegadas conforme título\nResolução: Full HD\nFrequência: 120 Hz",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 22B30HM23\nTela: 21,5 polegadas\nPainel: VA\nResolução: 1920 × 1080 (Full HD)\nProporção: 16:9\nTaxa de atualização: 100 Hz nativos; até 120 Hz em overclock via HDMI; VGA até 75 Hz\nTempo de resposta: 1 ms MPRT\nBrilho típico: 250 cd/m²\nContraste típico: 3000:1\nGama de cores: sRGB 103,4% (valor anunciado)\nConexão: 1 HDMI 1.4; 1 VGA\nAjuste da base: Inclinação -5° a 23°\nMontagem VESA: 100 × 100 mm\nDimensões com base (L × A × P): 493,8 × 379,1 × 169,9 mm\nPeso com base: 2,02 kg\nConsumo típico: inferior a 17 W\nAlimentação: 100–240 V, 50/60 Hz; fonte externa\nRecursos: Adaptive-Sync, Low Blue Mode, Flicker-Free, Screen+, i-Menu\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR Mode (simulação)\nSincronização: Adaptive-Sync\nÁudio: Sem alto-falantes integrados",
+      "fontes": [
+        "https://aoc.portaltpv.com.br/uploads/specifications/2025/06/22b30hm23.pdf"
+      ],
+      "pendencias": [
+        "GtG não informado na fonte brasileira; HDR é simulação, não HDR10."
+      ],
+      "situacao": "gravado; API pública igual à proposta; demais campos preservados; comparador conferido"
+    },
+    {
+      "id": 992,
+      "nome": "Monitor AOC AGON 24G50F 24 Polegadas IPS Full HD 144Hz",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: 24G50F\nTela: 24 polegadas\nPainel: IPS\nResolução: Full HD\nFrequência: 144 Hz\nHDR: HDR10",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 24G50F\nTela: 23,8 polegadas\nPainel: IPS\nResolução: 1920 × 1080 (Full HD)\nProporção: 16:9\nTaxa de atualização: 144 Hz nativos via HDMI ou DisplayPort (ficha Brasil)\nTempo de resposta: 0,5 ms MPRT\nBrilho típico: 300 cd/m²\nContraste típico: 1500:1\nGama de cores: sRGB 126% (valor anunciado)\nConexão: 1 HDMI 1.4; 1 DisplayPort 1.4; saída de áudio\nAjuste da base: Inclinação -5° a 23°\nMontagem VESA: 100 × 100 mm\nDimensões com base (L × A × P): 544 × 418,1 × 175 mm\nPeso com base: 2,49 kg\nConsumo típico: 20 W\nAlimentação: 100–240 V, 50/60 Hz; fonte externa\nRecursos: Low Blue Mode, Flicker-Free, Shadow Control, modo mira, Low Input Lag, Screen+, G-Menu\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR10\nSincronização: Compatível com NVIDIA G-SYNC\nÁudio: Sem alto-falantes integrados",
+      "fontes": [
+        "https://aoc.portaltpv.com.br/uploads/specifications/2025/11/24g50f.pdf"
+      ],
+      "pendencias": [
+        "Variante brasileira 144 Hz e HDMI 1.4, diferente da página estrangeira que indica 180 Hz OC e HDMI 2.0; não transferir os dados internacionais; GtG não confirmado na ficha BR."
+      ],
+      "situacao": "gravado; API pública igual à proposta; demais campos preservados; comparador conferido"
+    },
+    {
+      "id": 993,
+      "nome": "Monitor AOC 22B35HM23 21,5 Polegadas Full HD 120Hz OC",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: 22B35HM23\nTela: 21,5 polegadas\nPainel: VA\nResolução: Full HD\nFrequência: Até 120 Hz em overclock\nTempo de resposta: 1 ms MPRT",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: 22B35HM23\nTela: 21,5 polegadas\nPainel: VA\nResolução: 1920 × 1080 (Full HD)\nProporção: 16:9\nTaxa de atualização: 100 Hz nativos; até 120 Hz em overclock via HDMI; VGA até 75 Hz\nTempo de resposta: 1 ms MPRT\nBrilho típico: 250 cd/m²\nContraste típico: 3000:1\nGama de cores: sRGB 103,4% (valor anunciado)\nConexão: 1 HDMI 1.4; 1 VGA\nAjuste da base: Inclinação -5° a 23°\nMontagem VESA: 100 × 100 mm\nDimensões com base (L × A × P): 493,8 × 379,1 × 169,9 mm\nPeso com base: 2,05 kg\nConsumo típico: inferior a 17 W (ficha Brasil)\nAlimentação: 100–240 V, 50/60 Hz; fonte externa\nRecursos: Adaptive-Sync, Low Blue Mode, Flicker-Free, Screen+, i-Menu\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR Mode (simulação)\nSincronização: Adaptive-Sync\nÁudio: Sem alto-falantes integrados",
+      "fontes": [
+        "https://aoc.portaltpv.com.br/uploads/specifications/2025/06/22b35hm23.pdf"
+      ],
+      "pendencias": [
+        "GtG não informado na ficha Brasil. Consumo conforme ficha Brasil; manual possui medição distinta; HDR simulado."
+      ],
+      "situacao": "gravado; API pública igual à proposta; demais campos preservados; comparador conferido"
+    },
+    {
+      "id": 998,
+      "nome": "Monitor AOC U27B3A 27 Polegadas IPS 4K com Alto-Falantes",
+      "fichaAnterior": "Subcategoria: Monitores\nModelo: U27B3A\nTela: 27 polegadas\nPainel: IPS\nResolução: 3840 x 2160\nÁudio: Alto-falantes integrados",
+      "fichaProposta": "Subcategoria: Monitores\nModelo: U27B3A\nTela: 27 polegadas\nPainel: IPS\nResolução: 3840 × 2160 (4K UHD)\nProporção: 16:9\nTaxa de atualização: 60 Hz\nTempo de resposta: 4 ms (GtG, AOC global)\nBrilho típico: 350 cd/m²\nContraste típico: 1000:1\nGama de cores: sRGB 125,3%; DCI-P3 97% e NTSC 106% (valores anunciados na ficha Brasil)\nConexão: 2 HDMI 2.0; 1 DisplayPort; saída de áudio\nAjuste da base: Inclinação -5° a 23°\nMontagem VESA: 100 × 100 mm\nDimensões com base (L × A × P): 614 × 460 × 229,8 mm\nPeso com base: 4,04 kg\nConsumo típico: 27 W\nAlimentação: 100–240 V, 50/60 Hz; fonte interna\nRecursos: Adaptive-Sync, Low Blue Mode, Flicker-Free, Screen+, i-Menu\nÂngulo de visão anunciado: 178° horizontal/vertical\nSuperfície: antirreflexo\nHDR: HDR10\nSincronização: Adaptive-Sync\nÁudio: 2 alto-falantes de 2 W",
+      "fontes": [
+        "https://aoc.portaltpv.com.br/uploads/specifications/2025/06/u27b3a.pdf",
+        "https://www.aoc.com/pt/monitors/u27b3a"
+      ],
+      "pendencias": [
+        "Versão DisplayPort diverge dentro da própria ficha Brasil (1.2 nos conectores e 1.4 na varredura); publicada somente a existência da entrada. GtG identificado na AOC global."
+      ],
+      "situacao": "gravado; API pública igual à proposta; demais campos preservados; comparador conferido"
+    }
+  ],
+  "verificacao": {
+    "previa": "6 prontos; 0 impedidos",
+    "gravacao": "6 atualizados; 0 impedidos",
+    "api_exata": true,
+    "campos_fora_ficha_preservados": true,
+    "catalogo_total_antes_depois": 1024,
+    "comparador_publico": true,
+    "comparadores": [
+      "https://guia-tech.vercel.app/comparar?ids=923,991,993",
+      "https://guia-tech.vercel.app/comparar?ids=928,992,998"
+    ],
+    "observacao": "Fichas oficiais brasileiras TPV/AOC priorizadas, sem extrapolar variantes regionais. Verificados modelos, tamanhos, frequências, tempos de resposta, conexões, VESA, HDR e áudio em ambas as tabelas. Todos demais campos dos seis registros, preços e links inclusive, iguais antes e depois."
+  }
+}
