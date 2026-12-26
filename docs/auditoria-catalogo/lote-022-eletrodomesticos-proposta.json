@@ -1,0 +1,479 @@
+{
+  "lote": "022",
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ultimo_registro": 64,
+  "produtos_pesquisados_lote": 20,
+  "registros_acumulados_lotes_010_022": 95,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Conector de Edge autorizado indisponível nesta execução agendada; não houve acesso administrativo, backup integral, prévia, gravação ou verificação pós-gravação. Nenhuma rota alternativa para gravação utilizada.",
+  "reconciliacao": "Lote 021 confirmado na branch, 75 registros de pesquisa. 95 é soma de entradas de pesquisa, não total único nem revisão final; conferir interseção com IDs dos 64 verificados (especialmente 768). Não elevar total de produção.",
+  "verificacao_publica": "20 páginas públicas consultadas via busca, parte em cache; ficha observada é resumo, não backup íntegro. Revalidar no ADM antes de gravar. Sem confirmação nova de deploy administrativo ou verificação de comparador pós-gravação.",
+  "orientacao": "Priorizar 010–020 no retorno do acesso. Preservar campos não envolvidos e links/preços. Propostas condicionais não prontas para gravar. Justificar lacunas e não esconder.",
+  "produtos": [
+    {
+      "id": 768,
+      "modelo": "ASRock RX 7600 Challenger 8GB OC RX7600 CL 8GO",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/768",
+      "ficha_publica_observada": "8 GB GDDR6; 128 bits; boost 2695 MHz; 550 W; 8 pinos; 269,2×131,8×40,3 mm",
+      "fontes_oficiais": [
+        "https://oc.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.br.asp"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "RX7600 CL 8GO",
+        "Clock": "base 1770 MHz; jogo 2280 MHz; boost até 2695 MHz",
+        "Velocidade da memória": "18 Gbps",
+        "Saídas": "3 DP 1.4 DSC; 1 HDMI 2.1 VRR",
+        "Interface PCIe": "PCIe 4.0",
+        "Refrigeração": "2 ventoinhas"
+      },
+      "pendencias": [
+        "Confirmar consumo, peso, garantia e se ID já consta nas verificações anteriores."
+      ]
+    },
+    {
+      "id": 767,
+      "modelo": "Mondial PE-38 Master Cooker 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/767",
+      "ficha_publica_observada": "modelo PE-38; tipo panela pressão; 5 L e 900 W só na descrição (cache)",
+      "fontes_oficiais": [
+        "https://www.mondial.com.br/panela-de-pressao-eletrica-mondial-digital-master-cooker-pe-38/p",
+        "https://manuais.emondial.com/Manual-PE-38.pdf"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Voltagem": "220 V (variante ofertada)",
+        "Capacidade": "5 L",
+        "Potência": "900 W",
+        "Cor": "preto/inox",
+        "Programas": 14,
+        "Painel": "digital",
+        "Timer": "até 24 h",
+        "Cuba": "removível antiaderente",
+        "Dimensões": "31,5 A × 33,5 L × 30,5 P cm",
+        "Peso líquido": "4,7 kg",
+        "Cabo": "1,5 m",
+        "Garantia": "12 meses",
+        "Segurança": "aviso sonoro e desligamento automático"
+      },
+      "pendencias": [
+        "Consumo em unidade ambígua no fabricante; pressão nominal não localizada."
+      ]
+    },
+    {
+      "id": 766,
+      "modelo": "Electrolux PCC20 Experience 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/766",
+      "ficha_publica_observada": "Modelo PCC20; 6 L, 1000 W na descrição (cache)",
+      "fontes_oficiais": [
+        "https://loja.electrolux.com.br/panela-de-pressao-eletrica-electrolux-6l-preta-experience-por-rita-lobo-/p",
+        "https://content.electrolux.com.br/brasil/electrolux/pcc20/index.html"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Voltagem": "127 V (variante ofertada)",
+        "Capacidade": "6 L",
+        "Programas": "15 receitas/modos",
+        "Níveis de pressão": 3,
+        "Segurança": "10 dispositivos, travamento automático e aviso sonoro",
+        "Painel": "LED",
+        "Timer": "até 24 h de antecedência",
+        "Cuba": "antiaderente removível",
+        "Acabamento": "aço inox escovado"
+      },
+      "pendencias": [
+        "Potência em watts, dimensões e peso exatos não confirmados na fonte consultada; não replicar promessa sobre lava-louças sem manual."
+      ]
+    },
+    {
+      "id": 765,
+      "modelo": "WAP WPPE3 FW012308 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/765",
+      "ficha_publica_observada": "6 L; 1000 W; 33,3×32,7×30,3 cm; peso 5,18 kg",
+      "fontes_oficiais": [
+        "https://parceiros.wap.ind.br/wap-prosdocimo-wppe3/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "WPPE3 (FW012308)",
+        "Voltagem": "127 V",
+        "Potência": "1000 W",
+        "Frequência": "50/60 Hz",
+        "Peso líquido": "4,5 kg",
+        "Peso bruto": "4,7 kg",
+        "Dimensões": "33,3 C × 32,7 L × 30,3 A cm",
+        "Painel": "touch",
+        "Segurança": "9 dispositivos; aviso sonoro",
+        "Cor": "preto e cinza",
+        "EAN": "7899831344307",
+        "Garantia": "2 anos",
+        "Acessórios": "colher, copo 160 mL, coletor de água, cesto removível e bandeja de vapor"
+      },
+      "pendencias": [
+        "Peso público diverge do fabricante; capacidade útil, pressão nominal e detalhes de programa pendentes."
+      ]
+    },
+    {
+      "id": 764,
+      "modelo": "Mondial Bianca Rice NPE-05-5X branca 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/764",
+      "ficha_publica_observada": "110 V; 5 xícaras; 400 W; 21,5 P×22,5 L×24 A cm; 1,48 kg",
+      "fontes_oficiais": [
+        "https://parceiros.mondial.com.br/panela-eletrica-mondial-npe-05-5x/p",
+        "https://manuais.emondial.com/Manual-NPE-05-5X.pdf"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Voltagem": "127 V (anunciada como 110 V)",
+        "Capacidade": "5 xícaras",
+        "Potência": "400 W",
+        "Dimensões": "21 A × 21 L × 24 P cm",
+        "Peso líquido": "1,4 kg",
+        "Cuba": "revestimento interno",
+        "Cozimento a vapor": "sim",
+        "Acessórios": "colher, copo medidor e acessório para vapor",
+        "Cabo": "1,5 m",
+        "Tomada": "10 A",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Conferir divergência de dimensões e peso antes de substituir; volume em L e tempo máximo não confirmados."
+      ]
+    },
+    {
+      "id": 763,
+      "modelo": "Oster OPAN310-127 Bordô",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/763",
+      "ficha_publica_observada": "1 L; 400 W; 17,5 P×20 L×20 A cm; antiaderente/tampa transparente",
+      "fontes_oficiais": [
+        "https://www.oster.com.br/panela-eletrica-de-arroz-1l-oster-bordo/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "OPAN310-127",
+        "Voltagem": "127 V",
+        "Capacidade": "1 L",
+        "Potência": "400 W",
+        "Dimensões": "20 L × 20 A × 17,5 P cm",
+        "Peso": "1,9 kg",
+        "Garantia": "12 meses",
+        "EAN": "7896098864371",
+        "Recursos": "manter aquecido; tampa de vidro; cozimento a vapor; recipiente antiaderente"
+      },
+      "pendencias": [
+        "Consumo informado de forma ambígua pela fonte, não inserir; conferir quantidade de xícaras e acessórios antes de gravar."
+      ]
+    },
+    {
+      "id": 762,
+      "modelo": "Electrolux ERC10 4330AOBR401 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/762",
+      "ficha_publica_observada": "Modelo 4330AOBR401; destaque aquecimento por indução (cache)",
+      "fontes_oficiais": [
+        "https://loja.electrolux.com.br/panela-de-arroz-eletrica-electrolux-2l-cor-preto-inox-efficient-2-em-1-com-visor-glass-por-rita-lobo--erc10-/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "ERC10 (4330AOBR401)",
+        "Voltagem": "127 V",
+        "Capacidade": "2 L",
+        "Potência": "350 W",
+        "Dimensões": "25,2 A × 26,5 L × 26,2 P cm",
+        "Peso": "2,1 kg",
+        "Painel": "mecânico",
+        "Recursos": "vapor; manter aquecido; desligamento automático; coletor de vapor",
+        "Cabo": "0,9 m, fixo",
+        "Tomada": "3 pinos 10 A",
+        "EAN": "7896347197359"
+      },
+      "pendencias": [
+        "Não há confirmação oficial de indução; revisar destaque. Quantidade exata de xícaras (site usa faixa até 7) pendente."
+      ]
+    },
+    {
+      "id": 761,
+      "modelo": "Elgin Eco III WiFi HJFI09C2WG / HJFE09C2CG",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/761",
+      "ficha_publica_observada": "modelo pares exatos (cache)",
+      "fontes_oficiais": [
+        "https://www.leverosintegra.com.br/download/manuais/Elgin/catalogo-comercial-hw-inverter-eco-3-wifi-elgin-hj.pdf#page=2"
+      ],
+      "estado": "condicional_documento",
+      "dados_propostos": {
+        "Modelo interno": "HJFI09C2WG",
+        "Modelo externo": "HJFE09C2CG",
+        "Capacidade": "9000 BTU/h (2637 W térmicos)",
+        "Ciclo": "frio",
+        "Voltagem": "220 V",
+        "Consumo anual": "327 kWh/ano"
+      },
+      "pendencias": [
+        "Documento de fabricante hospedado por revendedor; cabeçalho cita Eco II, capa Eco III e código conjunto HJFQ; confirmar revisão/etiqueta antes de aplicar. Não converter 850 W/h ambíguos."
+      ]
+    },
+    {
+      "id": 760,
+      "modelo": "LG S3-Q09AA31F Dual Inverter AI Voice",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/760",
+      "ficha_publica_observada": "modelo S3-Q09AA31F (cache)",
+      "fontes_oficiais": [
+        "https://www.lg.com/br/ar-condicionado-residencial/s3-q09aa31f/"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Capacidade": "9000 BTU/h nominal (2010–10000)",
+        "Ciclo": "frio",
+        "Voltagem": "220 V / 60 Hz",
+        "Inverter": "sim",
+        "Refrigerante": "R32",
+        "Potência elétrica de refrigeração": "750 W nominal / 150 W mínima",
+        "Classe energética": "A",
+        "Dimensões interna": "754×308×189 mm (L×A×P)",
+        "Dimensões externa": "717×495×230 mm (L×A×P)",
+        "Peso interno": "7,3 kg",
+        "Peso externo": "20 kg",
+        "Modelo externo": "S3UQ09AA31F",
+        "Wi-Fi": "LG ThinQ",
+        "Recursos": "voz, timer 24 h, controle remoto, limpeza automática, desumidificação",
+        "Ruído interno": "22–38 dB(A), conforme velocidade"
+      },
+      "pendencias": [
+        "Consumo anual e IDRS não confirmados na fonte."
+      ]
+    },
+    {
+      "id": 759,
+      "modelo": "Midea AI Airvolution 38TAVCA12M5 12000 frio",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/759",
+      "ficha_publica_observada": "220 V; 12000 BTU/h; inverter; peso 43 kg e 766,43 kWh/ano",
+      "fontes_oficiais": [
+        "https://castaticstorage.blob.core.windows.net/centralar/mds/manuais/midea/HW%20INVERTER/10105/Manual%20do%20usu%C3%A1rio%20-%20Ar-Condicionado%20Split%20AI%20AirVolution%20Midea.pdf"
+      ],
+      "estado": "condicional_documento",
+      "dados_propostos": {
+        "Refrigerante": "R32",
+        "Modelo externo": "38TAVCA12M5"
+      },
+      "pendencias": [
+        "Manual Midea hospedado por revendedor cita código como exemplo; confirmar modelo interno e tabela específica. Peso total, consumo, classe, dimensões e ruído ainda não validados."
+      ]
+    },
+    {
+      "id": 758,
+      "modelo": "Midea AI Ecomaster 42EZVCA09M5 / 38EZVCA09M5",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/758",
+      "ficha_publica_observada": "pares exatos (cache)",
+      "fontes_oficiais": [
+        "https://www.midea.com/content/dam/midea-aem/br/climatizacao/hiwall/midea-ai-ecomaster/Manual-do-Usu%C3%A1rio-Midea-AI-ECOMASTER.pdf#page=64"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Capacidade": "9000 BTU/h (2,64 kW térmicos)",
+        "Ciclo": "frio",
+        "Voltagem": "220 V monofásico 60 Hz",
+        "Refrigerante": "R32",
+        "Dimensões interna": "723×286×199 mm (L×A×P)",
+        "Dimensões externa": "740×469×252 mm (L×A×P)",
+        "Sistema de expansão": "capilar"
+      },
+      "pendencias": [
+        "Manual indica peso externo 6,9 kg atípico; confirmar ficha/etiqueta antes de incluir. Classe, IDRS, consumo anual, ruído pendentes."
+      ]
+    },
+    {
+      "id": 757,
+      "modelo": "Samsung WindFree AI 12000 frio 220 V R32 sem SKU",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/757",
+      "ficha_publica_observada": "12000 BTU/h; 220 V; 29 P×90 L×30 A cm; 31,2 kg; 488 kWh/ano; Wi-Fi; inverter",
+      "fontes_oficiais": [],
+      "estado": "condicional_sku",
+      "dados_propostos": {},
+      "pendencias": [
+        "Não localizada correspondência inequívoca de modelo; não usar dados de AI Pro QF ou família diferente. Confirmar SKU interno/externo, classe, consumo e peso."
+      ]
+    },
+    {
+      "id": 756,
+      "modelo": "Samsung WindFree AI 18000 frio 220 V R32 sem SKU",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/756",
+      "ficha_publica_observada": "220 V na ficha; 18000 BTU/h no título (cache)",
+      "fontes_oficiais": [
+        "https://shop.samsung.com/br/ar-condicionado-split-samsung-inverter-windfree-ai-18000-branco/p?skuId=12524",
+        "https://www.samsung.com/br/air-conditioners/wall-mount/kit-air-conditioner-split-inverter-windfree-connect-ai-18-000-btus-cold-white-220v-f-ar18dyfabwk/"
+      ],
+      "estado": "condicional_sku",
+      "dados_propostos": {},
+      "pendencias": [
+        "Candidatos oficiais F-AR60F18D1AW e F-AR18DYFABWK: confirmar código ofertado antes de gravar. Não transferir dados entre gerações."
+      ]
+    },
+    {
+      "id": 755,
+      "modelo": "Britânia BAS1450A 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/755",
+      "ficha_publica_observada": "tipo aspirador vertical; modelo BAS1450A (cache)",
+      "fontes_oficiais": [
+        "https://www.britania.com.br/s/?page=26"
+      ],
+      "estado": "sem_fonte_oficial_exata",
+      "dados_propostos": {},
+      "pendencias": [
+        "Listagem indexada confirma 2 em 1 1400 W, mas página atual mudou e manual exacto não localizado. Capacidade divergente em varejistas (0,6 vs 1,1 L), HEPA, cabo, dimensões pendentes; não inserir especificações sem confirmação."
+      ]
+    },
+    {
+      "id": 754,
+      "modelo": "Electrolux STK15 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/754",
+      "ficha_publica_observada": "tipo em branco (cache)",
+      "fontes_oficiais": [
+        "https://loja.electrolux.com.br/aspirador-vertical-com-fio-ultra-electrolux-2-mm-1--stk15-/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Tipo de produto": "aspirador vertical com fio e de mão 2 em 1",
+        "Modelo": "STK15",
+        "Voltagem": "127 V",
+        "Potência": "1450 W",
+        "Capacidade": "1,6 L total",
+        "Filtro": "HEPA",
+        "Cor": "cinza",
+        "Cabo": "6 m",
+        "Acessório": "bocal UltraClean"
+      },
+      "pendencias": [
+        "Dimensões, peso, capacidade útil e código comercial da variante não confirmados."
+      ]
+    },
+    {
+      "id": 753,
+      "modelo": "Philco PAS23 bivolt preto",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/753",
+      "ficha_publica_observada": "bivolt; 29×29×7,8 cm; anticolisão; filtro 'pano'",
+      "fontes_oficiais": [
+        "https://www.philco.com.br/aspirador-robo-philco-3-em-1-com-mop-antiqueda-pas23/p",
+        "https://sac.philco.com.br/catalogos/catalogophilco_casa.pdf#page=13"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "PAS23",
+        "Potência": "35 W",
+        "Capacidade do pó": "400 mL",
+        "Autonomia": "até 90 min",
+        "Tempo de recarga": "4 h",
+        "Peso": "1,65 kg",
+        "Modos": "automático, cantos e espiral",
+        "Recursos": "varre, aspira, passa pano; sensores antiqueda/anticolisão; duas escovas laterais"
+      },
+      "pendencias": [
+        "Filtro 'pano' não é confirmado como tipo de filtro; mop é acessório separado. Dimensões oficiais divergem 286×286×75 mm vs 29×29×7,8 cm; conferir manual."
+      ]
+    },
+    {
+      "id": 752,
+      "modelo": "Xiaomi Robot Vacuum S40C E101 XM865BRA",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/752",
+      "ficha_publica_observada": "520 mL; 30×34×9,7 cm; 3,81 kg; cartucho; LiDAR",
+      "fontes_oficiais": [
+        "https://www.mi.com/br/product/xiaomi-robot-vacuum-s40c/specs/",
+        "https://www.mi.com/br/product/xiaomi-robot-vacuum-s40c/",
+        "https://www.mi.com/global/product/xiaomi-robot-vacuum-s40c/specs/"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "E101",
+        "Dimensões": "340×340×97 mm",
+        "Peso líquido": "3,44 kg",
+        "Potência nominal": "55 W",
+        "Bateria": "2400 mAh (classificada), 2600 mAh (nominal) conforme site global",
+        "Reservatório de pó": "520 mL",
+        "Reservatório de água": "260 mL",
+        "Sucção máxima": "5000 Pa, modo turbo, teste fabricante",
+        "Navegação": "laser LDS",
+        "Recursos": "agendamento, Xiaomi Home, Alexa, Google Assistente, 4 modos de potência",
+        "Base": "E101CDZ, 20 V 0,6 A; 130×121×95 mm"
+      },
+      "pendencias": [
+        "Corrigir dimensões/peso com fonte. Confirmar vínculo SKU XM865BRA e versão local; filtro, autonomia e tempo de recarga pendentes."
+      ]
+    },
+    {
+      "id": 751,
+      "modelo": "WAP Robot W90 Pérola FW010260",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/751",
+      "ficha_publica_observada": "bivolt; 27×28,5×8 cm; 1,81 kg",
+      "fontes_oficiais": [
+        "https://mais.conteudo.wap.ind.br/wap/produtos/aspirador/robo/aspirador_robo_w90_perola_fw010260/arquivos/manual/manual_aspirador_robo_w90_perola.pdf#page=4",
+        "https://parceiros.wap.ind.br/robo-aspirador-de-po-wap-robot-w90-perola/p"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "W90 Pérola FW010260",
+        "Dimensões": "27 C × 28,5 L × 8 A cm",
+        "Peso líquido": "1,2 kg",
+        "Bateria": "Li-ion 2600 mAh, 3,6 V",
+        "Recarga": "4 h",
+        "Capacidade do pó": "250 mL",
+        "Controle": "manual",
+        "Filtro": "lavável",
+        "Recursos": "varre, aspira e passa pano; anticolisão"
+      },
+      "pendencias": [
+        "Peso anterior divergente. Autonomia e potência exatas do Pérola não confirmadas em fonte específica; não transferir de W90 genérico."
+      ]
+    },
+    {
+      "id": 750,
+      "modelo": "Electrolux ERB62 3016AEBR004 branco",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/750",
+      "ficha_publica_observada": "190 mL; 34×34×9,7 cm; peso 4,42 kg; HEPA",
+      "fontes_oficiais": [
+        "https://loja.electrolux.com.br/robo-aspirador-electrolux-4-em-1-wi-fi-experience-ate-1h40-mapeamento-branco--erb62-/p?idsku=310128221"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "ERB62 (3016AEBR004)",
+        "Dimensões": "34×34×9,7 cm",
+        "Peso líquido": "2,93 kg",
+        "Capacidade": "190 mL útil / 478 mL total",
+        "Filtro": "HEPA",
+        "Autonomia": "até 1 h 40 min",
+        "Recarga": "4–6 h",
+        "Bateria": "Li-ion",
+        "Navegação": "laser 360°",
+        "Recursos": "Wi-Fi Electrolux Home, voz Alexa/Google, controle remoto, 3 níveis de sucção e desligado, ajuste de água, mop seco/úmido"
+      },
+      "pendencias": [
+        "Peso anterior divergente; revalidar tipo de capacidade e código comercial na ficha oficial. Potência elétrica (140 W sem distinção) não inserir."
+      ]
+    },
+    {
+      "id": 749,
+      "modelo": "Mondial MPN-01-B Turbo Chef 220 V 1000 W",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/749",
+      "ficha_publica_observada": "2093-02; 2 velocidades; 26 P×27,5 L×40 A cm; 2,33 kg",
+      "fontes_oficiais": [
+        "https://www.mondial.com.br/multiprocessador-turbo-chef-5-em-1-mondial-mpn-01-b/p",
+        "https://manuais.emondial.com/Manual-MPN-01-B.pdf"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "MPN-01-B",
+        "Voltagem": "220 V (variante ofertada)",
+        "Potência": "1000 W",
+        "Velocidades": "2 + turbo/pulsar",
+        "Jarra processador": "3,2 L total / 2 L útil",
+        "Jarra liquidificador": "3 L total / 2,1 L útil",
+        "Lâminas": "inox",
+        "Acessórios": "filtro, lâmina picadora, fatiadora e raladora",
+        "Recursos": "trava, pés antiderrapantes, peças removíveis, jarras sem BPA",
+        "Cabo": "1,5 m"
+      },
+      "pendencias": [
+        "Código 2093-02, dimensões e peso anteriores precisam confirmação específica antes de substituir."
+      ]
+    }
+  ]
+}
