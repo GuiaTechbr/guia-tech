@@ -1,0 +1,141 @@
+{
+  "lote": "014",
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "produtos_pesquisados_lote": 5,
+  "propostas_acumuladas_lotes_010_014": 25,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Sessão administrativa autorizada no Edge indisponível; nenhum acesso alternativo de escrita utilizado.",
+  "orientacao": "Propostas de pesquisa, não aplicar automaticamente. Conferir identidade, valores atuais e chaves da ficha antes de gravar; preservar preço, links, produtos e lacunas. Verificar cada gravação no comparador público. Divergências e dados de outra variante não devem ser publicados como confirmados.",
+  "produtos": [
+    {
+      "id": 823,
+      "modelo": "Electrolux ETS10 127 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/823",
+      "ficha_publica_observada": "Torradeira, Granite Gray, plástico, 32,8 P × 18,4 L × 21,2 A cm.",
+      "fonte_oficial": [
+        "https://loja.electrolux.com.br/kit-cafeteira-e-torradeira-eletrica-electrolux-efficient--ect10-/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "ETS10",
+        "Tensão": "127 V",
+        "Potência": "800 W",
+        "Frequência": "60 Hz",
+        "Dimensões do produto (A × L × P)": "19,1 × 28,3 × 17,1 cm",
+        "Peso": "1,06 kg",
+        "Comprimento do cabo": "0,75 m",
+        "Material": "Plástico com acabamento em aço inox escovado",
+        "Cor": "Granite Gray",
+        "Níveis de tostagem": "8",
+        "Funções": "Descongelar, reaquecer e cancelar",
+        "Aberturas": "Extralargas",
+        "Bandeja de migalhas": "Removível",
+        "Indicadores": "LED branco",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Fonte oficial é kit, porém separa as características da ETS10; não importar código/EAN do kit. Confirmar número de aberturas e código individual da versão 127 V.",
+        "Dimensões atuais diferentes das oficiais; identificar se correspondem à embalagem, sem apagar informação sem justificativa."
+      ]
+    },
+    {
+      "id": 822,
+      "modelo": "Mondial Turbo Premium E-10 bivolt",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/822",
+      "ficha_publica_observada": "Preto, guarda-fio, PP, 19 P × 19,5 L × 27 A cm.",
+      "fonte_oficial": [
+        "https://parceiros.mondial.com.br/extrator-de-sucos-mondial-turbo-premium-e-10/p",
+        "https://colaborador.mondial.com.br/extrator-de-sucos-mondial-turbo-premium-e-10/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "E-10",
+        "Potência": "250 W",
+        "Tensão": "Bivolt 127/220 V",
+        "Capacidade": "1 L",
+        "Cor": "Preto/inox",
+        "Material": "PP e inox",
+        "Rotação": "Dois sentidos",
+        "Cones": "2",
+        "Acessórios": "Jarra com peneira e tampa protetora",
+        "Proteção": "Proteção térmica do motor",
+        "Comprimento do cabo": "1,5 m",
+        "Peso informado pelo fabricante": "2,4 kg",
+        "Limpeza": "Desmontável",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Não confirmado se a seleção de tensão é automática ou manual. Dimensões exatas não confirmadas oficialmente; manter a origem do dado atual identificada como não verificada."
+      ]
+    },
+    {
+      "id": 821,
+      "modelo": "Mondial Turbo Full L-900 FB 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/821",
+      "ficha_publica_observada": "Preto, alça ergonômica, 2,7 L, velocidades múltiplas, 40,5 A × 21 L × 21,5 P cm.",
+      "fonte_oficial": [
+        "https://www.mondial.com.br/liquidificador-turbo-full-mondial-preto-900w-l-900-fb-1/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "L-900 FB",
+        "Tensão": "220 V (versão específica)",
+        "Potência": "900 W",
+        "Velocidades": "5 + pulsar/gelo",
+        "Capacidade total": "2,7 L",
+        "Capacidade útil": "1,75 L",
+        "Jarra": "San Cristal, sem BPA",
+        "Lâminas": "Aço inox",
+        "Acessórios": "Filtro e tampa dosadora",
+        "Recursos": "Autolimpeza e encaixe rápido",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Dimensões públicas e tabela oficial divergem (a tabela lista 26 × 34,8 × 19 cm); confirmar se medidas do produto ou embalagem antes de substituir. Peso de 2,5 kg também precisa dessa distinção; não propor como peso líquido."
+      ]
+    },
+    {
+      "id": 820,
+      "modelo": "Mondial AFN-50-BI 220 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/820",
+      "ficha_publica_observada": "5 L, preto/inox, PP, controle de temperatura e desligamento automático, 33 × 28,5 × 36 cm.",
+      "fonte_oficial": [
+        "https://www.mondial.com.br/fritadeira-sem-oleo-air-fryer-5l-mondial-preto-inox-1900w-afn-50-bi/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "AFN-50-BI",
+        "Tensão": "220 V",
+        "Potência": "1900 W",
+        "Capacidade": "5 L",
+        "Formato do cesto": "Quadrado",
+        "Revestimento do cesto": "Duraflon antiaderente",
+        "Cesto e cuba": "Removíveis",
+        "Temperatura máxima": "200 °C",
+        "Timer": "Até 60 min",
+        "Desligamento automático": "Sim, com alerta",
+        "Painel": "Acabamento inox",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Imagem técnica coincide com dimensões públicas e indica 4,6 kg; tabela oficial indica 36 × 36,5 × 36 cm e 5,25 kg. Confirmar distinção embalagem/produto antes de gravar medidas ou peso. Verificar manual da versão antes de afirmar corrente do plugue."
+      ]
+    },
+    {
+      "id": 819,
+      "modelo": "Elgin Facilita Fry 3,5 L 110 V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/819",
+      "ficha_publica_observada": "Black Piano, 3,5 L, 22,5 P × 25,5 L × 25,5 A cm, controle de temperatura, cronômetro, desligamento automático e programável.",
+      "fonte_oficial": [
+        "https://www.elgin.com.br/fritadeira-air-fryer-facilita-fry-35-litros-1400w-preta-grelha-removivel-fritadeira-air-fryer-facilita-fry-35-litros-220v-1400w-preta-grelha-rem/p"
+      ],
+      "dados_propostos": {
+        "Modelo": "Facilita Fry 3,5 L",
+        "Tensão": "110 V (variante oferecida no seletor oficial; não bivolt)",
+        "Capacidade nominal": "3,5 L"
+      },
+      "pendencias": [
+        "Página abre com título da versão 220 V e seletor 110/220; não transferir potência de 1400 W, dimensões, funções, garantia, peso ou componentes para 110 V sem ficha/manual exato. Código 42AFG3501000 ainda requer confirmação oficial. Conferir significado de 'programável' antes de repetir essa expressão."
+      ]
+    }
+  ]
+}
