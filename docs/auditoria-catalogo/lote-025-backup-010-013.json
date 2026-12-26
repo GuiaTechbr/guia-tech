@@ -1,0 +1,178 @@
+{
+  "lote": "025",
+  "data": "2026-12-26",
+  "estado": "backup_previo_sem_gravacao",
+  "base": "5fea913a3e96bfa914ee8af1e040782f915e276a",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "acesso": "Edge autenticado. Formulário Importar lote revisado disponível no domínio de produção. Limite de 20 produtos.",
+  "catalogo_total": 1024,
+  "ids_unicos_catalogo": 1024,
+  "producao_verificada_antes": 64,
+  "pesquisas_pendentes_antes": 119,
+  "sem_pesquisa_documentada": 841,
+  "novos_ids": 0,
+  "gravacoes": 0,
+  "metodo": "Nome e ficha anterior recuperados das páginas do lote 024 com separadores originais conferidos contra a resposta pública no Edge por comprimento e soma de verificação de nome + LF + fichaTecnica. 20 de 20 correspondências. ASIN identifica o link cadastrado, não comprova a variante. Não guardar links comerciais nem preços aqui. Antes de gravar exigir igualdade literal na prévia.",
+  "produtos": [
+    {
+      "id": 1042,
+      "nome": "Geladeira Consul CRD37MB 332 L 110 V",
+      "fichaAnterior": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Consul\nModelo: CRD37MB\nCapacidade: 332 L\nTensão da oferta: 110 V\nConfiguração: Duplex\nDegelo: Cycle Defrost\nRecursos: Prateleiras removíveis",
+      "asinReferencia": "B0GHYX6PHF",
+      "temShopee": false,
+      "lote": 11
+    },
+    {
+      "id": 1041,
+      "nome": "Geladeira Electrolux IF44S 400 L 110 V",
+      "fichaAnterior": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Electrolux\nModelo: IF44S\nCapacidade: 400 L\nTensão da oferta: 110 V\nConfiguração: Duplex\nDegelo: Frost Free\nRecursos: AutoSense e compressor inverter",
+      "asinReferencia": "B0GXX6MXLL",
+      "temShopee": false,
+      "lote": 10
+    },
+    {
+      "id": 1040,
+      "nome": "Geladeira LG GN-B392PX 395 L 127 V",
+      "fichaAnterior": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: LG\nModelo: GN-B392PX\nCapacidade: 395 L\nTensão da oferta: 127 V\nConfiguração: Duplex\nDegelo: Frost Free\nRecursos: Freezer superior e compressor inverter",
+      "asinReferencia": "B0CN7B2LNK",
+      "temShopee": false,
+      "lote": 11
+    },
+    {
+      "id": 1039,
+      "nome": "Geladeira Consul CRB39MK 337 L 110 V",
+      "fichaAnterior": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Consul\nModelo: CRB39MK\nCapacidade: 337 L\nTensão da oferta: 110 V\nConfiguração: Uma porta\nDegelo: Frost Free\nRecursos: Compartimento Extra Frio",
+      "asinReferencia": "B0GRBH68V5",
+      "temShopee": false,
+      "lote": 11
+    },
+    {
+      "id": 1038,
+      "nome": "Geladeira Hisense RB422 417 L 127 V",
+      "fichaAnterior": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Hisense\nModelo: RB422\nCapacidade: 417 L\nTensão da oferta: 127 V\nConfiguração: Inverse\nDegelo: Frost Free\nRecursos: Freezer inferior e compressor inverter",
+      "asinReferencia": "B0HCPBRCTT",
+      "temShopee": false,
+      "lote": 11
+    },
+    {
+      "id": 1037,
+      "nome": "Geladeira Electrolux TF38S 320 L 220 V",
+      "fichaAnterior": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Electrolux\nModelo: TF38S\nCapacidade: 320 L\nTensão da oferta: 220 V\nConfiguração: Duplex\nDegelo: Frost Free\nRecursos: Portas separadas para refrigerador e freezer",
+      "asinReferencia": "B0FVPZ3GVC",
+      "temShopee": false,
+      "lote": 10
+    },
+    {
+      "id": 1036,
+      "nome": "Geladeira Brastemp BRM46MB 385 L 110 V",
+      "fichaAnterior": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Brastemp\nModelo: BRM46MB\nCapacidade: 385 L\nTensão da oferta: 110 V\nConfiguração: Duplex\nDegelo: Frost Free\nRecursos: Turbo Freezer e Xpert Inverter",
+      "asinReferencia": "B0GFB1RG8B",
+      "temShopee": false,
+      "lote": 11
+    },
+    {
+      "id": 1035,
+      "nome": "Geladeira Electrolux IT70S 480 L Bivolt",
+      "fichaAnterior": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Electrolux\nModelo: IT70S\nCapacidade: 480 L\nTensão da oferta: Bivolt\nConfiguração: Duplex\nDegelo: Frost Free\nRecursos: SmartBivolt e compressor inverter",
+      "asinReferencia": "B0D1YP2X5W",
+      "temShopee": false,
+      "lote": 10
+    },
+    {
+      "id": 1034,
+      "nome": "Geladeira Electrolux IM8S 590 L 127 V",
+      "fichaAnterior": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Electrolux\nModelo: IM8S\nCapacidade: 590 L\nTensão da oferta: 127 V\nConfiguração: Três portas\nDegelo: Frost Free\nRecursos: AutoSense e gaveta HortiNatura",
+      "asinReferencia": "B0B3NM92NN",
+      "temShopee": false,
+      "lote": 10
+    },
+    {
+      "id": 1033,
+      "nome": "Geladeira Electrolux IM7S 480 L 127 V",
+      "fichaAnterior": "Tipo de produto: Geladeira\nSubcategoria: Refrigeração\nMarca: Electrolux\nModelo: IM7S\nCapacidade: 480 L\nTensão da oferta: 127 V\nConfiguração: Três portas\nDegelo: Frost Free\nRecursos: AutoSense e compressor inverter",
+      "asinReferencia": "B0D9P9V38B",
+      "temShopee": false,
+      "lote": 10
+    },
+    {
+      "id": 945,
+      "nome": "Aspirador Vertical Electrolux Ergorapido ERG21 Sem Fio 460ml",
+      "fichaAnterior": "Subcategoria: Aspiradores e Robôs Aspiradores\nTipo de produto: Aspirador vertical sem fio\nModelo: ERG21\nCapacidade: 460ml\nAutonomia: até 21 minutos\nVelocidades: 2\nCarregamento: bivolt",
+      "asinReferencia": "B07Q78BR5M",
+      "temShopee": true,
+      "lote": 12
+    },
+    {
+      "id": 944,
+      "nome": "Aspirador Vertical WAP Eco Rápido Sem Fio 700ml",
+      "fichaAnterior": "Subcategoria: Aspiradores e Robôs Aspiradores\nTipo de produto: Aspirador vertical sem fio\nModelo: Eco Rápido\nCapacidade: 700ml\nAutonomia: até 40 minutos\nVelocidades: 2\nAlimentação: bateria; carregador bivolt",
+      "asinReferencia": "B0CJYJH5TD",
+      "temShopee": true,
+      "lote": 12
+    },
+    {
+      "id": 943,
+      "nome": "Aspirador Vertical Oster White Duo Clean OASP645 Sem Fio 2 em 1",
+      "fichaAnterior": "Subcategoria: Aspiradores e Robôs Aspiradores\nTipo de produto: Aspirador vertical sem fio\nModelo: OASP645\nAutonomia: até 25 minutos\nBateria: lítio 11,1V\nVelocidades: 2\nFiltro: HEPA",
+      "asinReferencia": "B09NCKBNWG",
+      "temShopee": true,
+      "lote": 12
+    },
+    {
+      "id": 942,
+      "nome": "Cafeteira Arno Dolce Gusto Genio S Plus DGS2 110V",
+      "fichaAnterior": "Subcategoria: Cafeteiras\nTipo de produto: Cafeteira de cápsulas\nModelo: Genio S Plus DGS2\nCódigo: PJ3408B1\nVoltagem: 110 V\nSistema de cápsulas: Nescafé Dolce Gusto\nAjustes de temperatura: 4\nFunções: XL, Espresso Boost e Eco",
+      "asinReferencia": "B08J89FSXX",
+      "temShopee": true,
+      "lote": 12
+    },
+    {
+      "id": 941,
+      "nome": "Cafeteira Nespresso Pixie Redesign de Cápsulas 110V",
+      "fichaAnterior": "Subcategoria: Cafeteiras\nTipo de produto: Cafeteira de cápsulas\nModelo: Pixie Redesign\nVoltagem: 110 V conforme oferta\nSistema: Nespresso\nOperação: Cápsulas",
+      "asinReferencia": "B0DDZPQ3C9",
+      "temShopee": true,
+      "lote": 12
+    },
+    {
+      "id": 940,
+      "nome": "Cafeteira TRES Passione de Cápsulas 700ml 127V",
+      "fichaAnterior": "Subcategoria: Cafeteiras\nTipo de produto: Cafeteira de cápsulas\nModelo: Passione\nVoltagem: 127 V\nCapacidade: 700 ml\nSistema de cápsulas: TRES 3 Corações\nExtração: Multipressão",
+      "asinReferencia": "B08S1HB8G9",
+      "temShopee": false,
+      "lote": 13
+    },
+    {
+      "id": 827,
+      "nome": "MONDIAL Panela Elétrica Redonda, Vermelho, 1200W, 110V - PE-28",
+      "fichaAnterior": "Tipo de produto: Panela elétrica\nSubcategoria: Cozinha\nTipo: Panela elétrica\nMarca: MONDIAL\nCapacidade: 3 Litros\nMaterial: PP\nCor: Vermelho\nTipo de Acabamento: Antiaderente",
+      "asinReferencia": "B077T8KF3R",
+      "temShopee": false,
+      "lote": 13
+    },
+    {
+      "id": 826,
+      "nome": "Philco Grill PGR21PI Preto/Inox 1000W",
+      "fichaAnterior": "Tipo de produto: Grill\nSubcategoria: Cozinha\nTipo: Grill\nCaracterística Especial: Grill, Sanduicheira\nCor: CINZA - INOX\nMaterial: Aço inoxidável\nMarca: PHILCO\nDimensões do produto: 22P x 99L x 26,6A centímetros",
+      "asinReferencia": "B0B7K8JCL6",
+      "temShopee": false,
+      "lote": 13
+    },
+    {
+      "id": 825,
+      "nome": "Panificadora Automática Master Bread, Mondial, 700W, 220V - NPF-53",
+      "fichaAnterior": "Tipo de produto: Panificadora\nSubcategoria: Cozinha\nTipo: Panificadora\nTensão: 220 Volts\nCor: Preto\nPeso do produto: 4,41 g\nDimensões do produto: 33,5P x 28L x 29,5A centímetros\nMaterial: PP e Metal",
+      "asinReferencia": "B07L8X97SR",
+      "temShopee": false,
+      "lote": 13
+    },
+    {
+      "id": 824,
+      "nome": "Mixer Misturador Multiuso Electrolux 3 em 1 400W 2 velocidades 3 acessórios mini processador capacidade resistente temperatura 600ml livre BPA EIB10 preto 127v",
+      "fichaAnterior": "Tipo de produto: Mixer\nSubcategoria: Cozinha\nTipo: Mixer\nMarca: Electrolux\nCor: Cinza\nCaracterística Especial: Multiuso\nCapacidade: 600 Millilitros\nDimensões do produto: 5,5P x 9,1L x 40,1A centímetros",
+      "asinReferencia": "B09B2M8N4T",
+      "temShopee": false,
+      "lote": 13
+    }
+  ]
+}
