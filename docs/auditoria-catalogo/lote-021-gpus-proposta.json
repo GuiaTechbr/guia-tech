@@ -1,0 +1,642 @@
+{
+  "lote": "021",
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "produtos_pesquisados_lote": 20,
+  "registros_acumulados_lotes_010_021": 75,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Sessão Edge autorizada confirmada anteriormente, mas notebook/conector local indisponível nesta execução; nenhuma tentativa por outra sessão. Sem acesso à prévia, não houve gravação. Trabalhar na documentação permitida.",
+  "verificacao_publica": "20 páginas individuais públicas consultadas; 780, 773, 771 e 770 com cache anterior. Fichas apresentadas são resumo do que está visível, não backup íntegro; antes da futura gravação, obter a ficha anterior integral e prévia do ADM. Sem verificação pós-gravação.",
+  "orientacao": "Priorizar lote 010–020 quando acesso retornar; aplicar apenas revisões com modelo exato e fonte integral validada. Não excluir, alterar preço/link ou ocultar campos pendentes. Nos registros condicionais os dados são da variante candidata, não autorização para gravar.",
+  "produtos": [
+    {
+      "id": 788,
+      "modelo": "PCYES GTX 1660 SUPER PA1660S6GR6DF",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/788",
+      "ficha_publica_observada": {
+        "GPU": "GTX1660 SUPER",
+        "Marca": "PCYES",
+        "Memória de vídeo": "6 GB",
+        "Saídas": "DVI, DP, HDMI"
+      },
+      "fontes_oficiais": [
+        "https://www.pcyes.com.br/page/home-page-graph",
+        "https://dev.pcyes.com.br/placa-de-video-gtx-1660-super-gddr6-6gb-192-bits-full-size-dual-fan-pa1660s6gr6df-146131-pcyes"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "PA1660S6GR6DF",
+        "GPU": "GeForce GTX 1660 SUPER",
+        "Memória de vídeo": "6 GB GDDR6",
+        "Interface da memória": "192 bits",
+        "Clock": "base 1530 MHz; boost 1800 MHz",
+        "Núcleos CUDA": 1408,
+        "Interface PCIe": "PCIe 3.0",
+        "Saídas": "1 DP; 1 HDMI; 1 DVI",
+        "Fonte recomendada": "450 W",
+        "Refrigeração": "2 ventoinhas",
+        "DirectX": "12",
+        "OpenGL": "4.6",
+        "Garantia do fabricante": "2 anos"
+      },
+      "pendencias": [
+        "Dimensões, consumo, velocidade da memória e versões das saídas não confirmados."
+      ]
+    },
+    {
+      "id": 787,
+      "modelo": "ZOTAC RTX 5090 SOLID; candidato ZT-B50900D-10P",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/787",
+      "ficha_publica_observada": {
+        "GPU": "RTX 5090",
+        "Marca": "ZOTAC",
+        "Memória de vídeo": "32 GB",
+        "Saídas": "DP, HDMI"
+      },
+      "fontes_oficiais": [
+        "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5090/Brochure/ZT-B50900D-10P-brochure.pdf#page=1"
+      ],
+      "estado": "condicional_sku",
+      "dados_propostos": {
+        "Modelo": "ZT-B50900D-10P",
+        "GPU": "GeForce RTX 5090",
+        "Memória de vídeo": "32 GB GDDR7",
+        "Interface da memória": "512 bits",
+        "Clock": "boost 2407 MHz",
+        "Núcleos CUDA": 21760,
+        "Velocidade da memória": "28 Gbps",
+        "Interface PCIe": "PCIe 5.0 x16",
+        "Saídas": "3 DP 2.1b; 1 HDMI 2.1b",
+        "Fonte recomendada": "1000 W",
+        "Dimensões": "329,7 × 137,8 × 67,8 mm",
+        "Consumo máximo": "575 W",
+        "Alimentação": "1 × 12V-2x6",
+        "Telas simultâneas": 4
+      },
+      "pendencias": [
+        "Confirmar SKU na oferta brasileira (ASIN B0F1ZLXNJS associado ao modelo por fonte secundária); não aplicar dados de variante até essa confirmação."
+      ],
+      "fonte_identificacao_secundaria": "https://dgxtech.com/sales/zotac-gaming-geforce-rtx-5090-solid-32gb-gddr7-reflex-2-rtx-ai-dlss4"
+    },
+    {
+      "id": 786,
+      "modelo": "MSI RTX 5060 Ti 8G VENTUS 2X OC PLUS 912-V536-023",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/786",
+      "ficha_publica_observada": {
+        "GPU": "RTX 5060TI",
+        "Marca": "MSI",
+        "Memória de vídeo": "8 GB",
+        "Saídas": "HDMI"
+      },
+      "fontes_oficiais": [
+        "https://br.msi.com/Graphics-Card/GeForce-RTX-5060-Ti-8G-VENTUS-2X-OC-PLUS/Specification",
+        "https://us-store.msi.com/Graphics-Cards/NVIDIA-GPU/RTX-5060-Ti-8G-VENTUS-2X-OC-PLUS"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "RTX 5060 Ti 8G VENTUS 2X OC PLUS",
+        "GPU": "GeForce RTX 5060 Ti",
+        "Memória de vídeo": "8 GB GDDR7",
+        "Interface da memória": "128 bits",
+        "Clock": "boost 2602 MHz; modo MSI Center 2617 MHz",
+        "Núcleos CUDA": 4608,
+        "Velocidade da memória": "28 Gbps",
+        "Interface PCIe": "PCIe 5.0 x16 (usa x8)",
+        "Saídas": "3 DP 2.1b; 1 HDMI 2.1b",
+        "Dimensões": "227 × 127 × 41 mm",
+        "Consumo": "180 W",
+        "Alimentação": "1 × 8 pinos",
+        "Telas simultâneas": 4,
+        "Resolução máxima": "7680 × 4320"
+      },
+      "pendencias": [
+        "Fonte recomendada e peso aparecem TBD no site brasileiro; loja oficial EUA lista 600 W, não transferir garantia/peso regional."
+      ]
+    },
+    {
+      "id": 785,
+      "modelo": "PCYES RTX 3050 Edge White PVRTX30506WTPE",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/785",
+      "ficha_publica_observada": {
+        "GPU": "RTX 3060 (erro)",
+        "Marca": "PCYES",
+        "Memória de vídeo": "6 sem unidade",
+        "Saídas": "HDMI e DP"
+      },
+      "fontes_oficiais": [
+        "https://www.pcyes.com.br/placa-de-video-gpu-nvidia-geforce-rtx-3050-6gb-gddr6-96bit-edge-white-pvrtx30506wtpe-268918"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "PVRTX30506WTPE",
+        "GPU": "GeForce RTX 3050",
+        "Memória de vídeo": "6 GB GDDR6",
+        "Interface da memória": "96 bits",
+        "Núcleos CUDA": 2304,
+        "Arquitetura": "Ampere",
+        "Cor": "branco",
+        "Iluminação": "RGB Rainbow",
+        "Garantia do fabricante": "2 anos"
+      },
+      "pendencias": [
+        "Corrigir também destaques com RTX 3060 incorreto. Fonte usa 'clock base: 1042~1470 MHz' sem distinguir boost; não extrapolar. Saídas, alimentação, dimensões, consumo não confirmados."
+      ],
+      "prioridade": "alta"
+    },
+    {
+      "id": 784,
+      "modelo": "VXPRO GTX 750 Ti 4 GB GDDR5",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/784",
+      "ficha_publica_observada": {
+        "GPU": "GTX 750 TI",
+        "Marca": "VX PRO",
+        "Memória de vídeo": "4 GB",
+        "Saídas": "HDMI, DVI, VGA"
+      },
+      "fontes_oficiais": [],
+      "estado": "sem_fonte_oficial_exata",
+      "dados_propostos": {},
+      "pendencias": [
+        "Não localizada ficha oficial da placa e SKU exato; varejistas mencionam 4 GB GDDR5/128 bits, mas não transferir. Barramento, clock, portas, consumo, dimensões, garantia pendentes."
+      ],
+      "fonte_secundaria": "https://www.magazinevoce.com.br/magazinescmarketplace/placa-de-video-vxpro-nvidia-geforce-gtx-750-ti-4gb-gddr5-128-bits/p/ghjab08gdj/in/pcvd/"
+    },
+    {
+      "id": 783,
+      "modelo": "PCYES RTX 2060 SUPER 8 GB; candidato PA2060SRTX25608G6FS",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/783",
+      "ficha_publica_observada": {
+        "GPU": "RTX 2060 (sem SUPER)",
+        "Marca": "PCYES",
+        "Memória de vídeo": "8 GB",
+        "Saídas": "DVI, DP, HDMI"
+      },
+      "fontes_oficiais": [
+        "https://www.pcyes.com.br/gpu-rtx-2060-super-gddr6-8gb-256bit-graffiti-series-pa2060srtx25608g6fs"
+      ],
+      "estado": "condicional_sku",
+      "dados_propostos": {},
+      "pendencias": [
+        "Título e ficha/destaques divergem sobre GPU SUPER; fonte oficial confirma candidato RTX 2060 SUPER GDDR6 8 GB 256 bits, porém ASIN B0HBRSMPVN sem vínculo público verificável com SKU. Confirmar modelo antes de corrigir. Saídas específicas, clock, dimensões, alimentação pendentes."
+      ],
+      "prioridade": "alta"
+    },
+    {
+      "id": 782,
+      "modelo": "Gigabyte RTX 5060 WINDFORCE OC 8G",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/782",
+      "ficha_publica_observada": {
+        "GPU": "RTX 5060",
+        "Marca": "GIGABYTE",
+        "Memória de vídeo": "8 GB",
+        "Saídas": "DP (incompleta)"
+      },
+      "fontes_oficiais": [
+        "https://www.gigabyte.com/sg/Graphics-Card/GV-N5060WF2OC-8GD/sp"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "GV-N5060WF2OC-8GD",
+        "GPU": "GeForce RTX 5060",
+        "Memória de vídeo": "8 GB GDDR7",
+        "Interface da memória": "128 bits",
+        "Clock": "2512 MHz",
+        "Núcleos CUDA": 3840,
+        "Velocidade da memória": "28 Gbps",
+        "Interface PCIe": "PCIe 5.0",
+        "Saídas": "3 DP 2.1b; 1 HDMI 2.1b",
+        "Fonte recomendada": "550 W",
+        "Dimensões": "199 × 116 × 40 mm",
+        "Resolução máxima": "7680 × 4320",
+        "Telas simultâneas": 4,
+        "Alimentação": "1 × 8 pinos"
+      },
+      "pendencias": [
+        "Consumo da placa, peso e garantia local não confirmados."
+      ]
+    },
+    {
+      "id": 781,
+      "modelo": "MSI GT 1030 4GD4 LP OC",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/781",
+      "ficha_publica_observada": {
+        "GPU": "GT 1030",
+        "Marca": "MSI",
+        "Memória de vídeo": "4 GB",
+        "Saídas": "DP, HDMI"
+      },
+      "fontes_oficiais": [
+        "https://www.msi.com/Graphics-Card/GeForce-GT-1030-4GD4-LP-OC/Specification"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "GT 1030 4GD4 LP OC",
+        "GPU": "GeForce GT 1030",
+        "Memória de vídeo": "4 GB DDR4",
+        "Interface da memória": "64 bits",
+        "Clock": "boost 1430 MHz",
+        "Núcleos CUDA": 384,
+        "Velocidade da memória": "2100 MHz",
+        "Interface PCIe": "PCIe 3.0 x16 (usa x4)",
+        "Saídas": "1 DP 1.4a; 1 HDMI 2.0b",
+        "Fonte recomendada": "300 W",
+        "Dimensões": "150 × 69 × 19 mm",
+        "Consumo": "20 W",
+        "Peso da placa": "131 g",
+        "Telas simultâneas": 2,
+        "DirectX": "12",
+        "OpenGL": "4.5"
+      },
+      "pendencias": [
+        "A ficha oficial de especificações diz DDR4; título do GuiaTech tem erro GDRR4. Loja oficial EUA apresenta GDDR4, discrepância a manter documentada; não transferir garantia regional."
+      ]
+    },
+    {
+      "id": 780,
+      "modelo": "MSI RTX 3050 6 GB; candidato VENTUS 2X 6G OC",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/780",
+      "ficha_publica_observada": {
+        "GPU": "RTX 3050",
+        "Marca": "MSI",
+        "Memória de vídeo": "6.0 sem unidade",
+        "Saídas": "HDMI e DP"
+      },
+      "fontes_oficiais": [
+        "https://br.msi.com/Graphics-Card/GeForce-RTX-3050-VENTUS-2X-6G-OC/Specification",
+        "https://storage-asset.msi.com/datasheet/vga/us/GeForce-RTX-3050-VENTUS-2X-6G-OC.pdf#page=1"
+      ],
+      "estado": "condicional_sku",
+      "dados_propostos": {
+        "Modelo": "VENTUS 2X 6G OC",
+        "GPU": "GeForce RTX 3050",
+        "Memória de vídeo": "6 GB GDDR6",
+        "Interface da memória": "96 bits",
+        "Clock": "boost 1492 MHz",
+        "Núcleos CUDA": 2304,
+        "Velocidade da memória": "14 Gbps",
+        "Interface PCIe": "PCIe 4.0 x16 (usa x8)",
+        "Saídas": "1 DP 1.4a; 2 HDMI 2.1",
+        "Fonte recomendada": "300 W",
+        "Dimensões": "189 × 109 × 42 mm",
+        "Consumo": "70 W",
+        "Peso da placa": "381 g",
+        "Telas simultâneas": 3
+      },
+      "pendencias": [
+        "ASIN B0CSPNYB42 associado ao VENTUS por duas fontes secundárias; conferir SKU exato antes da gravação. Página pública em cache anterior."
+      ],
+      "fontes_identificacao_secundaria": [
+        "https://pricehistory.app/p/msi-geforce-rtx-050-ventus-2x-6g-pBntipce",
+        "https://avahit.com/p/msi-geforce-rtx-3050-ventus-2x-6g-oc-b0cspnyb42"
+      ]
+    },
+    {
+      "id": 779,
+      "modelo": "VXPRO GeForce 210 1GB DDR3",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/779",
+      "ficha_publica_observada": {
+        "GPU": "GeForce 210",
+        "Marca": "VXPRO",
+        "Memória de vídeo": "1 GB",
+        "Saídas": "VGA, DVI, HDMI"
+      },
+      "fontes_oficiais": [],
+      "estado": "sem_fonte_oficial_exata",
+      "dados_propostos": {},
+      "pendencias": [
+        "Não localizada ficha oficial desse fabricante/variante. SKU VXG210LP-1GD3 candidato de varejista, não confirmado; dados de clock, CUDA, barramento, tipo memória, portas, consumo e garantia pendentes."
+      ],
+      "fonte_secundaria": "https://www.r2computadores.com.br/placa-de-video-geforce-g-210-1gb-vxpro-vxg210lp-1gd3"
+    },
+    {
+      "id": 778,
+      "modelo": "Gigabyte RTX 5060 Ti WINDFORCE 8G",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/778",
+      "ficha_publica_observada": {
+        "GPU": "RTX 5060 Ti",
+        "Marca": "GIGABYTE",
+        "Memória de vídeo": "8 GB",
+        "Saídas": "DP (incompleta)"
+      },
+      "fontes_oficiais": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N506TWF2-8GD/sp"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "GV-N506TWF2-8GD",
+        "GPU": "GeForce RTX 5060 Ti",
+        "Memória de vídeo": "8 GB GDDR7",
+        "Interface da memória": "128 bits",
+        "Clock": "2572 MHz",
+        "Núcleos CUDA": 4608,
+        "Velocidade da memória": "28 Gbps",
+        "Interface PCIe": "PCIe 5.0",
+        "Saídas": "3 DP 2.1b; 1 HDMI 2.1b",
+        "Fonte recomendada": "650 W",
+        "Dimensões": "208 × 120 × 40 mm",
+        "Resolução máxima": "7680 × 4320",
+        "Telas simultâneas": 4,
+        "Alimentação": "1 × 8 pinos"
+      },
+      "pendencias": [
+        "Consumo, peso e garantia local não confirmados."
+      ]
+    },
+    {
+      "id": 777,
+      "modelo": "MSI RTX 5060 Ti 16G SHADOW 2X OC PLUS",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/777",
+      "ficha_publica_observada": {
+        "GPU": "RTX 5060 Ti",
+        "Marca": "MSI",
+        "Memória de vídeo": "16 GB",
+        "Saídas": "DP, HDMI"
+      },
+      "fontes_oficiais": [
+        "https://br.msi.com/Graphics-Card/GeForce-RTX-5060-Ti-16G-SHADOW-2X-OC-PLUS/Specification"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "RTX 5060 Ti 16G SHADOW 2X OC PLUS",
+        "GPU": "GeForce RTX 5060 Ti",
+        "Memória de vídeo": "16 GB GDDR7",
+        "Interface da memória": "128 bits",
+        "Clock": "boost 2602 MHz; modo MSI Center 2617 MHz",
+        "Núcleos CUDA": 4608,
+        "Velocidade da memória": "28 Gbps",
+        "Interface PCIe": "PCIe 5.0 x16 (usa x8)",
+        "Saídas": "3 DP 2.1b; 1 HDMI 2.1b",
+        "Fonte recomendada": "600 W",
+        "Dimensões": "226 × 126 × 41 mm",
+        "Resolução máxima": "7680 × 4320",
+        "Telas simultâneas": 4,
+        "Alimentação": "1 × 8 pinos",
+        "Consumo": "180 W",
+        "Peso da placa": "578 g"
+      },
+      "pendencias": [
+        "Garantia local não confirmada."
+      ]
+    },
+    {
+      "id": 776,
+      "modelo": "CLANM GT730 CL-GT730LP-2GD3-A",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/776",
+      "ficha_publica_observada": {
+        "GPU": "GT 730",
+        "Marca": "CLANM",
+        "Memória de vídeo": "4 GB",
+        "Saídas": "HDMI, VGA"
+      },
+      "fontes_oficiais": [],
+      "estado": "sem_fonte_oficial_exata",
+      "dados_propostos": {},
+      "pendencias": [
+        "Não localizada documentação oficial deste SKU; referência do código contém 2GD3 e anúncio diz 4 GB; não inferir capacidade pelo código. Varejista não substitui fonte oficial, manter lacunas de memória, modelo, clock, CUDA, saídas e alimentação até confirmação."
+      ],
+      "fontes_secundarias": [
+        "https://www.kabum.com.br/produto/742058/placa-de-video-nvidia-geforce-gt730-4gb-ddr3-128bit-clanm",
+        "https://www.cartuchofacil.com.br/informatica/placa-de-video/placa-de-video-nvidia-geforce-gt730-4gb-ddr3-128bit-hdmihdmivga-clanm"
+      ]
+    },
+    {
+      "id": 775,
+      "modelo": "ZOTAC RTX 5060 Twin Edge OC ZT-B50600H-10M",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/775",
+      "ficha_publica_observada": {
+        "GPU": "RTX 5060",
+        "Marca": "ZOTAC",
+        "Memória de vídeo": "8 GB",
+        "Saídas": "HDMI (incompleta)"
+      },
+      "fontes_oficiais": [
+        "https://www.zotac.com/br/product/graphics_card/zotac-gaming-geforce-rtx-5060-twin-edge-oc"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "ZT-B50600H-10M",
+        "GPU": "GeForce RTX 5060",
+        "Memória de vídeo": "8 GB GDDR7",
+        "Saídas": "3 DP 2.1b UHBR20; HDMI 2.1b",
+        "Fonte recomendada": "550 W",
+        "Dimensões": "220,5 × 120,25 × 41,6 mm",
+        "Alimentação": "1 × 8 pinos",
+        "Arquitetura": "Blackwell"
+      },
+      "pendencias": [
+        "Página integral não abre, resultado indexado oficial indica campos acima; confirmar ficha completa antes de aplicar. PDF com nome de OC mas conteúdo Twin Edge sem OC é inconsistente: não usar clock, CUDA, consumo ou barramento a partir dele."
+      ]
+    },
+    {
+      "id": 774,
+      "modelo": "Gigabyte Radeon RX 9050 GAMING OC 8G",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/774",
+      "ficha_publica_observada": {
+        "GPU": "Radeon 9050",
+        "Marca": "GIGABYTE",
+        "Memória de vídeo": "8 GB",
+        "Saídas": "DP, HDMI"
+      },
+      "fontes_oficiais": [
+        "https://www.gigabyte.com/br/Graphics-Card/GV-R9050GAMING-OC-8GD/sp"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "GV-R9050GAMING OC-8GD",
+        "GPU": "AMD Radeon RX 9050",
+        "Memória de vídeo": "8 GB GDDR6",
+        "Interface da memória": "128 bits",
+        "Clock de jogo": "até 2260 MHz",
+        "Clock boost": "até 2760 MHz",
+        "Processadores de fluxo": 1024,
+        "Velocidade da memória": "18 Gbps",
+        "Interface PCIe": "PCIe 5.0",
+        "Saídas": "2 DP 2.1a; 1 HDMI 2.1b",
+        "Telas simultâneas": 3,
+        "Resolução máxima": "7680 × 4320",
+        "Fonte recomendada": "450 W",
+        "Alimentação": "1 × 8 pinos",
+        "Dimensões": "280 × 117 × 40 mm"
+      },
+      "pendencias": [
+        "Consumo, peso e garantia local não confirmados."
+      ]
+    },
+    {
+      "id": 773,
+      "modelo": "Gainward RTX 5060 Ghost NE75060019P1-GB2063B",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/773",
+      "ficha_publica_observada": {
+        "GPU": "RTX 5060",
+        "Marca": "Gainward",
+        "Memória de vídeo": "8 GB",
+        "Saídas": "ausente na leitura pública"
+      },
+      "fontes_oficiais": [
+        "https://www.gainward.com/main/vgapro.php?id=1250&lang=en"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "NE75060019P1-GB2063B",
+        "GPU": "GeForce RTX 5060",
+        "Memória de vídeo": "8 GB GDDR7",
+        "Interface da memória": "128 bits",
+        "Clock": "boost 2497 MHz",
+        "Velocidade da memória": "28 Gbps",
+        "Interface PCIe": "PCIe 5.0",
+        "Saídas": "3 DP 2.1b; 1 HDMI 2.1b",
+        "Dimensões": "262,1 × 126,3 × 40,1 mm",
+        "Alimentação": "1 × 8 pinos",
+        "Refrigeração": "2 ventoinhas; 2 slots",
+        "Largura de banda": "448 GB/s"
+      },
+      "pendencias": [
+        "Fonte recomendada, consumo, CUDA, garantia local não confirmados nessa ficha. Página pública em cache anterior; não confundir Ghost OC (código diferente)."
+      ]
+    },
+    {
+      "id": 772,
+      "modelo": "MSI GeForce RTX 5060 8G VENTUS 2X OC",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/772",
+      "ficha_publica_observada": {
+        "GPU": "RTX 5060",
+        "Marca": "MSI",
+        "Memória de vídeo": "8 GB",
+        "Saídas": "HDMI, DP"
+      },
+      "fontes_oficiais": [
+        "https://br.msi.com/Graphics-Card/GeForce-RTX-5060-8G-VENTUS-2X-OC/Specification",
+        "https://us-store.msi.com/GeForce-RTX-5060-8G-VENTUS-2X-OC"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "RTX 5060 8G VENTUS 2X OC",
+        "GPU": "GeForce RTX 5060",
+        "Memória de vídeo": "8 GB GDDR7",
+        "Interface da memória": "128 bits",
+        "Clock": "boost 2527 MHz; modo MSI Center 2535 MHz",
+        "Núcleos CUDA": 3840,
+        "Velocidade da memória": "28 Gbps",
+        "Interface PCIe": "PCIe 5.0 x16 (usa x8)",
+        "Saídas": "3 DP 2.1b; 1 HDMI 2.1b",
+        "Fonte recomendada": "550 W",
+        "Dimensões": "197 × 120 × 41 mm",
+        "Resolução máxima": "7680 × 4320",
+        "Telas simultâneas": 4,
+        "Alimentação": "1 × 8 pinos",
+        "Consumo": "145 W",
+        "Peso da placa": "511 g"
+      },
+      "pendencias": [
+        "Garantia local não confirmada."
+      ]
+    },
+    {
+      "id": 771,
+      "modelo": "PCYES Radeon RX 550 Edge Dual Fan PVEX5504GBDF",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/771",
+      "ficha_publica_observada": {
+        "GPU": "RX 550",
+        "Marca": "PCYES",
+        "Memória de vídeo": "4.0 sem unidade",
+        "Saídas": "ausente na leitura pública"
+      },
+      "fontes_oficiais": [
+        "https://www.pcyes.com.br/page/home-page-graph",
+        "https://dev.pcyes.com.br/placa-de-video-rx-550-4gb-gddr5-128-bits-dual-fan-projeto-edge-pvex5504gbdf-202279-pcyes"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "PVEX5504GBDF",
+        "GPU": "AMD Radeon RX 550",
+        "Memória de vídeo": "4 GB GDDR5",
+        "Interface da memória": "128 bits",
+        "Clock núcleo": "1183 MHz",
+        "Clock memória": "6000 MHz",
+        "Largura de banda": "96 GB/s",
+        "Interface PCIe": "PCIe 3.0 x8",
+        "Saídas": "DP, HDMI, DVI",
+        "Telas simultâneas": 3,
+        "Consumo típico": "50 W",
+        "Fonte recomendada": "400 W",
+        "Refrigeração": "2 ventoinhas",
+        "Garantia do fabricante": "2 anos"
+      },
+      "pendencias": [
+        "Versões/quantidade das saídas, dimensões e núcleos não confirmados. Campo de teste '5GB' no domínio dev contradiz especificação principal e código; não usar. Página pública em cache anterior."
+      ]
+    },
+    {
+      "id": 770,
+      "modelo": "MSI RTX 3050 LP 6G OC",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/770",
+      "ficha_publica_observada": {
+        "GPU": "RTX 3050",
+        "Marca": "MSI",
+        "Memória de vídeo": "6 GB",
+        "Saídas": "HDMI, DP"
+      },
+      "fontes_oficiais": [
+        "https://br.msi.com/Graphics-Card/GeForce-RTX-3050-LP-6G-OC/Specification"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "RTX 3050 LP 6G OC",
+        "GPU": "GeForce RTX 3050",
+        "Memória de vídeo": "6 GB GDDR6",
+        "Interface da memória": "96 bits",
+        "Clock": "boost 1492 MHz",
+        "Núcleos CUDA": 2304,
+        "Velocidade da memória": "14 Gbps",
+        "Interface PCIe": "PCIe 4.0 x16 (usa x8)",
+        "Saídas": "1 DP 1.4a; 2 HDMI 2.1",
+        "Fonte recomendada": "300 W",
+        "Dimensões": "174 × 69 × 42 mm",
+        "Consumo": "70 W",
+        "Peso da placa": "311 g",
+        "Telas simultâneas": 3,
+        "Resolução máxima": "7680 × 4320",
+        "Formato": "perfil baixo"
+      },
+      "pendencias": [
+        "Garantia local não confirmada. Página de catálogo em cache anterior."
+      ]
+    },
+    {
+      "id": 769,
+      "modelo": "Gigabyte RTX 5060 EAGLE OC 8G",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/769",
+      "ficha_publica_observada": {
+        "GPU": "RTX 5060",
+        "Marca": "GIGABYTE",
+        "Memória de vídeo": "8 GB",
+        "Saídas": "DP (incompleta)"
+      },
+      "fontes_oficiais": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N5060EAGLE-OC-8GD/sp"
+      ],
+      "estado": "proposta_fonte_oficial",
+      "dados_propostos": {
+        "Modelo": "GV-N5060EAGLE OC-8GD",
+        "GPU": "GeForce RTX 5060",
+        "Memória de vídeo": "8 GB GDDR7",
+        "Interface da memória": "128 bits",
+        "Clock": "2550 MHz",
+        "Núcleos CUDA": 3840,
+        "Velocidade da memória": "28 Gbps",
+        "Interface PCIe": "PCIe 5.0",
+        "Saídas": "3 DP 2.1b; 1 HDMI 2.1b",
+        "Fonte recomendada": "550 W",
+        "Dimensões": "208 × 120 × 40 mm",
+        "Resolução máxima": "7680 × 4320",
+        "Telas simultâneas": 4,
+        "Alimentação": "1 × 8 pinos"
+      },
+      "pendencias": [
+        "Consumo, peso e garantia local não confirmados."
+      ]
+    }
+  ]
+}
