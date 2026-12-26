@@ -1,0 +1,156 @@
+{
+  "lote": 12,
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "propostas_lote": 5,
+  "propostas_acumuladas_lotes_010_012": 15,
+  "gravacoes_neste_lote": 0,
+  "motivo": "Notebook/sessão Edge indisponíveis. Nenhuma alteração do catálogo; pesquisa preliminar registrada separadamente.",
+  "orientacao": "Conferir estado atual e SKU/EAN/ASIN da oferta antes de gravar. Atualizar apenas ficha técnica, sem mudar preços/links/produtos. Não contar proposta como revisão confirmada. Páginas dos aspiradores obtidas de cache de mês anterior, revalidar antes da gravação; páginas das cafeteiras consultadas com rastreamento de hoje. Confirmar API e comparador público após gravação.",
+  "produtos": [
+    {
+      "id": 945,
+      "modelo": "ERG21",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/945",
+      "ficha_publica_observada": "Aspirador vertical sem fio; ERG21; 460 ml; autonomia até 21 min; 2 velocidades; carregamento bivolt.",
+      "fonte_oficial": "https://loja.electrolux.com.br/aspirador-de-po-2-em-1-ergorapido-branco-erg21/p",
+      "fonte_complementar": "https://content.electrolux.com.br/brasil/electrolux/erg21/index.html",
+      "fonte_variante": "https://loja.electrolux.com.br/aspirador-de-po-2-em-1-ergorapido-branco-erg21/p?idsku=2002975",
+      "dados_propostos": {
+        "Modelo": "ERG21",
+        "Cor": "Branco",
+        "EAN": "7896347147583",
+        "Uso": "Vertical e portátil 2 em 1",
+        "Capacidade do reservatório": "460 ml",
+        "Bateria": "Li-ion, 1500 mAh",
+        "Autonomia": "21 min na potência mínima; 12 min na máxima",
+        "Tempo de recarga": "Aprox. 3 h",
+        "Velocidades": "2",
+        "Carregador": "Bivolt, 50–60 Hz",
+        "Filtragem": "Tripla, ciclônica; filtro HEPA",
+        "Iluminação frontal": "Não",
+        "Indicador de bateria": "Sim",
+        "Base de carregamento": "Não",
+        "Dimensões (A × L × P)": "107 × 26,3 × 15 cm",
+        "Peso": "2,26 kg",
+        "Ruído": "79 dB",
+        "Acessórios": "Bocal de cantos e frestas com escova",
+        "Estacionamento vertical": "Sim",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Tensão nominal da bateria e potência em watts não localizadas na fonte oficial consultada. A tabela declara 'Reservatório: Não' mas capacidade, texto e imagens confirmam recipiente de pó; usar capacidade e sem saco, sem repetir erro."
+      ]
+    },
+    {
+      "id": 944,
+      "modelo": "Eco Rápido",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/944",
+      "ficha_publica_observada": "Aspirador vertical sem fio; Eco Rápido; 700 ml; autonomia até 40 min; 2 velocidades; carregador bivolt.",
+      "fonte_oficial": "https://mais.conteudo.wap.ind.br/wap/produtos/aspirador/sem_fio/aspirador_eco_rapido_fw009445/arquivos/manual/manual_aspirador_eco_rapido.pdf",
+      "dados_propostos": {
+        "Modelo de referência": "ECO23 / FW009445 (confirmar na oferta)",
+        "Bateria": "Li-ion, 14,4 V, 2000 mAh; não removível",
+        "Autonomia": "Até 40 min ECO / 17 min TURBO",
+        "Tempo de recarga": "Até 3h30",
+        "Velocidades": "2",
+        "Vácuo": "18 mbar ECO / 53 mbar TURBO",
+        "Capacidade do reservatório": "700 ml máxima; 362 ml útil",
+        "Ruído": "83 dBA",
+        "Dimensões (A × L × P)": "113 × 21 × 27 cm",
+        "Potência nominal da escova rotativa": "10 W",
+        "Carregador (saída)": "22 V DC, 500 mA",
+        "Cabo do carregador": "1,5 m"
+      },
+      "pendencias": [
+        "Confirmar se a oferta corresponde ao FW009445 / ECO23. Manual traz linha de peso contraditória (1 kg com base vertical / 2,4 kg sem base); não adicionar até confirmação.",
+        "Tensão de entrada do carregador e tipo de filtro não confirmados no trecho técnico, não inserir dados novos até validar."
+      ]
+    },
+    {
+      "id": 943,
+      "modelo": "OASP645",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/943",
+      "ficha_publica_observada": "Aspirador vertical sem fio; OASP645; autonomia até 25 min; bateria lítio 11,1 V; 2 velocidades; filtro HEPA.",
+      "fonte_oficial": "https://www.oster.com.br/aspirador-de-po-vertical-sem-fio-oster-white-duo-clean-2-em-1/p",
+      "dados_propostos": {
+        "Modelo": "OASP645-BAT",
+        "EAN": "7898700214727",
+        "Uso": "Vertical e portátil 2 em 1",
+        "Potência": "100 W",
+        "Bateria": "Lítio, 11,1 V",
+        "Autonomia": "Até 25 min (fabricante)",
+        "Velocidades": "2",
+        "Capacidade do reservatório": "500 ml",
+        "Filtragem": "HEPA; 3 níveis",
+        "Iluminação frontal": "LED",
+        "Indicador de bateria": "Sim",
+        "Escova rotativa": "Sim",
+        "Dimensões (A × L × P)": "110 × 27 × 17 cm",
+        "Peso": "2,57 kg",
+        "Acessórios": "Bocal para cantos e escova para uso portátil",
+        "Garantia": "12 meses"
+      },
+      "pendencias": [
+        "Capacidade da bateria em mAh, recarga, ruído e tensão do carregador não confirmados. Fabricante usa unidade não convencional no consumo (0,1 kW/h), não reproduzir."
+      ]
+    },
+    {
+      "id": 942,
+      "modelo": "DGS2 / PJ3408B1",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/942",
+      "ficha_publica_observada": "Genio S Plus DGS2; código PJ3408B1; 110 V; sistema Dolce Gusto; 4 ajustes de temperatura; XL, Espresso Boost e Eco.",
+      "fonte_oficial": "https://www.arno.com.br/nescafe-dolce-gusto-arno-genio-s-plus-multibebidas-digital-automatica-preta-dgs2-8010000936/p",
+      "fonte_variante": "https://www.nescafe-dolcegusto.com.br/maquinas-cafe/genio-s-plus-preta-110v-new",
+      "fonte_complementar": "https://www.nescafe-dolcegusto.com.br/maquinas-cafe/comparativo",
+      "dados_propostos": {
+        "Modelo": "Genio S Plus DGS2",
+        "Cor": "Preta",
+        "Tensão da variante": "110 V comercial; Arno lista 127 V",
+        "Potência": "1500 W (página oficial 110 V)",
+        "Pressão máxima": "15 bar",
+        "Reservatório de água": "0,8 L",
+        "Controle": "Automático, seletor de dose e temperatura, sem touchscreen",
+        "Temperaturas": "4 níveis, incluindo fria/ambiente e muito quente",
+        "Função XL": "Até 300 ml",
+        "Espresso Boost": "Sim",
+        "Desligamento automático": "Após 1 minuto",
+        "Tomada": "20 A (comparativo oficial)",
+        "Sistema de cápsulas": "NESCAFÉ Dolce Gusto Original; NEO somente com adaptador NEO Start e cápsulas compatíveis",
+        "Peso": "Aprox. 2 kg",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Código PJ3408B1 consta no catálogo, mas não localizado no fabricante consultado; confirmar etiqueta/SKU da oferta.",
+        "Altura 37,3 cm na página 110 V e 27,3 cm no comparativo oficial; não inserir dimensões até verificar manual. Não confundir medida com embalagem da Arno com medida do aparelho."
+      ]
+    },
+    {
+      "id": 941,
+      "modelo": "Pixie Redesign",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/941",
+      "ficha_publica_observada": "Cafeteira de cápsulas; Pixie Redesign; 110 V conforme oferta; sistema Nespresso; operação cápsulas.",
+      "fonte_oficial": "https://www.nespresso.com/br/en/order/machines/original/pixie-coffee-machine-titan-110v",
+      "fonte_manual": "https://www.nespresso.com/shared_res/manuals/pixie/2023/15640_MA_WEB_ORIGINAL_PIXIE_Z2_2023_06_15.pdf#page=176",
+      "dados_propostos": {
+        "Sistema de cápsulas": "Nespresso Original (não Vertuo)",
+        "Pressão": "19 bar",
+        "Preparo": "Espresso 40 ml / Lungo 110 ml",
+        "Aquecimento": "25 s",
+        "Reservatório de água": "0,7 L",
+        "Recipiente cápsulas usadas": "9–11 cápsulas",
+        "Desligamento automático": "2 min",
+        "Dimensões (A × L × P)": "23,5 × 11,7 × 32,4 cm (aprox.)",
+        "Peso": "Aprox. 2,47 kg",
+        "Potência da versão Brasil 127 V": "1350 W a 60 Hz (manual, confirmar etiqueta)",
+        "Garantia": "1 ano"
+      },
+      "pendencias": [
+        "Catálogo não informa cor ou referência C62/D62; confirmar variante exata e tensão da oferta. Manual diferencia 127 V Brasil e 110 V de outros mercados; não atribuir potência sem confirmação da versão nacional.",
+        "Classe A+ informada na página comercial; validar etiqueta antes de usar como classificação local."
+      ]
+    }
+  ]
+}
