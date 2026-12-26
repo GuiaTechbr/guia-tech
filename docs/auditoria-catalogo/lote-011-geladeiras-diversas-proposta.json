@@ -1,0 +1,162 @@
+{
+  "lote": 11,
+  "data": "2026-12-26",
+  "estado": "proposta_nao_gravada",
+  "catalogo_total_ultimo_confirmado": 1024,
+  "revisados_e_verificados_producao_ate_lote_009": 64,
+  "propostas_lote": 5,
+  "propostas_acumuladas_lotes_010_011": 10,
+  "gravacoes_neste_lote": 0,
+  "motivo": "A conexão com o Edge não está disponível. Pesquisa e registro documental somente; nenhuma alteração no catálogo. Não contar como ficha revisada e verificada em produção.",
+  "orientacoes": [
+    "Revalidar a ficha pública/administrativa atual e identidade da oferta (SKU/ASIN/EAN, tensão e acabamento).",
+    "Adicionar somente campos confirmados, manter títulos, preços e links, não excluir produtos.",
+    "Verificar gravação na API pública e comparador; campos contraditórios ou sem confirmação oficial continuam pendentes."
+  ],
+  "produtos": [
+    {
+      "id": 1042,
+      "modelo": "CRD37MB",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1042",
+      "ficha_publica_observada": "Geladeira; Refrigeração; Consul; CRD37MB; 332 L; 110 V; Duplex; Cycle Defrost; prateleiras removíveis",
+      "fonte_oficial": "https://www.consul.com.br/geladeira-cycle-defrost-334-litros-prateleiras-removiveis-consul-crd37mb-326196063/p",
+      "dados_propostos": {
+        "Dimensões (A × L × P)": "167,8 × 60 × 66 cm",
+        "Peso": "59 kg",
+        "Capacidade refrigerador": "258 L",
+        "Cor": "Branco",
+        "Configuração": "Duplex; freezer superior",
+        "Degelo": "Cycle Defrost",
+        "Frequência": "60 Hz",
+        "Painel": "Interno",
+        "Níveis de temperatura": "3",
+        "Prateleiras removíveis": "Sim",
+        "Gaveta de frutas e legumes": "Sim",
+        "Porta reversível": "Não",
+        "Dispenser de água": "Não",
+        "Alarme porta aberta": "Não",
+        "Garantia do produto": "12 meses"
+      },
+      "pendencias": [
+        "A página oficial do SKU 110 V traz simultaneamente 332 L e 334 L, freezer 74 L e 76 L, classe C e A. Não inserir freezer ou classe sem confirmar etiqueta/manual da versão 332 L.",
+        "Consumo indicado 29,3 kWh sem período explícito no campo; confirmar etiqueta.",
+        "Identificar versão exata da oferta e etiqueta."
+      ]
+    },
+    {
+      "id": 1040,
+      "modelo": "GN-B392PX",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1040",
+      "ficha_publica_observada": "Geladeira; Refrigeração; LG; GN-B392PX; 395 L; 127 V; Duplex; Frost Free; freezer superior e compressor inverter",
+      "fonte_oficial": "https://www.lg.com/br/geladeiras/geladeiras-duplex/gn-b392pxgb/",
+      "fonte_variante": "https://www.lg.com/br/geladeiras/geladeiras-duplex/gn-b392pxgb-1/",
+      "dados_propostos_condicionais_ao_sku": "GN-B392PXGB (127 V, Black Inox)",
+      "dados_propostos": {
+        "Dimensões (A × L × P)": "176 × 70 × 68 cm",
+        "Peso": "66 kg",
+        "Compressor": "Smart Inverter",
+        "Configuração": "Duplex",
+        "Degelo": "Frost Free",
+        "Recursos": "Door Cooling+, Multi Air Flow, Express Freeze e diagnóstico inteligente",
+        "Conectividade Wi-Fi": "Não",
+        "Iluminação refrigerador": "LED superior",
+        "Prateleiras": "Vidro temperado (2 no refrigerador; 1 no freezer)",
+        "Dispenser de água": "Não",
+        "Gelo automático": "Não",
+        "Gelo manual": "1 alavanca, 2 bandejas"
+      },
+      "pendencias": [
+        "Confirmar sufixo GN-B392PXGB com a oferta antes de aplicar qualquer dado específico da variante. A página oficial descreve 395 L comercial, mas 305 L refrigerador + 84 L freezer = 389 L; verificar etiqueta e manual antes de inserir subdivisões.",
+        "LG informa A+++ no modelo 127 V, mas classe depende da norma/etiqueta vigente; confirmar a etiqueta exata. Consumo não localizado."
+      ]
+    },
+    {
+      "id": 1039,
+      "modelo": "CRB39MK",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1039",
+      "ficha_publica_observada": "Geladeira; Refrigeração; Consul; CRB39MK; 337 L; 110 V; uma porta; Frost Free; compartimento extra frio",
+      "fonte_oficial": "https://www.consul.com.br/geladeira-frost-free-337-litros-consul-com-espaco-extra--frio-crb39mk/p",
+      "dados_propostos": {
+        "Capacidade total": "337 L",
+        "Capacidade refrigerador": "291 L",
+        "Capacidade freezer": "46 L",
+        "Dimensões (A × L × P)": "172 × 63 × 65 cm",
+        "Peso": "53 kg",
+        "Cor": "Inox (cor/acabamento)",
+        "Configuração": "1 porta, freezer superior",
+        "Degelo": "Frost Free",
+        "Frequência": "60 Hz",
+        "Painel": "Externo LED",
+        "Níveis de temperatura": "5",
+        "Prateleiras removíveis": "Sim; regulagem em 9 alturas",
+        "Porta reversível": "Sim",
+        "Dispenser de água": "Não",
+        "Alarme de porta aberta": "Não",
+        "Gavetas": "1",
+        "Porta-latas": "Sim",
+        "Porta-ovos": "Sim",
+        "Garantia": "12 meses"
+      },
+      "pendencias": [
+        "Compartimento extra frio: descrição e título oficiais afirmam presente, tabela oficial diz não. Não inserir afirmação adicional sem consultar manual.",
+        "Ficha oficial informa classe B e 25,5 kWh sem período explícito. Confirmar a etiqueta vigente 110 V da oferta."
+      ]
+    },
+    {
+      "id": 1038,
+      "modelo": "RB422",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1038",
+      "ficha_publica_observada": "Geladeira; Refrigeração; Hisense; RB422; 417 L; 127 V; Inverse; Frost Free; freezer inferior e compressor inverter",
+      "fonte_oficial": "https://www.hisense.com.br/refrigeradores/geladeiras-bottom-freezer/",
+      "dados_propostos": {
+        "Modelo da variante 127 V": "RB422P3ESA1",
+        "EAN da variante 127 V": "6921727098023",
+        "Capacidade total": "417 L",
+        "Capacidade refrigerador": "302 L",
+        "Capacidade freezer": "115 L",
+        "Dimensões (A × L × P)": "172 × 70,4 × 69,4 cm",
+        "Peso": "74 kg",
+        "Configuração": "Inverse, freezer inferior",
+        "Compressor": "Inverter",
+        "Degelo": "Frost Free",
+        "Painel": "Digital por toque",
+        "Recursos": "Modos ECO e férias; alarme de porta aberta"
+      },
+      "pendencias": [
+        "O fabricante associa etiqueta de 127 V ao RB422P3ESA1; confirmar o EAN na oferta antes de aplicar dados variante-específicos.",
+        "A ficha genérica informa A e 23 kWh/mês; verificar diretamente a etiqueta 127 V para confirmar."
+      ]
+    },
+    {
+      "id": 1036,
+      "modelo": "BRM46MB",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/1036",
+      "ficha_publica_observada": "Geladeira; Refrigeração; Brastemp; BRM46MB; 385 L; 110 V; Duplex; Frost Free; Turbo Freezer e Xpert Inverter",
+      "fonte_oficial": "https://www.brastemp.com.br/geladeira-brastemp-frost-free-duplex-385l-xpert-inverter/p",
+      "fonte_variante": "https://www.brastemp.com.br/geladeira-brastemp-frost-free-duplex-385l-xpert-inverter/p?idsku=326199060&utmi_campaign=pla&utmi_cp=pla",
+      "dados_propostos": {
+        "Capacidade total": "385 L",
+        "Capacidade refrigerador": "291 L",
+        "Capacidade freezer": "94 L",
+        "Dimensões (A × L × P)": "176,6 × 62,1 × 72,1 cm",
+        "Peso": "55 kg",
+        "Cor": "Branco",
+        "Configuração": "Duplex; freezer superior",
+        "Degelo": "Frost Free",
+        "Compressor": "Xpert Inverter",
+        "Recursos": "Smart Cold, Turbo Freezer, Fresh Zone, compartimento extra frio",
+        "Painel": "Interno LED",
+        "Níveis temperatura": "5",
+        "Prateleiras removíveis": "Sim",
+        "Gavetas": "3",
+        "Porta reversível": "Não",
+        "Dispenser de água": "Não",
+        "Alarme de porta aberta": "Não",
+        "Garantia": "12 meses"
+      },
+      "pendencias": [
+        "Fabricante indica classe A e 25,1 kWh, sem período explícito na tabela. Confirmar etiqueta 110 V e identidade da oferta antes de gravar."
+      ]
+    }
+  ]
+}
