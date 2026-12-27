@@ -1,0 +1,628 @@
+{
+  "lote": "026",
+  "data": "2026-12-26",
+  "estado": "em_andamento_revalidacao_sem_gravacao",
+  "lotes_origem": [
+    "014",
+    "015",
+    "016",
+    "017"
+  ],
+  "base_conferida": {
+    "commit": "f334e42316422ce18d2e00fcd51f1d3742b2bc3e",
+    "arquivo": "lote-025-b-conferencia-producao.json",
+    "observacao": "Inclui lotes 021 a 025 posteriores a ec703e0e6215cb1201bee31c2eb480be47c008fa. Os vinte IDs desta etapa já integravam os 109 pesquisados sem gravação."
+  },
+  "publicacao": {
+    "auditoria": {
+      "pr": 8,
+      "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/7MuR555txuL1WuebDpc6LTJ2og8b"
+    },
+    "importacao": {
+      "commit": "c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/J5xDxAHvChwymjARJFVCEJGGJkvA"
+    },
+    "alcance": "Status do projeto guia-tech na integração GitHub/Vercel e registros anteriores de uso em produção. O sucesso do deploy não garante a disponibilidade atual da sessão administrativa."
+  },
+  "acesso": {
+    "url": "https://guia-tech.vercel.app/admin/produtos/auditoria/lote",
+    "autorizacao": "Acesso pelo Edge autorizado por Cristiano.",
+    "resultado": "O conector retornou Unknown tool (browser.js) antes de listar abas. Sem acesso à sessão nesta execução e sem evidência de expiração do login. Nenhuma aba preexistente manipulada e nenhuma tentativa de autenticação alternativa.",
+    "previa_administrativa": false,
+    "gravacoes": 0,
+    "verificacoes_pos_gravacao": 0
+  },
+  "backup": {
+    "arquivo": "lote-026-backup-014-017.json",
+    "commit": "3fc5cdc45a51a046992183ffdc410cec05880a9e",
+    "registros": 20,
+    "linhas": 165,
+    "origem": "https://guia-tech.vercel.app/api/produtos",
+    "controle": "Backup público relido no GitHub. 1.024 IDs distintos na API. Nomes e linhas das 20 páginas públicas conferidos na primeira leitura. Na segunda leitura, os 20 controles de nome e ficha e os ASINs continuavam correspondendo ao backup. A conferência no ADM continua obrigatória."
+  },
+  "propostas": {
+    "arquivo": "lote-026-propostas-para-previa.json",
+    "commit": "49707c73abc9bde9b57355355e49fd887c4e0f53",
+    "ids": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807
+    ],
+    "retidos": [
+      819,
+      818,
+      814,
+      812,
+      811,
+      809,
+      808,
+      806,
+      805,
+      804
+    ],
+    "linhas_anteriores": 80,
+    "linhas_propostas": 177,
+    "controle": "Arquivo relido no GitHub. Dez nomes e fichas anteriores correspondem literalmente ao backup. Chaves anteriores preservadas. A estrutura contém apenas id, nome, fichaAnterior, fichaProposta e fontes. Não são fichas aprovadas. Não há prévia administrativa nem gravação. Revisar pendências individuais antes de selecionar as fichas."
+  },
+  "controle_comercial": "Nenhuma alteração em produção, inclusive preços, links, destaques, nomes e cadastro de produtos.",
+  "comparacoes_antes": [
+    {
+      "ids": [
+        815,
+        808,
+        804
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=815,808,804",
+      "celulas_nao_informado": 3,
+      "observacao": "Material ausente no 804 e capacidade ausente no 815 e no 808. O M150 é um misturador portátil. Não equiparar aos mixers com acessórios."
+    },
+    {
+      "ids": [
+        820,
+        819
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=820,819",
+      "celulas_nao_informado": 1,
+      "observacao": "Material ausente no 819."
+    },
+    {
+      "ids": [
+        814,
+        813
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=814,813",
+      "celulas_nao_informado": 0,
+      "observacao": "A tabela curta não permite concluir que todas as especificações constam das fichas."
+    },
+    {
+      "ids": [
+        812,
+        807,
+        806
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=812,807,806",
+      "celulas_nao_informado": 0,
+      "observacao": "Ainda aparecem Aspecto Tranquilo e os termos em inglês do 807. A ausência de células marcadas não prova que campos como tensão e potência estejam disponíveis."
+    }
+  ],
+  "limites": "As quatro comparações cobrem dez IDs e mostram quatro células Não informado antes de qualquer edição. Fichas curtas também omitem atributos por inteiro. Não somar leituras públicas ou preparações aos verificados. As referências por produto incluem páginas e documentos históricos dos lotes 014 a 017, com limitações de acesso anotadas. Algumas consultas oficiais foram confirmadas por trechos indexados.",
+  "total_lote": 20,
+  "novos_ids": 0,
+  "gravacoes": 0,
+  "novas_verificacoes_producao": 0,
+  "catalogo_total": 1024,
+  "producao_verificada": 73,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824
+  ],
+  "gravados_sem_comparador": [
+    825
+  ],
+  "pesquisados_sem_gravacao": 109,
+  "ids_pesquisados_sem_gravacao": [
+    1028,
+    1023,
+    947,
+    946,
+    1041,
+    1035,
+    1034,
+    1033,
+    1042,
+    1040,
+    942,
+    941,
+    827,
+    826,
+    823,
+    822,
+    821,
+    820,
+    819,
+    818,
+    817,
+    816,
+    815,
+    814,
+    813,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    806,
+    805,
+    804,
+    803,
+    802,
+    801,
+    800,
+    799,
+    798,
+    797,
+    796,
+    795,
+    794,
+    793,
+    792,
+    791,
+    790,
+    789,
+    788,
+    787,
+    786,
+    785,
+    784,
+    783,
+    782,
+    781,
+    780,
+    779,
+    778,
+    777,
+    776,
+    775,
+    774,
+    773,
+    772,
+    771,
+    770,
+    769,
+    768,
+    767,
+    766,
+    765,
+    764,
+    763,
+    762,
+    761,
+    760,
+    759,
+    758,
+    757,
+    756,
+    755,
+    754,
+    753,
+    752,
+    751,
+    750,
+    749,
+    748,
+    747,
+    746,
+    745,
+    744,
+    743,
+    742,
+    741,
+    740,
+    739,
+    738,
+    737,
+    736,
+    735,
+    734,
+    733,
+    732,
+    731,
+    730,
+    729
+  ],
+  "total_ids_documentados_disjuntos": 183,
+  "sem_pesquisa_documentada": 841,
+  "total_restante_producao": 951,
+  "criterio": "73 com gravação e verificação pública inclusive comparador, 1 gravado com conferência individual (825, sem par), 109 pesquisados sem gravação, 841 sem pesquisa registrada. Total de 1.024. Os 109 incluem 4 dos lotes 001–009, 10 de 010–013, 20 de 014–017, 15 de 018–020 e 60 de 021–023. Os totais são cumulativos por ID e não atestam nova conferência dos lotes anteriores.",
+  "produtos": [
+    {
+      "id": 823,
+      "loteOrigem": 14,
+      "nome": "Torradeira tostador Electrolux 8 niveis de tostagem função descongelar reaquecer bandeja coletora migalhas botões luminosos ETS10 preto 127v",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/823",
+      "estado": "rascunho_para_conferencia_antes_da_previa",
+      "evidencia": "A ETS10 individual de 127 V tem 800 W, oito níveis e bandeja removível. A fonte que apresenta o kit discrimina dados da torradeira de 19,1 × 28,3 × 17,1 cm (A × L × P) e 1,06 kg.",
+      "pendencias": "Conferir código individual, EAN e número de aberturas. O suporte indica preto/inox e o kit menciona Granite Gray. A medida antiga reaparece nos destaques. Não usar o código do kit nem tratar as medidas antigas como embalagem por suposição.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/kit-cafeteira-e-torradeira-eletrica-electrolux-efficient--ect10-/p",
+        "https://content.electrolux.com.br/brasil/electrolux/patch/electrolux/ets10/index.html",
+        "https://cuida.electrolux.com.br/produtos/torradeira/ETS10",
+        "https://loja.electrolux.com.br/torradeira-eletrica-electrolux-efficient-ets10-/p"
+      ],
+      "comparador_antes": "Nenhum outro produto da mesma categoria e do mesmo tipo encontrado na triagem. Não forçar equivalência.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 822,
+      "loteOrigem": 14,
+      "nome": "MONDIAL Extrator de Sucos Turbo Premium Preto/Inox, 250W, Bivolt - E-10",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/822",
+      "estado": "rascunho_para_conferencia_antes_da_previa",
+      "evidencia": "E-10 bivolt 127/220 V, 250 W, jarra de 1 L, dois cones, polipropileno e inox.",
+      "pendencias": "Seleção manual ou automática da tensão sem confirmação. As medidas no rascunho são as do cadastro, acompanhadas de ressalva.",
+      "referencias_oficiais": [
+        "https://parceiros.mondial.com.br/extrator-de-sucos-mondial-turbo-premium-e-10/p",
+        "https://colaborador.mondial.com.br/extrator-de-sucos-mondial-turbo-premium-e-10/p"
+      ],
+      "comparador_antes": "Nenhum outro produto da mesma categoria e do mesmo tipo encontrado na triagem. Não forçar equivalência.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 821,
+      "loteOrigem": 14,
+      "nome": "MONDIAL Liquidificador Turbo Full, 900W, 220V - L-900 FB",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/821",
+      "estado": "rascunho_para_conferencia_antes_da_previa",
+      "evidencia": "L-900 FB de 220 V com 900 W, 5 velocidades, 2,7 L totais e 1,75 L úteis.",
+      "pendencias": "A tabela indica 26 × 34,8 × 19 cm e o cadastro 40,5 × 21 × 21,5 cm (A × L × P). Confirmar produto ou embalagem e peso líquido antes de usar 2,5 kg. Alça ergonômica sem comprovação.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/liquidificador-turbo-full-mondial-preto-900w-l-900-fb-1/p"
+      ],
+      "comparador_antes": "Pares possíveis 802 e 745, sem validação conjunta nesta etapa.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 820,
+      "loteOrigem": 14,
+      "nome": "MONDIAL Fritadeira Sem Óleo Grand Family Inox - 5L, 220V, 1900W - AFN-50-BI",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/820",
+      "estado": "rascunho_para_conferencia_antes_da_previa",
+      "evidencia": "AFN-50-BI de 220 V e 1.900 W, cesto de 5 L, até 200 °C e 60 minutos.",
+      "pendencias": "Ilustração de 33 × 28,5 × 36 cm com puxador e 4,6 kg. Tabela de 36 × 36,5 × 36 cm e 5,25 kg. Não eleger peso nem presumir embalagem. Faltam composição completa e tomada.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/fritadeira-sem-oleo-air-fryer-5l-mondial-preto-inox-1900w-afn-50-bi/p"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=820,819",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 819,
+      "loteOrigem": 14,
+      "nome": "Fritadeira Elétrica Air Fryer Facilita Fry Elgin - 3.5 Litros, 110V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/819",
+      "estado": "retido_para_validacao",
+      "evidencia": "A Elgin oferece a Facilita Fry 3,5 L em mais de uma tensão. O título da página de referência é de 220 V e o GuiaTech oferece 110 V.",
+      "pendencias": "Falta vincular o código exato à versão de 110 V. Não copiar 1.400 W, funções, medidas, material, massa, garantia e acessórios da outra variante.",
+      "referencias_oficiais": [
+        "https://www.elgin.com.br/fritadeira-air-fryer-facilita-fry-35-litros-1400w-preta-grelha-removivel-fritadeira-air-fryer-facilita-fry-35-litros-220v-1400w-preta-grelha-rem/p"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=820,819",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 818,
+      "loteOrigem": 15,
+      "nome": "Batedeira Bella Massa, Mondial, Preto/Inox, 500W, 220V - B-23 NP",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/818",
+      "estado": "retido_para_validacao",
+      "evidencia": "Na B-23 NP, a Mondial informa 500 W no título e na descrição, mas 400 W na tabela.",
+      "pendencias": "Exigir evidência específica para 220 V antes de resolver a potência. O manual compartilhado não resolve a divergência.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/batedeira-bella-massa-mondial-preto-inox-500w-b-23-np/p",
+        "https://manuais.emondial.com/Manual-B-23NP.pdf"
+      ],
+      "comparador_antes": "Par possível 799, sem validação conjunta nesta etapa.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 817,
+      "loteOrigem": 15,
+      "nome": "Electrolux Purificador de Água Gelada Fria e Natural Elétrico Compacto Eletronico placa Filtro refil 6 meses ou 3000l Painel Touch Bivolt grafite PE12G",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/817",
+      "estado": "rascunho_para_conferencia_antes_da_previa",
+      "evidencia": "PE12G bivolt com painel sensível ao toque, reservatório de 0,8 L, água natural, fria e gelada. A fonte mais recente indica 35 × 16 × 42 cm.",
+      "pendencias": "Há material anterior com altura de 34 cm e pesos de 4,3 e 4,5 kg em fontes distintas. Confirmar revisão, peso, unidade de pressão, potência e vazão. A palavra Manual também aparece nos destaques.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/pe12g-pe12g-purif-agua-pelt-bivolt/p",
+        "https://cuida.electrolux.com.br/produtos/purificador-de-agua-e-bebedouro/PE12G",
+        "https://content.electrolux.com.br/brasil/electrolux/PE12G-23/index.html"
+      ],
+      "comparador_antes": "Nenhum outro produto da mesma categoria e do mesmo tipo encontrado na triagem. Não forçar equivalência.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 816,
+      "loteOrigem": 15,
+      "nome": "Churrasqueira Elétrica Cadence Grill Menu - 127V",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/816",
+      "estado": "rascunho_para_conferencia_antes_da_previa",
+      "evidencia": "A Grill Menu GRL810-127 de 127 V indica 1.800 W e 9 × 51,3 × 36 cm (A × L × P). A grelha tem 41 × 24 cm.",
+      "pendencias": "Não aplicar 2.000 W da outra versão. Confirmar tomada, cor, composição e consumo. Não tratar tolerâncias de temperatura como precisão garantida.",
+      "referencias_oficiais": [
+        "https://www.cadence.com.br/churrasqueira-eletrica-cadence-grill-menu/p"
+      ],
+      "comparador_antes": "Nenhum outro produto da mesma categoria e do mesmo tipo encontrado na triagem. Não forçar equivalência.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 815,
+      "loteOrigem": 15,
+      "nome": "BLACK+DECKER Mixer Multiuso Sem Fio com Haste Removível M150",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/815",
+      "estado": "rascunho_para_conferencia_antes_da_previa",
+      "evidencia": "O M150-BR é um misturador portátil de bebidas e molhos de 90 g com haste removível de inox e duas pilhas AAA não inclusas.",
+      "pendencias": "Checar sufixo BR do M150. Preservar os eixos informados pela marca (40 mm de altura, 40 de comprimento, 230 de largura). Não generalizar inox para o corpo. Cor, rotação e potência sem confirmação. Não atribuir a capacidade de um copo de outro mixer.",
+      "referencias_oficiais": [
+        "https://eletro.blackanddecker.com.br/produto/m150-br/misturador-multiuso?tid=592296"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=815,808,804",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 814,
+      "loteOrigem": 15,
+      "nome": "Britânia Pipoqueira, Pop Time, 127V, 62551001 Plástico e Metal",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/814",
+      "estado": "retido_para_validacao",
+      "evidencia": "A referência Pop Time B-02 aparece na página oficial com duas tensões. O registro anterior cita 062551001 para 127 V. A oferta traz 62551001.",
+      "pendencias": "O PDF de referência não pôde ser reconferido. Verificar equivalência do código com zero inicial, quantidade de 100 g por ciclo, potência, materiais, frequência e garantia.",
+      "referencias_oficiais": [
+        "https://sac.britania.com.br/catalogos/catalogobritania_cozinha.pdf#page=111",
+        "https://www.britania.com.br/pipoqueira-britania-pop-time-b-02/p"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=814,813",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 813,
+      "loteOrigem": 16,
+      "nome": "Pipoqueira Popflix, Mondial, Vermelho, 1200W, 220V - PP-03",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/813",
+      "estado": "rascunho_para_conferencia_antes_da_previa",
+      "evidencia": "Pipoqueira PP-03 vermelha de 220 V e 1.200 W, ar quente, dosador e cerca de 100 g de milho por preparo.",
+      "pendencias": "Polipropileno permanece atribuído ao cadastro. Não prometer prazo de preparo. A informação comercial de tempo não é consistente com a tabela técnica.",
+      "referencias_oficiais": [
+        "https://parceiros.mondial.com.br/pipoqueira-mondial-popflix-pp-03/p",
+        "https://www.mondial.com.br/pipoqueira-mondial-popflix-pp-03/p"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=814,813",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 812,
+      "loteOrigem": 16,
+      "nome": "Sanduicheira Elétrica Cadence Toast & Grill, Preta, 750W, 110V, SAN260",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/812",
+      "estado": "retido_para_validacao",
+      "evidencia": "A família SAN260 tem 750 W e duas chapas antiaderentes aquecidas. A Cadence informa 7,5 × 21,5 × 21,5 cm (A × L × P). O cadastro inverte os eixos.",
+      "pendencias": "O anúncio diz 110 V e a marca separa 127 e 220 V. Verificar se o SKU é SAN260-127. Substituir Aspecto Tranquilo por recurso documentado quando confirmado. A expressão também está nos destaques.",
+      "referencias_oficiais": [
+        "https://www.cadence.com.br/sanduicheira-eletrica-cadence-toast-grill/p"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=812,807,806",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 811,
+      "loteOrigem": 16,
+      "nome": "MONDIAL Ventilador de Mesa 30cm Super Power, 60W, 220V - VSP-30-B",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/811",
+      "estado": "retido_para_validacao",
+      "evidencia": "O ventilador de mesa VSP-30-B da oferta tem indicação de 220 V e 60 W. A referência de 110 V exibe 55 W. Uma tabela cita 60 W sem discriminar a tensão.",
+      "pendencias": "Falta comprovação de potência para 220 V. Revisar montagem de chão em conflito com a descrição de mesa. Não inferir controle por rádio.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/ventilador-de-mesa-mondial-6-pas-vsp-30-b/p",
+        "https://parceiros.mondial.com.br/ventilador-de-mesa-mondial-6-pas-vsp-30-b/p",
+        "https://manuais.emondial.com/Manual-VSP-30-B.pdf"
+      ],
+      "comparador_antes": "Nenhum outro produto da mesma categoria e do mesmo tipo encontrado na triagem. Não forçar equivalência.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 810,
+      "loteOrigem": 16,
+      "nome": "Aspirador pó vertical com fio portátil de mão 2 em 1 1100W cabo 5m capacidade 1,2L filtro HEPA Electrolux STK12 preto 220v STK",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/810",
+      "estado": "rascunho_para_conferencia_antes_da_previa",
+      "evidencia": "A variante preta STK12 de 220 V tem 1.100 W, cabo de 5 m, filtro HEPA, reservatório de 1,2 L e 2 kg. O suporte identifica a referência 3015AKG0501 e EAN 7896347162104.",
+      "pendencias": "Não atribuir código ou EAN ao anúncio sem vínculo confirmado. Campos de reservatório e tecnologia sem saco inconsistentes. Usar capacidade corroborada na descrição. Ruído sem confirmação específica.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/aspirador-de-po-vertical-1100w-electrolux-2-em-1-filtro-hepa-cabo-eletrico-5m--stk12-/p",
+        "https://content.electrolux.com.br/brasil/electrolux/stk12-25/index.html",
+        "https://cuida.electrolux.com.br/produtos/aspirador-de-po/STK12"
+      ],
+      "comparador_antes": "Nenhum outro produto da mesma categoria e do mesmo tipo encontrado na triagem. Não forçar equivalência.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 809,
+      "loteOrigem": 16,
+      "nome": "Cafeteira Electrolux Efficient 15 Xicaras ECM10 - 4910ANBR405 PRETO/INOX 110 VOLTS",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/809",
+      "estado": "retido_para_validacao",
+      "evidencia": "O suporte Electrolux vincula 4910ANBR405 à ECM10 preta, com 0,94 kg, cabo de 0,65 m e 60 Hz. A página individual indica 26,2 cm de altura e 15 xícaras de 40 ml. Isso atualiza a busca do lote 016.",
+      "pendencias": "Confirmar correspondência entre a indicação comercial 110 V e a variante nominal de 127 V antes de publicar tensão, potência e EAN. Não usar o acabamento do kit.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/cafeteira-eletrica-electrolux-15-xicaras-efficient--ecm10-/p",
+        "https://loja.electrolux.com.br/kit-cafeteira-e-torradeira-eletrica-electrolux-efficient--ect10-/p",
+        "https://cuida.electrolux.com.br/produtos/cafeteira/ECM10",
+        "https://secure-projeta.electrolux.com.br/cafeteira-eletrica-electrolux-15-xicaras-efficient--ecm10--299/p"
+      ],
+      "comparador_antes": "Nenhum outro produto da mesma categoria e do mesmo tipo encontrado na triagem. Não forçar equivalência.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 808,
+      "loteOrigem": 17,
+      "nome": "Mixer Power Inox 3 em 1 600W Elgin Lunar 110V - Mixer, triturador e batedor",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/808",
+      "estado": "retido_para_validacao",
+      "evidencia": "O mixer Elgin Lunar de 600 W tem seletor de tensão. A referência anterior identifica 110 V na descrição e 220 V na tabela.",
+      "pendencias": "Verificar etiqueta de 110 V, código, EAN, material por peça e capacidade de 700 ml. Não transpor identificação ou desligamento automático da outra versão.",
+      "referencias_oficiais": [
+        "https://www.elgin.com.br/Mixer-Power-Inox-Lunar-3-em-1-Mistura-Tritura-e-Bate-600W/p"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=815,808,804",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 807,
+      "loteOrigem": 17,
+      "nome": "Sanduicheira grill chapa ondulada elétrico Electrolux antiaderente inox ESG20 127v",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/807",
+      "estado": "rascunho_para_conferencia_antes_da_previa",
+      "evidencia": "ESG20 de 127 V e 750 W, 1,42 kg, referência 4510AEBR402 no suporte. Duas chapas antiaderentes aquecidas e acabamento em inox.",
+      "pendencias": "Em A × L × P, o suporte indica 22 × 23 × 9 cm, a divulgação 22 × 9 × 23 cm e o cadastro 9 × 23 × 22 cm. Não eleger uma orientação. Confirmar composição e não afirmar resistência a riscos ou leveza. Os termos em inglês também estão nos destaques.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/sanduicheira-electrolux-efficient-inox--esg20-/p?skuId=310120432",
+        "https://content.electrolux.com.br/brasil/electrolux/esg20/pagina.html",
+        "https://cuida.electrolux.com.br/produtos/sanduicheira/ESG20"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=812,807,806",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 806,
+      "loteOrigem": 17,
+      "nome": "Britânia Sanduicheira e Grill BGR27I Press 2 em 1 850W 220V Classico Aço inoxidável",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/806",
+      "estado": "retido_para_validacao",
+      "evidencia": "BGR27I de 850 W. A página de referência menciona 127 V e permite selecionar 220 V. A ficha específica citada anteriormente não pôde ser reconferida.",
+      "pendencias": "Exigir identificação de 220 V e confirmação do código 066702176. A massa líquida de 0,242 kg do documento anterior requer validação. Tomada, material, peso e garantia pendentes.",
+      "referencias_oficiais": [
+        "https://www.britania.com.br/sanduicheira-e-grill-press-bgr27i-127v-066701176/p",
+        "https://suporte.britania.com.br/sfsites/c/sfc/servlet.shepherd/document/download/069V200000CrIxdIAF#page=2"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=812,807,806",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 805,
+      "loteOrigem": 17,
+      "nome": "MONDIAL Omeleteira Easy Omelet, 800W, 110V - OM-02",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/805",
+      "estado": "retido_para_validacao",
+      "evidencia": "A OM-02 de 800 W prepara duas omeletes. A tabela indica versões 127/220 V, com referência comercial de 110 V e dimensões de 10,1 × 22,7 × 18,4 cm.",
+      "pendencias": "Confirmar tensão nominal e revisão do produto. As medidas e a ordem dos eixos divergem do cadastro. Não inferir embalagem nem frequência.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/omeleteira-eletrica-mondial-easy-omelet-om-02/p"
+      ],
+      "comparador_antes": "Nenhum outro produto da mesma categoria e do mesmo tipo encontrado na triagem. Não forçar equivalência.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 804,
+      "loteOrigem": 17,
+      "nome": "Mixer 3 em 1, 500W, 2 velocidades, Bmx400, 220v, Britânia",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/804",
+      "estado": "retido_para_validacao",
+      "evidencia": "Oferta BMX400 de 220 V e 500 W. A documentação localizada é da BMX400P.",
+      "pendencias": "Confirmar sufixo P pelo SKU ou EAN antes de associar dados. Permanecem pendentes material, capacidades dos recipientes, acessórios, dimensões e demais especificações da variante.",
+      "referencias_oficiais": [
+        "https://www.britania.com.br/mixer-britania-3-em-1-500w-laminas-inox-bmx400p/p",
+        "https://sac.britania.com.br/catalogos/catalogobritania_cozinha.pdf#page=83"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=815,808,804",
+      "gravado_nesta_etapa": false
+    }
+  ],
+  "proximos": [
+    "Verificar o histórico mais recente da branch e a conexão do Edge. Antes da prévia em aba própria, revalidar modelo, variante e os campos com ressalvas. Conferir literalmente nome e ficha anterior. Se houver diferença, arquivar a atual e refazer a proposta afetada.",
+    "Só gravar linhas prontas após a prévia. Relê-las no ADM, na API, na página pública e no comparador, preservando preços e links de afiliados. Rechecar destaques divergentes sem editá-los pelo importador de fichas.",
+    "Enquanto o Edge estiver indisponível, priorizar os 15 IDs dos lotes 018–020 (803 a 789) e até cinco inéditos após reconciliação. Respeitar o limite total de 20 por execução. Não recontar esta etapa."
+  ]
+}
