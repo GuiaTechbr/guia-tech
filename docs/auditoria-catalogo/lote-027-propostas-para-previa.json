@@ -1,0 +1,75 @@
+{
+  "itens": [
+    {
+      "id": 797,
+      "nome": "Gigabyte Placa gráfica Radeon RX 9070 XT Gaming 16G - 16GB GDDR6, 256bit, PCI-E 5.0, 2970 MHz Core Clock, 2 x DisplayPort 2.1a, 2 x HDMI 2.1b, GV-R9070XTGAMING-16GD",
+      "fichaAnterior": "Coprocessador Gráfico: Radeon RX 9070 XT\nMarca: GIGABYTE\nTamanho da memória RAM da placa gráfica: 16 GB\nInterface de Saída de Vídeo: DisplayPort",
+      "fichaProposta": "Coprocessador Gráfico: AMD Radeon RX 9070 XT\nMarca: GIGABYTE\nTamanho da memória RAM da placa gráfica: 16 GB\nInterface de Saída de Vídeo: 2 × DisplayPort 2.1a e 2 × HDMI 2.1b\nFabricante do processador gráfico: AMD\nModelo: GV-R9070XTGAMING-16GD\nTipo de memória: GDDR6\nBarramento de memória: 256 bits\nVelocidade da memória: 20 Gbps\nInterface PCIe: PCI Express 5.0\nMonitores simultâneos: 4\nResolução digital máxima: 7680 × 4320\nFonte recomendada: 850 W\nDimensões: 288 × 132 × 56 mm\nOpenGL: 4.6\nClock boost: Até 2.970 MHz\nClock de jogo: Até 2.400 MHz\nProcessadores de fluxo: 4.096\nConectores de alimentação: 3 × 8 pinos\nDirectX: 12",
+      "fontes": [
+        "https://www.gigabyte.com/Graphics-Card/GV-R9070XTGAMING-16GD/sp"
+      ]
+    },
+    {
+      "id": 795,
+      "nome": "MSI Placa gráfica GeForce RTX 5060 8G Gaming Trio OC VD9201",
+      "fichaAnterior": "Coprocessador Gráfico: NVIDIA GeForce RTX 5060\nMarca: MSI\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: DisplayPort, HDMI",
+      "fichaProposta": "Coprocessador Gráfico: NVIDIA GeForce RTX 5060\nMarca: MSI\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: 3 × DisplayPort 2.1b e 1 × HDMI 2.1b\nFabricante do processador gráfico: NVIDIA\nModelo: GeForce RTX 5060 8G GAMING TRIO OC\nTipo de memória: GDDR7\nBarramento de memória: 128 bits\nVelocidade da memória: 28 Gbps\nInterface PCIe: PCI Express 5.0 x16, com 8 pistas em uso\nMonitores simultâneos: 4\nResolução digital máxima: 7680 × 4320\nFonte recomendada: 550 W\nDimensões: 300 × 125 × 44 mm\nOpenGL: 4.6\nClock boost: 2.625 MHz\nModo Extreme Performance: 2.640 MHz via MSI Center\nNúcleos: 3.840\nConsumo da placa: 155 W\nConectores de alimentação: 1 × 8 pinos\nDirectX: 12 Ultimate\nHDCP: Sim\nG-SYNC: Sim\nPeso da placa: 797 g",
+      "fontes": [
+        "https://br.msi.com/Graphics-Card/GeForce-RTX-5060-8G-GAMING-TRIO-OC/Specification",
+        "https://storage-asset.msi.com/datasheet/vga/latam/GeForce-RTX-5060-8G-GAMING-TRIO-OC.pdf"
+      ]
+    },
+    {
+      "id": 793,
+      "nome": "Placa de Vídeo ASRock Radeon RX 6400 Challenger ITX, 4GB, GDDR6, 64-Bit",
+      "fichaAnterior": "Coprocessador Gráfico: AMD Radeon RX 6400\nMarca: ASRock\nTamanho da memória RAM da placa gráfica: 4 GB\nInterface de Saída de Vídeo: DisplayPort, HDMI",
+      "fichaProposta": "Coprocessador Gráfico: AMD Radeon RX 6400\nMarca: ASRock\nTamanho da memória RAM da placa gráfica: 4 GB\nInterface de Saída de Vídeo: 1 × DisplayPort 1.4 com DSC e 1 × HDMI 2.1 com VRR\nFabricante do processador gráfico: AMD\nModelo: RX6400 CLI 4G\nTipo de memória: GDDR6\nBarramento de memória: 64 bits\nVelocidade da memória: 16 Gbps\nInterface PCIe: PCI Express 4.0 x4\nMonitores simultâneos: 2\nResolução digital máxima: 7680 × 4320\nFonte recomendada: 350 W\nDimensões: 162 × 112 × 39 mm\nOpenGL: 4.6\nClock boost: Até 2.321 MHz\nClock de jogo: Até 2.039 MHz\nClock base: 1.923 MHz\nProcessadores de fluxo: 768\nDirectX: 12 Ultimate\nHDCP: Sim\nArquitetura: RDNA 2\nEspaço ocupado: 2 slots\nPeso da placa: 275 g\nVentoinhas: 1",
+      "fontes": [
+        "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%206400%20Challenger%20ITX%204GB/"
+      ]
+    },
+    {
+      "id": 726,
+      "nome": "Micro-ondas de Embutir Electrolux 34L Preto Experience com Descongelamento Assistido 220v ME3BP",
+      "fichaAnterior": "Subcategoria: Micro-ondas e Fornos Elétricos\nTipo de produto: Micro-ondas\nModelo: ME3BP\nVoltagem: 220 V\nCapacidade: 34 Litros\nPeso: 16,2 Kilograms\nRecursos: Receitas pré-programadas, Trava do painel de controlo\nNíveis de potência: 4",
+      "fichaProposta": "Subcategoria: Micro-ondas e Fornos Elétricos\nTipo de produto: Micro-ondas\nModelo: ME3BP\nVoltagem: 220 V\nCapacidade: 34 L\nPeso: 16,2 kg\nRecursos: Descongelamento assistido, receitas pré-programadas, trava do painel, tira odor, manter aquecido e economia de energia\nNíveis de potência: Quantidade sem confirmação oficial. A Electrolux descreve quatro modos de preparo.\nVolume útil: 22 L (Inmetro)\nPotência: 1.400 W (nominal)\nDimensões: 38,9 × 59,5 × 39,3 cm (altura × largura × profundidade, sem puxador)\nModos de preparo: Derreter, desidratar, cozinhar rápido e cozinhar delicado\nInstalação: De embutir\nCor: Preto",
+      "fontes": [
+        "https://loja.electrolux.com.br/micro-ondas-de-embutir-electrolux-34l-experience-me3bp/p",
+        "https://content.electrolux.com.br/brasil/electrolux/me3bp/index.html",
+        "https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/fornos-de-micro-ondas/forno-de-micro-ondas-2025-2024.pdf/%40%40download/file#page=4"
+      ]
+    },
+    {
+      "id": 728,
+      "nome": "Micro-ondas Electrolux 23L cor Inox Efficient com Descongelamento Assistido (ME23S) 127V",
+      "fichaAnterior": "Subcategoria: Micro-ondas e Fornos Elétricos\nTipo de produto: Micro-ondas\nModelo: 947005198\nVoltagem: 127 V\nCapacidade: 23 Litros\nPeso: 11,4 Kilograms\nRecursos: Autolimpeza, Descongelar, Função mudo, Função tira odor, Manter Aquecido, Receitas pré-programadas, Trava do painel de controlo",
+      "fichaProposta": "Subcategoria: Micro-ondas e Fornos Elétricos\nTipo de produto: Micro-ondas\nModelo: ME23S\nVoltagem: 127 V\nCapacidade: 23 L\nPeso: 11,4 kg no cadastro e 11,5 kg na loja Electrolux. Peso líquido a confirmar.\nRecursos: Descongelamento assistido, mudo, tira odor, manter aquecido, receitas pré-programadas e trava do painel. Autolimpeza sem confirmação oficial.\nCódigo do cadastro: 947005198\nVolume útil: 12 L (Inmetro)\nPotência: 1.100 W na loja Electrolux e na linha individual do ME23S de 127 V no Inmetro. O registro agrupado indica 1.050 W.\nDimensões: 29 × 46,1 × 35,2 cm (altura × largura × profundidade)\nNíveis de potência: Quantidade sem confirmação oficial\nModos de preparo: Derreter, desidratar, cozinhar rápido e cozinhar delicado\nInstalação: De bancada\nDiâmetro do prato: 27 cm\nReceitas pré-programadas: Lasanha, arroz, brigadeiro e pipoca",
+      "fontes": [
+        "https://loja.electrolux.com.br/micro-ondas-electrolux-prata-23l-efficient-me23s/p",
+        "https://content.electrolux.com.br/brasil/electrolux/clara/me23s/pagina.html",
+        "https://www.compraparceiros.electrolux.com.br/topo-embalagem-eps-23l-41048321/p",
+        "https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/fornos-de-micro-ondas/forno-de-micro-ondas-2025-2024.pdf/%40%40download/file#page=15",
+        "https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/fornos-de-micro-ondas/forno-de-micro-ondas-2025-2024.pdf/%40%40download/file#page=4"
+      ]
+    },
+    {
+      "id": 798,
+      "nome": "MONDIAL Espremedor Premium, 30W, 220V - E-02",
+      "fichaAnterior": "Tipo de produto: Espremedor de frutas\nSubcategoria: Cozinha\nMarca: MONDIAL\nCor: Preto\nCaracterística Especial: Portátil\nDimensões do produto: 24P x 17,5L x 22A centímetros\nMaterial: Polipropileno (PP)",
+      "fichaProposta": "Tipo de produto: Espremedor de frutas\nSubcategoria: Cozinha\nMarca: MONDIAL\nCor: Preto\nCaracterística Especial: Acionamento por pressão e rotação nos dois sentidos. O cadastro o descreve como portátil.\nDimensões do produto: 22 × 17,5 × 24 cm (altura × largura × profundidade, segundo o cadastro, sem confirmação da Mondial)\nMaterial: Polipropileno (PP)\nModelo: E-02\nTensão: 220 V\nPotência: 30 W\nCapacidade: Jarra de 1,25 L\nCones: 2\nAcessórios: Peneira e tampa protetora\nDesmontável: Sim\nGuarda-fio: Sim\nComprimento do cabo: 1,5 m\nPeso do produto: 800 g\nGarantia: 1 ano",
+      "fontes": [
+        "https://www.mondial.com.br/espremedor-mondial-premium-e-02/p",
+        "https://parceiros.mondial.com.br/espremedor-mondial-premium-e-02/p"
+      ]
+    },
+    {
+      "id": 801,
+      "nome": "Mixer Vertical Turbo Chef Elgin 3 em 1 200W Preto 110v",
+      "fichaAnterior": "Tipo de produto: Mixer\nSubcategoria: Cozinha\nTipo: Mixer\nMarca: Elgin\nCor: Preto\nDimensões do produto: 35P x 5L x 5A centímetros\nMaterial: Plástico\nCaracterística Especial: Multiuso",
+      "fichaProposta": "Tipo de produto: Mixer\nSubcategoria: Cozinha\nTipo: Mixer\nMarca: Elgin\nCor: Preto\nDimensões do produto: 35 cm de profundidade, 5 cm de largura e 5 cm de altura segundo o cadastro. Medidas e orientação sem confirmação oficial.\nMaterial: Plástico segundo o cadastro, sem confirmação da composição completa\nCaracterística Especial: Mistura, tritura e bate\nModelo: Turbo Chef 3 em 1\nTensão: 110 V (denominação da Elgin)\nPotência: 200 W\nCapacidade: Copo de 700 ml\nCapacidade do triturador: A confirmar. Há registros da Elgin com 300 ml e 400 ml.\nAcessórios: Copo, triturador e batedor de arame",
+      "fontes": [
+        "https://www.elgin.com.br/mixer-turbo-chef-3-em-1-preto-mistura-tritura-e-bate-200w/p"
+      ]
+    }
+  ]
+}
