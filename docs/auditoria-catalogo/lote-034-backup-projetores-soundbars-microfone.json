@@ -1,0 +1,236 @@
+{
+  "lote": "034",
+  "data": "2026-12-27",
+  "estado": "copia_publica_antes_de_previa_sem_gravacao",
+  "base": "01512b546f1167f34454d4c0c0d9bb6beb882978",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "catalogo_total": 1024,
+  "controle": "Duas leituras públicas estáveis em 27/12/2026. Controle individual sobre nome + LF + fichaAnterior, com comprimento e acumulador iniciado em zero (31 × anterior + valor do caractere) módulo 2^32. Controle de lote sobre o JSON compacto das tuplas [id,nome,asinReferencia,fichaAnterior] na ordem abaixo. O ASIN localiza a oferta. Comparar com a ficha administrativa e a API antes de qualquer envio futuro. Renovar o backup em caso de mudança.",
+  "controle_lote": 1753155982,
+  "produtos": [
+    {
+      "id": 612,
+      "nome": "Projetor Bettdow 700 ANSI Android 12 Wi-Fi 6",
+      "fichaAnterior": "Marca: Bettdow\nProduto: Projetor Bettdow 700 ANSI Android 12 Wi-Fi 6\nTipo: Projetor\nRecursos anunciados: Android 12",
+      "asinReferencia": "B0FHQDMMP3",
+      "controle": [
+        160,
+        3194262884
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 611,
+      "nome": "Projetor Bettdow 650 ANSI Android 9",
+      "fichaAnterior": "Marca: Bettdow\nProduto: Projetor Bettdow 650 ANSI Android 9\nTipo: Projetor\nRecursos anunciados: Android 9",
+      "asinReferencia": "B0DSSBCLL3",
+      "controle": [
+        141,
+        1469183310
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 610,
+      "nome": "Projetor AOC Full HD Android 13 Wi-Fi 6",
+      "fichaAnterior": "Marca: AOC\nProduto: Projetor AOC Full HD Android 13 Wi-Fi 6\nTipo: Projetor\nRecursos anunciados: Wi-Fi, Bluetooth, Android 13",
+      "asinReferencia": "B0G13LXFLM",
+      "controle": [
+        164,
+        967577793
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 609,
+      "nome": "Projetor Bettdow 550 ANSI Android 12 Wi-Fi 6",
+      "fichaAnterior": "Marca: Bettdow\nProduto: Projetor Bettdow 550 ANSI Android 12 Wi-Fi 6\nTipo: Projetor\nRecursos anunciados: Android 12",
+      "asinReferencia": "B0D6B3SP49",
+      "controle": [
+        160,
+        2194256324
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 608,
+      "nome": "Projetor Bettdow AC1082 Full HD 500 ANSI",
+      "fichaAnterior": "Marca: Bettdow\nProduto: Projetor Bettdow AC1082 Full HD 500 ANSI\nTipo: Projetor\nRecursos anunciados: HDMI",
+      "asinReferencia": "B0FT371MFB",
+      "controle": [
+        146,
+        1207513450
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 607,
+      "nome": "Projetor Bettdow 350 ANSI Android 9 Wi-Fi 6",
+      "fichaAnterior": "Marca: Bettdow\nProduto: Projetor Bettdow 350 ANSI Android 9 Wi-Fi 6\nTipo: Projetor\nRecursos anunciados: Android 9",
+      "asinReferencia": "B0DHKJQRJT",
+      "controle": [
+        157,
+        403421884
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 606,
+      "nome": "Projetor Basike Full HD Android 12 Wi-Fi 6",
+      "fichaAnterior": "Marca: Basike\nProduto: Projetor Basike Full HD Android 12 Wi-Fi 6\nTipo: Projetor\nRecursos anunciados: Bluetooth, Android 12",
+      "asinReferencia": "B0FDWW7HTS",
+      "controle": [
+        166,
+        2726955434
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 605,
+      "nome": "Projetor Bettdow AC1066 Full HD Android 13",
+      "fichaAnterior": "Marca: Bettdow\nProduto: Projetor Bettdow AC1066 Full HD Android 13\nTipo: Projetor\nRecursos anunciados: Android 13",
+      "asinReferencia": "B0GSW114MJ",
+      "controle": [
+        156,
+        500909125
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 604,
+      "nome": "Projetor AOC Android 12 HD 720p Wi-Fi 6",
+      "fichaAnterior": "Marca: AOC\nProduto: Projetor AOC Android 12 HD 720p Wi-Fi 6\nTipo: Projetor\nRecursos anunciados: Wi-Fi, Bluetooth, Android 12",
+      "asinReferencia": "B0G13BC5LY",
+      "controle": [
+        164,
+        97465898
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 603,
+      "nome": "Projetor Epson PowerLite W49 WXGA 3800 Lúmens",
+      "fichaAnterior": "Marca: Epson\nProduto: Projetor Epson PowerLite W49 WXGA 3800 Lúmens\nTipo: Projetor\nRecursos anunciados: HDMI",
+      "asinReferencia": "B08KVNPVDM",
+      "controle": [
+        154,
+        1479521116
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 602,
+      "nome": "Projetor Epson EF-30 Full HD com Google TV",
+      "fichaAnterior": "Marca: Epson\nProduto: Projetor Epson EF-30 Full HD com Google TV\nTipo: Projetor\nRecursos anunciados: Google TV",
+      "asinReferencia": "B0GPSBT2WW",
+      "controle": [
+        153,
+        3780793269
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 601,
+      "nome": "Projetor Epson PowerLite E24 XGA 3600 Lúmens",
+      "fichaAnterior": "Marca: Epson\nProduto: Projetor Epson PowerLite E24 XGA 3600 Lúmens\nTipo: Projetor",
+      "asinReferencia": "B0FR713PNT",
+      "controle": [
+        126,
+        748543599
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 600,
+      "nome": "Soundbar Sony HT-S100F 2.0 Canais",
+      "fichaAnterior": "Marca: Sony\nProduto: Soundbar Sony HT-S100F 2.0 Canais\nTipo: Soundbar\nConfiguração: 2.0 Canais\nRecursos anunciados: Bluetooth",
+      "asinReferencia": "B0797MY6JB",
+      "controle": [
+        159,
+        92028285
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 599,
+      "nome": "Kit Microfone FIFINE AM8T USB XLR com Braço",
+      "fichaAnterior": "Marca: FIFINE\nProduto: Kit Microfone FIFINE AM8T USB XLR com Braço\nTipo: Microfone\nRecursos anunciados: USB, XLR",
+      "asinReferencia": "B0C74GYW3J",
+      "controle": [
+        156,
+        4131048865
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 598,
+      "nome": "Soundbar GET 2.0 Canais 120W",
+      "fichaAnterior": "Marca: GET\nProduto: Soundbar GET 2.0 Canais 120W\nTipo: Soundbar\nConfiguração: 2.0 Canais\nPotência anunciada: 120W\nRecursos anunciados: Bluetooth",
+      "asinReferencia": "B0GSHJ8MRJ",
+      "controle": [
+        173,
+        1368179856
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 597,
+      "nome": "Soundbar AOC ACS3410 2.1 Canais 85W",
+      "fichaAnterior": "Marca: AOC\nProduto: Soundbar AOC ACS3410 2.1 Canais 85W\nTipo: Soundbar\nConfiguração: 2.1 Canais\nPotência anunciada: 85W\nRecursos anunciados: Bluetooth, HDMI, Subwoofer",
+      "asinReferencia": "B0G4MMW7C7",
+      "controle": [
+        203,
+        4081625666
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 596,
+      "nome": "Soundbar Samsung HW-Q600H 3.1.2 Canais",
+      "fichaAnterior": "Marca: Samsung\nProduto: Soundbar Samsung HW-Q600H 3.1.2 Canais\nTipo: Soundbar\nConfiguração: 3.1.2 Canais\nRecursos anunciados: Subwoofer",
+      "asinReferencia": "B0H2N8RJWX",
+      "controle": [
+        174,
+        4128776870
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 595,
+      "nome": "Soundbar JBL Bar 500 MK2 5.1 Canais",
+      "fichaAnterior": "Marca: JBL\nProduto: Soundbar JBL Bar 500 MK2 5.1 Canais\nTipo: Soundbar\nConfiguração: 5.1 Canais\nRecursos anunciados: Dolby Atmos",
+      "asinReferencia": "B0FPRNGRCL",
+      "controle": [
+        164,
+        1327583944
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 594,
+      "nome": "Soundbar Samsung HW-Q800H 5.1.2 Canais",
+      "fichaAnterior": "Marca: Samsung\nProduto: Soundbar Samsung HW-Q800H 5.1.2 Canais\nTipo: Soundbar\nConfiguração: 5.1.2 Canais\nRecursos anunciados: Subwoofer",
+      "asinReferencia": "B0H2NDTTDK",
+      "controle": [
+        174,
+        1020123176
+      ],
+      "loteOrigem": "034"
+    },
+    {
+      "id": 593,
+      "nome": "Soundbar JBL Bar 1000 MK2 7.1.4 Canais",
+      "fichaAnterior": "Marca: JBL\nProduto: Soundbar JBL Bar 1000 MK2 7.1.4 Canais\nTipo: Soundbar\nConfiguração: 7.1.4 Canais\nRecursos anunciados: Dolby Atmos",
+      "asinReferencia": "B0FPRN2K78",
+      "controle": [
+        172,
+        2590336396
+      ],
+      "loteOrigem": "034"
+    }
+  ],
+  "linhas": 88,
+  "novos_ids": 20,
+  "produtos_revalidados": 0,
+  "gravacoes": 0
+}
