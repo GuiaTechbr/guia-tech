@@ -1,0 +1,236 @@
+{
+  "lote": "033",
+  "data": "2026-12-27",
+  "estado": "copia_publica_antes_de_previa_sem_gravacao",
+  "base": "5e9b676972fd7149f35b039914149b2dc55e309f",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "catalogo_total": 1024,
+  "controle": "Leituras públicas de 27/12/2026, retomadas do trabalho desta data. As 20 fichas e os nomes estão preservados para revalidação literal. Controle individual de nome + LF + fichaAnterior, em comprimento e acumulador iniciado em zero (31 × anterior + valor do caractere) módulo 2^32. Controle do lote no JSON compacto das tuplas [id,nome,asinReferencia,fichaAnterior] na ordem dos produtos. O ASIN identifica a oferta e não é prova de variante. Conferir a API e preservar nova cópia se houver alteração antes de aplicar.",
+  "controle_lote": 2143697913,
+  "produtos": [
+    {
+      "id": 823,
+      "nome": "Torradeira tostador Electrolux 8 niveis de tostagem função descongelar reaquecer bandeja coletora migalhas botões luminosos ETS10 preto 127v",
+      "fichaAnterior": "Tipo de produto: Torradeira\nSubcategoria: Cozinha\nTipo: Torradeira\nMarca: Electrolux\nCor: Granite Gray\nMaterial: Plástico\nDimensões do produto: 32,8P x 18,4L x 21,2A centímetros\nUsos Específicos do Produto: Pão",
+      "asinReferencia": "B09CC5DN5C",
+      "controle": [
+        351,
+        4128862321
+      ],
+      "loteOrigem": 14
+    },
+    {
+      "id": 822,
+      "nome": "MONDIAL Extrator de Sucos Turbo Premium Preto/Inox, 250W, Bivolt - E-10",
+      "fichaAnterior": "Tipo de produto: Extrator de sucos\nSubcategoria: Cozinha\nTipo: Extrator de sucos\nMarca: MONDIAL\nCor: Preto\nCaracterística Especial: Guarda-Fio\nDimensões do produto: 19P x 19,5L x 27A centímetros\nMaterial: Polipropileno (PP)",
+      "asinReferencia": "B0764H7W59",
+      "controle": [
+        295,
+        748769610
+      ],
+      "loteOrigem": 14
+    },
+    {
+      "id": 821,
+      "nome": "MONDIAL Liquidificador Turbo Full, 900W, 220V - L-900 FB",
+      "fichaAnterior": "Tipo de produto: Liquidificador\nSubcategoria: Cozinha\nTipo: Liquidificador\nMarca: MONDIAL\nCor: Preto\nCaracterística Especial: Alça ergonômica, Múltiplas velocidades\nCapacidade: 2,7 Litros\nDimensões do produto: 21,5P x 21L x 40,5A centímetros",
+      "asinReferencia": "B07C91RQZ4",
+      "controle": [
+        298,
+        731943729
+      ],
+      "loteOrigem": 14
+    },
+    {
+      "id": 820,
+      "nome": "MONDIAL Fritadeira Sem Óleo Grand Family Inox - 5L, 220V, 1900W - AFN-50-BI",
+      "fichaAnterior": "Tipo de produto: Air Fryer\nSubcategoria: Cozinha\nTipo: Air Fryer\nCaracterística Especial: Controlo de temperatura, Desligamento automático\nDimensões do produto: 36P x 28,5L x 33A centímetros\nCor: Preto/Inox\nCapacidade: 5 Litros\nMaterial: Polipropileno (PP)",
+      "asinReferencia": "B08HZFC8C2",
+      "controle": [
+        332,
+        885270985
+      ],
+      "loteOrigem": 14
+    },
+    {
+      "id": 817,
+      "nome": "Electrolux Purificador de Água Gelada Fria e Natural Elétrico Compacto Eletronico placa Filtro refil 6 meses ou 3000l Painel Touch Bivolt grafite PE12G",
+      "fichaAnterior": "Tipo de produto: Purificador de água\nSubcategoria: Cozinha\nTipo: Purificador de água\nMarca: Electrolux\nCaracterística Especial: Manual\nDimensões do produto: 42C x 16L x 35A centímetros\nMaterial: Plástico\nComponentes Incluídos: Purificador de água e bandeja para copo",
+      "asinReferencia": "B08X66RQ48",
+      "controle": [
+        418,
+        2626104555
+      ],
+      "loteOrigem": 15
+    },
+    {
+      "id": 816,
+      "nome": "Churrasqueira Elétrica Cadence Grill Menu - 127V",
+      "fichaAnterior": "Tipo de produto: Churrasqueira elétrica\nSubcategoria: Cozinha\nTipo: Churrasqueira elétrica\nCaracterística Especial: Controlo de temperatura\nCor: Preto\nMaterial: Plástico\nMarca: Cadence\nDimensões do produto: 36P x 51L x 9A centímetros",
+      "asinReferencia": "B07S2Z8VSC",
+      "controle": [
+        282,
+        802967369
+      ],
+      "loteOrigem": 15
+    },
+    {
+      "id": 815,
+      "nome": "BLACK+DECKER Mixer Multiuso Sem Fio com Haste Removível M150",
+      "fichaAnterior": "Tipo de produto: Mixer\nSubcategoria: Cozinha\nTipo: Mixer\nMarca: Black+Decker\nCaracterística Especial: Multiuso\nCor: Preto\nMaterial: Aço inoxidável\nDimensões do produto: 6L x 8A centímetros",
+      "asinReferencia": "B08BG687L9",
+      "controle": [
+        249,
+        3511105955
+      ],
+      "loteOrigem": 15
+    },
+    {
+      "id": 813,
+      "nome": "Pipoqueira Popflix, Mondial, Vermelho, 1200W, 220V - PP-03",
+      "fichaAnterior": "Tipo de produto: Pipoqueira\nSubcategoria: Cozinha\nTipo: Pipoqueira\nMarca: MONDIAL\nCor: Vermelho\nCapacidade: 100 Grams\nCaracterística Especial: Bocal direcionador\nMaterial: Polipropileno (PP)",
+      "asinReferencia": "B07G1FHPDR",
+      "controle": [
+        249,
+        526374685
+      ],
+      "loteOrigem": 16
+    },
+    {
+      "id": 810,
+      "nome": "Aspirador pó vertical com fio portátil de mão 2 em 1 1100W cabo 5m capacidade 1,2L filtro HEPA Electrolux STK12 preto 220v STK",
+      "fichaAnterior": "Tipo de produto: Aspirador de pó\nSubcategoria: Limpeza\nTipo: Aspirador de pó\nMarca: Electrolux\nCaracterística Especial: HEPA\nTipo de Filtro: Filtro HEPA, Todos os pisos\nRecomendação de superfície: todos os tipos de pisos\nFonte de alimentação: Energia elétrica",
+      "asinReferencia": "B08SBP4GY6",
+      "controle": [
+        386,
+        4150327862
+      ],
+      "loteOrigem": 16
+    },
+    {
+      "id": 807,
+      "nome": "Sanduicheira grill chapa ondulada elétrico Electrolux antiaderente inox ESG20 127v",
+      "fichaAnterior": "Tipo de produto: Sanduicheira\nSubcategoria: Cozinha\nTipo: Sanduicheira\nCaracterística Especial: Revestimento antiaderente, lightweight, scratch_resistant\nCor: Inox\nMaterial: Aço inoxidável, Plástico\nMarca: Electrolux\nDimensões do produto: 22P x 23L x 9A centímetros",
+      "asinReferencia": "B0CCBYBPPQ",
+      "controle": [
+        348,
+        3723741606
+      ],
+      "loteOrigem": 17
+    },
+    {
+      "id": 797,
+      "nome": "Gigabyte Placa gráfica Radeon RX 9070 XT Gaming 16G - 16GB GDDR6, 256bit, PCI-E 5.0, 2970 MHz Core Clock, 2 x DisplayPort 2.1a, 2 x HDMI 2.1b, GV-R9070XTGAMING-16GD",
+      "fichaAnterior": "Coprocessador Gráfico: Radeon RX 9070 XT\nMarca: GIGABYTE\nTamanho da memória RAM da placa gráfica: 16 GB\nInterface de Saída de Vídeo: DisplayPort",
+      "asinReferencia": "B0F3ZS44MH",
+      "controle": [
+        309,
+        2862255417
+      ],
+      "loteOrigem": "019"
+    },
+    {
+      "id": 795,
+      "nome": "MSI Placa gráfica GeForce RTX 5060 8G Gaming Trio OC VD9201",
+      "fichaAnterior": "Coprocessador Gráfico: NVIDIA GeForce RTX 5060\nMarca: MSI\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: DisplayPort, HDMI",
+      "asinReferencia": "B09728V47N",
+      "controle": [
+        210,
+        1068597307
+      ],
+      "loteOrigem": "019"
+    },
+    {
+      "id": 793,
+      "nome": "Placa de Vídeo ASRock Radeon RX 6400 Challenger ITX, 4GB, GDDR6, 64-Bit",
+      "fichaAnterior": "Coprocessador Gráfico: AMD Radeon RX 6400\nMarca: ASRock\nTamanho da memória RAM da placa gráfica: 4 GB\nInterface de Saída de Vídeo: DisplayPort, HDMI",
+      "asinReferencia": "B09YRXYDTT",
+      "controle": [
+        220,
+        4249099563
+      ],
+      "loteOrigem": "020"
+    },
+    {
+      "id": 798,
+      "nome": "MONDIAL Espremedor Premium, 30W, 220V - E-02",
+      "fichaAnterior": "Tipo de produto: Espremedor de frutas\nSubcategoria: Cozinha\nMarca: MONDIAL\nCor: Preto\nCaracterística Especial: Portátil\nDimensões do produto: 24P x 17,5L x 22A centímetros\nMaterial: Polipropileno (PP)",
+      "asinReferencia": "B076FGHHNG",
+      "controle": [
+        245,
+        4020837758
+      ],
+      "loteOrigem": "019"
+    },
+    {
+      "id": 801,
+      "nome": "Mixer Vertical Turbo Chef Elgin 3 em 1 200W Preto 110v",
+      "fichaAnterior": "Tipo de produto: Mixer\nSubcategoria: Cozinha\nTipo: Mixer\nMarca: Elgin\nCor: Preto\nDimensões do produto: 35P x 5L x 5A centímetros\nMaterial: Plástico\nCaracterística Especial: Multiuso",
+      "asinReferencia": "B09VQ39F41",
+      "controle": [
+        236,
+        2444148672
+      ],
+      "loteOrigem": "018"
+    },
+    {
+      "id": 617,
+      "nome": "Webcam UGREEN 4K UHD PDAF",
+      "fichaAnterior": "Marca: UGREEN\nProduto: Webcam UGREEN 4K UHD PDAF\nTipo: Webcam\nRecursos anunciados: 4K, PDAF, Microfone",
+      "asinReferencia": "B0DT9MMZTL",
+      "controle": [
+        128,
+        2109560045
+      ],
+      "loteOrigem": "033"
+    },
+    {
+      "id": 616,
+      "nome": "Webcam EMEET C960 Full HD 1080p",
+      "fichaAnterior": "Marca: EMEET\nProduto: Webcam EMEET C960 Full HD 1080p\nTipo: Webcam\nRecursos anunciados: 1080p, USB, Microfone",
+      "asinReferencia": "B07M6Y7355",
+      "controle": [
+        141,
+        3547495818
+      ],
+      "loteOrigem": "033"
+    },
+    {
+      "id": 615,
+      "nome": "Webcam Logitech C922 Pro Stream Full HD com Tripé",
+      "fichaAnterior": "Marca: Logitech\nProduto: Webcam Logitech C922 Pro Stream Full HD com Tripé\nTipo: Webcam\nRecursos anunciados: 1080p, Full HD, Microfone, Tripé",
+      "asinReferencia": "B01MTTMPKT",
+      "controle": [
+        191,
+        3877154604
+      ],
+      "loteOrigem": "033"
+    },
+    {
+      "id": 614,
+      "nome": "Projetor Intelbras PFL5211 Full HD 5200 Lúmens",
+      "fichaAnterior": "Marca: Intelbras\nProduto: Projetor Intelbras PFL5211 Full HD 5200 Lúmens\nTipo: Projetor",
+      "asinReferencia": "B0F51BMYK7",
+      "controle": [
+        134,
+        1175671070
+      ],
+      "loteOrigem": "033"
+    },
+    {
+      "id": 613,
+      "nome": "Projetor BYINTEK U4 400 ANSI Wi-Fi Bluetooth",
+      "fichaAnterior": "Marca: BYINTEK\nProduto: Projetor BYINTEK U4 400 ANSI Wi-Fi Bluetooth\nTipo: Projetor\nRecursos anunciados: Bluetooth",
+      "asinReferencia": "B0DDKL8JXP",
+      "controle": [
+        159,
+        3895540433
+      ],
+      "loteOrigem": "033"
+    }
+  ],
+  "linhas": 126,
+  "novos_ids": 5,
+  "produtos_revalidados": 15,
+  "gravacoes": 0
+}
