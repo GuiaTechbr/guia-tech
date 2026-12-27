@@ -1,0 +1,235 @@
+{
+  "lote": "030",
+  "data": "2026-12-27",
+  "estado": "backup_publico_sem_gravacao",
+  "base": "a1b226d49673e896e229843e01618be1fef156eb",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "catalogo_total": 1024,
+  "controle": "Duas leituras idênticas da API para os 20 registros, incluindo preços e links. Conferidos nomes, todas as linhas técnicas e destino de afiliado nas páginas individuais. ASIN comercial não comprova variante. Controle por produto sobre nome + LF + fichaAnterior, com comprimento UTF-16 e acumulador iniciado em zero (31 × anterior + valor do caractere) módulo 2^32. Controle do lote sobre o JSON compacto de tuplas [id, nome, asinReferencia, fichaAnterior] em ordem decrescente. Conferir literalmente antes da prévia e gerar nova cópia para qualquer divergência.",
+  "controle_lote": 3664657413,
+  "produtos": [
+    {
+      "id": 677,
+      "nome": "Samsung OLED S90H 77″ 4K",
+      "fichaAnterior": "Marca: Samsung\nTela: 77 polegadas\nPainel: OLED\nResolução: 4K",
+      "asinReferencia": "B0HJF6M3MT",
+      "controle": [
+        85,
+        3691122007
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 676,
+      "nome": "Samsung OLED S95H 65″ 4K",
+      "fichaAnterior": "Marca: Samsung\nTela: 65 polegadas\nPainel: OLED\nResolução: 4K",
+      "asinReferencia": "B0HJF8NV3T",
+      "controle": [
+        85,
+        3164419060
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 675,
+      "nome": "Samsung OLED S85H 65″ 4K",
+      "fichaAnterior": "Marca: Samsung\nTela: 65 polegadas\nPainel: OLED\nResolução: 4K",
+      "asinReferencia": "B0H7YP7YVD",
+      "controle": [
+        85,
+        3648094387
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 674,
+      "nome": "Samsung OLED S85H 48″ 4K",
+      "fichaAnterior": "Marca: Samsung\nTela: 48 polegadas\nPainel: OLED\nResolução: 4K",
+      "asinReferencia": "B0H7YZV2GX",
+      "controle": [
+        85,
+        4067625193
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 673,
+      "nome": "Samsung OLED S85H 55″ 4K",
+      "fichaAnterior": "Marca: Samsung\nTela: 55 polegadas\nPainel: OLED\nResolução: 4K",
+      "asinReferencia": "B0H7YPY854",
+      "controle": [
+        85,
+        883887537
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 672,
+      "nome": "Samsung OLED S90F 55″ 4K",
+      "fichaAnterior": "Marca: Samsung\nTela: 55 polegadas\nPainel: OLED\nResolução: 4K",
+      "asinReferencia": "B0FNT5H95K",
+      "controle": [
+        85,
+        416661205
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 671,
+      "nome": "Apple MacBook Air 15 M3 16GB 256GB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M3\nTamanho anunciado: 15 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 256GB\nSistema: macOS",
+      "asinReferencia": "B0DLHZMBFQ",
+      "controle": [
+        181,
+        346421885
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 670,
+      "nome": "Apple MacBook Air 13 M4 16GB 512GB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M4\nTamanho anunciado: 13 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 512GB\nSistema: macOS",
+      "asinReferencia": "B0DZLBXQ25",
+      "controle": [
+        181,
+        668199353
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 669,
+      "nome": "Apple MacBook Air 15 M5 16GB 1TB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 15 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 1TB\nSistema: macOS",
+      "asinReferencia": "B0GR1SMG5C",
+      "controle": [
+        177,
+        4015493535
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 668,
+      "nome": "Apple MacBook Air 13 M5 16GB 1TB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 13 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 1TB\nSistema: macOS",
+      "asinReferencia": "B0GR1ZG2PC",
+      "controle": [
+        177,
+        3826797663
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 667,
+      "nome": "Apple MacBook Air 15 M5 16GB 512GB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 15 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 512GB\nSistema: macOS",
+      "asinReferencia": "B0GR1ZGCQV",
+      "controle": [
+        181,
+        1959318459
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 666,
+      "nome": "Apple MacBook Air 13 M5 16GB 512GB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 13 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 512GB\nSistema: macOS",
+      "asinReferencia": "B0GR1NC23Q",
+      "controle": [
+        181,
+        3949909499
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 665,
+      "nome": "Samsung Galaxy Z Flip7 FE 5G 128GB 8GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 128GB\nRAM física: 8GB",
+      "asinReferencia": "B0FDHRG1PP",
+      "controle": [
+        139,
+        2192808306
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 664,
+      "nome": "Samsung Galaxy Z Fold7 512GB 12GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB",
+      "asinReferencia": "B0FDJ2KB3C",
+      "controle": [
+        135,
+        1984512529
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 663,
+      "nome": "Samsung Galaxy Z Flip7 5G 512GB 12GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB",
+      "asinReferencia": "B0FDJ4NJ6T",
+      "controle": [
+        138,
+        2808530655
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 662,
+      "nome": "Samsung Galaxy Z Fold8 Ultra 512GB 12GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB",
+      "asinReferencia": "B0HCX34DQ1",
+      "controle": [
+        141,
+        2146501508
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 661,
+      "nome": "Samsung Galaxy Z Fold8 512GB 12GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB",
+      "asinReferencia": "B0HCWW3VQQ",
+      "controle": [
+        135,
+        837972016
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 660,
+      "nome": "Samsung Galaxy Z Flip8 256GB 12GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 256GB\nRAM física: 12GB",
+      "asinReferencia": "B0HD116CHT",
+      "controle": [
+        135,
+        3963413282
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 659,
+      "nome": "Cartão de Expansão WD_BLACK C50 512GB para Xbox Series X|S",
+      "fichaAnterior": "Marca: WD_BLACK\nCompatibilidade: Xbox Series X e Xbox Series S\nTipo: cartão SSD de expansão\nLinha: C50\nCapacidade: 512GB\nModelo: WDBMPH5120ANC-WCSN\nInstalação: slot de expansão do console",
+      "asinReferencia": "B0C44B1VSH",
+      "controle": [
+        246,
+        3169818246
+      ],
+      "loteOrigem": "030"
+    },
+    {
+      "id": 658,
+      "nome": "Cartão de Expansão Seagate 1TB para Xbox Series X|S",
+      "fichaAnterior": "Marca: Seagate\nCompatibilidade: Xbox Series X e Xbox Series S\nTipo: cartão SSD de expansão\nCapacidade: 1TB\nModelo: STJR1000400\nInstalação: slot de expansão do console",
+      "asinReferencia": "B08K3S6WJM",
+      "controle": [
+        218,
+        394665580
+      ],
+      "loteOrigem": "030"
+    }
+  ],
+  "linhas": 109,
+  "novos_ids": 20,
+  "gravacoes": 0
+}
