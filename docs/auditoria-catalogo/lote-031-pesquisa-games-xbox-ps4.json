@@ -1,0 +1,1289 @@
+{
+  "lote": "031",
+  "data": "2026-12-27",
+  "estado": "pesquisa_e_simulacao_sem_gravacao",
+  "base_conferida": {
+    "commit": "2c460fd77f5d296b4b6cc528d6efb3382c816b6f",
+    "arquivo": "lote-030-pesquisa-oled-macbook-galaxy-xbox.json",
+    "ids_ineditos": [
+      657,
+      656,
+      655,
+      654,
+      653,
+      652,
+      651,
+      650,
+      649,
+      648,
+      647,
+      646,
+      645,
+      644,
+      643,
+      642,
+      641,
+      640,
+      639,
+      638
+    ],
+    "controle": "A branch correspondia ao fechamento de 030. O histórico após ec703e0e6215cb1201bee31c2eb480be47c008fa inclui nove verificações adicionais, além do ID 825 aguardando par. Os 248 IDs acumulados até 030 e os 20 novos constam na API, sem sobreposição. Duas leituras coincidentes dos 1.024 IDs."
+  },
+  "fila_010_020": {
+    "total": 55,
+    "verificados_antes": 9,
+    "gravados_sem_par": [
+      825
+    ],
+    "rascunhos_anteriores_para_revalidar": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "pendentes_sem_envio": [
+      1041,
+      1035,
+      1034,
+      1033,
+      1042,
+      1040,
+      942,
+      941,
+      827,
+      826,
+      819,
+      818,
+      814,
+      812,
+      811,
+      809,
+      808,
+      806,
+      805,
+      804,
+      803,
+      802,
+      800,
+      799,
+      796,
+      794,
+      792,
+      791,
+      790,
+      789
+    ],
+    "controle": "Conciliação documental dos registros 025-B, 026 e 027, sem revisão adicional de produtos nesta execução. Das 55 pesquisas, dez já tiveram gravação em 025, incluindo 825 sem par. Restam 45 sem gravação. Dos sete rascunhos de 027, 726 e 728 são posteriores à fila inicial. Não somar pesquisas repetidas."
+  },
+  "publicacao": {
+    "auditoria": {
+      "pr": 8,
+      "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/7MuR555txuL1WuebDpc6LTJ2og8b"
+    },
+    "importacao": {
+      "commit": "c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/J5xDxAHvChwymjARJFVCEJGGJkvA"
+    },
+    "alcance": "O GitHub confirma o merge do PR 8 no commit indicado. O contexto Vercel – guia-tech retornou success com os endereços registrados para a auditoria e o importador. Os contextos guiatechbr, guia-tech-l89y e guia-tech-g9i4 indicaram falha nesses commits e são projetos distintos. A verificação da sessão administrativa continua pendente."
+  },
+  "acesso": {
+    "url": "https://guia-tech.vercel.app/admin/produtos/auditoria/lote",
+    "estado": "Em duas tentativas, o conector do Edge não disponibilizou a ferramenta de conexão (erro -32001) antes de listar abas. Nenhum acesso alternativo ao painel. Não houve interação com edições em outras abas. A fila existente permanece prioritária. As consultas no site ocorreram exclusivamente em páginas públicas.",
+    "previa_administrativa": false,
+    "gravacoes": 0,
+    "verificacoes_pos_gravacao": 0
+  },
+  "backup": {
+    "arquivo": "lote-031-backup-games-xbox-ps4.json",
+    "commit": "7f5738b12f9d08f6c558d1d99cb68f01f9d48ddc",
+    "origem": "https://guia-tech.vercel.app/api/produtos",
+    "registros": 20,
+    "linhas": 99,
+    "controle_lote": 1481332014,
+    "controle": "Cópia literal das fichas anteriores. Relida e comparada com os controles individuais e o controle do lote. Nas 20 páginas individuais conferidos nome, ficha técnica integral e destino do link de afiliado. Os 19 preços numéricos correspondem à API. ID 639 sem preço na API e com Consulte na loja no comparador. Nenhum link Shopee no lote. Revalidar as condições antes da prévia."
+  },
+  "propostas": {
+    "arquivo": "lote-031-propostas-games-para-previa.json",
+    "commit": "fa621f16e281ee67b4fac8258c73dbf69a4a1547",
+    "ids": [
+      657,
+      651,
+      650,
+      649,
+      648,
+      647,
+      646,
+      645,
+      644,
+      643,
+      642,
+      641,
+      640
+    ],
+    "retidos": [
+      656,
+      655,
+      654,
+      653,
+      652,
+      639,
+      638
+    ],
+    "linhas_anteriores": 63,
+    "linhas_propostas": 167,
+    "linhas_adicionais": 104,
+    "controle": "13 rascunhos de fichas com acréscimos. Nenhuma chave ou valor original removido. Conferidos nomes, fichas anteriores, IDs únicos, limites de tamanho, fontes HTTPS e ausência de chaves conflitantes após a normalização local. O arquivo relido só inclui id, nome, fichaAnterior, fichaProposta e fontes. A prévia administrativa é obrigatória antes de gravar qualquer item. Verificar o código da oferta e a revisão nas fontes da ficha."
+  },
+  "controle_comercial": "Somente documentação na branch de auditoria. Nenhum item excluído ou alterado no catálogo. Não foram gravados preços, links de afiliados ou destaques.",
+  "comparacoes_antes": [
+    {
+      "ids": [
+        654,
+        653
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=654,653",
+      "lacunas_antes": [
+        [
+          653,
+          "Capacidade anunciada"
+        ],
+        [
+          653,
+          "Cabo"
+        ],
+        [
+          653,
+          "Indicador"
+        ],
+        [
+          654,
+          "Inclusos"
+        ],
+        [
+          654,
+          "Conexão de alimentação"
+        ],
+        [
+          654,
+          "Indicadores"
+        ]
+      ],
+      "lacunas_simuladas": [
+        [
+          653,
+          "Capacidade anunciada"
+        ],
+        [
+          653,
+          "Cabo"
+        ],
+        [
+          653,
+          "Indicador"
+        ],
+        [
+          654,
+          "Inclusos"
+        ],
+        [
+          654,
+          "Conexão de alimentação"
+        ],
+        [
+          654,
+          "Indicadores"
+        ]
+      ]
+    },
+    {
+      "ids": [
+        652,
+        651,
+        650
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=652,651,650",
+      "lacunas_antes": [
+        [
+          651,
+          "Linha"
+        ],
+        [
+          650,
+          "Linha"
+        ],
+        [
+          652,
+          "Modelo"
+        ],
+        [
+          652,
+          "Conexão"
+        ],
+        [
+          652,
+          "Microfone"
+        ],
+        [
+          650,
+          "Microfone"
+        ],
+        [
+          652,
+          "Recursos"
+        ],
+        [
+          651,
+          "Recursos"
+        ]
+      ],
+      "lacunas_simuladas": [
+        [
+          651,
+          "Linha"
+        ],
+        [
+          650,
+          "Linha"
+        ],
+        [
+          652,
+          "Modelo"
+        ],
+        [
+          652,
+          "Conexão"
+        ],
+        [
+          652,
+          "Microfone"
+        ],
+        [
+          652,
+          "Recursos"
+        ]
+      ]
+    },
+    {
+      "ids": [
+        649,
+        648
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=649,648",
+      "lacunas_antes": [
+        [
+          648,
+          "Iluminação"
+        ]
+      ],
+      "lacunas_simuladas": []
+    },
+    {
+      "ids": [
+        647,
+        646
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=647,646",
+      "lacunas_antes": [
+        [
+          646,
+          "Recursos"
+        ],
+        [
+          647,
+          "Conexão"
+        ]
+      ],
+      "lacunas_simuladas": [
+        [
+          646,
+          "Force Feedback"
+        ],
+        [
+          646,
+          "Freio"
+        ]
+      ]
+    },
+    {
+      "ids": [
+        645,
+        644
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=645,644",
+      "lacunas_antes": [
+        [
+          644,
+          "Tecnologia"
+        ],
+        [
+          644,
+          "Freio"
+        ],
+        [
+          645,
+          "Force Feedback"
+        ]
+      ],
+      "lacunas_simuladas": []
+    },
+    {
+      "ids": [
+        643,
+        642
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=643,642",
+      "lacunas_antes": [],
+      "lacunas_simuladas": []
+    },
+    {
+      "ids": [
+        641,
+        640
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=641,640",
+      "lacunas_antes": [],
+      "lacunas_simuladas": []
+    },
+    {
+      "ids": [
+        639,
+        638
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=639,638",
+      "lacunas_antes": [],
+      "lacunas_simuladas": []
+    },
+    {
+      "ids": [
+        647,
+        645,
+        644
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=647,645,644",
+      "lacunas_antes": [
+        [
+          645,
+          "Licença"
+        ],
+        [
+          644,
+          "Licença"
+        ],
+        [
+          645,
+          "Recursos"
+        ],
+        [
+          644,
+          "Recursos"
+        ],
+        [
+          647,
+          "Tecnologia"
+        ],
+        [
+          644,
+          "Tecnologia"
+        ],
+        [
+          647,
+          "Freio"
+        ],
+        [
+          644,
+          "Freio"
+        ],
+        [
+          647,
+          "Force Feedback"
+        ],
+        [
+          645,
+          "Force Feedback"
+        ]
+      ],
+      "lacunas_simuladas": [
+        [
+          645,
+          "Licença"
+        ],
+        [
+          644,
+          "Licença"
+        ]
+      ]
+    }
+  ],
+  "analise_comparador": {
+    "tabelas_publicas": 9,
+    "ids_distintos": 17,
+    "sem_par_no_lote": [
+      657,
+      656,
+      655
+    ],
+    "celulas_nao_informado": 30,
+    "pendencias_unicas": 27,
+    "celulas_simuladas": 16,
+    "pendencias_unicas_simuladas": 16,
+    "pendencias_unicas_preenchidas_na_simulacao": 13,
+    "novas_lacunas_simuladas": [
+      [
+        646,
+        "Force Feedback"
+      ],
+      [
+        646,
+        "Freio"
+      ]
+    ],
+    "metodo": "Nove tabelas públicas lidas antes de alterações. Cabeçalhos e IDs conferidos pelos links das colunas. As entradas [ID, campo] registram as células Não informado observadas. A simulação local aplica os sinônimos de src/lib/comparison-products.ts e a união das chaves nas mesmas seleções. As três ocorrências repetidas vêm do trio de volantes. Nenhum resultado simulado equivale a uma gravação.",
+    "observacoes": [
+      "Os produtos 657, 656 e 655 são, respectivamente, um câmbio, um clipe de celular e capas para analógicos. Não havia outro exemplar do mesmo tipo no lote.",
+      "Os dois produtos de recarga registram LED com os rótulos Indicador e Indicadores. Duas das seis lacunas do par decorrem dessa diferença. Não duplicar valores nem atribuir a uma bateria a documentação de outra.",
+      "Entre os fones, é possível documentar o microfone do Havit e os recursos do SLYR. A revisão do Xbox Wireless continua pendente. Nenhuma linha comercial independente foi inferida para Havit ou SLYR.",
+      "O par de controles e o par de volantes Logitech ficariam sem células em branco nas seleções simuladas. No trio de volantes, o campo Licença permaneceria em aberto nos IDs 644 e 645.",
+      "As informações sobre o freio e Force Feedback do Ferrari 458 Spider abrem duas lacunas explícitas no HORI 646. Não presumir ausência de funções nem remover linhas do Thrustmaster.",
+      "Sem lacunas visíveis nos três pares de consoles, embora o comparador atual mostre apenas modelo, armazenamento e condição da oferta além de marca, categoria e preço. A simulação abrange somente as nove combinações registradas."
+    ]
+  },
+  "limites": "Pesquisas em fontes oficiais por modelo, plataforma e capacidade. Os 18 ASINs de produtos com fabricante oficial identificado não tiveram correspondência nas buscas por domínio da marca. Os IDs 656 e 654 não tiveram fonte oficial vinculada ao anúncio. A loja Amazon Brasil restringiu a consulta automatizada. Não tratar ASIN isolado ou SKU de outra região como garantia de variante. Para artigos usados, características de fábrica não atestam a unidade ou itens efetivamente entregues.",
+  "total_lote": 20,
+  "produtos_revalidados": 0,
+  "novos_ids": 20,
+  "gravacoes": 0,
+  "novas_verificacoes_producao": 0,
+  "catalogo_total": 1024,
+  "producao_verificada": 73,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824
+  ],
+  "gravados_sem_comparador": [
+    825
+  ],
+  "pesquisados_sem_gravacao": 194,
+  "ids_pesquisados_sem_gravacao": [
+    1028,
+    1023,
+    947,
+    946,
+    1041,
+    1035,
+    1034,
+    1033,
+    1042,
+    1040,
+    942,
+    941,
+    827,
+    826,
+    823,
+    822,
+    821,
+    820,
+    819,
+    818,
+    817,
+    816,
+    815,
+    814,
+    813,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    806,
+    805,
+    804,
+    803,
+    802,
+    801,
+    800,
+    799,
+    798,
+    797,
+    796,
+    795,
+    794,
+    793,
+    792,
+    791,
+    790,
+    789,
+    788,
+    787,
+    786,
+    785,
+    784,
+    783,
+    782,
+    781,
+    780,
+    779,
+    778,
+    777,
+    776,
+    775,
+    774,
+    773,
+    772,
+    771,
+    770,
+    769,
+    768,
+    767,
+    766,
+    765,
+    764,
+    763,
+    762,
+    761,
+    760,
+    759,
+    758,
+    757,
+    756,
+    755,
+    754,
+    753,
+    752,
+    751,
+    750,
+    749,
+    748,
+    747,
+    746,
+    745,
+    744,
+    743,
+    742,
+    741,
+    740,
+    739,
+    738,
+    737,
+    736,
+    735,
+    734,
+    733,
+    732,
+    731,
+    730,
+    729,
+    728,
+    727,
+    726,
+    725,
+    724,
+    723,
+    722,
+    721,
+    720,
+    719,
+    718,
+    717,
+    716,
+    715,
+    714,
+    713,
+    712,
+    711,
+    710,
+    709,
+    708,
+    707,
+    706,
+    705,
+    704,
+    703,
+    702,
+    701,
+    700,
+    699,
+    698,
+    697,
+    696,
+    689,
+    688,
+    687,
+    686,
+    685,
+    684,
+    683,
+    682,
+    681,
+    680,
+    679,
+    678,
+    677,
+    676,
+    675,
+    674,
+    673,
+    672,
+    671,
+    670,
+    669,
+    668,
+    667,
+    666,
+    665,
+    664,
+    663,
+    662,
+    661,
+    660,
+    659,
+    658,
+    657,
+    656,
+    655,
+    654,
+    653,
+    652,
+    651,
+    650,
+    649,
+    648,
+    647,
+    646,
+    645,
+    644,
+    643,
+    642,
+    641,
+    640,
+    639,
+    638
+  ],
+  "total_ids_documentados_disjuntos": 268,
+  "sem_pesquisa_documentada": 756,
+  "total_restante_producao": 951,
+  "criterio": "73 verificações completas em produção herdadas do histórico, um gravado sem par (825), 194 pesquisas sem gravação (174 anteriores e 20 novas). São 268 IDs documentados e 756 sem pesquisa registrada. Faltam 951 verificações completas em produção. As tentativas sem fonte identificada continuam abertas.",
+  "produtos": [
+    {
+      "id": 657,
+      "nome": "Câmbio Logitech G Driving Force para Volantes G920 e G923",
+      "asinReferencia": "B00Z0UWV3O",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/657",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Modelo": "Driving Force Shifter",
+        "Padrão de troca": "H de curso curto, com ré por pressão para baixo",
+        "Construção": "Haste de aço maciço, manopla e coifa revestidas em couro",
+        "Fixação": "Grampos integrados e pontos para parafusos",
+        "Conexão": "DB9 fêmea para volante compatível",
+        "Cabo": "1,67 m",
+        "Dimensões (A × L × P)": "206,5 × 146,4 × 176 mm",
+        "Peso": "755 g"
+      },
+      "evidencia": "A ficha de suporte W-U0003 fornece conector, cabo e medidas. A página atual da Logitech G inclui o G923 entre os modelos aceitos além de G29 e G920, que constavam do documento de lançamento.",
+      "pendencias": "Conferir W-U0003 na oferta antes da prévia. A plataforma depende do volante e o jogo precisa aceitar câmbio manual. Não presumir ligação USB direta ao console ou inclusão do volante.",
+      "referencias_oficiais": [
+        "https://www.logitechg.com/pt-br/shop/p/driving-force-shifter.941-000119",
+        "https://support.logi.com/hc/en-my/articles/360023304154-Driving-Force-Shifter-Technical-Specifications"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 656,
+      "nome": "Clipe Ajustável de Celular para Controle Xbox Series X|S",
+      "asinReferencia": "B0CZ47TTLT",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/656",
+      "estado": "retido_sem_fonte_oficial",
+      "dados_para_conferencia": {},
+      "evidencia": "O cadastro Sunmike só apresenta o intervalo anunciado, o ajuste e a construção dobrável. A busca da marca combinada com o ASIN e o intervalo não identificou ficha oficial. O clipe MOGA da PowerA citado pela Xbox é outro produto.",
+      "pendencias": "Faltam fabricante identificável por canal oficial, código e revisão. Permanecem sem confirmação a faixa de 67 a 115 mm, a compatibilidade de encaixe, o ângulo, o material e a carga suportada. Guardar apenas as alegações originais como anúncio.",
+      "referencias_oficiais": [],
+      "fontes_descartadas": [
+        {
+          "url": "https://news.xbox.com/en-us/2020/08/04/introducing-designed-for-xbox-mobile-gaming-accessories/?ver=3.7.1",
+          "motivo": "Outro fabricante e outro clipe, MOGA da PowerA."
+        }
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 655,
+      "nome": "Kit GXTrust 267 com 4 Thumb Grips para Xbox Series X|S",
+      "asinReferencia": "B08ZM56ZQJ",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/655",
+      "estado": "retido_material_pendente",
+      "dados_para_conferencia": {
+        "Código de produto": "24174",
+        "Acabamento": "Duas das quatro capas brilham no escuro",
+        "Manutenção": "Capas removíveis para limpeza"
+      },
+      "evidencia": "A Trust identifica o conjunto GXT 267 sob o número 24174. A página inglesa confirma Series X e S, quatro capas, duas que brilham no escuro e a possibilidade de remoção.",
+      "pendencias": "A fonte acessível não confirma o silicone informado na ficha. Verificar a embalagem ou ficha de materiais do item 24174. Conferir o nome GXTrust 267 frente à designação GXT 267. Não alterar o título.",
+      "referencias_oficiais": [
+        "https://www.trust.com/pt/product/24174-gxt-267-4-pack-thumb-grips-xbox-series-x",
+        "https://www.trust.com/en/product/24174-gxt-267-4-pack-thumb-grips-xbox-series-x"
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 654,
+      "nome": "Bateria Recarregável com Cabo USB 3m para Controle Xbox Series",
+      "asinReferencia": "B07SXCWWYQ",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/654",
+      "estado": "retido_sem_fonte_oficial",
+      "dados_para_conferencia": {},
+      "evidencia": "A marca cadastrada é Genérico. Não há modelo nem ficha do fabricante identificada pelo ASIN. A bateria Play & Charge da Microsoft não identifica a bateria genérica.",
+      "pendencias": "Capacidade anunciada de 1200 mAh, cabo USB-C de 3 m, LED, química, encaixe, itens inclusos e alimentação precisam de identificação do fabricante e documentação do kit. Não atribuir autonomia do modelo oficial Xbox.",
+      "referencias_oficiais": [],
+      "fontes_descartadas": [
+        {
+          "url": "https://www.xbox.com/pt-PT/accessories/batteries-chargers/play-and-charge-kit/",
+          "motivo": "Modelo Microsoft, sem vínculo comprovado com a bateria sem marca."
+        }
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 653,
+      "nome": "Base OIVO com 2 Baterias 1300mAh para Controles Xbox",
+      "asinReferencia": "B07T4NH1W4",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/653",
+      "estado": "retido_revisao_pendente",
+      "dados_para_conferencia": {},
+      "evidencia": "A OIVO mostra a IV-X131 com dois packs, duas tampas de cada geração e cabo. A IV-X131W traz cabo USB de 31,5 polegadas. Já a página IV-BX313X-RGB especifica packs de 5580 mWh. Nenhuma delas liga o anúncio de 1300 mAh a uma dessas revisões.",
+      "pendencias": "Confirmar o código da base, a tensão nominal, a capacidade por bateria, o cabo e os indicadores. Não converter mWh em mAh sem tensão. As fichas 653 e 654 registram LED sob os títulos distintos Indicadores e Indicador. Não duplicar a informação para preencher a tabela.",
+      "referencias_oficiais": [
+        "https://oivogames.com/pages/xsx-controller-charger-station-iv-x131",
+        "https://oivogames.com/pages/controller-charger-compatible-with-xbox-series-x-s-xbox-one-iv-x131w",
+        "https://oivogames.com/pages/controller-charger-station-for-xbox-controller-iv-bx313-iv-bx313w"
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 652,
+      "nome": "Headset sem Fio Xbox para Series X|S e One",
+      "asinReferencia": "B0FTZY2PCV",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/652",
+      "estado": "retido_revisao_pendente",
+      "dados_para_conferencia": {
+        "Modelo": "Xbox Wireless Headset",
+        "Conexão": "Emparelhamento direto com o Xbox e Bluetooth para dispositivos compatíveis",
+        "Microfone": "Haste ajustável com silenciamento automático configurável",
+        "Recursos": "Controles de volume e equilíbrio entre jogo e bate-papo"
+      },
+      "evidencia": "O lançamento de 2021 e a atualização de 2024 têm conectividade com o console e por Bluetooth, ajustes no próprio fone e silenciamento automático. A versão de 2021 anuncia até 15 h. A de 2024 anuncia até 20 h e Bluetooth 5.3.",
+      "pendencias": "Sem o código de peça ou revisão, reter autonomia, versão do Bluetooth, acessórios, licença Dolby Atmos e peso. Não aplicar as informações específicas da página mais recente a um anúncio sem ano. Verificar a geração antes de enviar.",
+      "referencias_oficiais": [
+        "https://www.xbox.com/pt-br/accessories/headsets/xbox-wireless-headset",
+        "https://news.xbox.com/en-us/2021/02/16/xbox-wireless-headset-announcement/?ocid=Accessories_soc_omc_xbo_tw_Video_lrn_2.16.1",
+        "https://news.xbox.com/pt-br/2024/10/22/entre-na-imersao-do-game-a-proxima-evolucao-do-fone-de-ouvido-sem-fio-xbox/"
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 651,
+      "nome": "Headset Skullcandy SLYR com Fio para Xbox",
+      "asinReferencia": "B0B649R9XK",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/651",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Recursos": "Áudio estéreo, roda de volume e silenciamento por toque na concha esquerda"
+      },
+      "evidencia": "O suporte do SLYR com fio identifica microfone de haste destacável, ligação ao controle de Xbox One ou Series X|S pela entrada de 3,5 mm e controles de volume e microfone. O manual também lista cabo auxiliar de 5 pés e divisor para PC de 3 pés.",
+      "pendencias": "Validar o SLYR padrão frente a SLYR Pro e versões sem fio. A conexão depende do controle. Não inferir linha distinta, dimensões do transdutor, revestimento em espuma viscoelástica citado no destaque nem os cabos incluídos na oferta local.",
+      "referencias_oficiais": [
+        "https://www.skullcandy.com/blogs/product-help/slyr"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 650,
+      "nome": "Headset Havit H2002D 3,5mm para Xbox",
+      "asinReferencia": "B07Y2G7VX5",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/650",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Microfone": "Removível, flexível e omnidirecional"
+      },
+      "evidencia": "Na ficha do H2002d com plugue de 3,5 mm a Havit descreve haste ajustável, microfone removível, transdutores de 53 mm, resposta de 20 Hz a 20 kHz e cabo de 2 m. A fabricante lista Xbox sem discriminar gerações.",
+      "pendencias": "Conferir o sufixo D e o plugue da unidade. Não transferir dados de variantes USB ou sem fio. Sem nome de linha independente confirmado. Manter o cuidado sobre o conector do controle. Impedância e tolerâncias têm notação ambígua no site da marca.",
+      "referencias_oficiais": [
+        "https://www.prohavit.com/products/h2002d-esig-of-quad-mode-connectivity-gaming-headphones"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 649,
+      "nome": "Controle 8BitDo Ultimate C com Fio para Xbox",
+      "asinReferencia": "B0D1T96W4L",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/649",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Modelo": "Ultimate C Wired Controller for Xbox",
+        "Licença": "Xbox",
+        "Conexão": "USB com fio",
+        "Cabo": "2,5 m",
+        "Áudio": "Entrada de 3,5 mm compatível com CTIA",
+        "Vibração": "Vibração no controle e nos gatilhos",
+        "Dimensões": "146,7 × 103,5 × 61,3 mm",
+        "Peso": "216 g"
+      },
+      "evidencia": "Página oficial da versão Ultimate C Wired licenciada para Xbox. Confirma Xbox One, Series X|S e Windows 10 ou superior, analógicos e gatilhos Hall, iluminação RGB Fire Ring e os dados físicos.",
+      "pendencias": "Revalidar a variante Xbox com cabo. Não confundir com o Ultimate C para PC nem com o Ultimate 3-mode. Cor e acessórios do anúncio pendentes.",
+      "referencias_oficiais": [
+        "https://www.8bitdo.com/ultimate-c-wired-controller-xbox/"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 648,
+      "nome": "Controle GameSir Kaleid com Fio para Xbox",
+      "asinReferencia": "B0CY1PJ2CN",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/648",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Modelo": "Kaleid para Xbox",
+        "Licença": "Xbox",
+        "Iluminação": "Duas faixas de LED RGB personalizáveis",
+        "Conexão": "USB com fio",
+        "Cabo": "USB-C removível de 3 m",
+        "Áudio": "Entrada de 3,5 mm",
+        "Vibração": "Quatro motores, dois nas empunhaduras e dois nos gatilhos",
+        "Dimensões": "156 × 107 × 60 mm",
+        "Peso": "213 g"
+      },
+      "evidencia": "Manual e ficha do Kaleid Xbox confirmam Xbox One, Series X|S e Windows 10/11, sensores Hall nos analógicos e gatilhos, botões ABXY com microinterruptores e dois botões traseiros. A GameSir separa o Kaleid do Kaleid Flux, que tem ABXY de membrana.",
+      "pendencias": "Confirmar a variante sem Flux e sem T4. A compatibilidade cadastrada é genérica. Na prévia, avaliar precisar o valor existente, sem duplicar o campo. Não inferir taxa de consulta no console ou revisão de firmware.",
+      "referencias_oficiais": [
+        "https://gamesir.com/support/manuals/gamesir-kaleid-xbox-controller",
+        "https://gamesir.com/products/gamesir-kaleid-xbox-controller/buy",
+        "https://gamesir.com/pt-BR/resources/blog/gamesir-kaleid-kaleid-flux-is-available-today"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 647,
+      "nome": "Volante Thrustmaster Ferrari 458 Spider para Xbox",
+      "asinReferencia": "B00IVHQ0KI",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/647",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Modelo": "Ferrari 458 Spider Racing Wheel",
+        "Conexão": "USB com fio",
+        "Ângulo de rotação": "240°",
+        "Tecnologia": "Cabo elástico com resistência linear e retorno automático ao centro",
+        "Force Feedback": "Sem efeitos de Force Feedback motorizado",
+        "Freio": "Pedal com resistência progressiva",
+        "Pedais": "2 com inclinação ajustável",
+        "Fixação": "Sistema central para mesa"
+      },
+      "evidencia": "A ficha Thrustmaster informa quatro níveis de sensibilidade, duas borboletas de metal e resistência por cabo elástico. O manual mostra conexão USB ao Xbox e o aviso do guia rápido distingue retorno mecânico e Force Feedback.",
+      "pendencias": "Confirmar a edição Spider para Xbox. Não generalizar o ajuste de ângulo de um jogo para a rotação física. Dados de volume e peso sem distinção segura entre embalagem e equipamento ficam em aberto. O guia rápido oficial indexado traz o aviso sobre Force Feedback na pág. 2.",
+      "referencias_oficiais": [
+        "https://www.thrustmaster.com/pt-br/products/ferrari-458-spider-racing-wheel/",
+        "https://support.thrustmaster.com/en/product/ferrari458spider-en/",
+        "https://support.thrustmaster.com/en/kb/1801-en/",
+        "https://ts.thrustmaster.com/download/accessories/Manuals/Ferrari_458_Spider/F458_Spider_User_Manual.pdf",
+        "https://ts.thrustmaster.com/download/accessories/Manuals/Ferrari_458_Spider/F458_Spider_QSG.pdf#page=2"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 646,
+      "nome": "Volante HORI Racing Wheel Overdrive para Xbox",
+      "asinReferencia": "B08LGWJ219",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/646",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Modelo": "Racing Wheel Overdrive para Xbox com fio",
+        "Recursos": "Borboletas de câmbio, ajustes de sensibilidade e zona morta",
+        "Ângulo de rotação": "270° com modo de 180°",
+        "Tecnologia": "Ajuste de linearidade da direção e mapeamento pelo aplicativo",
+        "Pedais": "2, esquerdo e direito, com sensibilidade ajustável",
+        "Fixação": "Grampo de mesa ou suporte de corrida"
+      },
+      "evidencia": "A HORI distingue o Overdrive USB AB04 do Wireless e do DLX. A ficha AB04-001U inclui Xbox Series X|S, Xbox One e Windows 10. O manual e a página japonesa confirmam o diâmetro de 280 mm. Há ajuste da resposta dos pedais, sem descrição da resistência mecânica do freio.",
+      "pendencias": "Confirmar o código da oferta e a região. Não afirmar presença ou ausência de Force Feedback por omissão na página. Curva de força do freio sem comprovação. Dimensões externas da unidade divergem entre o manual e a página japonesa e não foram transferidas.",
+      "referencias_oficiais": [
+        "https://stores.horiusa.com/racing-wheel-overdrive-designed-for-xbox-series-x-s-xbox-one/",
+        "https://hori.jp/image/2020/09/enab04-001-1.pdf",
+        "https://hori.jp/products/xsx/rw_overdrive/"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 645,
+      "nome": "Volante Logitech G923 TRUEFORCE com Pedais para Xbox",
+      "asinReferencia": "B08F7FKQ8P",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/645",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Modelo": "G923 para Xbox e PC",
+        "Force Feedback": "Dois motores com TRUEFORCE em jogos compatíveis",
+        "Recursos": "Borboletas de câmbio, indicador de rotação e assistência de dupla embreagem em jogos compatíveis",
+        "Conexão": "USB 2.0 com fio",
+        "Ângulo de rotação": "Até 900°",
+        "Pedais": "3, acelerador, freio e embreagem",
+        "Fixação": "Grampo com abertura de até 50 mm"
+      },
+      "evidencia": "A ficha Logitech W-U0007 específica de Xbox identifica dois motores, rotação máxima, pedais e conexão. A comunicação de lançamento para Xbox confirma a mola progressiva e identifica os recursos dependentes de suporte no jogo.",
+      "pendencias": "Confirmar W-U0007 de Xbox, não a versão PlayStation. Falta indicação inequívoca de licença sob o mesmo critério dos outros volantes. A tabela da Logitech inverte milímetros e polegadas na largura, por isso a medida não foi proposta.",
+      "referencias_oficiais": [
+        "https://support.logi.com/hc/en-001/articles/17207101115799-Specification-G923-TRUEFORCE-Sim-Racing-Wheel-for-Xbox-One-and-PC",
+        "https://news.logitech.com/press-releases/news-details/2020/Logitech-G-Delivers-Ultra-Realistic-Racing-With-TRUEFORCE-Racing-Wheel-for-PC-and-Xbox-One/default.aspx",
+        "https://www.logitechg.com/pt-br/shop/p/g923-trueforce-sim-racing-wheel.941-000148"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 644,
+      "nome": "Volante Logitech G920 Driving Force com Pedais para Xbox",
+      "asinReferencia": "B01DY7E8GW",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/644",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Modelo": "G920 Driving Force para Xbox e PC",
+        "Tecnologia": "Driving Force com engrenagens helicoidais",
+        "Freio": "Pedal com resposta não linear",
+        "Recursos": "Borboletas de câmbio e engrenagens com redução de folga",
+        "Conexão": "USB 2.0 com fio",
+        "Ângulo de rotação": "Até 900°",
+        "Pedais": "3, acelerador, freio e embreagem",
+        "Fixação": "Grampo com abertura de até 50 mm"
+      },
+      "evidencia": "A ficha de suporte W-U0002 identifica os dois motores, o conjunto de três pedais e a conexão USB. O anúncio da Logitech descreve o freio não linear. A marca distingue o G920 de Xbox do G29 de PlayStation.",
+      "pendencias": "Confirmar W-U0002 e edição Xbox. Não atribuir TRUEFORCE ou licença por compatibilidade. A tabela mistura unidades na largura. Câmbio manual separado não deve ser prometido no pacote.",
+      "referencias_oficiais": [
+        "https://support.logi.com/hc/en-us/articles/360023304114-G920-Driving-Force-Racing-Wheel-Technical-Specifications",
+        "https://news.logitech.com/press-releases/news-details/2015/logitech-g-introduces-first-force-feedback-racing-wheel-for-xbox-one-and-pc/default.aspx",
+        "https://www.logitechg.com/pt-br/shop/p/driving-force-racing-wheel.941-000111"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 643,
+      "nome": "Console Microsoft Xbox One X 1TB — Usado",
+      "asinReferencia": "B078CXX533",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/643",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Processador": "8 núcleos a 2,3 GHz",
+        "GPU": "6 TFLOPS",
+        "Memória RAM": "12 GB GDDR5",
+        "Armazenamento de fábrica": "HDD de 1 TB",
+        "Leitor de discos": "Blu-ray 4K UHD",
+        "HDMI": "Saída até 2160p a 60 Hz, com HDR10 em conteúdo compatível",
+        "USB": "3 portas USB 3.0",
+        "Wi-Fi": "Banda dupla de 2,4 e 5 GHz",
+        "Ethernet": "10/100/1000 Mb/s",
+        "Dimensões": "30 × 24 × 6 cm",
+        "Resolução de jogos": "4K nativo em jogos compatíveis"
+      },
+      "evidencia": "A tabela Xbox One Family of Devices identifica o One X de 1 TB. O lançamento da Microsoft confirma o leitor UHD e as três portas USB. O suporte a 4K em jogos depende do título. A frequência indicada para a saída de vídeo não promete a mesma taxa de quadros no jogo.",
+      "pendencias": "Unidade usada. Confirmar a etiqueta One X e eventuais modificações, tipo de disco atualmente instalado, conservação, funcionamento do leitor, garantia, região e acessórios com o vendedor. Não confundir com o Series X.",
+      "referencias_oficiais": [
+        "https://news.xbox.com/en-us/wp-content/uploads/sites/2/Xbox_One_Spec_Sheet.pdf#page=1",
+        "https://news.xbox.com/en-us/2017/06/11/xbox-one-x-e3-2017/?amp=&ver=3.7.1",
+        "https://news.xbox.com/en-us/2017/11/22/best-4k-hdr-experience-xbox/amp/"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 642,
+      "nome": "Console Microsoft Xbox One S 1TB Battlefield V — Usado",
+      "asinReferencia": "B07LBN7BY4",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/642",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Processador": "AMD Jaguar de 8 núcleos a 1,75 GHz",
+        "GPU": "1,4 TFLOPS",
+        "Memória RAM": "8 GB DDR3 e 32 MB de ESRAM",
+        "Armazenamento de fábrica": "HDD de 1 TB",
+        "Leitor de discos": "Blu-ray 4K UHD",
+        "HDMI": "Saída até 2160p a 60 Hz, com HDR10 em conteúdo compatível",
+        "USB": "3 portas USB 3.0",
+        "Wi-Fi": "Banda dupla de 2,4 e 5 GHz",
+        "Ethernet": "10/100/1000 Mb/s",
+        "Dimensões": "29,5 × 23 × 6,5 cm",
+        "Resolução de jogos": "Sem 4K nativo em jogos. Suporte a 4K em vídeos e Blu-ray UHD"
+      },
+      "evidencia": "O pacote Xbox One S Battlefield V de 2018 consta na relação oficial com HDD de 1 TB. A tabela de hardware Xbox One e o lançamento do One X descrevem o leitor UHD e as portas do One S. A saída 2160p não significa renderização nativa em 4K nos jogos.",
+      "pendencias": "Revalidar pacote original com leitor. Não confundir com One S All-Digital, Battlefield 1 ou One X Gold Rush. Console usado. Controle, licenças digitais, resgate de jogos, armazenamento efetivo e estado do leitor dependem da unidade.",
+      "referencias_oficiais": [
+        "https://news.xbox.com/en-us/2018/10/23/xbox-holiday-2018-offerings/",
+        "https://news.xbox.com/en-us/wp-content/uploads/sites/2/Xbox_One_Spec_Sheet.pdf#page=1",
+        "https://news.xbox.com/en-us/2017/06/11/xbox-one-x-e3-2017/?amp=&ver=3.7.1",
+        "https://news.xbox.com/en-us/2017/11/22/best-4k-hdr-experience-xbox/amp/",
+        "https://news.xbox.com/en-us/2016/06/13/introducing-newest-member-xbox-family-xbox-one-s/"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 641,
+      "nome": "Console Microsoft Xbox Series S 1TB Digital",
+      "asinReferencia": "B0DDT2QZKZ",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/641",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Processador": "Zen 2 de 8 núcleos",
+        "GPU": "RDNA 2, 4 TFLOPS e 20 unidades de computação",
+        "Memória RAM": "10 GB GDDR6, barramento de 128 bits",
+        "Armazenamento de fábrica": "SSD de 1 TB",
+        "Leitor de discos": "Sem leitor, somente jogos digitais",
+        "Resolução de jogos": "Alvo de 1440p, com ampliação para 4K",
+        "Taxa de quadros": "Até 120 fps em conteúdo e tela compatíveis",
+        "HDMI": "1 saída HDMI 2.1",
+        "USB": "3 portas USB 3.1 Gen 1",
+        "Wi-Fi": "802.11ac de banda dupla",
+        "Ethernet": "10/100/1000 Mb/s",
+        "Expansão de armazenamento": "Cartão de expansão para Xbox Series X|S",
+        "Dimensões": "6,5 × 15,1 × 27,5 cm"
+      },
+      "evidencia": "A Microsoft confirma o modelo digital com SSD de 1 TB nas versões Carbon Black e Robot White. Na ficha brasileira, a descrição geral menciona ambos os armazenamentos apesar de o quadro técnico listar só 512 GB. A referência do lançamento de 1 TB prevalece para a capacidade.",
+      "pendencias": "Frequência da CPU em aberto. Xbox Brasil mostra 3,8 GHz e 3,6 GHz com SMT. A documentação de varejo do Series S de 512 GB informa 3,6 GHz e 3,4 GHz com SMT. Não extrapolar frequências para 1 TB. Confirmar código da unidade, cor e pacote.",
+      "referencias_oficiais": [
+        "https://www.xbox.com/pt-BR/consoles/xbox-series-s",
+        "https://news.xbox.com/en-us/2024/06/09/xbox-series-x-s-new-console-options/",
+        "https://docs.xbox.com/pt-BR/home/setup-install/devkits/console-comparison"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 640,
+      "nome": "Console Microsoft Xbox Series X 1TB com Leitor de Disco",
+      "asinReferencia": "B088GHBH92",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/640",
+      "estado": "rascunho_para_revalidacao",
+      "dados_para_conferencia": {
+        "Processador": "Zen 2 de 8 núcleos",
+        "GPU": "RDNA 2, 12 TFLOPS e 52 unidades de computação",
+        "Memória RAM": "16 GB GDDR6, barramento de 320 bits",
+        "Armazenamento de fábrica": "SSD NVMe de 1 TB",
+        "Leitor de discos": "Blu-ray 4K UHD",
+        "Resolução de jogos": "4K nativo em jogos compatíveis",
+        "Taxa de quadros": "Até 120 fps em conteúdo e tela compatíveis",
+        "HDMI": "1 saída HDMI 2.1",
+        "USB": "3 portas USB 3.1 Gen 1",
+        "Wi-Fi": "802.11ac de banda dupla",
+        "Ethernet": "10/100/1000 Mb/s",
+        "Expansão de armazenamento": "Cartão de expansão para Xbox Series X|S",
+        "Dimensões": "15,1 × 15,1 × 30,1 cm"
+      },
+      "evidencia": "A página Xbox Brasil distingue o Series X de 1 TB com unidade de disco da edição digital. As dimensões vêm da seção Disco. O suporte a até 120 fps não garante essa taxa em todo jogo 4K.",
+      "pendencias": "Confirmar revisão e região da oferta. A documentação de hardware de varejo registra 3,66 GHz com SMT e a página brasileira registra 3,6 GHz. Manter a frequência com SMT em aberto. Não aplicar dados do kit de desenvolvimento ou do modelo de 2 TB.",
+      "referencias_oficiais": [
+        "https://www.xbox.com/pt-BR/consoles/xbox-series-x",
+        "https://docs.xbox.com/pt-BR/home/setup-install/devkits/console-comparison"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 639,
+      "nome": "Console Sony PlayStation 4 Pro 1TB",
+      "asinReferencia": "B07K14XKZH",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/639",
+      "estado": "retido_chassi_pendente",
+      "dados_para_conferencia": {
+        "Processador": "AMD Jaguar x86-64 de 8 núcleos",
+        "GPU": "AMD Radeon, 4,20 TFLOPS",
+        "Memória RAM": "8 GB GDDR5",
+        "Armazenamento de fábrica": "HDD de 1 TB",
+        "Leitor de discos": "Blu-ray e DVD",
+        "HDMI": "Saída com suporte a 4K e HDR",
+        "USB": "3 portas USB 3.1 Gen 1",
+        "Wi-Fi": "802.11 a/b/g/n/ac",
+        "Ethernet": "10/100/1000 Mb/s",
+        "Bluetooth": "4.0"
+      },
+      "evidencia": "As especificações brasileiras do PS4 Pro série CUH-7000 e o guia de segurança do CUH-7216B, p. 14, confirmam as características comuns da variante de 1 TB. A oferta permanece sem preço. A unidade de leitura de Blu-ray não é identificada como UHD.",
+      "pendencias": "Código CUH e região não informados. A ficha da série indica cerca de 3,3 kg e 310 W máximos, mas o guia da revisão 7216B indica cerca de 3,2 kg e 300 W. Não publicar massa, consumo ou tensão específicos. Não alterar disponibilidade. Revalidar o chassi antes de enviar junto ao Slim.",
+      "referencias_oficiais": [
+        "https://www.playstation.com/pt-br/ps4/tech-specs/",
+        "https://www.playstation.com/content/dam/global_pdc/en-gb/corporate/support/manuals/ps4-docs/7200/CUH-72XXB_PS4_Safety_Guide_Web%24en-gb.pdf#page=14",
+        "https://www.playstation.com/pt-br/support/hardware/ps4-find-serial-and-model-numbers/"
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 638,
+      "nome": "Console Sony PlayStation 4 Slim 1TB FIFA 19 — Usado",
+      "asinReferencia": "B07K1Q2ZQZ",
+      "loteOrigem": "031",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/638",
+      "estado": "retido_chassi_pendente",
+      "dados_para_conferencia": {
+        "Processador": "AMD Jaguar x86-64 de 8 núcleos",
+        "GPU": "AMD Radeon, 1,84 TFLOPS",
+        "Memória RAM": "8 GB GDDR5",
+        "Armazenamento de fábrica": "HDD de 1 TB",
+        "Leitor de discos": "Blu-ray e DVD",
+        "HDMI": "Saída com suporte a HDR",
+        "USB": "2 portas USB 3.1 Gen 1",
+        "Wi-Fi": "802.11 a/b/g/n/ac",
+        "Ethernet": "10/100/1000 Mb/s",
+        "Bluetooth": "4.0"
+      },
+      "evidencia": "O anúncio brasileiro PS4 FIFA 19 confirma originalmente HDD de 1 TB, DualShock 4 e jogo em disco. O cadastro especifica Slim. As séries CUH-2000 e CUH-2216B de 1 TB coincidem nos dados propostos. O anúncio internacional inclui também versões Pro.",
+      "pendencias": "Confirmar a etiqueta CUH-2xxx e a região antes da prévia, pois o nome do pacote sozinho não prova o chassi. O peso varia entre revisões. Não garantir controle, mídia, códigos, tensão, estado ou HDD ainda instalado na unidade usada.",
+      "referencias_oficiais": [
+        "https://blog.br.playstation.com/?p=61713",
+        "https://www.playstation.com/pt-br/ps4/tech-specs/",
+        "https://www.playstation.com/pt-br/support/hardware/ps4-find-serial-and-model-numbers/",
+        "https://www.playstation.com/content/dam/global_pdc/en-gb/corporate/support/manuals/ps4-docs/2200/CUH-22XXAB_PS4_Safety_Guide_Web%24en-gb.pdf#page=14",
+        "https://blog.playstation.com/archive/2018/08/14/introducing-the-fifa-19-ps4-hardware-range/"
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    }
+  ],
+  "proximos": [
+    "Reconciliar o histórico da branch e a conexão autorizada do Edge. Priorizar os rascunhos de 010 a 020 registrados em 026 e 027 e verificar par pertinente para 825. Respeitar o limite de 20 IDs por execução.",
+    "Conferir variante, nome e ficha anterior literalmente. Guardar backup atualizado e checar preço e links. Conferir prévia em aba própria, salvar apenas fichas prontas e verificar por ID no painel, na API, na página e no comparador. Registrar as lacunas remanescentes com justificativa.",
+    "Se a sessão permanecer indisponível, continuar com até 20 inéditos a partir de 637, sem repetir IDs já documentados. Manter as sete retenções de 031 até identificar os códigos ou materiais nas fontes corretas."
+  ]
+}
