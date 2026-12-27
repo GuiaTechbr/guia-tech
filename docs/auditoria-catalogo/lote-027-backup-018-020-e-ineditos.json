@@ -1,0 +1,233 @@
+{
+  "lote": "027",
+  "data": "2026-12-26",
+  "estado": "backup_publico_sem_gravacao",
+  "base": "38ca017e820966bd5fe0c4e1389640f4a33c4a4d",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "catalogo_total": 1024,
+  "controle": "Leitura pública em 26/12/2026. 1.024 IDs distintos, 20 fichas com 131 linhas, conferidas com as páginas /produtos/{id}. Controle por [comprimento UTF-16, acumulador de pontos de código (31 * acumulador + valor) módulo 2^32 a partir de 0] sobre nome + LF + fichaAnterior. ASIN extraído do link público, não comprova variante. Antes de qualquer gravação, reler e comparar nome e ficha literalmente na prévia autenticada e preservar o registro de qualquer diferença.",
+  "produtos": [
+    {
+      "id": 803,
+      "nome": "MONDIAL Personal Blender, Preto/Prata, 300W, 110V - DG-01",
+      "fichaAnterior": "Tipo de produto: Liquidificador portátil\nSubcategoria: Cozinha\nTipo: Liquidificador portátil\nMarca: MONDIAL\nCor: Preto/Cinza\nCaracterística Especial: 2 Copos para Levar como Squeeze, 500W de Potência, Lâminas em Inox\nCapacidade: 750 Millilitros\nDimensões do produto: 13,5P x 11,5L x 34A centímetros",
+      "asinReferencia": "B076VYNDMP",
+      "controle": [
+        356,
+        1663176608
+      ],
+      "loteOrigem": "018"
+    },
+    {
+      "id": 802,
+      "nome": "MONDIAL Liquidificador Turbo Power, 550W, 110V - L-99 FB",
+      "fichaAnterior": "Tipo de produto: Liquidificador\nSubcategoria: Cozinha\nTipo: Liquidificador\nMarca: MONDIAL\nCor: Preto\nCaracterística Especial: Alça ergonômica, Controle de velocidade ajustável\nCapacidade: 2,2 Litros\nDimensões do produto: 20P x 21L x 40A centímetros",
+      "asinReferencia": "B07QKN5NF1",
+      "controle": [
+        305,
+        905408768
+      ],
+      "loteOrigem": "018"
+    },
+    {
+      "id": 801,
+      "nome": "Mixer Vertical Turbo Chef Elgin 3 em 1 200W Preto 110v",
+      "fichaAnterior": "Tipo de produto: Mixer\nSubcategoria: Cozinha\nTipo: Mixer\nMarca: Elgin\nCor: Preto\nDimensões do produto: 35P x 5L x 5A centímetros\nMaterial: Plástico\nCaracterística Especial: Multiuso",
+      "asinReferencia": "B09VQ39F41",
+      "controle": [
+        236,
+        2444148672
+      ],
+      "loteOrigem": "018"
+    },
+    {
+      "id": 800,
+      "nome": "Agratto 784 - Chaleira Eletrica Inox, 220v, 1,8 Litro, Preto/inox",
+      "fichaAnterior": "Tipo de produto: Chaleira elétrica\nSubcategoria: Cozinha\nTipo: Chaleira elétrica\nMarca: Agratto\nCapacidade: 1,8 Litros\nMaterial: Aço inoxidável\nCor: Preto/Inox\nCaracterística Especial: Luz indicadora de funcionamento, Tampa com trava de segurança, Base de contato separada, Desligamento automático Ver mais",
+      "asinReferencia": "B075TGQVHT",
+      "controle": [
+        372,
+        39895762
+      ],
+      "loteOrigem": "018"
+    },
+    {
+      "id": 799,
+      "nome": "MONDIAL Batedeira Prática, 400W, 110V - B-44-B",
+      "fichaAnterior": "Tipo de produto: Batedeira\nSubcategoria: Cozinha\nTipo: Batedeira\nMarca: MONDIAL\nCor: Preto\nDimensões do produto: 29P x 21,5L x 32A centímetros\nMaterial: Polipropileno (PP)\nCaracterística Especial: Tigela removível",
+      "asinReferencia": "B08BXBFCTN",
+      "controle": [
+        260,
+        2705489970
+      ],
+      "loteOrigem": "018"
+    },
+    {
+      "id": 798,
+      "nome": "MONDIAL Espremedor Premium, 30W, 220V - E-02",
+      "fichaAnterior": "Tipo de produto: Espremedor de frutas\nSubcategoria: Cozinha\nMarca: MONDIAL\nCor: Preto\nCaracterística Especial: Portátil\nDimensões do produto: 24P x 17,5L x 22A centímetros\nMaterial: Polipropileno (PP)",
+      "asinReferencia": "B076FGHHNG",
+      "controle": [
+        245,
+        4020837758
+      ],
+      "loteOrigem": "019"
+    },
+    {
+      "id": 797,
+      "nome": "Gigabyte Placa gráfica Radeon RX 9070 XT Gaming 16G - 16GB GDDR6, 256bit, PCI-E 5.0, 2970 MHz Core Clock, 2 x DisplayPort 2.1a, 2 x HDMI 2.1b, GV-R9070XTGAMING-16GD",
+      "fichaAnterior": "Coprocessador Gráfico: Radeon RX 9070 XT\nMarca: GIGABYTE\nTamanho da memória RAM da placa gráfica: 16 GB\nInterface de Saída de Vídeo: DisplayPort",
+      "asinReferencia": "B0F3ZS44MH",
+      "controle": [
+        309,
+        2862255417
+      ],
+      "loteOrigem": "019"
+    },
+    {
+      "id": 796,
+      "nome": "Placa de Vídeo AMD Radeon RX 580 8GB GDDR5 256 bits RGB HDMI DisplayPort DVI PCIe 3.0 Full HD para Jogos Trabalho Setup Gamer",
+      "fichaAnterior": "Coprocessador Gráfico: AMD RX 580\nMarca: NANU SHOP\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: DVI, DisplayPort, HDMI\nFabricante do processador gráfico: AMD",
+      "asinReferencia": "B0H1T2MDVF",
+      "controle": [
+        313,
+        1340507965
+      ],
+      "loteOrigem": "019"
+    },
+    {
+      "id": 795,
+      "nome": "MSI Placa gráfica GeForce RTX 5060 8G Gaming Trio OC VD9201",
+      "fichaAnterior": "Coprocessador Gráfico: NVIDIA GeForce RTX 5060\nMarca: MSI\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: DisplayPort, HDMI",
+      "asinReferencia": "B09728V47N",
+      "controle": [
+        210,
+        1068597307
+      ],
+      "loteOrigem": "019"
+    },
+    {
+      "id": 794,
+      "nome": "QTHREE Placa gráfica Radeon HD 5450 2GB GDDR3 64bit DVI HDMI VGA de baixo perfil PCI Express x16 para PC GPU DirectX 11 suporta 2 monitores",
+      "fichaAnterior": "Coprocessador Gráfico: Radeon HD 5450\nMarca: QTHREE\nTamanho da memória RAM da placa gráfica: 2 GB\nInterface de Saída de Vídeo: DVI, HDMI, VGA",
+      "asinReferencia": "B0B3RKZFLM",
+      "controle": [
+        281,
+        1618727620
+      ],
+      "loteOrigem": "019"
+    },
+    {
+      "id": 793,
+      "nome": "Placa de Vídeo ASRock Radeon RX 6400 Challenger ITX, 4GB, GDDR6, 64-Bit",
+      "fichaAnterior": "Coprocessador Gráfico: AMD Radeon RX 6400\nMarca: ASRock\nTamanho da memória RAM da placa gráfica: 4 GB\nInterface de Saída de Vídeo: DisplayPort, HDMI",
+      "asinReferencia": "B09YRXYDTT",
+      "controle": [
+        220,
+        4249099563
+      ],
+      "loteOrigem": "020"
+    },
+    {
+      "id": 792,
+      "nome": "Placa gráfica BIOSTAR Radeon RX 580 8GB GDDR5",
+      "fichaAnterior": "Coprocessador Gráfico: AMD Radeon RX 580\nMarca: Biostar\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: DisplayPort, HDMI",
+      "asinReferencia": "B0CVSCP5MR",
+      "controle": [
+        194,
+        3827348599
+      ],
+      "loteOrigem": "020"
+    },
+    {
+      "id": 791,
+      "nome": "Placa de Vídeo ASUS Gaming - GeForce Dual RTX 3060, 12GB GDDR6, RGB, LHR, Ray Tracing, DLSS",
+      "fichaAnterior": "Coprocessador Gráfico: GeForce Dual RTX 3060\nMarca: ASUS\nTamanho da memória RAM da placa gráfica: 12\nInterface de Saída de Vídeo: HDMI",
+      "asinReferencia": "B096658ZWP",
+      "controle": [
+        226,
+        1425297084
+      ],
+      "loteOrigem": "020"
+    },
+    {
+      "id": 790,
+      "nome": "Placa De Vídeo Geforce Gt 730 4gb 128bit Ddr3 Gaming 128bits",
+      "fichaAnterior": "Coprocessador Gráfico: NVIDIA GeForce GT 730\nMarca: Genérico\nTamanho da memória RAM da placa gráfica: 4\nInterface de Saída de Vídeo: HDMI",
+      "asinReferencia": "B0HFPW4FQQ",
+      "controle": [
+        198,
+        1200836172
+      ],
+      "loteOrigem": "020"
+    },
+    {
+      "id": 789,
+      "nome": "PCYES Placa De Vídeo Nvidia Geforce Rtx 3050 8GB GDDR6 128BIT Projeto Edge - PVRTX30508BLPE",
+      "fichaAnterior": "Coprocessador Gráfico: NVIDIA GeForce RTX 3060\nMarca: PCYES\nTamanho da memória RAM da placa gráfica: 8\nInterface de Saída de Vídeo: DisplayPort, HDMI\nFabricante do processador gráfico: NVIDIA",
+      "asinReferencia": "B0DX7C18J4",
+      "controle": [
+        283,
+        1658262994
+      ],
+      "loteOrigem": "020"
+    },
+    {
+      "id": 728,
+      "nome": "Micro-ondas Electrolux 23L cor Inox Efficient com Descongelamento Assistido (ME23S) 127V",
+      "fichaAnterior": "Subcategoria: Micro-ondas e Fornos Elétricos\nTipo de produto: Micro-ondas\nModelo: 947005198\nVoltagem: 127 V\nCapacidade: 23 Litros\nPeso: 11,4 Kilograms\nRecursos: Autolimpeza, Descongelar, Função mudo, Função tira odor, Manter Aquecido, Receitas pré-programadas, Trava do painel de controlo",
+      "asinReferencia": "B0B8P3T3VM",
+      "controle": [
+        377,
+        3628372925
+      ],
+      "loteOrigem": "027"
+    },
+    {
+      "id": 727,
+      "nome": "MONDIAL Micro-Ondas, Preto, 1200W, 110V - MO-01-21-B",
+      "fichaAnterior": "Subcategoria: Micro-ondas e Fornos Elétricos\nTipo de produto: Micro-ondas\nModelo: MO-01-21-B\nVoltagem: 110 V\nCapacidade: 21 Litros\nPotência: 1200 watts\nDimensões: 33P x 45L x 26A centímetros\nPeso: 10,6 Kilograms\nRecursos: Descongelar\nNíveis de potência: 10",
+      "asinReferencia": "B09NL894P6",
+      "controle": [
+        309,
+        4264870570
+      ],
+      "loteOrigem": "027"
+    },
+    {
+      "id": 726,
+      "nome": "Micro-ondas de Embutir Electrolux 34L Preto Experience com Descongelamento Assistido 220v ME3BP",
+      "fichaAnterior": "Subcategoria: Micro-ondas e Fornos Elétricos\nTipo de produto: Micro-ondas\nModelo: ME3BP\nVoltagem: 220 V\nCapacidade: 34 Litros\nPeso: 16,2 Kilograms\nRecursos: Receitas pré-programadas, Trava do painel de controlo\nNíveis de potência: 4",
+      "asinReferencia": "B0B3237NVD",
+      "controle": [
+        328,
+        66607012
+      ],
+      "loteOrigem": "027"
+    },
+    {
+      "id": 725,
+      "nome": "Lavadora Automática COLORMAQ 12Kg Branca 127V",
+      "fichaAnterior": "Subcategoria: Máquinas de Lavar e Secar\nTipo de produto: Máquina de lavar\nModelo: LCA 12KG\nVoltagem: 127 V\nCapacidade: 12 Kilograms\nDimensões: 70P x 60,5L x 103A centímetros\nPeso: 37,2 Kilograms\nRecursos: Alta eficiência, Dosagem automática, Lavagem De Tanque\nProgramas: Centrifugar, Enxaguar, Lavagem Rápida, Mais Água, Normal\nNúmero de programas: 6",
+      "asinReferencia": "B07W7CC8F7",
+      "controle": [
+        396,
+        4266292776
+      ],
+      "loteOrigem": "027"
+    },
+    {
+      "id": 724,
+      "nome": "Máquina de Lavar 11kg Electrolux Essential Care Silenciosa com Easy Clean e Filtro Fiapos (LES11) - 220V",
+      "fichaAnterior": "Subcategoria: Máquinas de Lavar e Secar\nTipo de produto: Máquina de lavar\nModelo: LES11\nVoltagem: 220 V\nCapacidade: 11 Kilograms\nDimensões: 67P x 60L x 103A centímetros\nPeso: 37 Kilograms\nRecursos: Alta eficiência, Lavagem De Tanque\nProgramas: Centrifugar, Eco, Enxaguar, Lavagem Rápida, Normal\nNúmero de programas: 6\nCentrifugação: 680 RPM",
+      "asinReferencia": "B084RCXNJX",
+      "controle": [
+        445,
+        1202512230
+      ],
+      "loteOrigem": "027"
+    }
+  ],
+  "novos_ids": 5,
+  "gravacoes": 0
+}
