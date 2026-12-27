@@ -1,0 +1,1360 @@
+{
+  "lote": "034",
+  "data": "2026-12-27",
+  "estado": "pesquisa_documental_sem_gravacao",
+  "base_conferida": {
+    "arquivo": "lote-033-revalidacao-fila-webcams-projetores.json",
+    "commit": "01512b546f1167f34454d4c0c0d9bb6beb882978",
+    "controle": "O lote 033 já incluía 87 verificações, 1 gravação sem par e 205 pesquisas sem gravação. Os 20 inéditos de 034 não estavam nesses 293 IDs. A retomada encontrou o backup sem relatório e preservou a mesma seleção.",
+    "ids_ineditos": [
+      612,
+      611,
+      610,
+      609,
+      608,
+      607,
+      606,
+      605,
+      604,
+      603,
+      602,
+      601,
+      600,
+      599,
+      598,
+      597,
+      596,
+      595,
+      594,
+      593
+    ]
+  },
+  "fila_010_020": {
+    "total": 55,
+    "verificados_antes": 9,
+    "gravados_sem_par": [
+      825
+    ],
+    "rascunhos_anteriores_para_revalidar": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "pendentes_sem_envio": [
+      1041,
+      1035,
+      1034,
+      1033,
+      1042,
+      1040,
+      942,
+      941,
+      827,
+      826,
+      819,
+      818,
+      814,
+      812,
+      811,
+      809,
+      808,
+      806,
+      805,
+      804,
+      803,
+      802,
+      800,
+      799,
+      796,
+      794,
+      792,
+      791,
+      790,
+      789
+    ],
+    "controle": "Posição herdada de 033. Das 55 pesquisas, nove verificadas, 825 sem par e 45 sem gravação. Priorizar as 14 propostas da fila preservadas em 033. O ID 815 continua retido.",
+    "revalidados_sem_envio": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "sem_gravacao": 45,
+    "retidos_na_revalidacao": [
+      815
+    ]
+  },
+  "publicacao": {
+    "auditoria": {
+      "pr": 8,
+      "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/7MuR555txuL1WuebDpc6LTJ2og8b"
+    },
+    "importacao": {
+      "commit": "c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/J5xDxAHvChwymjARJFVCEJGGJkvA"
+    },
+    "alcance": "O GitHub registra o PR 8 integrado e status success no projeto Vercel – guia-tech para a auditoria e a importação. Há falhas em três contextos de outros projetos. O registro 032 contém a confirmação funcional de uso do formulário em produção. A conexão desta etapa não permitiu inspecionar o formulário novamente."
+  },
+  "acesso": {
+    "url": "https://guia-tech.vercel.app/admin/produtos/auditoria/lote",
+    "estado": "O conector local do Edge falhou antes da enumeração de abas. Não foi possível confirmar a sessão nem fazer a prévia administrativa. As consultas ao catálogo e comparador foram públicas. Nenhuma edição em outra aba.",
+    "previa_administrativa": false,
+    "gravacoes": 0,
+    "verificacoes_pos_gravacao": 0
+  },
+  "backup": {
+    "arquivo": "lote-034-backup-projetores-soundbars-microfone.json",
+    "commit": "c88a0bcd4e8eebf98350cfb2c8ab58df5f0b9c25",
+    "registros": 20,
+    "linhas": 88,
+    "controle_lote": [
+      3771,
+      1753155982
+    ],
+    "fonte": "https://guia-tech.vercel.app/api/produtos"
+  },
+  "propostas": {
+    "arquivo": "lote-034-propostas-para-previa.json",
+    "commit": "edff8e59147ca18b9eeab7eeb55af09f9c7573ef",
+    "ids": [
+      608,
+      605,
+      603,
+      602,
+      601,
+      600,
+      599,
+      596,
+      595,
+      594,
+      593
+    ],
+    "retidos": [
+      612,
+      611,
+      610,
+      609,
+      607,
+      606,
+      604,
+      598,
+      597
+    ],
+    "linhas_anteriores": 48,
+    "linhas_propostas": 232,
+    "linhas_adicionais": 184,
+    "controle_json": [
+      13384,
+      438708022
+    ],
+    "previa": "Não executada. Revalidar código, região, medidas e eventuais conflitos indicados por produto antes de selecionar qualquer proposta para o painel. O arquivo não deve ser aplicado integralmente sem validação."
+  },
+  "controle_comercial": {
+    "leitura": "Duas leituras da API com 1.024 IDs únicos idênticos e 20 registros selecionados estáveis. Na página de cada produto foram comparados título, ficha completa com espaços normalizados, preço e URL literal de compra. Os links não foram acionados.",
+    "paginas": 20,
+    "destinos_amazon": 20,
+    "ids_com_shopee": [],
+    "alteracoes_de_preco_ou_link": 0,
+    "exclusoes": 0,
+    "controle_pos_gravacao": null
+  },
+  "comparacoes_antes": [
+    {
+      "ids": [
+        612,
+        611,
+        609
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=612,611,609",
+      "linhas": 6,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        608,
+        605,
+        607
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=608,605,607",
+      "linhas": 6,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        610,
+        604,
+        606
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=610,604,606",
+      "linhas": 6,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        603,
+        602,
+        601
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=603,602,601",
+      "linhas": 6,
+      "lacunas_antes": [
+        [
+          601,
+          "Recursos anunciados"
+        ]
+      ]
+    },
+    {
+      "ids": [
+        600,
+        598,
+        597
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=600,598,597",
+      "linhas": 8,
+      "lacunas_antes": [
+        [
+          600,
+          "Potência anunciada"
+        ]
+      ]
+    },
+    {
+      "ids": [
+        596,
+        594
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=596,594",
+      "linhas": 7,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        595,
+        593
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=595,593",
+      "linhas": 7,
+      "lacunas_antes": []
+    }
+  ],
+  "comparacoes_producao": [],
+  "analise_comparador": {
+    "tabelas_publicas": 7,
+    "ids_distintos": 19,
+    "celulas_nao_informado": 2,
+    "tabelas_sem_celulas_em_aberto": 5,
+    "metodo": "Conferidos os cabeçalhos e as células com a API, incluindo preço, marca, categoria e campos da ficha. Excluídas linhas editoriais de pontos positivos e de atenção. Não houve divergências. Os campos da ficha de origem são escassos e a ausência de célula vazia não comprova completude. O ID 599 é o único microfone neste lote. A triagem ainda só encontrou 825 como panificadora.",
+    "simulacao_documental": {
+      "metodo": "Diferença de rótulos se todas as propostas fossem consideradas e os retidos mantivessem a ficha original. A lista identifica ausências potenciais, inclusive de atributos específicos. Não é leitura de produção nem prévia administrativa. A ressalva de potência em 600 continua pendente mesmo que o rótulo esteja preenchido.",
+      "tabelas": [
+        {
+          "ids": [
+            612,
+            611,
+            609
+          ],
+          "rotulos_ausentes_por_id": [
+            [
+              612,
+              []
+            ],
+            [
+              611,
+              []
+            ],
+            [
+              609,
+              []
+            ]
+          ]
+        },
+        {
+          "ids": [
+            608,
+            605,
+            607
+          ],
+          "rotulos_ausentes_por_id": [
+            [
+              608,
+              [
+                "Bluetooth",
+                "Tamanho da imagem",
+                "Sinal 4K"
+              ]
+            ],
+            [
+              605,
+              [
+                "HDR",
+                "Ajuste de imagem"
+              ]
+            ],
+            [
+              607,
+              [
+                "Modelo",
+                "Resolução nativa",
+                "Brilho",
+                "Sistema operacional",
+                "Foco",
+                "Correção trapezoidal",
+                "Wi-Fi",
+                "Entradas",
+                "Saída de áudio",
+                "HDR",
+                "Ajuste de imagem",
+                "Bluetooth",
+                "Tamanho da imagem",
+                "Sinal 4K"
+              ]
+            ]
+          ]
+        },
+        {
+          "ids": [
+            610,
+            604,
+            606
+          ],
+          "rotulos_ausentes_por_id": [
+            [
+              610,
+              []
+            ],
+            [
+              604,
+              []
+            ],
+            [
+              606,
+              []
+            ]
+          ]
+        },
+        {
+          "ids": [
+            603,
+            602,
+            601
+          ],
+          "rotulos_ausentes_por_id": [
+            [
+              603,
+              [
+                "Saída de áudio",
+                "Sistema operacional"
+              ]
+            ],
+            [
+              602,
+              [
+                "Correção trapezoidal",
+                "Wi-Fi",
+                "Rede cabeada",
+                "Peso do produto",
+                "Contraste"
+              ]
+            ],
+            [
+              601,
+              [
+                "Wi-Fi",
+                "Rede cabeada",
+                "Contraste",
+                "Saída de áudio",
+                "Sistema operacional"
+              ]
+            ]
+          ]
+        },
+        {
+          "ids": [
+            600,
+            598,
+            597
+          ],
+          "rotulos_ausentes_por_id": [
+            [
+              600,
+              []
+            ],
+            [
+              598,
+              [
+                "Modelo",
+                "Bluetooth",
+                "Entrada HDMI",
+                "Saída HDMI",
+                "Entrada óptica",
+                "USB",
+                "Áudio",
+                "Modos de som",
+                "Dimensões da barra",
+                "Peso da barra"
+              ]
+            ],
+            [
+              597,
+              [
+                "Modelo",
+                "Bluetooth",
+                "Entrada HDMI",
+                "Saída HDMI",
+                "Entrada óptica",
+                "USB",
+                "Áudio",
+                "Modos de som",
+                "Dimensões da barra",
+                "Peso da barra"
+              ]
+            ]
+          ]
+        },
+        {
+          "ids": [
+            596,
+            594
+          ],
+          "rotulos_ausentes_por_id": [
+            [
+              596,
+              []
+            ],
+            [
+              594,
+              []
+            ]
+          ]
+        },
+        {
+          "ids": [
+            595,
+            593
+          ],
+          "rotulos_ausentes_por_id": [
+            [
+              595,
+              []
+            ],
+            [
+              593,
+              []
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "total_lote": 20,
+  "produtos_revalidados": 0,
+  "novos_ids": 20,
+  "gravacoes": 0,
+  "novas_verificacoes_producao": 0,
+  "catalogo_total": 1024,
+  "producao_verificada": 87,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824,
+    634,
+    633,
+    632,
+    630,
+    629,
+    628,
+    627,
+    626,
+    625,
+    624,
+    622,
+    621,
+    620,
+    619
+  ],
+  "gravados_sem_comparador": [
+    825
+  ],
+  "pesquisados_sem_gravacao": 225,
+  "ids_pesquisados_sem_gravacao": [
+    1028,
+    1023,
+    947,
+    946,
+    1041,
+    1035,
+    1034,
+    1033,
+    1042,
+    1040,
+    942,
+    941,
+    827,
+    826,
+    823,
+    822,
+    821,
+    820,
+    819,
+    818,
+    817,
+    816,
+    815,
+    814,
+    813,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    806,
+    805,
+    804,
+    803,
+    802,
+    801,
+    800,
+    799,
+    798,
+    797,
+    796,
+    795,
+    794,
+    793,
+    792,
+    791,
+    790,
+    789,
+    788,
+    787,
+    786,
+    785,
+    784,
+    783,
+    782,
+    781,
+    780,
+    779,
+    778,
+    777,
+    776,
+    775,
+    774,
+    773,
+    772,
+    771,
+    770,
+    769,
+    768,
+    767,
+    766,
+    765,
+    764,
+    763,
+    762,
+    761,
+    760,
+    759,
+    758,
+    757,
+    756,
+    755,
+    754,
+    753,
+    752,
+    751,
+    750,
+    749,
+    748,
+    747,
+    746,
+    745,
+    744,
+    743,
+    742,
+    741,
+    740,
+    739,
+    738,
+    737,
+    736,
+    735,
+    734,
+    733,
+    732,
+    731,
+    730,
+    729,
+    728,
+    727,
+    726,
+    725,
+    724,
+    723,
+    722,
+    721,
+    720,
+    719,
+    718,
+    717,
+    716,
+    715,
+    714,
+    713,
+    712,
+    711,
+    710,
+    709,
+    708,
+    707,
+    706,
+    705,
+    704,
+    703,
+    702,
+    701,
+    700,
+    699,
+    698,
+    697,
+    696,
+    689,
+    688,
+    687,
+    686,
+    685,
+    684,
+    683,
+    682,
+    681,
+    680,
+    679,
+    678,
+    677,
+    676,
+    675,
+    674,
+    673,
+    672,
+    671,
+    670,
+    669,
+    668,
+    667,
+    666,
+    665,
+    664,
+    663,
+    662,
+    661,
+    660,
+    659,
+    658,
+    657,
+    656,
+    655,
+    654,
+    653,
+    652,
+    651,
+    650,
+    649,
+    648,
+    647,
+    646,
+    645,
+    644,
+    643,
+    642,
+    641,
+    640,
+    639,
+    638,
+    637,
+    636,
+    635,
+    631,
+    623,
+    618,
+    617,
+    616,
+    615,
+    614,
+    613,
+    612,
+    611,
+    610,
+    609,
+    608,
+    607,
+    606,
+    605,
+    604,
+    603,
+    602,
+    601,
+    600,
+    599,
+    598,
+    597,
+    596,
+    595,
+    594,
+    593
+  ],
+  "total_ids_documentados_disjuntos": 313,
+  "sem_pesquisa_documentada": 711,
+  "total_restante_producao": 937,
+  "criterio": "87 verificados em produção, 1 gravado sem par e 225 pesquisados sem gravação. Apenas uma nova leitura do painel, da API, da página e do comparador após gravação permite contabilizar uma verificação completa. A pesquisa documental inclui casos sem fonte suficiente.",
+  "produtos": [
+    {
+      "id": 612,
+      "nome": "Projetor Bettdow 700 ANSI Android 12 Wi-Fi 6",
+      "asinReferencia": "B0FHQDMMP3",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/612",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "O AC1073 aparece no catálogo Bettdow com 700 ANSI, Android 12 e Wi-Fi 6. A marca também tem o AC1071 de 700 ANSI.",
+      "pendencias": "Sem vínculo oficial do ASIN com o código AC1073. Confirmar modelo, sistema, luminosidade, resolução, áudio e portas da unidade.",
+      "referencias_oficiais": [
+        "https://bettdow.com/product-category/projetor/",
+        "https://bettdow.com/product/projetor-bettdow-ac1073/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=612,611,609",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 611,
+      "nome": "Projetor Bettdow 650 ANSI Android 9",
+      "asinReferencia": "B0DSSBCLL3",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/611",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A linha Android 9 inclui o AC1041. A busca no catálogo da marca não confirmou uma unidade de 650 ANSI associada ao anúncio.",
+      "pendencias": "Exigir referência de fábrica. Não converter lúmens promocionais para ANSI nem reaproveitar a ficha de 607. Verificar resolução, foco, brilho, Wi-Fi e entradas.",
+      "referencias_oficiais": [
+        "https://bettdow.com/product-category/projetor/",
+        "https://bettdow.com/product/projetor-bettdow-ac1041/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=612,611,609",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 610,
+      "nome": "Projetor AOC Full HD Android 13 Wi-Fi 6",
+      "asinReferencia": "B0G13LXFLM",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/610",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "O título cita AOC Full HD, Android 13 e Wi-Fi 6, sem código de modelo. O suporte AOC não forneceu correspondência documental inequívoca.",
+      "pendencias": "Confirmar modelo, resolução nativa, brilho, sistema, Wi-Fi e Bluetooth. Não adotar os dados do projetor 604.",
+      "referencias_oficiais": [
+        "https://www.aoc.com.br/",
+        "https://www.aoc.com.br/suporte/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=610,604,606",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 609,
+      "nome": "Projetor Bettdow 550 ANSI Android 12 Wi-Fi 6",
+      "asinReferencia": "B0D6B3SP49",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/609",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A oferta anuncia 550 ANSI com Android 12 e Wi-Fi 6. O modelo AC1073 consultado é de 700 ANSI e não serve de referência para os 550 ANSI.",
+      "pendencias": "Código, brilho, resolução nativa, sistema, conectividade e foco dependem da identificação da oferta.",
+      "referencias_oficiais": [
+        "https://bettdow.com/product-category/projetor/",
+        "https://bettdow.com/product/projetor-bettdow-ac1073/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=612,611,609",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 608,
+      "nome": "Projetor Bettdow AC1082 Full HD 500 ANSI",
+      "asinReferencia": "B0FT371MFB",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/608",
+      "estado": "rascunho_para_validacao_sem_envio",
+      "evidencia": "A página da Bettdow identifica AC1082 de 500 ANSI, 1080p nativo, foco automático, duas HDMI e duas USB.",
+      "pendencias": "Conferir se é a edição AC1082 com Netflix e Android 13. Não confundir decodificação de 4K com resolução nativa. Confirmar tensão, peso e revisão antes de ampliar.",
+      "referencias_oficiais": [
+        "https://bettdow.com/product/projetor-bettdow-ac1082/",
+        "https://br.bettdowglobal.com/product/projetor-bettdow-ac1082/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 15,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=608,605,607",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 607,
+      "nome": "Projetor Bettdow 350 ANSI Android 9 Wi-Fi 6",
+      "asinReferencia": "B0DHKJQRJT",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/607",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "O AC1041 da Bettdow tem Android 9 e Wi-Fi 6. A descrição técnica acessível não vincula o ASIN nem os 350 ANSI a esse código.",
+      "pendencias": "Pendente modelo e confirmação dos 350 ANSI. Não usar o AC1066, que anuncia 350 ANSI com Android 13. Verificar foco, resolução e conexões.",
+      "referencias_oficiais": [
+        "https://bettdow.com/product-category/projetor/",
+        "https://bettdow.com/product/projetor-bettdow-ac1041/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=608,605,607",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 606,
+      "nome": "Projetor Basike Full HD Android 12 Wi-Fi 6",
+      "asinReferencia": "B0FDWW7HTS",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/606",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A Basike relaciona o BA TY 216 com Android 12 e Wi-Fi 6 e comercializa outros projetores Full HD. O código está ausente na ficha do GuiaTech.",
+      "pendencias": "Exigir identificação da unidade antes de aplicar resolução, potência luminosa, Bluetooth, Wi-Fi e interfaces. Não converter o número promocional de lúmens.",
+      "referencias_oficiais": [
+        "https://www.basikebrasil.com.br/projetor/",
+        "https://basikebrasil.com.br/products/ba-ty-216?_fid=85ece1eee&_pos=7&_ss=c&variant=53302623338862"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=610,604,606",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 605,
+      "nome": "Projetor Bettdow AC1066 Full HD Android 13",
+      "asinReferencia": "B0GSW114MJ",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/605",
+      "estado": "rascunho_para_validacao_sem_envio",
+      "evidencia": "A tabela indexada da Bettdow Brasil identifica o AC1066 com Android 13, 350 ANSI e 1080p nativo. A página atual confirma os recursos, mas já não exibe o código na seção consultada.",
+      "pendencias": "Reconfirmar o código no material vigente e na unidade antes do envio. Não atribuir 4K nativo, certificações ou garantia à oferta.",
+      "referencias_oficiais": [
+        "https://br.bettdowglobal.com/product/bettdow-projetor-4k-portatil/",
+        "https://bettdow.com/product/bettdow-projetor-4k-portatil/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 16,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=608,605,607",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 604,
+      "nome": "Projetor AOC Android 12 HD 720p Wi-Fi 6",
+      "asinReferencia": "B0G13BC5LY",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/604",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "O anúncio informa HD 720p e Android 12, sem modelo. O catálogo e o suporte da AOC não bastaram para identificar uma variante brasileira exata.",
+      "pendencias": "Confirmar fabricante, código, resolução, brilho, Android, Wi-Fi, Bluetooth e foco. Não vincular ao Full HD de 610.",
+      "referencias_oficiais": [
+        "https://www.aoc.com.br/",
+        "https://www.aoc.com.br/suporte/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=610,604,606",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 603,
+      "nome": "Projetor Epson PowerLite W49 WXGA 3800 Lúmens",
+      "asinReferencia": "B08KVNPVDM",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/603",
+      "estado": "rascunho_para_validacao_sem_envio",
+      "evidencia": "A Epson Brasil confirma WXGA, 3.800 lúmens em branco e em cores, duas HDMI e conexão sem fio por módulo opcional.",
+      "pendencias": "Confirmar a referência nacional da unidade. Evitar distância única de projeção, pois os valores dependem do zoom. Verificar as medidas com e sem pés e os critérios ISO e IDMS, que aparecem em ordem diferente na tabela.",
+      "referencias_oficiais": [
+        "https://epson.com.br/Para-empresas/Projetores/Projetores-de-Salas-de-Aula/Projetor-Epson-PowerLite-W49/p/V11H983020"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 23,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=603,602,601",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 602,
+      "nome": "Projetor Epson EF-30 Full HD com Google TV",
+      "asinReferencia": "B0GPSBT2WW",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/602",
+      "estado": "rascunho_para_validacao_sem_envio",
+      "evidencia": "O manual EF-30 confirma Full HD, 3LCD, fonte LED, zoom digital e dois alto-falantes de 6 W. Epson Brasil anuncia até 150 polegadas e a página americana até 100.",
+      "pendencias": "Confirmar código regional V11HC43921 ou V11HC43920, tamanho da tela, acessórios e garantia. Conferir a versão antes do envio.",
+      "referencias_oficiais": [
+        "https://epson.com.br/Para-casa/Projetores/Projetores-para-Home-Theater/Projetor-Smart-Port%C3%A1til-EF30/p/V11HC43921",
+        "https://epson.com.br/Suporte/Projetores/Epson-EF/Epson-EF-30/s/SPT_V11HC43920",
+        "https://download2.ebz.epson.net/sec_pubs_visual/eai/projectors/html/EF-30/useg/BP/Appendix/Reference/EF30/general_specifications.html",
+        "https://download2.ebz.epson.net/sec_pubs_visual/eai/projectors/html/EF-30/useg/BP/Appendix/Reference/EF30/connector_list.html",
+        "https://download2.ebz.epson.net/sec_pubs_visual/eai/projectors/html/EF-30/useg/BP/Appendix/Reference/EF30/projection_distance.html",
+        "https://epson.com/For-Home/Projectors/Streaming-Entertainment/EF-30-Smart-Personal-Projector/p/V11HC43920"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 20,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=603,602,601",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 601,
+      "nome": "Projetor Epson PowerLite E24 XGA 3600 Lúmens",
+      "asinReferencia": "B0FR713PNT",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/601",
+      "estado": "rascunho_para_validacao_sem_envio",
+      "evidencia": "A Epson confirma HDMI, tela dividida, Quick Corner, 3.600 lúmens em branco e em cores. As especificações do manual para PowerLite E24 distinguem o zoom digital do zoom óptico do EB-X52.",
+      "pendencias": "A ficha brasileira tem referência V11HB51021 e o suporte vincula V11HB51020. Confirmar a unidade. Não transpor o total de portas do manual compartilhado nem afirmar conexão sem fio.",
+      "referencias_oficiais": [
+        "https://epson.com.br/Para-empresas/Projetores/Projetores-de-Salas-de-Aula/Projetor-Port%C3%A1til-PowerLite-E24/p/V11HB51021",
+        "https://files.support.epson.com/docid/cpd6/cpd65863/PT/Appendix/Reference/EB992F/general_specifications_eb992f.html"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 3,
+      "linhas_propostas": 20,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=603,602,601",
+        "lacunas_observadas": [
+          "Recursos anunciados"
+        ],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 600,
+      "nome": "Soundbar Sony HT-S100F 2.0 Canais",
+      "asinReferencia": "B0797MY6JB",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/600",
+      "estado": "rascunho_para_validacao_sem_envio",
+      "evidencia": "O suporte brasileiro registra 50 W e 120 W RMS. A página americana informa 120 W de saída total. A proposta preserva a divergência. As duas confirmam a saída ARC e o Bluetooth 4.2.",
+      "pendencias": "Pendente a correspondência de potência com a região e o critério de medição. Evitar potência única, inferência de tensão e confusão entre consumo e saída.",
+      "referencias_oficiais": [
+        "https://www.sony.com.br/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-s100f/specifications",
+        "https://www.sony.com/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-s100f/specifications",
+        "https://www.sony.com/electronics/support/res/manuals/4727/4ed2c55c8d5b3e94a473f8213c971ccf/47274101M.pdf#page=32"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 16,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=600,598,597",
+        "lacunas_observadas": [
+          "Potência anunciada"
+        ],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 599,
+      "nome": "Kit Microfone FIFINE AM8T USB XLR com Braço",
+      "asinReferencia": "B0C74GYW3J",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/599",
+      "estado": "rascunho_para_validacao_sem_envio",
+      "evidencia": "O AM8T com braço tem cápsula dinâmica cardioide. A FIFINE explica a operação via interface no modo XLR e a venda separada do cabo.",
+      "pendencias": "A descrição indica SNR de 75 dB e pico de 115 dB SPL. A tabela indica SNR acima de 80 dB e 120 dB SPL. Reter ambos os campos. Conferir a versão do kit e comparar com outro microfone em lote futuro.",
+      "referencias_oficiais": [
+        "https://fifinemicrophone.com/pt-br/products/fifine-ampligame-am8t-microphone-kit-boom-arm",
+        "https://fifinemicrophone.com/products/fifine-ampligame-am8t-microphone-kit-boom-arm"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 16,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": null,
+        "lacunas_observadas": null,
+        "motivo_sem_tabela": "Único microfone entre os 20 IDs. Selecionar um par do lote 032 em futura verificação."
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 598,
+      "nome": "Soundbar GET 2.0 Canais 120W",
+      "asinReferencia": "B0GSHJ8MRJ",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/598",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A loja da Get apresenta a referência 73249 com dois canais, 120 W, Bluetooth 5.4, reprodução USB, HDMI ARC e controle remoto.",
+      "pendencias": "O título genérico não confirma 73249. Conferir etiqueta e revisão antes de atribuir as conexões. Faltam método de medição da potência, alimentação, dimensões e peso.",
+      "referencias_oficiais": [
+        "https://www.lojaget.com.br/soundbar-get-2-0-com-bluetooth-120w/p"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 6,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=600,598,597",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 597,
+      "nome": "Soundbar AOC ACS3410 2.1 Canais 85W",
+      "asinReferencia": "B0G4MMW7C7",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/597",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "O título cita ACS3410. Não foi localizada ficha oficial inequívoca da AOC para essa referência nas páginas consultadas. Resultados comerciais não fundamentam uma correção.",
+      "pendencias": "Pendem código e região, configuração, potência de 85 W, HDMI, Bluetooth, tipo de subwoofer e alimentação. Manter o registro sem acréscimos.",
+      "referencias_oficiais": [
+        "https://www.aoc.com.br/",
+        "https://www.aoc.com.br/suporte/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 6,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=600,598,597",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 596,
+      "nome": "Soundbar Samsung HW-Q600H 3.1.2 Canais",
+      "asinReferencia": "B0H2N8RJWX",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/596",
+      "estado": "rascunho_para_validacao_sem_envio",
+      "evidencia": "A ficha Samsung Brasil HW-Q600H/ZD confirma 3.1.2, nove alto-falantes, HDMI eARC, ausência de caixa traseira incluída e de alto-falantes laterais.",
+      "pendencias": "Validar sufixo /ZD. A tabela dá consumo de 37 W e 28 W para barra e subwoofer, sem potência de áudio total confirmada. Não converter em watts de saída.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/audio-devices/soundbar/q600h-black-hw-q600h-zd/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 29,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=596,594",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 595,
+      "nome": "Soundbar JBL Bar 500 MK2 5.1 Canais",
+      "asinReferencia": "B0FPRNGRCL",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/595",
+      "estado": "rascunho_para_validacao_sem_envio",
+      "evidencia": "A JBL Brasil documenta 375 W RMS totais a 1% de THD para a Bar 500MK2, 225 W na barra e 150 W no subwoofer. Uma entrada HDMI e uma saída eARC.",
+      "pendencias": "Confirmar a referência JBLBAR500M2BLKBR e a orientação das dimensões do subwoofer. Reprodução USB depende da região. Não transpor potência de pico de outros mercados.",
+      "referencias_oficiais": [
+        "https://www.jbl.com.br/JBLBAR500M2BLKBR.html",
+        "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0636cf90/pdfs/JBL_BAR_500MK2_Black_Specsheet_PTBR.pdf#page=2"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 24,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=595,593",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 594,
+      "nome": "Soundbar Samsung HW-Q800H 5.1.2 Canais",
+      "asinReferencia": "B0H2NDTTDK",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/594",
+      "estado": "rascunho_para_validacao_sem_envio",
+      "evidencia": "A ficha Samsung Brasil HW-Q800H/ZD indica 5.1.2, 11 alto-falantes, canais laterais e Alexa integrada. A barra e o subwoofer têm massas distintas da Q600H.",
+      "pendencias": "Confirmar sufixo /ZD. Os 39 W e 26 W são de consumo, sem potência de saída total confirmada.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/audio-devices/soundbar/q-series-soundbar-black-hw-q800h-zd/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 29,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=596,594",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 593,
+      "nome": "Soundbar JBL Bar 1000 MK2 7.1.4 Canais",
+      "asinReferencia": "B0FPRN2K78",
+      "loteOrigem": "034",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/593",
+      "estado": "rascunho_para_validacao_sem_envio",
+      "evidencia": "A JBL Brasil confirma Bar 1000MK2 de 480 W RMS totais, com duas traseiras removíveis. Há três entradas HDMI e saída eARC.",
+      "pendencias": "Validar JBLBAR1000M2BLKBR. O PDF traz HDR10 e a página HDR10+. Manter essa diferença explícita. Conferir dimensões do subwoofer e versão regional do USB.",
+      "referencias_oficiais": [
+        "https://www.jbl.com.br/BAR-1000MK2.html",
+        "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw88f320ce/pdfs/JBL_BAR_1000MK2_Specsheet_PTBR%20%28BR%29.pdf#page=2"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 24,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=595,593",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    }
+  ],
+  "proximos": [
+    "Conferir o histórico atualizado e a disponibilidade do Edge. Priorizar pendentes de 010–020 revalidados em 033. Se a conexão permanecer indisponível, avançar em até 20 inéditos a partir de 592 em ordem decrescente, excluindo IDs já documentados.",
+    "Para cada candidato, exigir compatibilidade da variante, ficha anterior e backup atualizados, conferir prévia, preservar valores comerciais, gravar apenas os aptos e confirmar a leitura administrativa, a API, página e comparação. Confirmar o par do 599 e reavaliar a existência de par do 825 à medida que o catálogo mudar."
+  ]
+}
