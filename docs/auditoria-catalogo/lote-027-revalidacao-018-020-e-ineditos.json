@@ -1,0 +1,646 @@
+{
+  "lote": "027",
+  "data": "2026-12-26",
+  "estado": "em_andamento_revalidacao_e_pesquisa_sem_gravacao",
+  "base_conferida": {
+    "commit": "38ca017e820966bd5fe0c4e1389640f4a33c4a4d",
+    "arquivo": "lote-026-revalidacao-014-017.json",
+    "lotes_origem": [
+      "018",
+      "019",
+      "020"
+    ],
+    "ids_ineditos": [
+      728,
+      727,
+      726,
+      725,
+      724
+    ]
+  },
+  "publicacao": {
+    "auditoria": {
+      "pr": 8,
+      "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/7MuR555txuL1WuebDpc6LTJ2og8b"
+    },
+    "importacao": {
+      "commit": "c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/J5xDxAHvChwymjARJFVCEJGGJkvA"
+    },
+    "alcance": "Reconfirmado o status success do projeto Vercel – guia-tech nos dois commits pelo GitHub. Acesso à prévia administrativa não confirmado nesta execução."
+  },
+  "acesso": {
+    "url": "https://guia-tech.vercel.app/admin/produtos/auditoria/lote",
+    "estado": "Edge autorizado pelo usuário, mas não apareceu entre os navegadores disponíveis nesta sessão. Chrome na nuvem usado exclusivamente para leituras públicas. Não houve tentativa alternativa de login nem interação com edições alheias.",
+    "previa_administrativa": false,
+    "gravacoes": 0,
+    "verificacoes_pos_gravacao": 0
+  },
+  "backup": {
+    "arquivo": "lote-027-backup-018-020-e-ineditos.json",
+    "commit": "a31bc2fc35527b51484306d3a80a35da644bf5eb",
+    "registros": 20,
+    "linhas": 131,
+    "origem": "https://guia-tech.vercel.app/api/produtos",
+    "controle": "20 nomes e 131 linhas conferidos nas páginas individuais e na API pública. Segunda leitura confirmou igualdade literal dos 20 nomes, fichas e ASIN de referência. Cópia relida no GitHub. Ao gravar, revalidar tudo contra a prévia do ADM."
+  },
+  "propostas": {
+    "arquivo": "lote-027-propostas-para-previa.json",
+    "commit": "b0fd76c72ab809e1aaf71f40c2e4200cd1fa7ee0",
+    "ids": [
+      797,
+      795,
+      793,
+      726,
+      728,
+      798,
+      801
+    ],
+    "retidos": [
+      803,
+      802,
+      800,
+      799,
+      796,
+      794,
+      792,
+      791,
+      790,
+      789,
+      727,
+      725,
+      724
+    ],
+    "linhas_anteriores": 42,
+    "linhas_propostas": 131,
+    "controle": "Estrutura, IDs únicos, nomes e fichas anteriores, chaves preexistentes e fontes HTTPS conferidos. Apenas rascunhos. Sem prévia administrativa. Revisar ressalvas individuais antes de selecionar o lote e excluir da remessa toda ficha que não estiver pronta."
+  },
+  "controle_comercial": "Nenhuma gravação no site. Preços, produtos, links, nomes e destaques não alterados.",
+  "comparacoes_antes": [
+    {
+      "ids": [
+        728,
+        727,
+        726
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=728,727,726",
+      "celulas_nao_informado": 5,
+      "observacao": "Potência e dimensões faltam em 728 e 726. Níveis de potência faltam em 728 e aparecem como 4 em 726, sem validação desse número."
+    },
+    {
+      "ids": [
+        725,
+        724
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=725,724",
+      "celulas_nao_informado": 1,
+      "observacao": "Falta centrifugação no 725. Não atribuir a rotação de uma lavadora à outra."
+    },
+    {
+      "ids": [
+        797,
+        795,
+        789
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=797,795,789",
+      "celulas_nao_informado": 2,
+      "observacao": "Fabricante do processador gráfico ausente em 797 e 795. No 789, RTX 3060 conflita com o título RTX 3050 e a memória está sem unidade."
+    },
+    {
+      "ids": [
+        796,
+        792,
+        793
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=796,792,793",
+      "celulas_nao_informado": 2,
+      "observacao": "Fabricante do processador gráfico ausente em 792 e 793."
+    },
+    {
+      "ids": [
+        794,
+        790,
+        791
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=794,790,791",
+      "celulas_nao_informado": 0,
+      "observacao": "Não há células marcadas como ausentes, mas a linha de fabricante da GPU não aparece. Memórias de 790 e 791 sem unidade."
+    }
+  ],
+  "limites": "Cinco comparações públicas antes da edição, com 14 produtos e dez células marcadas Não informado nas especificações. A ausência de linha também pode ocultar atributos ausentes. Para os seis produtos de tipos distintos, somente consulta individual. Alguns dados oficiais foram confrontados por textos indexados. A consulta automática da Amazon Brasil foi bloqueada, sem tentativa de contorno. Nenhum ASIN foi tomado por comprovação de variante. Todos os registros são de pesquisa ou revalidação.",
+  "total_lote": 20,
+  "produtos_revalidados": 15,
+  "novos_ids": 5,
+  "gravacoes": 0,
+  "novas_verificacoes_producao": 0,
+  "catalogo_total": 1024,
+  "producao_verificada": 73,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824
+  ],
+  "gravados_sem_comparador": [
+    825
+  ],
+  "pesquisados_sem_gravacao": 114,
+  "ids_pesquisados_sem_gravacao": [
+    1028,
+    1023,
+    947,
+    946,
+    1041,
+    1035,
+    1034,
+    1033,
+    1042,
+    1040,
+    942,
+    941,
+    827,
+    826,
+    823,
+    822,
+    821,
+    820,
+    819,
+    818,
+    817,
+    816,
+    815,
+    814,
+    813,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    806,
+    805,
+    804,
+    803,
+    802,
+    801,
+    800,
+    799,
+    798,
+    797,
+    796,
+    795,
+    794,
+    793,
+    792,
+    791,
+    790,
+    789,
+    788,
+    787,
+    786,
+    785,
+    784,
+    783,
+    782,
+    781,
+    780,
+    779,
+    778,
+    777,
+    776,
+    775,
+    774,
+    773,
+    772,
+    771,
+    770,
+    769,
+    768,
+    767,
+    766,
+    765,
+    764,
+    763,
+    762,
+    761,
+    760,
+    759,
+    758,
+    757,
+    756,
+    755,
+    754,
+    753,
+    752,
+    751,
+    750,
+    749,
+    748,
+    747,
+    746,
+    745,
+    744,
+    743,
+    742,
+    741,
+    740,
+    739,
+    738,
+    737,
+    736,
+    735,
+    734,
+    733,
+    732,
+    731,
+    730,
+    729,
+    728,
+    727,
+    726,
+    725,
+    724
+  ],
+  "total_ids_documentados_disjuntos": 188,
+  "sem_pesquisa_documentada": 836,
+  "total_restante_producao": 951,
+  "criterio": "73 verificados em produção inclusive comparador pelos registros anteriores. ID 825 gravado, aguardando par. 114 com pesquisa e sem gravação. 836 sem pesquisa documentada. Os 15 do intervalo 803–789 já estavam contabilizados. Os 5 inéditos de 728 a 724 entram apenas na pesquisa. Total de 1.024 IDs distintos na API.",
+  "produtos": [
+    {
+      "id": 803,
+      "nome": "MONDIAL Personal Blender, Preto/Prata, 300W, 110V - DG-01",
+      "loteOrigem": "018",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/803",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "A Mondial agora indica 300 W tanto na descrição quanto na tabela para DG-01_110, em acordo com a página de parceiros. Dois copos de 750 ml e lâminas de inox.",
+      "pendencias": "A ficha e os destaques mostram 500 W, em desacordo com o título e as fontes atuais. A marca distingue 127 e 220 V. Antes de gravar confirmar a relação da oferta de 110 V com a referência. A imagem dá 34 × 11,5 × 13,5 cm e 1,3 kg, enquanto a tabela dá 23 × 31,3 × 13,6 cm e 1,47 kg. Não escolher uma massa nem atribuir a divergência à embalagem sem evidência. Avaliar correção em conjunto com destaques.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/personal-blender-mondial-preto-prata-300w-dg-01-1/p",
+        "https://parceiros.mondial.com.br/personal-blender-mondial-preto-prata-300w-dg-01-1/p"
+      ],
+      "comparador_antes": "Sem par de mesmo tipo entre as vinte fichas. Não foi feita comparação entre aparelhos de tipos distintos.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 802,
+      "nome": "MONDIAL Liquidificador Turbo Power, 550W, 110V - L-99 FB",
+      "loteOrigem": "018",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/802",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "O L-99 FB tem 550 W, jarra de 2,2 L com capacidade útil de 1,6 L, três velocidades, pulsar, filtro, 40 × 21 × 20 cm e 1,35 kg.",
+      "pendencias": "Página L-99-FB_110 com tabela 127/220 V. Não converter a indicação comercial de 110 V por suposição. Confirmar variante, alça ergonômica, quantidade de lâminas, frequência, EAN e cabo.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/liquidificador-mondial-turbo-power-l-99-fb/p"
+      ],
+      "comparador_antes": "Sem par de mesmo tipo entre as vinte fichas. Não foi feita comparação entre aparelhos de tipos distintos.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 801,
+      "nome": "Mixer Vertical Turbo Chef Elgin 3 em 1 200W Preto 110v",
+      "loteOrigem": "018",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/801",
+      "estado": "rascunho_para_previa_sem_gravacao",
+      "evidencia": "A Elgin lista o Turbo Chef 3 em 1 preto em 110 V e 220 V. Potência de 200 W, copo de 700 ml e batedor. Há menção de 300 ml para o triturador.",
+      "pendencias": "Conflito com os 400 ml da tabela anotada no lote 018, que não reapareceu integralmente. Manter a divergência visível. Não afirmar que o código MIX20, SKU, EAN, composição, peso, frequência, cabo, desligamento e eixos das medidas estão validados para 110 V.",
+      "referencias_oficiais": [
+        "https://www.elgin.com.br/mixer-turbo-chef-3-em-1-preto-mistura-tritura-e-bate-200w/p"
+      ],
+      "comparador_antes": "Sem par de mesmo tipo entre as vinte fichas. Não foi feita comparação entre aparelhos de tipos distintos.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 800,
+      "nome": "Agratto 784 - Chaleira Eletrica Inox, 220v, 1,8 Litro, Preto/inox",
+      "loteOrigem": "018",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/800",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "Jarra inox com trava de segurança, alça isotérmica, desligamento ao ferver, luz e base separada. A assistência lista o conjunto de códigos 783-84, 1,8 L e 22,5 × 16 × 22 cm (A × L × C) montada.",
+      "pendencias": "A página principal também menciona 2,2 L. A assistência cita 0,8 kg sem distinguir peso líquido. O PDF espelhado do lote 018 com 0,7 kg não abriu. Conferir CE-02, vínculo individual de 784 a 220 V, EAN, potência, frequência, peso e volume antes de aplicar. Remover o texto residual Ver mais na correção.",
+      "referencias_oficiais": [
+        "https://www.agratto.com.br/chaleira-eletrica-agratto-inox-ce",
+        "https://assistencia.agratto.com.br/loja/cozinha/chaleira-eletrica/chaleira-eletrica-inox-agratto/"
+      ],
+      "comparador_antes": "Sem par de mesmo tipo entre as vinte fichas. Não foi feita comparação entre aparelhos de tipos distintos.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 799,
+      "nome": "MONDIAL Batedeira Prática, 400W, 110V - B-44-B",
+      "loteOrigem": "018",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/799",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "B-44-B_110 com 400 W, três velocidades e turbo, tigela de 3,6 L, batedores cromados e ejetor.",
+      "pendencias": "Nome comercial de 110 V e tabela de 127/220 V. Não presumir tensão nominal ou EAN. Medidas do cadastro de 32 × 21,5 × 29 cm e de 33 × 21 × 27 cm da pesquisa anterior divergem. Conferir versão e medidas.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/batedeira-pratica-mondial-preto-400w-b-44-b/p"
+      ],
+      "comparador_antes": "Sem par de mesmo tipo entre as vinte fichas. Não foi feita comparação entre aparelhos de tipos distintos.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 798,
+      "nome": "MONDIAL Espremedor Premium, 30W, 220V - E-02",
+      "loteOrigem": "019",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/798",
+      "estado": "rascunho_para_previa_sem_gravacao",
+      "evidencia": "O E-02 de 30 W é oferecido em 127 e 220 V. A ficha comum confirma 1,25 L, rotação nos dois sentidos, acionamento por pressão, peneira, dois cones, cabo de 1,5 m, PP e 800 g.",
+      "pendencias": "Não atribuir referência _110 nem EAN à oferta de 220 V. Material da peneira, frequência e dimensões sem confirmação. Preservar origem das medidas. A tabela não identifica filtro de aço.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/espremedor-mondial-premium-e-02/p",
+        "https://parceiros.mondial.com.br/espremedor-mondial-premium-e-02/p"
+      ],
+      "comparador_antes": "Sem par de mesmo tipo entre as vinte fichas. Não foi feita comparação entre aparelhos de tipos distintos.",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 797,
+      "nome": "Gigabyte Placa gráfica Radeon RX 9070 XT Gaming 16G - 16GB GDDR6, 256bit, PCI-E 5.0, 2970 MHz Core Clock, 2 x DisplayPort 2.1a, 2 x HDMI 2.1b, GV-R9070XTGAMING-16GD",
+      "loteOrigem": "019",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/797",
+      "estado": "rascunho_para_previa_sem_gravacao",
+      "evidencia": "A especificação exata GV-R9070XTGAMING-16GD confirma 16 GB GDDR6, 256 bits, 2 DisplayPort 2.1a e 2 HDMI 2.1b. Boost de até 2.970 MHz e clock de jogo de até 2.400 MHz. A ficha atual só informa DisplayPort.",
+      "pendencias": "Não confundir com GAMING OC. Não há confirmação de consumo específico da placa, massa, garantia brasileira ou número de slots. A fonte recomendada de 850 W não é o consumo.",
+      "referencias_oficiais": [
+        "https://www.gigabyte.com/Graphics-Card/GV-R9070XTGAMING-16GD/sp"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=797,795,789",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 796,
+      "nome": "Placa de Vídeo AMD Radeon RX 580 8GB GDDR5 256 bits RGB HDMI DisplayPort DVI PCIe 3.0 Full HD para Jogos Trabalho Setup Gamer",
+      "loteOrigem": "019",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/796",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "A AMD descreve a RX 580 de referência. O cadastro traz NANU SHOP, sem part number ou revisão da placa.",
+      "pendencias": "A referência não confirma o fabricante da placa, quantidade de processadores de fluxo (2.304 ou 2.048), saídas ou projeto térmico. Exigir identificação específica antes de publicar clocks, consumo, memória, conectores e garantia.",
+      "referencias_oficiais": [
+        "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-600-500-400/radeon-rx-500-series/radeon-rx-580.html"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=796,792,793",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 795,
+      "nome": "MSI Placa gráfica GeForce RTX 5060 8G Gaming Trio OC VD9201",
+      "loteOrigem": "019",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/795",
+      "estado": "rascunho_para_previa_sem_gravacao",
+      "evidencia": "MSI Brasil confirma exatamente RTX 5060 8G GAMING TRIO OC, 8 GB GDDR7, três DisplayPort 2.1b e HDMI 2.1b, 155 W e fonte de 550 W. O código VD9201 pertence ao catálogo da distribuidora ASK, não à identificação de fabricante usada na ficha.",
+      "pendencias": "Não publicar o código da distribuidora como MPN ou EAN do anúncio brasileiro. Garantia local e largura em slots pendentes. Não confundir com Ti ou com a versão sem OC.",
+      "referencias_oficiais": [
+        "https://br.msi.com/Graphics-Card/GeForce-RTX-5060-8G-GAMING-TRIO-OC/Specification",
+        "https://storage-asset.msi.com/datasheet/vga/latam/GeForce-RTX-5060-8G-GAMING-TRIO-OC.pdf"
+      ],
+      "referencia_auxiliar_distribuidora_somente_identificacao": "https://www.ask-corp.jp/products/msi/graphicsboard/geforce-rtx-5060/geforce-rtx-5060-8g-gaming-trio-oc.html",
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=797,795,789",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 794,
+      "nome": "QTHREE Placa gráfica Radeon HD 5450 2GB GDDR3 64bit DVI HDMI VGA de baixo perfil PCI Express x16 para PC GPU DirectX 11 suporta 2 monitores",
+      "loteOrigem": "019",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/794",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "A AMD mantém página de suporte legado para a HD 5450. A pesquisa não confirmou a variante QTHREE de 2 GB.",
+      "pendencias": "Faltam fonte QTHREE e código verificável para memória, interface, barramento, portas, perfil, número de monitores, drivers, consumo e dimensões. Não usar dados genéricos como prova da placa anunciada.",
+      "referencias_oficiais": [
+        "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-hd/radeon-hd-5000-series/ati-radeon-hd-5450.html"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=794,790,791",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 793,
+      "nome": "Placa de Vídeo ASRock Radeon RX 6400 Challenger ITX, 4GB, GDDR6, 64-Bit",
+      "loteOrigem": "020",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/793",
+      "estado": "rascunho_para_previa_sem_gravacao",
+      "evidencia": "A ASRock identifica RX6400 CLI 4G, Challenger ITX 4 GB GDDR6 de 64 bits, PCIe 4.0 x4, uma saída HDMI e uma DisplayPort. A página confirma 275 g, dois slots, dois monitores e 350 W de fonte recomendada.",
+      "pendencias": "Não afirmar consumo da placa ou garantia brasileira sem confirmação específica. Fonte recomendada e consumo são grandezas distintas.",
+      "referencias_oficiais": [
+        "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%206400%20Challenger%20ITX%204GB/"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=796,792,793",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 792,
+      "nome": "Placa gráfica BIOSTAR Radeon RX 580 8GB GDDR5",
+      "loteOrigem": "020",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/792",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "A Biostar documenta duas RX 580 8 GB 2048SP. VA5815RQ82 tem duas DisplayPort e HDMI, enquanto VA5815RV82 acrescenta DVI e tem três DisplayPort.",
+      "pendencias": "A oferta não informa o código completo. Não inferir a placa pela relação parcial de saídas. Reter portas, clocks, quantidade de processadores, peso, dimensões e requisitos até identificar o código.",
+      "referencias_oficiais": [
+        "https://www.biostar.com.tw/app/en/vga/introduction.php?S_ID=319",
+        "https://www.biostar.com.tw/app/en/vga/introduction.php?S_ID=254"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=796,792,793",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 791,
+      "nome": "Placa de Vídeo ASUS Gaming - GeForce Dual RTX 3060, 12GB GDDR6, RGB, LHR, Ray Tracing, DLSS",
+      "loteOrigem": "020",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/791",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "A ASUS tem versões Dual RTX 3060 12 GB com e sem OC. As tabelas divergem nos clocks. O valor 12 está sem unidade e a ficha só lista HDMI.",
+      "pendencias": "Faltam revisão e SKU exatos. Não escolher entre DUAL-RTX3060-O12G-V2 e DUAL-RTX3060-12G-V2. Confirmar memória, conexões, clock, LHR e RGB antes de aplicar.",
+      "referencias_oficiais": [
+        "https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rtx3060-o12g-v2/techspec/",
+        "https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rtx3060-12g-v2/techspec/"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=794,790,791",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 790,
+      "nome": "Placa De Vídeo Geforce Gt 730 4gb 128bit Ddr3 Gaming 128bits",
+      "loteOrigem": "020",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/790",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "A tabela NVIDIA mostra variantes GT 730 com 384 ou 96 núcleos e diferentes tipos de memória. Não identifica a placa genérica de 4 GB e 128 bits.",
+      "pendencias": "O valor 4 está sem unidade. Falta identificar fabricante, código e revisão. Não publicar memória, barramento, CUDA, portas, clock ou requisitos por analogia.",
+      "referencias_oficiais": [
+        "https://uk.pforce.nvidia.com/EN/GeForce_Desktop/Linecard/GeForce_700_Series_Linecard.pdf#page=1"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=794,790,791",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 789,
+      "nome": "PCYES Placa De Vídeo Nvidia Geforce Rtx 3050 8GB GDDR6 128BIT Projeto Edge - PVRTX30508BLPE",
+      "loteOrigem": "020",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/789",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "O modelo PVRTX30508BLPE do título coincide com a referência da PCYES (SKU 268909). O texto oficial indexado aponta RTX 3050, 8 GB GDDR6, 128 bits e 2.560 núcleos CUDA. A ficha, os destaques e a comparação pública mostram 3060 e memória 8 sem unidade.",
+      "pendencias": "Alta prioridade. A abertura direta do endereço da PCYES não disponibilizou a página integral. A versão indexada lista três DisplayPort e HDMI, mas há conflito anterior de saídas. Confirmar página ou documento oficial da variante Black antes de gravar. Não usar a White. Não interpretar o intervalo de clock como valor único. Os destaques exigem revisão separada.",
+      "referencias_oficiais": [
+        "https://dev.pcyes.com.br/placa-de-video-nvidia-geforce-rtx-3050-8gb-gddr6-128bit-projeto-edge-pvrtx30508blpe-268909-pcyes"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=797,795,789",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 728,
+      "nome": "Micro-ondas Electrolux 23L cor Inox Efficient com Descongelamento Assistido (ME23S) 127V",
+      "loteOrigem": "027",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/728",
+      "estado": "rascunho_para_previa_sem_gravacao",
+      "evidencia": "O código 947005198 aparece como 947005198-00 associado ao ME23S na lista de peças Electrolux. O ME23S de 127 V tem 23 L e 12 L úteis segundo o Inmetro. A Electrolux confirma 29 × 46,1 × 35,2 cm sem embalagem. A linha individual de 127 V no PBE, página 15, e a fabricante indicam 1.100 W.",
+      "pendencias": "A linha agrupada do Inmetro, página 4, indica 1.050 W sob o mesmo registro 006477/2022. Não apagar a divergência. Cadastro de 11,4 kg e página com 11,5 kg também no campo embalado. Peso líquido, autolimpeza e quantidade de níveis pendentes. Não usar EAN para distinguir tensão.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/micro-ondas-electrolux-prata-23l-efficient-me23s/p",
+        "https://content.electrolux.com.br/brasil/electrolux/clara/me23s/pagina.html",
+        "https://www.compraparceiros.electrolux.com.br/topo-embalagem-eps-23l-41048321/p",
+        "https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/fornos-de-micro-ondas/forno-de-micro-ondas-2025-2024.pdf/%40%40download/file#page=15",
+        "https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/fornos-de-micro-ondas/forno-de-micro-ondas-2025-2024.pdf/%40%40download/file#page=4"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=728,727,726",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 727,
+      "nome": "MONDIAL Micro-Ondas, Preto, 1200W, 110V - MO-01-21-B",
+      "loteOrigem": "027",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/727",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "A Mondial indica 21 L comerciais, 1.200 W e 10 níveis. A ficha informa 26,2 × 45,5 × 34,8 cm, a ilustração 26 × 45 × 33 cm e 10,5 kg. O PBE informa 19 L e 10 L úteis para o modelo em 127 e 220 V.",
+      "pendencias": "O anúncio de 110 V e o sufixo comercial _110 não bastam para trocar a tensão para 127 V. Checar identificação, volume, dimensões, peso de 10,6 kg do cadastro e etiqueta. Preservar a distinção entre volume declarado, volume PBE e volume útil.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/micro-ondas-21l-mondial-mo-01-21-b/p",
+        "https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/fornos-de-micro-ondas/forno-de-micro-ondas-2025-2024.pdf/%40%40download/file#page=19"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=728,727,726",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 726,
+      "nome": "Micro-ondas de Embutir Electrolux 34L Preto Experience com Descongelamento Assistido 220v ME3BP",
+      "loteOrigem": "027",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/726",
+      "estado": "rascunho_para_previa_sem_gravacao",
+      "evidencia": "O ME3BP de embutir de 220 V tem 34 L, 22 L úteis e 1.400 W segundo o Inmetro. A Electrolux confirma 16,2 kg e 38,9 × 59,5 × 39,3 cm sem embalagem e sem puxador na profundidade.",
+      "pendencias": "O cadastro mostra quatro níveis de potência. A marca descreve quatro modos de preparo, sem confirmar a quantidade de níveis. Manter a lacuna explícita. Não confundir dimensões de instalação com as do aparelho.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/micro-ondas-de-embutir-electrolux-34l-experience-me3bp/p",
+        "https://content.electrolux.com.br/brasil/electrolux/me3bp/index.html",
+        "https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/fornos-de-micro-ondas/forno-de-micro-ondas-2025-2024.pdf/%40%40download/file#page=4"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=728,727,726",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 725,
+      "nome": "Lavadora Automática COLORMAQ 12Kg Branca 127V",
+      "loteOrigem": "027",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/725",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "O Inmetro, PBE edição de 2022, página 2 do PDF, identifica Colormaq LCA 12.0 de 127 V, 12 kg, abertura superior. No ensaio dessa edição, 0,31 kWh e 154,4 L por ciclo.",
+      "pendencias": "A tabela não fornece a rotação em RPM. A eficiência de centrifugação não é a rotação. Confirmar revisão, ciclos, programas, peso, dimensões e dosagem da unidade ofertada pelo manual. Não extrapolar a etiqueta de 2022 para uma revisão atual nem usar dados da centrífuga avulsa de 12 kg.",
+      "referencias_oficiais": [
+        "https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/lavadoras-de-roupa/maquinas-de-lavar-roupa-automaticas-top-load-edicao-2022-crdownload/%40%40download/file#page=2",
+        "https://loja.colormaq.com.br/manuais-de-produtos"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=725,724",
+      "gravado_nesta_etapa": false
+    },
+    {
+      "id": 724,
+      "nome": "Máquina de Lavar 11kg Electrolux Essential Care Silenciosa com Easy Clean e Filtro Fiapos (LES11) - 220V",
+      "loteOrigem": "027",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/724",
+      "estado": "retido_sem_gravacao",
+      "evidencia": "A Electrolux confirma LES11 de 11 kg com Easy Clean, filtro de fiapos, reúso de água e ciclo rápido de 19 min para roupas pouco sujas. PBE 2022, página 2, identifica a variante de 220 V sob 2110CHBB206 e reporta 0,34 kWh e 107 L por ciclo de ensaio.",
+      "pendencias": "A fabricante informa produto sem embalagem de 103 × 59,5 × 67 cm e 40 kg. Cadastro de 103 × 60 × 67 cm e 37 kg. Confirmar revisão e etiqueta antes de vincular consumo e substituir peso. Não confirmados 680 RPM, número de programas, nomes e recursos da ficha.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/lavadora-de-roupas-electrolux-essencial-care-11kg-les11/p",
+        "https://content.electrolux.com.br/brasil/electrolux/les11-23/index.html",
+        "https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/lavadoras-de-roupa/maquinas-de-lavar-roupa-automaticas-top-load-edicao-2022-crdownload/%40%40download/file#page=2"
+      ],
+      "comparador_antes": "https://guia-tech.vercel.app/comparar?ids=725,724",
+      "gravado_nesta_etapa": false
+    }
+  ],
+  "proximos": [
+    "Reconciliar a branch e a sessão administrativa autorizada antes de contar ou gravar. Priorizar propostas dos lotes 010–020, incluindo os rascunhos de 026 e 027. Conferir divergências em 789 e 803 também nos destaques. O importador modifica apenas a ficha.",
+    "Comparar nome e ficha literalmente com o backup e atualizar a cópia se houver divergência. Validar modelo e variante, confirmar prévia, gravar apenas fichas prontas e conferir retorno, releitura, API, página e comparador, inclusive integridade dos preços e links.",
+    "Se persistir a indisponibilidade do ADM e não houver novas evidências para os anteriores, avançar para IDs inéditos a partir de 723 após deduplicação. Máximo de 20 por execução."
+  ]
+}
