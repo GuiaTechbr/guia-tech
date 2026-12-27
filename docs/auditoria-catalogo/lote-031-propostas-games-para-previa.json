@@ -1,0 +1,143 @@
+{
+  "itens": [
+    {
+      "id": 657,
+      "nome": "Câmbio Logitech G Driving Force para Volantes G920 e G923",
+      "fichaAnterior": "Marca: Logitech\nCompatibilidade: Volantes Logitech G920 e G923 compatíveis; também G29 na respectiva plataforma\nTipo: câmbio manual\nMarchas: 6 e ré\nMontagem: mesa ou suporte compatível",
+      "fichaProposta": "Marca: Logitech\nCompatibilidade: Volantes Logitech G920 e G923 compatíveis; também G29 na respectiva plataforma\nTipo: câmbio manual\nMarchas: 6 e ré\nMontagem: mesa ou suporte compatível\nModelo: Driving Force Shifter\nPadrão de troca: H de curso curto, com ré por pressão para baixo\nConstrução: Haste de aço maciço, manopla e coifa revestidas em couro\nFixação: Grampos integrados e pontos para parafusos\nConexão: DB9 fêmea para volante compatível\nCabo: 1,67 m\nDimensões (A × L × P): 206,5 × 146,4 × 176 mm\nPeso: 755 g",
+      "fontes": [
+        "https://www.logitechg.com/pt-br/shop/p/driving-force-shifter.941-000119",
+        "https://support.logi.com/hc/en-my/articles/360023304154-Driving-Force-Shifter-Technical-Specifications"
+      ]
+    },
+    {
+      "id": 651,
+      "nome": "Headset Skullcandy SLYR com Fio para Xbox",
+      "fichaAnterior": "Marca: Skullcandy\nCompatibilidade: Xbox e dispositivos com áudio 3,5mm compatível\nTipo: headset com fio\nModelo: SLYR\nConexão: 3,5mm\nMicrofone: removível",
+      "fichaProposta": "Marca: Skullcandy\nCompatibilidade: Xbox e dispositivos com áudio 3,5mm compatível\nTipo: headset com fio\nModelo: SLYR\nConexão: 3,5mm\nMicrofone: removível\nRecursos: Áudio estéreo, roda de volume e silenciamento por toque na concha esquerda",
+      "fontes": [
+        "https://www.skullcandy.com/blogs/product-help/slyr"
+      ]
+    },
+    {
+      "id": 650,
+      "nome": "Headset Havit H2002D 3,5mm para Xbox",
+      "fichaAnterior": "Marca: Havit\nCompatibilidade: Xbox One e dispositivos com entrada 3,5mm compatível\nTipo: headset com fio\nModelo: H2002D\nConexão: 3,5mm\nRecursos: microfone e arco ajustável",
+      "fichaProposta": "Marca: Havit\nCompatibilidade: Xbox One e dispositivos com entrada 3,5mm compatível\nTipo: headset com fio\nModelo: H2002D\nConexão: 3,5mm\nRecursos: microfone e arco ajustável\nMicrofone: Removível, flexível e omnidirecional",
+      "fontes": [
+        "https://www.prohavit.com/products/h2002d-esig-of-quad-mode-connectivity-gaming-headphones"
+      ]
+    },
+    {
+      "id": 649,
+      "nome": "Controle 8BitDo Ultimate C com Fio para Xbox",
+      "fichaAnterior": "Marca: 8BitDo\nCompatibilidade: Xbox Series X|S, Xbox One e Windows\nTipo: controle com fio\nAnalógicos: Hall Effect\nGatilhos: Hall Effect com vibração\nIluminação: RGB",
+      "fichaProposta": "Marca: 8BitDo\nCompatibilidade: Xbox Series X|S, Xbox One e Windows\nTipo: controle com fio\nAnalógicos: Hall Effect\nGatilhos: Hall Effect com vibração\nIluminação: RGB\nModelo: Ultimate C Wired Controller for Xbox\nLicença: Xbox\nConexão: USB com fio\nCabo: 2,5 m\nÁudio: Entrada de 3,5 mm compatível com CTIA\nVibração: Vibração no controle e nos gatilhos\nDimensões: 146,7 × 103,5 × 61,3 mm\nPeso: 216 g",
+      "fontes": [
+        "https://www.8bitdo.com/ultimate-c-wired-controller-xbox/"
+      ]
+    },
+    {
+      "id": 648,
+      "nome": "Controle GameSir Kaleid com Fio para Xbox",
+      "fichaAnterior": "Marca: GameSir\nCompatibilidade: Xbox (conforme anúncio)\nTipo: controle com fio\nAnalógicos: sensores Hall Effect\nGatilhos: analógicos",
+      "fichaProposta": "Marca: GameSir\nCompatibilidade: Xbox (conforme anúncio)\nTipo: controle com fio\nAnalógicos: sensores Hall Effect\nGatilhos: analógicos\nModelo: Kaleid para Xbox\nLicença: Xbox\nIluminação: Duas faixas de LED RGB personalizáveis\nConexão: USB com fio\nCabo: USB-C removível de 3 m\nÁudio: Entrada de 3,5 mm\nVibração: Quatro motores, dois nas empunhaduras e dois nos gatilhos\nDimensões: 156 × 107 × 60 mm\nPeso: 213 g",
+      "fontes": [
+        "https://gamesir.com/support/manuals/gamesir-kaleid-xbox-controller",
+        "https://gamesir.com/products/gamesir-kaleid-xbox-controller/buy",
+        "https://gamesir.com/pt-BR/resources/blog/gamesir-kaleid-kaleid-flux-is-available-today"
+      ]
+    },
+    {
+      "id": 647,
+      "nome": "Volante Thrustmaster Ferrari 458 Spider para Xbox",
+      "fichaAnterior": "Marca: Thrustmaster\nCompatibilidade: Xbox Series X|S e Xbox One\nTipo: volante com pedais\nLicença: Ferrari\nRecursos: sensibilidade ajustável e alavancas sequenciais",
+      "fichaProposta": "Marca: Thrustmaster\nCompatibilidade: Xbox Series X|S e Xbox One\nTipo: volante com pedais\nLicença: Ferrari\nRecursos: sensibilidade ajustável e alavancas sequenciais\nModelo: Ferrari 458 Spider Racing Wheel\nConexão: USB com fio\nÂngulo de rotação: 240°\nTecnologia: Cabo elástico com resistência linear e retorno automático ao centro\nForce Feedback: Sem efeitos de Force Feedback motorizado\nFreio: Pedal com resistência progressiva\nPedais: 2 com inclinação ajustável\nFixação: Sistema central para mesa",
+      "fontes": [
+        "https://www.thrustmaster.com/pt-br/products/ferrari-458-spider-racing-wheel/",
+        "https://support.thrustmaster.com/en/product/ferrari458spider-en/",
+        "https://support.thrustmaster.com/en/kb/1801-en/",
+        "https://ts.thrustmaster.com/download/accessories/Manuals/Ferrari_458_Spider/F458_Spider_User_Manual.pdf",
+        "https://ts.thrustmaster.com/download/accessories/Manuals/Ferrari_458_Spider/F458_Spider_QSG.pdf#page=2"
+      ]
+    },
+    {
+      "id": 646,
+      "nome": "Volante HORI Racing Wheel Overdrive para Xbox",
+      "fichaAnterior": "Marca: HORI\nCompatibilidade: Xbox Series X|S (conforme anúncio)\nTipo: volante com pedais\nConexão: USB\nLicença: Microsoft",
+      "fichaProposta": "Marca: HORI\nCompatibilidade: Xbox Series X|S (conforme anúncio)\nTipo: volante com pedais\nConexão: USB\nLicença: Microsoft\nModelo: Racing Wheel Overdrive para Xbox com fio\nRecursos: Borboletas de câmbio, ajustes de sensibilidade e zona morta\nÂngulo de rotação: 270° com modo de 180°\nTecnologia: Ajuste de linearidade da direção e mapeamento pelo aplicativo\nPedais: 2, esquerdo e direito, com sensibilidade ajustável\nFixação: Grampo de mesa ou suporte de corrida",
+      "fontes": [
+        "https://stores.horiusa.com/racing-wheel-overdrive-designed-for-xbox-series-x-s-xbox-one/",
+        "https://hori.jp/image/2020/09/enab04-001-1.pdf",
+        "https://hori.jp/products/xsx/rw_overdrive/"
+      ]
+    },
+    {
+      "id": 645,
+      "nome": "Volante Logitech G923 TRUEFORCE com Pedais para Xbox",
+      "fichaAnterior": "Marca: Logitech\nCompatibilidade: Xbox Series X|S, Xbox One e PC\nTipo: volante com pedais\nTecnologia: TRUEFORCE\nFreio: mola progressiva",
+      "fichaProposta": "Marca: Logitech\nCompatibilidade: Xbox Series X|S, Xbox One e PC\nTipo: volante com pedais\nTecnologia: TRUEFORCE\nFreio: mola progressiva\nModelo: G923 para Xbox e PC\nForce Feedback: Dois motores com TRUEFORCE em jogos compatíveis\nRecursos: Borboletas de câmbio, indicador de rotação e assistência de dupla embreagem em jogos compatíveis\nConexão: USB 2.0 com fio\nÂngulo de rotação: Até 900°\nPedais: 3, acelerador, freio e embreagem\nFixação: Grampo com abertura de até 50 mm",
+      "fontes": [
+        "https://support.logi.com/hc/en-001/articles/17207101115799-Specification-G923-TRUEFORCE-Sim-Racing-Wheel-for-Xbox-One-and-PC",
+        "https://news.logitech.com/press-releases/news-details/2020/Logitech-G-Delivers-Ultra-Realistic-Racing-With-TRUEFORCE-Racing-Wheel-for-PC-and-Xbox-One/default.aspx",
+        "https://www.logitechg.com/pt-br/shop/p/g923-trueforce-sim-racing-wheel.941-000148"
+      ]
+    },
+    {
+      "id": 644,
+      "nome": "Volante Logitech G920 Driving Force com Pedais para Xbox",
+      "fichaAnterior": "Marca: Logitech\nCompatibilidade: Xbox Series X|S, Xbox One e PC\nTipo: volante com pedais\nForce Feedback: dois motores",
+      "fichaProposta": "Marca: Logitech\nCompatibilidade: Xbox Series X|S, Xbox One e PC\nTipo: volante com pedais\nForce Feedback: dois motores\nModelo: G920 Driving Force para Xbox e PC\nTecnologia: Driving Force com engrenagens helicoidais\nFreio: Pedal com resposta não linear\nRecursos: Borboletas de câmbio e engrenagens com redução de folga\nConexão: USB 2.0 com fio\nÂngulo de rotação: Até 900°\nPedais: 3, acelerador, freio e embreagem\nFixação: Grampo com abertura de até 50 mm",
+      "fontes": [
+        "https://support.logi.com/hc/en-us/articles/360023304114-G920-Driving-Force-Racing-Wheel-Technical-Specifications",
+        "https://news.logitech.com/press-releases/news-details/2015/logitech-g-introduces-first-force-feedback-racing-wheel-for-xbox-one-and-pc/default.aspx",
+        "https://www.logitechg.com/pt-br/shop/p/driving-force-racing-wheel.941-000111"
+      ]
+    },
+    {
+      "id": 643,
+      "nome": "Console Microsoft Xbox One X 1TB — Usado",
+      "fichaAnterior": "Marca: Microsoft\nModelo: Console Microsoft Xbox One X 1TB — Usado\nArmazenamento: 1TB\nCondição da oferta consultada: Usado",
+      "fichaProposta": "Marca: Microsoft\nModelo: Console Microsoft Xbox One X 1TB — Usado\nArmazenamento: 1TB\nCondição da oferta consultada: Usado\nProcessador: 8 núcleos a 2,3 GHz\nGPU: 6 TFLOPS\nMemória RAM: 12 GB GDDR5\nArmazenamento de fábrica: HDD de 1 TB\nLeitor de discos: Blu-ray 4K UHD\nHDMI: Saída até 2160p a 60 Hz, com HDR10 em conteúdo compatível\nUSB: 3 portas USB 3.0\nWi-Fi: Banda dupla de 2,4 e 5 GHz\nEthernet: 10/100/1000 Mb/s\nDimensões: 30 × 24 × 6 cm\nResolução de jogos: 4K nativo em jogos compatíveis",
+      "fontes": [
+        "https://news.xbox.com/en-us/wp-content/uploads/sites/2/Xbox_One_Spec_Sheet.pdf#page=1",
+        "https://news.xbox.com/en-us/2017/06/11/xbox-one-x-e3-2017/?amp=&ver=3.7.1",
+        "https://news.xbox.com/en-us/2017/11/22/best-4k-hdr-experience-xbox/amp/"
+      ]
+    },
+    {
+      "id": 642,
+      "nome": "Console Microsoft Xbox One S 1TB Battlefield V — Usado",
+      "fichaAnterior": "Marca: Microsoft\nModelo: Console Microsoft Xbox One S 1TB Battlefield V — Usado\nArmazenamento: 1TB\nCondição da oferta consultada: Usado",
+      "fichaProposta": "Marca: Microsoft\nModelo: Console Microsoft Xbox One S 1TB Battlefield V — Usado\nArmazenamento: 1TB\nCondição da oferta consultada: Usado\nProcessador: AMD Jaguar de 8 núcleos a 1,75 GHz\nGPU: 1,4 TFLOPS\nMemória RAM: 8 GB DDR3 e 32 MB de ESRAM\nArmazenamento de fábrica: HDD de 1 TB\nLeitor de discos: Blu-ray 4K UHD\nHDMI: Saída até 2160p a 60 Hz, com HDR10 em conteúdo compatível\nUSB: 3 portas USB 3.0\nWi-Fi: Banda dupla de 2,4 e 5 GHz\nEthernet: 10/100/1000 Mb/s\nDimensões: 29,5 × 23 × 6,5 cm\nResolução de jogos: Sem 4K nativo em jogos. Suporte a 4K em vídeos e Blu-ray UHD",
+      "fontes": [
+        "https://news.xbox.com/en-us/2018/10/23/xbox-holiday-2018-offerings/",
+        "https://news.xbox.com/en-us/wp-content/uploads/sites/2/Xbox_One_Spec_Sheet.pdf#page=1",
+        "https://news.xbox.com/en-us/2017/06/11/xbox-one-x-e3-2017/?amp=&ver=3.7.1",
+        "https://news.xbox.com/en-us/2017/11/22/best-4k-hdr-experience-xbox/amp/",
+        "https://news.xbox.com/en-us/2016/06/13/introducing-newest-member-xbox-family-xbox-one-s/"
+      ]
+    },
+    {
+      "id": 641,
+      "nome": "Console Microsoft Xbox Series S 1TB Digital",
+      "fichaAnterior": "Marca: Microsoft\nModelo: Console Microsoft Xbox Series S 1TB Digital\nArmazenamento: 1TB SSD\nCondição da oferta consultada: Novo",
+      "fichaProposta": "Marca: Microsoft\nModelo: Console Microsoft Xbox Series S 1TB Digital\nArmazenamento: 1TB SSD\nCondição da oferta consultada: Novo\nProcessador: Zen 2 de 8 núcleos\nGPU: RDNA 2, 4 TFLOPS e 20 unidades de computação\nMemória RAM: 10 GB GDDR6, barramento de 128 bits\nArmazenamento de fábrica: SSD de 1 TB\nLeitor de discos: Sem leitor, somente jogos digitais\nResolução de jogos: Alvo de 1440p, com ampliação para 4K\nTaxa de quadros: Até 120 fps em conteúdo e tela compatíveis\nHDMI: 1 saída HDMI 2.1\nUSB: 3 portas USB 3.1 Gen 1\nWi-Fi: 802.11ac de banda dupla\nEthernet: 10/100/1000 Mb/s\nExpansão de armazenamento: Cartão de expansão para Xbox Series X|S\nDimensões: 6,5 × 15,1 × 27,5 cm",
+      "fontes": [
+        "https://www.xbox.com/pt-BR/consoles/xbox-series-s",
+        "https://news.xbox.com/en-us/2024/06/09/xbox-series-x-s-new-console-options/",
+        "https://docs.xbox.com/pt-BR/home/setup-install/devkits/console-comparison"
+      ]
+    },
+    {
+      "id": 640,
+      "nome": "Console Microsoft Xbox Series X 1TB com Leitor de Disco",
+      "fichaAnterior": "Marca: Microsoft\nModelo: Console Microsoft Xbox Series X 1TB com Leitor de Disco\nArmazenamento: 1TB SSD\nCondição da oferta consultada: Novo",
+      "fichaProposta": "Marca: Microsoft\nModelo: Console Microsoft Xbox Series X 1TB com Leitor de Disco\nArmazenamento: 1TB SSD\nCondição da oferta consultada: Novo\nProcessador: Zen 2 de 8 núcleos\nGPU: RDNA 2, 12 TFLOPS e 52 unidades de computação\nMemória RAM: 16 GB GDDR6, barramento de 320 bits\nArmazenamento de fábrica: SSD NVMe de 1 TB\nLeitor de discos: Blu-ray 4K UHD\nResolução de jogos: 4K nativo em jogos compatíveis\nTaxa de quadros: Até 120 fps em conteúdo e tela compatíveis\nHDMI: 1 saída HDMI 2.1\nUSB: 3 portas USB 3.1 Gen 1\nWi-Fi: 802.11ac de banda dupla\nEthernet: 10/100/1000 Mb/s\nExpansão de armazenamento: Cartão de expansão para Xbox Series X|S\nDimensões: 15,1 × 15,1 × 30,1 cm",
+      "fontes": [
+        "https://www.xbox.com/pt-BR/consoles/xbox-series-x",
+        "https://docs.xbox.com/pt-BR/home/setup-install/devkits/console-comparison"
+      ]
+    }
+  ]
+}
