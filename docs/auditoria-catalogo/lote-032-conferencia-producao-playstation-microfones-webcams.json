@@ -1,0 +1,1920 @@
+{
+  "lote": "032",
+  "data": "2026-12-27",
+  "estado": "14_produtos_gravados_e_verificados_6_retidos_revisao_geral_em_andamento",
+  "base_conferida": {
+    "commit": "a92a2d497ee59805952c12bfb40c7d6ccefb9bc8",
+    "arquivo": "lote-031-pesquisa-games-xbox-ps4.json",
+    "ids_ineditos": [
+      637,
+      636,
+      635,
+      634,
+      633,
+      632,
+      631,
+      630,
+      629,
+      628,
+      627,
+      626,
+      625,
+      624,
+      623,
+      622,
+      621,
+      620,
+      619,
+      618
+    ],
+    "controle": "O lote 031 documentou 268 IDs distintos, incluindo as nove verificações adicionais de 025-B após ec703e0e6215cb1201bee31c2eb480be47c008fa. A conexão do Edge voltou após a seleção e o backup de 20 inéditos em 032. A branch permanecia no backup b857810. A retomada manteve os mesmos 20 IDs, sem incluir um 21º. Nenhum constava dos 268 anteriores."
+  },
+  "fila_010_020": {
+    "total": 55,
+    "verificados_antes": 9,
+    "gravados_sem_par": [
+      825
+    ],
+    "rascunhos_anteriores_para_revalidar": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "pendentes_sem_envio": [
+      1041,
+      1035,
+      1034,
+      1033,
+      1042,
+      1040,
+      942,
+      941,
+      827,
+      826,
+      819,
+      818,
+      814,
+      812,
+      811,
+      809,
+      808,
+      806,
+      805,
+      804,
+      803,
+      802,
+      800,
+      799,
+      796,
+      794,
+      792,
+      791,
+      790,
+      789
+    ],
+    "controle": "Conciliação documental dos registros 025-B, 026 e 027, sem revisão adicional de produtos nesta execução. Das 55 pesquisas, dez já tiveram gravação em 025, incluindo 825 sem par. Restam 45 sem gravação. Dos sete rascunhos de 027, 726 e 728 são posteriores à fila inicial. Não somar pesquisas repetidas."
+  },
+  "publicacao": {
+    "auditoria": {
+      "pr": 8,
+      "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/7MuR555txuL1WuebDpc6LTJ2og8b"
+    },
+    "importacao": {
+      "commit": "c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/J5xDxAHvChwymjARJFVCEJGGJkvA"
+    },
+    "alcance": "PR 8 integrado. Os dois commits têm status success no contexto Vercel – guia-tech. Os outros três projetos têm contextos separados com falha. O formulário do importador esteve disponível no domínio de produção e processou as duas gravações e a leitura final."
+  },
+  "acesso": {
+    "url": "https://guia-tech.vercel.app/admin/produtos/auditoria/lote",
+    "estado": "Após indisponibilidade inicial do conector, a nova tentativa no Edge autorizado abriu uma aba separada com a sessão válida. Nenhuma outra aba do usuário foi editada.",
+    "previa_administrativa": true,
+    "gravacoes": 14,
+    "verificacoes_pos_gravacao": 14
+  },
+  "backup": {
+    "arquivo": "lote-032-backup-playstation-microfones-webcams.json",
+    "commit": "b857810a05ca7baef2d28162273e27f5d43340c6",
+    "origem": "https://guia-tech.vercel.app/api/produtos",
+    "registros": 20,
+    "linhas": 80,
+    "controle_lote": 789711684,
+    "controle": "As 20 fichas anteriores coincidiram com a cópia preservada. A API no Edge confirmou o mesmo controle de 3.417 caracteres e 789711684. Antes de cada envio foram comparados literalmente o nome, a ficha anterior e a proposta, além dos IDs e das fontes na prévia expandida."
+  },
+  "propostas": {
+    "arquivo": "lote-032-propostas-para-previa.json",
+    "commit": "66ac8703940f2509448a167693b2d7920eac39b4",
+    "ids": [
+      634,
+      633,
+      632,
+      630,
+      629,
+      628,
+      627,
+      626,
+      625,
+      624,
+      622,
+      621,
+      620,
+      619
+    ],
+    "retidos": [
+      637,
+      636,
+      635,
+      631,
+      623,
+      618
+    ],
+    "linhas_anteriores": 56,
+    "linhas_propostas": 150,
+    "linhas_adicionais": 94,
+    "previa": "14 prontos, 0 impedidos, 0 já atualizados",
+    "resultado": "14 atualizados e 0 impedidos. Todos os IDs relidos na API, nas páginas e nas colunas das tabelas.",
+    "controle_json": [
+      9886,
+      1431574533
+    ]
+  },
+  "complemento": {
+    "arquivo": "lote-032-complemento-para-previa.json",
+    "commit": "9838d3b5e1c0951659f5ca4cbfca31ce4240d8a2",
+    "ids": [
+      634,
+      633,
+      632,
+      630,
+      629,
+      628,
+      627,
+      624,
+      621
+    ],
+    "backup": "O texto fichaProposta do primeiro arquivo foi preservado no GitHub e equivale literalmente à fichaAnterior do segundo. Nova leitura da API e da prévia confirmou as nove fichas antes de gravar.",
+    "linhas_anteriores": 96,
+    "linhas_propostas": 113,
+    "linhas_adicionais": 17,
+    "previa": "9 prontos, 0 impedidos, 0 já atualizados",
+    "resultado": "9 atualizados e 0 impedidos. Os nove estão dentro dos 14 primeiros.",
+    "controle_json": [
+      9881,
+      186306937
+    ]
+  },
+  "releitura_final": {
+    "ids": [
+      634,
+      633,
+      632,
+      630,
+      629,
+      628,
+      627,
+      626,
+      625,
+      624,
+      622,
+      621,
+      620,
+      619
+    ],
+    "painel": "Somente Conferir lote com as fichas finais. 0 atualizados, 14 já atualizados, 0 prontos, 0 impedidos.",
+    "controle_json": [
+      11226,
+      2013221361
+    ],
+    "linhas_antes": 56,
+    "linhas_depois": 167,
+    "acrescimos": 111,
+    "descricao": "Os complementos substituem a proposta e fontes para os mesmos IDs no conjunto inicial. Preservada a fichaAnterior original ao fazer a releitura de confirmação, sem envio adicional. Conferidas as 167 linhas das 14 páginas e os respectivos preços e links. A conferência conclusiva das tabelas utilizou os valores da API após os complementos."
+  },
+  "controle_comercial": "API pública com 1.024 IDs idênticos antes e depois, sem diferenças em preço, linkAfiliado ou linkShopee em todo o catálogo. Nenhuma alteração de outras propriedades dos 20 registros e nenhuma ficha diferente fora do lote. As páginas de 634, 633, 630, 622 e 619 têm também a oferta Shopee. 636 e 635 permanecem sem preço na consulta. Sem exclusão de produtos.",
+  "comparacoes_antes": [
+    {
+      "ids": [
+        637,
+        636,
+        635
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=637,636,635",
+      "lacunas_antes": [],
+      "linhas": 6
+    },
+    {
+      "ids": [
+        634,
+        633
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=634,633",
+      "lacunas_antes": [],
+      "linhas": 6
+    },
+    {
+      "ids": [
+        632,
+        626
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=632,626",
+      "lacunas_antes": [],
+      "linhas": 6
+    },
+    {
+      "ids": [
+        631,
+        630,
+        628
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=631,630,628",
+      "lacunas_antes": [],
+      "linhas": 6
+    },
+    {
+      "ids": [
+        629,
+        627,
+        625
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=629,627,625",
+      "lacunas_antes": [],
+      "linhas": 6
+    },
+    {
+      "ids": [
+        624,
+        621,
+        620
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=624,621,620",
+      "lacunas_antes": [],
+      "linhas": 6
+    },
+    {
+      "ids": [
+        622,
+        619,
+        618
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=622,619,618",
+      "lacunas_antes": [],
+      "linhas": 6
+    },
+    {
+      "ids": [
+        623,
+        622,
+        618
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=623,622,618",
+      "lacunas_antes": [],
+      "linhas": 6
+    },
+    {
+      "ids": [
+        622,
+        619
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=622,619",
+      "lacunas_antes": [],
+      "linhas": 6
+    },
+    {
+      "ids": [
+        634,
+        633,
+        630
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=634,633,630",
+      "lacunas_antes": [],
+      "linhas": 6
+    }
+  ],
+  "comparacoes_producao": [
+    {
+      "numero": 1,
+      "ids": [
+        637,
+        636,
+        635
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=637,636,635",
+      "linhas_intermediarias": 6,
+      "lacunas_intermediarias": [],
+      "linhas_finais": 6,
+      "lacunas_finais": [],
+      "ids_e_valores_correspondentes": true
+    },
+    {
+      "numero": 2,
+      "ids": [
+        634,
+        633
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=634,633",
+      "linhas_intermediarias": 13,
+      "lacunas_intermediarias": [],
+      "linhas_finais": 16,
+      "lacunas_finais": [],
+      "ids_e_valores_correspondentes": true
+    },
+    {
+      "numero": 3,
+      "ids": [
+        632,
+        626
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=632,626",
+      "linhas_intermediarias": 16,
+      "lacunas_intermediarias": [
+        [
+          632,
+          "Iluminação"
+        ],
+        [
+          632,
+          "Pressão sonora máxima"
+        ]
+      ],
+      "linhas_finais": 16,
+      "lacunas_finais": [
+        [
+          632,
+          "Iluminação"
+        ]
+      ],
+      "ids_e_valores_correspondentes": true
+    },
+    {
+      "numero": 4,
+      "ids": [
+        631,
+        630,
+        628
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=631,630,628",
+      "linhas_intermediarias": 14,
+      "lacunas_intermediarias": [
+        [
+          631,
+          "Transdutor"
+        ],
+        [
+          631,
+          "Padrão polar"
+        ],
+        [
+          631,
+          "Conexão"
+        ],
+        [
+          631,
+          "Iluminação"
+        ],
+        [
+          631,
+          "Controles"
+        ],
+        [
+          628,
+          "Controles"
+        ],
+        [
+          631,
+          "Silenciamento"
+        ],
+        [
+          630,
+          "Silenciamento"
+        ],
+        [
+          631,
+          "Resposta de frequência"
+        ],
+        [
+          630,
+          "Resposta de frequência"
+        ],
+        [
+          631,
+          "Sensibilidade"
+        ],
+        [
+          630,
+          "Sensibilidade"
+        ]
+      ],
+      "linhas_finais": 16,
+      "lacunas_finais": [
+        [
+          631,
+          "Transdutor"
+        ],
+        [
+          631,
+          "Padrão polar"
+        ],
+        [
+          631,
+          "Conexão"
+        ],
+        [
+          631,
+          "Iluminação"
+        ],
+        [
+          631,
+          "Controles"
+        ],
+        [
+          631,
+          "Taxas de amostragem"
+        ],
+        [
+          628,
+          "Taxas de amostragem"
+        ],
+        [
+          631,
+          "Profundidade de bits"
+        ],
+        [
+          628,
+          "Profundidade de bits"
+        ],
+        [
+          631,
+          "Resposta de frequência"
+        ],
+        [
+          631,
+          "Sensibilidade"
+        ],
+        [
+          631,
+          "Silenciamento"
+        ]
+      ],
+      "ids_e_valores_correspondentes": true
+    },
+    {
+      "numero": 5,
+      "ids": [
+        629,
+        627,
+        625
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=629,627,625",
+      "linhas_intermediarias": 15,
+      "lacunas_intermediarias": [
+        [
+          625,
+          "Iluminação"
+        ],
+        [
+          625,
+          "Silenciamento"
+        ],
+        [
+          627,
+          "Suporte"
+        ],
+        [
+          629,
+          "Resposta de frequência"
+        ],
+        [
+          629,
+          "Sensibilidade"
+        ],
+        [
+          625,
+          "Sensibilidade"
+        ],
+        [
+          629,
+          "Monitoramento"
+        ],
+        [
+          625,
+          "Monitoramento"
+        ]
+      ],
+      "linhas_finais": 15,
+      "lacunas_finais": [
+        [
+          625,
+          "Iluminação"
+        ],
+        [
+          625,
+          "Silenciamento"
+        ],
+        [
+          625,
+          "Monitoramento"
+        ],
+        [
+          629,
+          "Resposta de frequência"
+        ],
+        [
+          629,
+          "Sensibilidade"
+        ],
+        [
+          625,
+          "Sensibilidade"
+        ]
+      ],
+      "ids_e_valores_correspondentes": true
+    },
+    {
+      "numero": 6,
+      "ids": [
+        624,
+        621,
+        620
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=624,621,620",
+      "linhas_intermediarias": 13,
+      "lacunas_intermediarias": [
+        [
+          624,
+          "Iluminação"
+        ],
+        [
+          621,
+          "Iluminação"
+        ]
+      ],
+      "linhas_finais": 13,
+      "lacunas_finais": [],
+      "ids_e_valores_correspondentes": true
+    },
+    {
+      "numero": 7,
+      "ids": [
+        622,
+        619,
+        618
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=622,619,618",
+      "linhas_intermediarias": 12,
+      "lacunas_intermediarias": [
+        [
+          618,
+          "Resolução"
+        ],
+        [
+          618,
+          "Foco"
+        ],
+        [
+          618,
+          "Campo de visão"
+        ],
+        [
+          618,
+          "Microfone"
+        ],
+        [
+          618,
+          "Conexão"
+        ],
+        [
+          618,
+          "Privacidade"
+        ]
+      ],
+      "linhas_finais": 12,
+      "lacunas_finais": [
+        [
+          618,
+          "Resolução"
+        ],
+        [
+          618,
+          "Foco"
+        ],
+        [
+          618,
+          "Campo de visão"
+        ],
+        [
+          618,
+          "Microfone"
+        ],
+        [
+          618,
+          "Conexão"
+        ],
+        [
+          618,
+          "Privacidade"
+        ]
+      ],
+      "ids_e_valores_correspondentes": true
+    },
+    {
+      "numero": 8,
+      "ids": [
+        623,
+        622,
+        618
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=623,622,618",
+      "linhas_intermediarias": 12,
+      "lacunas_intermediarias": [
+        [
+          623,
+          "Resolução"
+        ],
+        [
+          618,
+          "Resolução"
+        ],
+        [
+          623,
+          "Foco"
+        ],
+        [
+          618,
+          "Foco"
+        ],
+        [
+          623,
+          "Campo de visão"
+        ],
+        [
+          618,
+          "Campo de visão"
+        ],
+        [
+          623,
+          "Microfone"
+        ],
+        [
+          618,
+          "Microfone"
+        ],
+        [
+          623,
+          "Conexão"
+        ],
+        [
+          618,
+          "Conexão"
+        ],
+        [
+          623,
+          "Privacidade"
+        ],
+        [
+          618,
+          "Privacidade"
+        ]
+      ],
+      "linhas_finais": 12,
+      "lacunas_finais": [
+        [
+          623,
+          "Resolução"
+        ],
+        [
+          618,
+          "Resolução"
+        ],
+        [
+          623,
+          "Foco"
+        ],
+        [
+          618,
+          "Foco"
+        ],
+        [
+          623,
+          "Campo de visão"
+        ],
+        [
+          618,
+          "Campo de visão"
+        ],
+        [
+          623,
+          "Microfone"
+        ],
+        [
+          618,
+          "Microfone"
+        ],
+        [
+          623,
+          "Conexão"
+        ],
+        [
+          618,
+          "Conexão"
+        ],
+        [
+          623,
+          "Privacidade"
+        ],
+        [
+          618,
+          "Privacidade"
+        ]
+      ],
+      "ids_e_valores_correspondentes": true
+    },
+    {
+      "numero": 9,
+      "ids": [
+        622,
+        619
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=622,619",
+      "linhas_intermediarias": 12,
+      "lacunas_intermediarias": [],
+      "linhas_finais": 12,
+      "lacunas_finais": [],
+      "ids_e_valores_correspondentes": true
+    },
+    {
+      "numero": 10,
+      "ids": [
+        634,
+        633,
+        630
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=634,633,630",
+      "linhas_intermediarias": 14,
+      "lacunas_intermediarias": [
+        [
+          630,
+          "Silenciamento"
+        ],
+        [
+          630,
+          "Taxas de amostragem"
+        ],
+        [
+          630,
+          "Profundidade de bits"
+        ],
+        [
+          634,
+          "Controles"
+        ],
+        [
+          633,
+          "Controles"
+        ]
+      ],
+      "linhas_finais": 16,
+      "lacunas_finais": [],
+      "ids_e_valores_correspondentes": true
+    }
+  ],
+  "analise_comparador": {
+    "tabelas_publicas": 10,
+    "ids_distintos": 20,
+    "antes": "Só havia três campos além de marca, categoria e preço. Nos consoles, modelo, armazenamento e condição. Nos demais, produto, tipo e recursos anunciados. Nenhuma célula visivelmente sem informação para essas seis linhas.",
+    "celulas_intermediarias": 47,
+    "pendencias_unicas_intermediarias": 40,
+    "celulas_nao_informado": 37,
+    "pendencias_unicas": 31,
+    "pendencias_unicas_retidos": 22,
+    "pendencias_unicas_gravados": 9,
+    "tabelas_sem_celulas_em_aberto": 5,
+    "metodo": "Leitura das dez tabelas reais em cada fase. IDs e nomes das colunas, preços, marca, categoria, rótulos e valores comparados à API. Não houve divergências na verificação final. Cada par [ID, campo] representa uma célula Não informado. Seis ocorrências são repetições da UGREEN 618. Nenhum campo foi eliminado para reduzir a contagem. As lacunas referem-se apenas às dez combinações testadas."
+  },
+  "limites": "Os 14 títulos identificam os modelos usados nas tabelas das marcas. Foram usados parâmetros da versão nominal, sem inferir código regional, cor da carcaça ou acessórios extras de anúncios. Os ASINs são referências de conferência da oferta. As três variantes de consoles, o GK52 e as duas UGREEN permanecem sem gravação. Cada registro inclui evidências e limites. A presença de dados confirmados em produção não indica que cada característica de cada produto esteja confirmada.",
+  "total_lote": 20,
+  "produtos_revalidados": 0,
+  "novos_ids": 20,
+  "gravacoes": 14,
+  "operacoes_de_atualizacao_por_id_incluindo_complementos": 23,
+  "novas_verificacoes_producao": 14,
+  "catalogo_total": 1024,
+  "producao_verificada": 87,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824,
+    634,
+    633,
+    632,
+    630,
+    629,
+    628,
+    627,
+    626,
+    625,
+    624,
+    622,
+    621,
+    620,
+    619
+  ],
+  "gravados_sem_comparador": [
+    825
+  ],
+  "pesquisados_sem_gravacao": 200,
+  "ids_pesquisados_sem_gravacao": [
+    1028,
+    1023,
+    947,
+    946,
+    1041,
+    1035,
+    1034,
+    1033,
+    1042,
+    1040,
+    942,
+    941,
+    827,
+    826,
+    823,
+    822,
+    821,
+    820,
+    819,
+    818,
+    817,
+    816,
+    815,
+    814,
+    813,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    806,
+    805,
+    804,
+    803,
+    802,
+    801,
+    800,
+    799,
+    798,
+    797,
+    796,
+    795,
+    794,
+    793,
+    792,
+    791,
+    790,
+    789,
+    788,
+    787,
+    786,
+    785,
+    784,
+    783,
+    782,
+    781,
+    780,
+    779,
+    778,
+    777,
+    776,
+    775,
+    774,
+    773,
+    772,
+    771,
+    770,
+    769,
+    768,
+    767,
+    766,
+    765,
+    764,
+    763,
+    762,
+    761,
+    760,
+    759,
+    758,
+    757,
+    756,
+    755,
+    754,
+    753,
+    752,
+    751,
+    750,
+    749,
+    748,
+    747,
+    746,
+    745,
+    744,
+    743,
+    742,
+    741,
+    740,
+    739,
+    738,
+    737,
+    736,
+    735,
+    734,
+    733,
+    732,
+    731,
+    730,
+    729,
+    728,
+    727,
+    726,
+    725,
+    724,
+    723,
+    722,
+    721,
+    720,
+    719,
+    718,
+    717,
+    716,
+    715,
+    714,
+    713,
+    712,
+    711,
+    710,
+    709,
+    708,
+    707,
+    706,
+    705,
+    704,
+    703,
+    702,
+    701,
+    700,
+    699,
+    698,
+    697,
+    696,
+    689,
+    688,
+    687,
+    686,
+    685,
+    684,
+    683,
+    682,
+    681,
+    680,
+    679,
+    678,
+    677,
+    676,
+    675,
+    674,
+    673,
+    672,
+    671,
+    670,
+    669,
+    668,
+    667,
+    666,
+    665,
+    664,
+    663,
+    662,
+    661,
+    660,
+    659,
+    658,
+    657,
+    656,
+    655,
+    654,
+    653,
+    652,
+    651,
+    650,
+    649,
+    648,
+    647,
+    646,
+    645,
+    644,
+    643,
+    642,
+    641,
+    640,
+    639,
+    638,
+    637,
+    636,
+    635,
+    631,
+    623,
+    618
+  ],
+  "total_ids_documentados_disjuntos": 288,
+  "sem_pesquisa_documentada": 736,
+  "total_restante_producao": 937,
+  "criterio": "73 verificações anteriores mais 14 novas, contadas uma vez por ID com confirmação administrativa, API pública, página e comparador. 825 permanece separado por falta de par. 194 pesquisas anteriores mais seis retidas, total de 200 sem gravação. 288 IDs documentados no total. Restam 736 sem pesquisa e 937 sem verificação completa em produção.",
+  "produtos": [
+    {
+      "id": 637,
+      "nome": "Console Sony PlayStation 4 Slim 500GB",
+      "asinReferencia": "B09BM8C7NX",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/637",
+      "estado": "retido_chassi_pendente",
+      "dados_para_conferencia": {
+        "Processador": "AMD Jaguar x86-64 de 8 núcleos",
+        "GPU": "AMD Radeon, 1,84 TFLOPS",
+        "Memória RAM": "8 GB GDDR5",
+        "Leitor de discos": "Blu-ray e DVD",
+        "HDMI": "Saída com suporte a HDR",
+        "USB": "2 portas USB 3.1 Gen 1",
+        "Wi-Fi": "802.11 a/b/g/n/ac",
+        "Ethernet": "10/100/1000 Mb/s",
+        "Bluetooth": "4.0"
+      },
+      "evidencia": "A Sony descreve a série CUH-2000 e identifica 500 GB no CUH-2216A e 1 TB no CUH-2216B. Os dados são referências para confrontar a etiqueta.",
+      "pendencias": "O título Slim 500 GB não distingue o código CUH e o mercado. Confirmar a revisão antes de usar os dados. Deixar em aberto peso, consumo, tensão e conteúdo da caixa.",
+      "referencias_oficiais": [
+        "https://www.playstation.com/pt-br/ps4/tech-specs/",
+        "https://www.playstation.com/content/dam/global_pdc/en/corporate/support/manuals/ps4-docs/cuh-2202ab-cuh-2208ab-cuh-2216a/PT_PS4_CUH-2216AB_Safety_Guide_Web.pdf#page=15"
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "complemento_gravado": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null,
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 636,
+      "nome": "Console Sony PlayStation 3 Super Slim 500GB com GTA V",
+      "asinReferencia": "B00BF6D48I",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/636",
+      "estado": "retido_chassi_e_pacote_pendentes",
+      "dados_para_conferencia": {
+        "Processador": "Cell Broadband Engine",
+        "GPU": "RSX",
+        "Memória RAM": "256 MB de memória principal e 256 MB de memória gráfica",
+        "Leitor de discos": "Blu-ray, DVD e CD",
+        "HDMI": "1 saída",
+        "USB": "2 portas USB 2.0",
+        "Wi-Fi": "802.11 b/g",
+        "Ethernet": "10/100/1000 Mb/s",
+        "Bluetooth": "2.0 com EDR"
+      },
+      "evidencia": "A Sony anunciou o pacote europeu de PS3 500 GB com GTA V em disco. O manual CECH-4001C descreve um modelo de 500 GB. Nenhuma das fontes vincula aquele pacote ao chassi da oferta.",
+      "pendencias": "Faltam o código CECH, a região e a composição exata da oferta. Não certificar mídia, idioma, controle ou potência com base apenas na capacidade. Oferta sem preço na consulta.",
+      "referencias_oficiais": [
+        "https://www.playstation.com/content/dam/global_pdc/en/corporate/support/manuals/ps3-docs/CECH-4001C-4.2_2.pdf#page=11",
+        "https://blog.playstation.com/archive/2013/06/11/new-playstation-3-grand-theft-auto-v-bundle-and-custom-pulse-elite-edition-headset/"
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "complemento_gravado": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null,
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 635,
+      "nome": "Console Sony PlayStation 3 Slim 320GB",
+      "asinReferencia": "B00383629Y",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/635",
+      "estado": "retido_chassi_pendente",
+      "dados_para_conferencia": {
+        "Processador": "Cell Broadband Engine",
+        "GPU": "RSX",
+        "Memória RAM": "256 MB de RAM XDR e 256 MB de memória gráfica GDDR3",
+        "Leitor de discos": "Blu-ray, DVD e CD",
+        "HDMI": "1 saída",
+        "USB": "2 portas USB 2.0",
+        "Wi-Fi": "802.11 b/g",
+        "Ethernet": "10/100/1000 Mb/s",
+        "Bluetooth": "2.0 com EDR"
+      },
+      "evidencia": "Os manuais CECH-2501B e CECH-3001B incluem versões Slim de 320 GB. A lista contém características em comum.",
+      "pendencias": "Falta identificar o CECH da unidade. A capacidade não define a revisão. Deixar peso, consumo, tensão, cabos e controle em aberto. Oferta sem preço na consulta.",
+      "referencias_oficiais": [
+        "https://www.playstation.com/content/dam/global_pdc/en/corporate/support/manuals/ps3-docs/CECH-2501B-3.30_1.pdf#page=48",
+        "https://www.playstation.com/content/dam/global_pdc/en/corporate/support/manuals/ps3-docs/CECH-3001A_3001B-3.65_2.pdf#page=8"
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "complemento_gravado": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null,
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 634,
+      "nome": "Microfone HyperX QuadCast 2 USB",
+      "asinReferencia": "B0D9MCK4R8",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/634",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Transdutor": "Condensador, 3 cápsulas de eletreto de 14 mm",
+        "Padrão polar": "Cardioide, omnidirecional, bidirecional e estéreo",
+        "Conexão": "USB 2.0",
+        "Silenciamento": "Por toque no topo",
+        "Taxas de amostragem": "44,1 kHz, 48 kHz e 96 kHz",
+        "Profundidade de bits": "16 ou 24 bits",
+        "Iluminação": "Vermelha, personalizável pelo HyperX NGENUITY",
+        "Controles": "Seletor multifunção para ganho, volume de reprodução, monitoramento e padrão polar",
+        "Resposta de frequência": "20 Hz a 20 kHz",
+        "Sensibilidade": "−7,5 dB (1 V/Pa a 1 kHz)"
+      },
+      "evidencia": "A página QuadCast 2 e a tabela HP 872V1AA confirmam os quatro modos, a gravação até 24 bits a 96 kHz e a luz vermelha do modelo padrão. Na página HyperX, o bloco Microphone Specifications atribui a faixa e a sensibilidade ao microfone. A ficha HP isoladamente identifica a faixa dos fones.",
+      "pendencias": "A carcaça e os acessórios da oferta ficaram sem validação. Usar as referências de sensibilidade indicadas, pois não são diretamente comparáveis entre os modelos.",
+      "referencias_oficiais": [
+        "https://hyperx.com/products/hyperx-quadcast-2-usb-microphone",
+        "https://www.hp.com/sa-en/products/accessories/product-details/product-specifications/2101791331"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": true,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 14,
+        "controle_ficha_final": [
+          593,
+          1566237113
+        ],
+        "comparacoes": [
+          2,
+          10
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 633,
+      "nome": "Microfone HyperX QuadCast 2 S USB RGB",
+      "asinReferencia": "B0DG9X4WHW",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/633",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Transdutor": "Condensador, 3 cápsulas de eletreto de 14 mm",
+        "Padrão polar": "Cardioide, omnidirecional, bidirecional e estéreo",
+        "Conexão": "USB 2.0",
+        "Silenciamento": "Por toque",
+        "Taxas de amostragem": "44,1 kHz, 48 kHz, 96 kHz e 192 kHz",
+        "Profundidade de bits": "16, 24 ou 32 bits",
+        "Iluminação": "RGB endereçável com mais de 100 LEDs",
+        "Controles": "Seletor multifunção para ganho, volume dos fones, mix de monitoramento e padrão polar",
+        "Resposta de frequência": "20 Hz a 20 kHz",
+        "Sensibilidade": "−8 dBFS ± 4 dB (94 dB SPL a 1 kHz, volume padrão)"
+      },
+      "evidencia": "A HyperX identifica o QuadCast 2 S e confirma os quatro modos, áudio até 32 bits a 192 kHz e a iluminação aRGB. Na página britânica do QuadCast 2 S, o bloco Microphone Specifications informa explicitamente a faixa e a sensibilidade do microfone. A página global indica a mesma faixa para fones. Os controles aparecem em Versatile Multifunction Knob.",
+      "pendencias": "Não inferir cor, acessórios ou equivalência direta da sensibilidade com o QuadCast 2.",
+      "referencias_oficiais": [
+        "https://row.hyperx.com/products/hyperx-quadcast-2-s-usb-microphone?_pos=1&_psq=9A273AA&_ss=e&_v=1.0",
+        "https://uk.hyperx.com/products/hyperx-quadcast-2-s-usb-microphone"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": true,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 14,
+        "controle_ficha_final": [
+          615,
+          402335214
+        ],
+        "comparacoes": [
+          2,
+          10
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 632,
+      "nome": "Microfone FIFINE K688 USB XLR",
+      "asinReferencia": "B0B8SNVK5K",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/632",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Transdutor": "Dinâmico",
+        "Padrão polar": "Cardioide",
+        "Conexão": "USB e XLR",
+        "Resposta de frequência": "50 Hz a 16 kHz",
+        "Relação sinal-ruído": "Superior a 80 dB",
+        "Silenciamento": "Por toque, somente via USB",
+        "Controles": "Ganho do microfone e volume dos fones via USB",
+        "Monitoramento": "Saída de 3,5 mm para fones de ouvido",
+        "Pressão sonora máxima": "130 dB SPL"
+      },
+      "evidencia": "A tabela da FIFINE identifica o K688 com saídas USB e XLR. A FAQ restringe os controles do microfone ao modo USB. O parágrafo sobre direcionalidade e SPL na página do K688 identifica o limite de 130 dB.",
+      "pendencias": "Iluminação decorativa não confirmada. O destaque para RGB na FAQ se refere ao AM8. Não transferir essa especificação nem supor ausência. Acessórios e taxa de amostragem permanecem em aberto.",
+      "referencias_oficiais": [
+        "https://fifinemicrophone.com/pt-br/products/fifine-amplitank-k688-microphone"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": true,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 13,
+        "controle_ficha_final": [
+          434,
+          1456572732
+        ],
+        "comparacoes": [
+          3
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": [
+        "Iluminação"
+      ]
+    },
+    {
+      "id": 631,
+      "nome": "Microfone Havit GK52 USB RGB",
+      "asinReferencia": "B0CLS18CRQ",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/631",
+      "estado": "retido_fonte_pendente",
+      "dados_para_conferencia": {},
+      "evidencia": "A busca pelo GK52 nos centros de manuais da Havit não retornou uma ficha específica. As referências indicam os locais consultados.",
+      "pendencias": "Faltam fontes oficiais para transdutor, padrão polar, conexão USB, iluminação, controles, taxas de amostragem, profundidade de bits, resposta de frequência, sensibilidade e silenciamento. Preservar os recursos anunciados sem os promover a especificações confirmadas.",
+      "referencias_oficiais": [
+        "https://havitsmart.com/pages/manuals-downloads",
+        "https://www.prohavit.com/en-hk/pages/downloads"
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "complemento_gravado": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null,
+      "campos_em_aberto_nas_tabelas": [
+        "Transdutor",
+        "Padrão polar",
+        "Conexão",
+        "Iluminação",
+        "Controles",
+        "Taxas de amostragem",
+        "Profundidade de bits",
+        "Resposta de frequência",
+        "Sensibilidade",
+        "Silenciamento"
+      ]
+    },
+    {
+      "id": 630,
+      "nome": "Microfone Logitech G Yeti Orb USB RGB",
+      "asinReferencia": "B0D1LGBJJM",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/630",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Transdutor": "Condensador",
+        "Padrão polar": "Cardioide",
+        "Conexão": "USB",
+        "Iluminação": "LIGHTSYNC RGB",
+        "Controles": "Ajustes no Logitech G HUB, com predefinições Blue VO!CE",
+        "Taxas de amostragem": "48 kHz",
+        "Profundidade de bits": "24 bits",
+        "Resposta de frequência": "70 Hz a 20 kHz",
+        "Sensibilidade": "−45 dBFS na saída",
+        "Silenciamento": "LED vermelho indica microfone silenciado"
+      },
+      "evidencia": "A página brasileira do Yeti Orb e o comunicado da Logitech confirmam a cápsula condensadora cardioide, o RGB, USB e os ajustes via software. O Yeti GX é um produto diferente. O suporte oficial do Yeti Orb especifica 48 kHz, 24 bits, resposta e sensibilidade de saída. O artigo de estado confirma o aviso vermelho para mute.",
+      "pendencias": "O indicador vermelho não estabelece que exista um botão físico de mute. Não comparar a sensibilidade em dBFS como se a referência fosse dBV.",
+      "referencias_oficiais": [
+        "https://www.logitechg.com/pt-br/shop/p/yeti-orb-gaming-microphone.988-000557",
+        "https://news.logitech.com/press-releases/news-details/2023/Play-Out-Loud-Logitech-G-Launches-the-Next-Generation-of-Yeti-Microphones-and-Litra-Lights-to-Help-Content-Creators-Look-and-Sound-Their-Best/default.aspx",
+        "https://support.logi.com/hc/en-us/articles/14190047379607-Specification-Yeti-Orb",
+        "https://support.logi.com/hc/en-gb/articles/16714705602583-How-do-I-know-if-my-Yeti-Orb-microphone-is-active-and-recording"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": true,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 14,
+        "controle_ficha_final": [
+          472,
+          1874917588
+        ],
+        "comparacoes": [
+          4,
+          10
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 629,
+      "nome": "Kit Microfone FIFINE A6T USB RGB",
+      "asinReferencia": "B09Q2ZZGH2",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/629",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Transdutor": "Condensador",
+        "Padrão polar": "Cardioide",
+        "Conexão": "USB",
+        "Iluminação": "RGB",
+        "Silenciamento": "Por toque no topo",
+        "Suporte": "Braço articulado e suspensão antivibração, com filtro antipop",
+        "Monitoramento": "Pelo computador, com a opção Escutar este dispositivo no Windows"
+      },
+      "evidencia": "A página do kit A6T confirma os acessórios e a função de toque. A publicação da FIFINE sobre o A6T especifica a captação cardioide. O suporte para o A6T descreve a escuta pelo Windows nas propriedades do dispositivo.",
+      "pendencias": "Sem confirmação inequívoca da frequência, sensibilidade e taxa de amostragem para a variante A6T. A tabela aberta com 60 Hz a 18 kHz pertence à página de seleção do A6V. Não inferir monitoramento direto por saída física.",
+      "referencias_oficiais": [
+        "https://fifinemicrophone.com/en-br/products/fifine-ampligame-a6t-microphone-kit-boom-arm",
+        "https://fifinemicrophone.com/blogs/news/fifine-ampligame-a6t-mic-kit-is-under-40-on-amazon-best-deal",
+        "https://help.fifinedesign.com/en/articles/13212648-why-can-t-my-fifine-a6t-be-recognized-and-even-if-it-is-there-is-no-sound"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": true,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 11,
+        "controle_ficha_final": [
+          362,
+          979572928
+        ],
+        "comparacoes": [
+          5
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": [
+        "Resposta de frequência",
+        "Sensibilidade"
+      ]
+    },
+    {
+      "id": 628,
+      "nome": "Microfone PCYES Hylia RGB USB",
+      "asinReferencia": "B0GYFG8RNW",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/628",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Transdutor": "Condensador",
+        "Padrão polar": "Omnidirecional",
+        "Conexão": "USB 2.0",
+        "Iluminação": "RGB com 12 efeitos",
+        "Silenciamento": "Botão de mudo",
+        "Resposta de frequência": "50 Hz a 16 kHz",
+        "Sensibilidade": "−32 dB ± 3 dB a 1 kHz",
+        "Controles": "Botão dedicado de mudo e efeitos RGB personalizáveis"
+      },
+      "evidencia": "A página brasileira do Hylia informa o tipo de cápsula, a captação em todas as direções, a faixa de frequência e o botão de mudo. Referência de conferência da marca 7908445446670. O fabricante confirma a personalização dos efeitos e o botão dedicado.",
+      "pendencias": "Não foi confirmada a taxa de amostragem, a profundidade em bits ou um controle físico de ganho.",
+      "referencias_oficiais": [
+        "https://www.pcyes.com.br/microfone-gamer-hylia-usb-rgb"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": true,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 12,
+        "controle_ficha_final": [
+          380,
+          1110204083
+        ],
+        "comparacoes": [
+          4
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": [
+        "Taxas de amostragem",
+        "Profundidade de bits"
+      ]
+    },
+    {
+      "id": 627,
+      "nome": "Microfone FIFINE A8 USB RGB",
+      "asinReferencia": "B09YLM3FNC",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/627",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Transdutor": "Condensador",
+        "Padrão polar": "Cardioide",
+        "Conexão": "USB",
+        "Iluminação": "RGB com seleção de cor e opção de desligar",
+        "Silenciamento": "Por toque",
+        "Resposta de frequência": "50 Hz a 20 kHz",
+        "Sensibilidade": "−40 dBV ± 3 dB",
+        "Monitoramento": "Saída de 3,5 mm para fones de ouvido",
+        "Suporte": "Base de mesa com suspensão antivibração"
+      },
+      "evidencia": "A tabela A8 especifica cápsula, padrão, sensibilidade e faixa. A FAQ explica o RGB e o monitoramento. A ficha anterior listava apenas USB nos recursos. O seletor de variantes identifica a base do A8 e o braço do A8T. A descrição confirma o suporte antivibração.",
+      "pendencias": "Taxa de amostragem e cor da oferta em aberto. Não comparar diretamente as referências de sensibilidade com as de outros fabricantes.",
+      "referencias_oficiais": [
+        "https://fifinemicrophone.com/pt-br/collections/best-selling/products/fifine-ampligame-a8-microphone"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": true,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 13,
+        "controle_ficha_final": [
+          402,
+          4264554491
+        ],
+        "comparacoes": [
+          5
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 626,
+      "nome": "Microfone FIFINE AM8 USB XLR",
+      "asinReferencia": "B0BMFQP2ZZ",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/626",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Transdutor": "Dinâmico",
+        "Padrão polar": "Cardioide",
+        "Conexão": "USB e XLR",
+        "Resposta de frequência": "50 Hz a 16 kHz",
+        "Relação sinal-ruído": "Superior a 80 dB",
+        "Silenciamento": "Por toque, somente via USB",
+        "Controles": "Ganho do microfone e volume dos fones via USB",
+        "Iluminação": "RGB, inativa no modo XLR",
+        "Pressão sonora máxima": "120 dB SPL",
+        "Monitoramento": "Saída de 3,5 mm para fones de ouvido"
+      },
+      "evidencia": "A tabela AM8 identifica o transdutor, a faixa, o limite de pressão sonora e as conexões. A seção do modo XLR esclarece as limitações.",
+      "pendencias": "Não confundir com AM8T ou AM8PROT. Não assumir taxa de amostragem, cor ou cabo XLR incluso.",
+      "referencias_oficiais": [
+        "https://fifinemicrophone.com/pt-br/products/fifine-ampligame-am8-microphone"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": false,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 14,
+        "controle_ficha_final": [
+          470,
+          2654001367
+        ],
+        "comparacoes": [
+          3
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 625,
+      "nome": "Microfone Trust GXT 232 Mantis USB",
+      "asinReferencia": "B07CZ6LWW4",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/625",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Transdutor": "Condensador",
+        "Padrão polar": "Omnidirecional",
+        "Conexão": "USB com cabo de 1,5 m",
+        "Resposta de frequência": "50 Hz a 16 kHz",
+        "Suporte": "Tripé de mesa ajustável, suspensão antivibração e filtro antipop"
+      },
+      "evidencia": "A página da Trust e o folheto técnico da própria marca para GXT 232 Mantis, referência 22656, identificam suporte, sensor e padrão de captação. A tabela consta na página 3 do folheto.",
+      "pendencias": "Não atribuir os valores do bloco de fones ao microfone. Sem confirmação inequívoca de iluminação, silenciamento físico, monitoramento, sensibilidade da cápsula ou taxa de amostragem nas fontes consultadas.",
+      "referencias_oficiais": [
+        "https://www.trust.com/en/product/22656-gxt-232-mantis-usb-streaming-microphone",
+        "https://dezlwerqy1h00.cloudfront.net/documents/leaflets/22656_leaflet_extended_es_1-0.pdf#page=3"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": false,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 9,
+        "controle_ficha_final": [
+          294,
+          3324615927
+        ],
+        "comparacoes": [
+          5
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": [
+        "Iluminação",
+        "Silenciamento",
+        "Monitoramento",
+        "Sensibilidade"
+      ]
+    },
+    {
+      "id": 624,
+      "nome": "Webcam EMEET NOVA 4K",
+      "asinReferencia": "B0CY2C7H6S",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/624",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Resolução": "4K a 30 fps e Full HD a 60 fps",
+        "Foco": "Automático por detecção de fase (PDAF)",
+        "Campo de visão": "73° na diagonal",
+        "Microfone": "2 microfones com redução de ruído",
+        "Conexão": "USB-A",
+        "Privacidade": "Tampa articulada",
+        "Iluminação": "Correção automática de luz na imagem"
+      },
+      "evidencia": "Na tabela da EMEET, a quarta coluna de produtos identifica a Nova 4K e separa suas especificações das versões Nova 1080p e Nova 4K Dual. A coluna indica as duas taxas de quadros, o ângulo diagonal e o foco por fase. Na coluna Nova 4K, a linha Auto Light Correction confirma o ajuste de imagem.",
+      "pendencias": "Sem comprovação de iluminador físico integrado ou tamanho do sensor na coluna consultada. A correção digital da imagem não comprova a presença de um anel de luz.",
+      "referencias_oficiais": [
+        "https://emeet.com/products/webcam-nova?variant=47263906005163"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": true,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 11,
+        "controle_ficha_final": [
+          359,
+          1680997395
+        ],
+        "comparacoes": [
+          6
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 623,
+      "nome": "Webcam UGREEN 2K QHD",
+      "asinReferencia": "B0DGXFNVLD",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/623",
+      "estado": "retido_sku_pendente",
+      "dados_para_conferencia": {},
+      "evidencia": "Existe uma ficha UGREEN para o código 55721. Não foi possível associar esse código ao ASIN B0DGXFNVLD em fonte da marca.",
+      "pendencias": "Falta código de modelo ou SKU da webcam QHD. Confirmar resolução efetiva, taxa de quadros, foco, campo de visão, microfones, conexão e tampa. Nenhum dado do 55721 foi transferido.",
+      "referencias_oficiais": [
+        "https://www.ugreen.com/en-ca/products/ca-55721"
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "complemento_gravado": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null,
+      "campos_em_aberto_nas_tabelas": [
+        "Resolução",
+        "Foco",
+        "Campo de visão",
+        "Microfone",
+        "Conexão",
+        "Privacidade"
+      ]
+    },
+    {
+      "id": 622,
+      "nome": "Webcam Logitech Brio 100 Full HD",
+      "asinReferencia": "B0CJRXT3L6",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/622",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Resolução": "Full HD (1920 × 1080) e HD (1280 × 720) a 30 fps",
+        "Foco": "Fixo",
+        "Campo de visão": "58,9° na diagonal",
+        "Microfone": "Mono integrado",
+        "Conexão": "USB-A",
+        "Privacidade": "Obturador integrado"
+      },
+      "evidencia": "Página brasileira e suporte técnico para a Brio 100 confirmam foco fixo, campo de visão diagonal, captação mono e dois modos a 30 fps.",
+      "pendencias": "Não transpor recursos da Brio 300 ou Brio 4K. Cor e código comercial regional não comprovados no título, sem atribuição desses campos.",
+      "referencias_oficiais": [
+        "https://www.logitech.com/pt-br/shop/p/brio-100-webcam.960-001616",
+        "https://support.logi.com/hc/en-hk/articles/16131342728471-Specification-Brio-100-Webcam"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": false,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 10,
+        "controle_ficha_final": [
+          289,
+          4207272878
+        ],
+        "comparacoes": [
+          7,
+          8,
+          9
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 621,
+      "nome": "Webcam EMEET S600 4K com Tripé",
+      "asinReferencia": "B0D6BMY9PC",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/621",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Resolução": "4K a 30 fps e Full HD a 60 fps",
+        "Foco": "Automático por detecção de fase (PDAF)",
+        "Campo de visão": "Ajustável de 40° a 73° na diagonal",
+        "Microfone": "2 microfones omnidirecionais com cancelamento de ruído",
+        "Conexão": "USB-C na câmera",
+        "Privacidade": "Tampa giratória integrada",
+        "Iluminação": "Correção automática de luz na imagem, sem luz de preenchimento integrada"
+      },
+      "evidencia": "A EMEET oferece S600+Tripod. A coluna S600 indica PDAF e o campo de visão ajustável. O conector na câmera é USB-C. A tabela da S600 indica correção automática e marca a luz de preenchimento como não aplicável, reservando-a à C970L.",
+      "pendencias": "A lista de cabos indica tipo A para C, enquanto a comparação indica C para C. Fica em aberto o conector na outra ponta. Não inferir altura ou marca do tripé.",
+      "referencias_oficiais": [
+        "https://emeet.com/pt-br/products/webcam-s600?_pos=11&_sid=bd1899463&_ss=r"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": true,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 11,
+        "controle_ficha_final": [
+          466,
+          3697966963
+        ],
+        "comparacoes": [
+          6
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 620,
+      "nome": "Webcam EMEET S600L 4K com Luz de Anel",
+      "asinReferencia": "B0G6L2WHKG",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/620",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Resolução": "4K a 30 fps e Full HD a 60 fps",
+        "Foco": "Automático por detecção de fase (PDAF)",
+        "Campo de visão": "73°",
+        "Microfone": "2 microfones integrados",
+        "Conexão": "USB-C na câmera",
+        "Privacidade": "Tampa giratória integrada",
+        "Iluminação": "Anel integrado com luz fria, quente ou mista"
+      },
+      "evidencia": "A coluna S600L na tabela oficial indica os modos de vídeo, 73°, foco PDAF e dois microfones. A página descreve o anel de luz do modelo.",
+      "pendencias": "Não transpor o HDR, o ângulo de 76,6° ou a redução de ruído da S600LX. A tabela da S600L não especifica o eixo do ângulo.",
+      "referencias_oficiais": [
+        "https://emeet.com/pt-br/products/emeet-smartcam-s600l"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": false,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 11,
+        "controle_ficha_final": [
+          376,
+          1259507523
+        ],
+        "comparacoes": [
+          6
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 619,
+      "nome": "Webcam Intelbras WCI1080P Full HD 60 FPS",
+      "asinReferencia": "B0DZXW5XJ3",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/619",
+      "estado": "gravado_e_verificado_em_producao",
+      "dados_para_conferencia": {
+        "Resolução": "Full HD (1920 × 1080) a 60 fps em H.264 ou MJPG e a 6 fps em YUV",
+        "Foco": "Automático a partir de 10 cm",
+        "Campo de visão": "70,6° na diagonal, 63,6° na horizontal e 38° na vertical",
+        "Microfone": "2 microfones omnidirecionais",
+        "Conexão": "USB 2.0 com cabo USB-A de 1,8 m",
+        "Privacidade": "Fecho manual"
+      },
+      "evidencia": "A página brasileira da WCI 1080p anuncia 60 fps. O documento técnico WCI1080pFHD diferencia os modos de vídeo por formato e informa ângulos, foco e dois microfones.",
+      "pendencias": "Não garantir 60 fps em YUV ou em qualquer aplicativo. O documento não demonstra uso simultâneo de HDR com todos os formatos e taxas.",
+      "referencias_oficiais": [
+        "https://www.intelbras.com/pt-br/webcam-full-hd-1080p-wci-1080p",
+        "https://backend.intelbras.com/sites/default/files/2025-01/Datasheet_WCI1080FHD%20Port.pdf#page=1"
+      ],
+      "incluido_no_rascunho": true,
+      "gravado_nesta_etapa": true,
+      "complemento_gravado": false,
+      "verificado_em_producao_nesta_etapa": true,
+      "confirmacao": {
+        "painel": "já atualizado",
+        "api_igual": true,
+        "pagina_igual": true,
+        "preco_e_links_iguais": true,
+        "linhas": 10,
+        "controle_ficha_final": [
+          406,
+          740638914
+        ],
+        "comparacoes": [
+          7,
+          9
+        ]
+      },
+      "campos_em_aberto_nas_tabelas": []
+    },
+    {
+      "id": 618,
+      "nome": "Webcam UGREEN Full HD 1080p USB",
+      "asinReferencia": "B0C76ZD7KV",
+      "loteOrigem": "032",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/618",
+      "estado": "retido_sku_pendente",
+      "dados_para_conferencia": {},
+      "evidencia": "A página UGREEN para 75326 é uma referência de identificação. O nome genérico Full HD 1080p USB e o ASIN B0C76ZD7KV não confirmaram o código da marca.",
+      "pendencias": "Falta código de modelo ou SKU. Não assumir que a webcam é a 75326 ou a 15728. Confirmar resolução, taxa de quadros, foco, campo de visão, microfones, conexão e tampa.",
+      "referencias_oficiais": [
+        "https://eu.ugreen.com/pt-pt/products/75326-amz"
+      ],
+      "incluido_no_rascunho": false,
+      "gravado_nesta_etapa": false,
+      "complemento_gravado": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null,
+      "campos_em_aberto_nas_tabelas": [
+        "Resolução",
+        "Foco",
+        "Campo de visão",
+        "Microfone",
+        "Conexão",
+        "Privacidade"
+      ]
+    }
+  ],
+  "proximos": [
+    "Reconciliar a branch, o acesso do Edge e o catálogo. Priorizar as 15 propostas de 010–020 listadas em fila_010_020 e preservadas em 026 e 027. Conferir também se existe par pertinente para 825, limitando a próxima execução a 20 IDs distintos.",
+    "Conferir variante exata, ficha anterior, backup, preços e links, prévia individual e resultados de produção. Registrar as lacunas com fonte e justificativa. Manter as seis retenções de 032 até obter identificação ou documentação adequada.",
+    "Quando houver espaço para inéditos, prosseguir a partir de 617 após excluir IDs já registrados."
+  ]
+}
