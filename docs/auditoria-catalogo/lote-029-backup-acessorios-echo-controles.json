@@ -1,0 +1,234 @@
+{
+  "lote": "029",
+  "data": "2026-12-27",
+  "estado": "backup_publico_sem_gravacao",
+  "base": "e48162eebdd3a5e50a4c39658c394fcc05040dc3",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "catalogo_total": 1024,
+  "controle": "Duas leituras idênticas dos 20 registros na API pública, incluindo preços e links. Nome, todas as linhas da ficha e destino do link de afiliado conferidos em cada página individual. ASIN indica referência comercial e não prova variante. Cópia restrita a nome, ficha anterior e ASIN. O controle por produto usa comprimento UTF-16 e acumulador (31 × valor anterior + código do caractere) módulo 2^32, inicial zero, sobre nome + LF + fichaAnterior. Antes de aplicar, conferir os valores literais atuais, salvar novo backup se houver diferença e verificar a prévia administrativa.",
+  "controle_lote": 1193810359,
+  "produtos": [
+    {
+      "id": 703,
+      "nome": "Samsung T7 Shield 2TB",
+      "fichaAnterior": "Marca: Samsung\nTipo: SSD externo portátil\nCapacidade: 2 TB\nLeitura: até 1.050 MB/s\nConexão: USB 3.2 Gen 2\nProteção: IP65",
+      "asinReferencia": "B09VLHR4JC",
+      "controle": [
+        142,
+        2639806325
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 702,
+      "nome": "Samsung T7 Shield 1TB",
+      "fichaAnterior": "Marca: Samsung\nTipo: SSD externo portátil\nCapacidade: 1 TB\nLeitura: até 1.050 MB/s\nConexão: USB 3.2 Gen 2\nProteção: IP65",
+      "asinReferencia": "B09VLK9W3S",
+      "controle": [
+        142,
+        384787447
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 701,
+      "nome": "Elgato Stream Deck + XL",
+      "fichaAnterior": "Marca: Elgato\nTipo: controlador para streaming\nComandos: Teclas macro, mostradores e faixa de toque\nConexão: USB",
+      "asinReferencia": "B0G7Y65YT9",
+      "controle": [
+        136,
+        3865584756
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 700,
+      "nome": "Elgato Stream Deck Pedal",
+      "fichaAnterior": "Marca: Elgato\nTipo: controlador para streaming\nComandos: 3 pedais programáveis\nConexão: USB",
+      "asinReferencia": "B09PRMCTGB",
+      "controle": [
+        116,
+        3077027220
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 699,
+      "nome": "Elgato Stream Deck XL",
+      "fichaAnterior": "Marca: Elgato\nTipo: controlador para streaming\nComandos: 32 teclas LCD\nConexão: USB",
+      "asinReferencia": "B07RL8H55Z",
+      "controle": [
+        105,
+        2110644791
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 698,
+      "nome": "Elgato Stream Deck MK.2",
+      "fichaAnterior": "Marca: Elgato\nTipo: controlador para streaming\nComandos: 15 teclas LCD\nConexão: USB",
+      "asinReferencia": "B09738CV2G",
+      "controle": [
+        107,
+        1728946730
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 697,
+      "nome": "Elgato Stream Deck Mini",
+      "fichaAnterior": "Marca: Elgato\nTipo: controlador para streaming\nComandos: 6 teclas LCD\nConexão: USB",
+      "asinReferencia": "B07DYRS1WH",
+      "controle": [
+        106,
+        1031496087
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 696,
+      "nome": "Elgato Stream Deck Neo",
+      "fichaAnterior": "Marca: Elgato\nTipo: controlador para streaming\nComandos: 8 teclas LCD e 2 pontos de toque\nConexão: USB",
+      "asinReferencia": "B0CVY4566H",
+      "controle": [
+        125,
+        3850369049
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 689,
+      "nome": "Amazon Echo Show 15 (1ª geração)",
+      "fichaAnterior": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nConexão: Wi-Fi",
+      "asinReferencia": "B0BHXB4LQS",
+      "controle": [
+        99,
+        1018871956
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 688,
+      "nome": "Amazon Echo Show 8 (3ª geração)",
+      "fichaAnterior": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nConexão: Wi-Fi",
+      "asinReferencia": "B0BLS36SHC",
+      "controle": [
+        98,
+        1946286686
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 687,
+      "nome": "Amazon Echo Studio (2025)",
+      "fichaAnterior": "Marca: Amazon\nTipo: smart speaker\nAssistente: Alexa\nConexão: Wi-Fi",
+      "asinReferencia": "B0DXNFVJ9H",
+      "controle": [
+        92,
+        3595335526
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 686,
+      "nome": "Amazon Echo Show 15 (2ª geração)",
+      "fichaAnterior": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nTela: 15,6″ Full HD",
+      "asinReferencia": "B0C7XPTW5K",
+      "controle": [
+        104,
+        2694877802
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 685,
+      "nome": "Amazon Echo Show 11",
+      "fichaAnterior": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nTela: 11″ Full HD",
+      "asinReferencia": "B0DYC5S7DK",
+      "controle": [
+        89,
+        1648416993
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 684,
+      "nome": "Amazon Echo Show 8 (4ª geração)",
+      "fichaAnterior": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nTela: 8,7″ HD",
+      "asinReferencia": "B0DYC2GV1Z",
+      "controle": [
+        97,
+        1585098106
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 683,
+      "nome": "PowerA FUSION Pro 2",
+      "fichaAnterior": "Marca: PowerA\nTipo: controle para videogame\nCompatibilidade: Xbox e Windows\nConexão: com fio USB",
+      "asinReferencia": "B08XXWJ787",
+      "controle": [
+        116,
+        3231761752
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 682,
+      "nome": "PowerA FUSION Pro 4",
+      "fichaAnterior": "Marca: PowerA\nTipo: controle para videogame\nCompatibilidade: Xbox e Windows\nConexão: com fio USB",
+      "asinReferencia": "B0D8T82K5C",
+      "controle": [
+        116,
+        1325358486
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 681,
+      "nome": "Razer Wolverine V2",
+      "fichaAnterior": "Marca: Razer\nTipo: controle para videogame\nCompatibilidade: Xbox e Windows\nConexão: com fio USB",
+      "asinReferencia": "B09C13DWYL",
+      "controle": [
+        114,
+        2234895686
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 680,
+      "nome": "Razer Wolverine V2 Chroma",
+      "fichaAnterior": "Marca: Razer\nTipo: controle para videogame\nCompatibilidade: Xbox e Windows\nConexão: com fio USB",
+      "asinReferencia": "B09CKFSRK7",
+      "controle": [
+        121,
+        4131702198
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 679,
+      "nome": "Xbox Elite Series 2 Core",
+      "fichaAnterior": "Marca: Microsoft\nTipo: controle para videogame\nCompatibilidade: Xbox e Windows\nConexão: sem fio",
+      "asinReferencia": "B0B789CGGQ",
+      "controle": [
+        120,
+        410960079
+      ],
+      "loteOrigem": "029"
+    },
+    {
+      "id": 678,
+      "nome": "Xbox Elite Wireless Controller Series 2",
+      "fichaAnterior": "Marca: Microsoft\nTipo: controle para videogame\nCompatibilidade: Xbox e Windows\nConexão: sem fio",
+      "asinReferencia": "B07SFKTLZM",
+      "controle": [
+        135,
+        2622064920
+      ],
+      "loteOrigem": "029"
+    }
+  ],
+  "novos_ids": 20,
+  "gravacoes": 0
+}
