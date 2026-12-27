@@ -1,0 +1,53 @@
+{
+  "itens": [
+    {
+      "id": 689,
+      "nome": "Amazon Echo Show 15 (1ª geração)",
+      "fichaAnterior": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nConexão: Wi-Fi",
+      "fichaProposta": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nConexão: Wi-Fi\nTela: 15,6″ Full HD",
+      "fontes": [
+        "https://developer.amazon.com/docs/device-specs/device-specifications-echo-show?v=echoshow2021",
+        "https://press.aboutamazon.com/2021/9/amazon-introduces-echo-show-15-to-help-keep-families-organized-connected-and-entertained"
+      ]
+    },
+    {
+      "id": 688,
+      "nome": "Amazon Echo Show 8 (3ª geração)",
+      "fichaAnterior": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nConexão: Wi-Fi",
+      "fichaProposta": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nConexão: Wi-Fi\nTela: 8″ HD",
+      "fontes": [
+        "https://www.aboutamazon.com.br/noticias/dispositivos/echo-show-8-novo-design-audio-espacial-e-um-hub-de-casa-inteligente-integrado"
+      ]
+    },
+    {
+      "id": 686,
+      "nome": "Amazon Echo Show 15 (2ª geração)",
+      "fichaAnterior": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nTela: 15,6″ Full HD",
+      "fichaProposta": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nTela: 15,6″ Full HD\nConexão: Wi-Fi 6E",
+      "fontes": [
+        "https://www.developer.amazon.com/docs/device-specs/device-specifications-echo-show?v=echoshow_15_2024",
+        "https://www.aboutamazon.com.br/noticias/dispositivos/amazon-apresenta-o-novo-echo-show-15"
+      ]
+    },
+    {
+      "id": 685,
+      "nome": "Amazon Echo Show 11",
+      "fichaAnterior": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nTela: 11″ Full HD",
+      "fichaProposta": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nTela: 11″ Full HD\nConexão: Wi-Fi",
+      "fontes": [
+        "https://www.aboutamazon.com.br/noticias/dispositivos/alexa-ganha-novos-dispositivos-no-brasil-amazon-lanca-echo-show-8-e-echo-show-11-com-design-revolucionario-e-audio-premium",
+        "https://digprjsurvey.amazon.co.uk/csad/help/node/TWt5KgH2NryrpzptJZ"
+      ]
+    },
+    {
+      "id": 684,
+      "nome": "Amazon Echo Show 8 (4ª geração)",
+      "fichaAnterior": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nTela: 8,7″ HD",
+      "fichaProposta": "Marca: Amazon\nTipo: smart display\nAssistente: Alexa\nTela: 8,7″ HD\nConexão: Wi-Fi",
+      "fontes": [
+        "https://www.aboutamazon.com.br/noticias/dispositivos/alexa-ganha-novos-dispositivos-no-brasil-amazon-lanca-echo-show-8-e-echo-show-11-com-design-revolucionario-e-audio-premium",
+        "https://digprjsurvey.amazon.co.uk/csad/help/node/T57xOIjRG5FLoczPDn?theme=light"
+      ]
+    }
+  ]
+}
