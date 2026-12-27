@@ -1,0 +1,141 @@
+{
+  "itens": [
+    {
+      "id": 671,
+      "nome": "Apple MacBook Air 15 M3 16GB 256GB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M3\nTamanho anunciado: 15 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 256GB\nSistema: macOS",
+      "fichaProposta": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M3\nTamanho anunciado: 15 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 256GB\nSistema: macOS\nAno de lançamento: 2024\nNúcleos da CPU: 8\nNúcleos da GPU: 10\nNeural Engine: 16 núcleos\nLargura de banda da memória: 100 GB/s\nTela: Liquid Retina de 15,3″, IPS\nResolução: 2880 × 1864 pixels\nBrilho: 500 nits\nBateria: 66,5 Wh\nConexões: 2 USB-C com Thunderbolt 3 e USB 4, MagSafe 3 e áudio de 3,5 mm\nMonitores externos: 1 até 6K a 60 Hz e um segundo até 5K a 60 Hz com a tampa fechada\nWi-Fi: Wi-Fi 6E\nBluetooth: 5.3\nCâmera: FaceTime HD de 1080p\nÁudio: 6 alto-falantes\nPeso: 1,51 kg",
+      "fontes": [
+        "https://support.apple.com/pt-br/118552"
+      ]
+    },
+    {
+      "id": 670,
+      "nome": "Apple MacBook Air 13 M4 16GB 512GB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M4\nTamanho anunciado: 13 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 512GB\nSistema: macOS",
+      "fichaProposta": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M4\nTamanho anunciado: 13 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 512GB\nSistema: macOS\nAno de lançamento: 2025\nNúcleos da CPU: 10\nNeural Engine: 16 núcleos\nLargura de banda da memória: 120 GB/s\nTela: Liquid Retina de 13,6″, IPS\nResolução: 2560 × 1664 pixels\nBrilho: 500 nits\nBateria: 53,8 Wh\nConexões: 2 USB-C com Thunderbolt 4 e USB 4, MagSafe 3 e áudio de 3,5 mm\nMonitores externos: Até 2 em 6K a 60 Hz com a tela integrada ativa\nWi-Fi: Wi-Fi 6E\nBluetooth: 5.3\nCâmera: Center Stage de 12 MP\nÁudio: 4 alto-falantes\nPeso: 1,24 kg",
+      "fontes": [
+        "https://support.apple.com/pt-br/122209"
+      ]
+    },
+    {
+      "id": 669,
+      "nome": "Apple MacBook Air 15 M5 16GB 1TB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 15 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 1TB\nSistema: macOS",
+      "fichaProposta": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 15 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 1TB\nSistema: macOS\nAno de lançamento: 2026\nNúcleos da CPU: 10\nNúcleos da GPU: 10\nNeural Engine: 16 núcleos\nLargura de banda da memória: 153 GB/s\nTela: Liquid Retina de 15,3″, IPS\nResolução: 2880 × 1864 pixels\nBrilho: 500 nits\nBateria: 66,5 Wh\nConexões: 2 USB-C com Thunderbolt 4 e USB 4, MagSafe 3 e áudio de 3,5 mm\nMonitores externos: Até 2 em 6K a 60 Hz ou 4K a 144 Hz, ou 1 em 8K a 60 Hz, 5K a 120 Hz ou 4K a 240 Hz\nWi-Fi: Wi-Fi 7\nBluetooth: 6\nCâmera: Center Stage de 12 MP\nÁudio: 6 alto-falantes\nPeso: 1,51 kg",
+      "fontes": [
+        "https://support.apple.com/pt-br/126321"
+      ]
+    },
+    {
+      "id": 668,
+      "nome": "Apple MacBook Air 13 M5 16GB 1TB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 13 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 1TB\nSistema: macOS",
+      "fichaProposta": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 13 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 1TB\nSistema: macOS\nAno de lançamento: 2026\nNúcleos da CPU: 10\nNeural Engine: 16 núcleos\nLargura de banda da memória: 153 GB/s\nTela: Liquid Retina de 13,6″, IPS\nResolução: 2560 × 1664 pixels\nBrilho: 500 nits\nBateria: 53,8 Wh\nConexões: 2 USB-C com Thunderbolt 4 e USB 4, MagSafe 3 e áudio de 3,5 mm\nMonitores externos: Até 2 em 6K a 60 Hz ou 4K a 144 Hz, ou 1 em 8K a 60 Hz, 5K a 120 Hz ou 4K a 240 Hz\nWi-Fi: Wi-Fi 7\nBluetooth: 6\nCâmera: Center Stage de 12 MP\nÁudio: 4 alto-falantes\nPeso: 1,23 kg",
+      "fontes": [
+        "https://support.apple.com/pt-br/126320"
+      ]
+    },
+    {
+      "id": 667,
+      "nome": "Apple MacBook Air 15 M5 16GB 512GB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 15 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 512GB\nSistema: macOS",
+      "fichaProposta": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 15 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 512GB\nSistema: macOS\nAno de lançamento: 2026\nNúcleos da CPU: 10\nNúcleos da GPU: 10\nNeural Engine: 16 núcleos\nLargura de banda da memória: 153 GB/s\nTela: Liquid Retina de 15,3″, IPS\nResolução: 2880 × 1864 pixels\nBrilho: 500 nits\nBateria: 66,5 Wh\nConexões: 2 USB-C com Thunderbolt 4 e USB 4, MagSafe 3 e áudio de 3,5 mm\nMonitores externos: Até 2 em 6K a 60 Hz ou 4K a 144 Hz, ou 1 em 8K a 60 Hz, 5K a 120 Hz ou 4K a 240 Hz\nWi-Fi: Wi-Fi 7\nBluetooth: 6\nCâmera: Center Stage de 12 MP\nÁudio: 6 alto-falantes\nPeso: 1,51 kg",
+      "fontes": [
+        "https://support.apple.com/pt-br/126321"
+      ]
+    },
+    {
+      "id": 666,
+      "nome": "Apple MacBook Air 13 M5 16GB 512GB SSD",
+      "fichaAnterior": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 13 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 512GB\nSistema: macOS",
+      "fichaProposta": "Marca: Apple\nLinha: MacBook Air\nChip: Apple M5\nTamanho anunciado: 13 polegadas\nMemória unificada: 16GB\nArmazenamento SSD: 512GB\nSistema: macOS\nAno de lançamento: 2026\nNúcleos da CPU: 10\nNeural Engine: 16 núcleos\nLargura de banda da memória: 153 GB/s\nTela: Liquid Retina de 13,6″, IPS\nResolução: 2560 × 1664 pixels\nBrilho: 500 nits\nBateria: 53,8 Wh\nConexões: 2 USB-C com Thunderbolt 4 e USB 4, MagSafe 3 e áudio de 3,5 mm\nMonitores externos: Até 2 em 6K a 60 Hz ou 4K a 144 Hz, ou 1 em 8K a 60 Hz, 5K a 120 Hz ou 4K a 240 Hz\nWi-Fi: Wi-Fi 7\nBluetooth: 6\nCâmera: Center Stage de 12 MP\nÁudio: 4 alto-falantes\nPeso: 1,23 kg",
+      "fontes": [
+        "https://support.apple.com/pt-br/126320"
+      ]
+    },
+    {
+      "id": 665,
+      "nome": "Samsung Galaxy Z Flip7 FE 5G 128GB 8GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 128GB\nRAM física: 8GB",
+      "fichaProposta": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 128GB\nRAM física: 8GB\nModelo: Galaxy Z Flip7 FE\nProcessador: Exynos 2400\nTela principal: 6,7″ no retângulo completo, AMOLED Dinâmico 2X, 2640 × 1080 pixels, 1 a 120 Hz\nTela externa: 3,4″ no retângulo completo, Super AMOLED, 748 × 720 pixels\nCâmeras traseiras: 50 MP + 12 MP ultrawide\nCâmera frontal: 10 MP\nBateria: 4.000 mAh (capacidade típica)\nRede móvel: 5G e LTE\nWi-Fi: Wi-Fi 6E\nBluetooth: 5.4\nProteção: IP48 em testes de laboratório, sem indicação para praia ou piscina\nDimensões dobrado (L × A × E): 71,9 × 85,1 × 14,9 mm\nDimensões aberto (L × A × E): 71,9 × 165,1 × 6,9 mm\nPeso: 187 g",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-galaxy-z-flip7-recursos-poderosos-de-ai-em-forma-compacta-e-uma-ampla-tela-externa",
+        "https://news.samsung.com/br/samsung-apresenta-galaxy-z-flip7-e-galaxy-z-flip7-fe-para-democratizar-smartphones-dobraveis-no-brasil"
+      ]
+    },
+    {
+      "id": 664,
+      "nome": "Samsung Galaxy Z Fold7 512GB 12GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB",
+      "fichaProposta": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB\nModelo: Galaxy Z Fold7\nProcessador: Snapdragon 8 Elite for Galaxy\nTela principal: 8,0″ no retângulo completo, AMOLED Dinâmico 2X, 2184 × 1968 pixels, 1 a 120 Hz\nTela externa: 6,5″ no retângulo completo, AMOLED Dinâmico 2X, 2520 × 1080 pixels\nCâmeras traseiras: 200 MP + 12 MP ultrawide + 10 MP teleobjetiva (3x óptico)\nCâmera frontal: 10 MP interna e 10 MP externa\nBateria: 4.400 mAh (capacidade típica)\nRede móvel: 5G e LTE\nWi-Fi: Wi-Fi 7\nBluetooth: 5.4\nProteção: IP48 em testes de laboratório, sem indicação para praia ou piscina\nDimensões dobrado (L × A × E): 72,8 × 158,4 × 8,9 mm\nDimensões aberto (L × A × E): 143,2 × 158,4 × 4,2 mm\nPeso: 215 g",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-galaxy-z-fold7-elevando-o-padrao-dos-smartphones",
+        "https://news.samsung.com/br/e-ultra-e-ainda-abre-samsung-apresenta-galaxy-z-fold7-com-a-melhor-experiencia-de-um-celular-tradicional-em-um-dobravel"
+      ]
+    },
+    {
+      "id": 663,
+      "nome": "Samsung Galaxy Z Flip7 5G 512GB 12GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB",
+      "fichaProposta": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB\nModelo: Galaxy Z Flip7\nProcessador: Exynos 2500\nTela principal: 6,9″ no retângulo completo, AMOLED Dinâmico 2X, 2520 × 1080 pixels, 1 a 120 Hz\nTela externa: 4,1″ no retângulo completo, Super AMOLED, 948 × 1048 pixels\nCâmeras traseiras: 50 MP + 12 MP ultrawide\nCâmera frontal: 10 MP\nBateria: 4.300 mAh (capacidade típica)\nRede móvel: 5G e LTE\nWi-Fi: Wi-Fi 7\nBluetooth: 5.4\nProteção: IP48 em testes de laboratório, sem indicação para praia ou piscina\nDimensões dobrado (L × A × E): 75,2 × 85,5 × 13,7 mm\nDimensões aberto (L × A × E): 75,2 × 166,7 × 6,5 mm\nPeso: 188 g",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-galaxy-z-flip7-recursos-poderosos-de-ai-em-forma-compacta-e-uma-ampla-tela-externa",
+        "https://shop.samsung.com/br/galaxy-z-flip7-512gb/p",
+        "https://news.samsung.com/br/samsung-apresenta-galaxy-z-flip7-e-galaxy-z-flip7-fe-para-democratizar-smartphones-dobraveis-no-brasil"
+      ]
+    },
+    {
+      "id": 662,
+      "nome": "Samsung Galaxy Z Fold8 Ultra 512GB 12GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB",
+      "fichaProposta": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB\nModelo: Galaxy Z Fold8 Ultra\nProcessador: Snapdragon 8 Elite Gen 5 for Galaxy\nTela principal: 8,0″ no retângulo completo, AMOLED Dinâmico 2X, 2504 × 2256 pixels, 1 a 120 Hz\nTela externa: 6,5″ no retângulo completo, AMOLED Dinâmico 2X, 1080 × 2520 pixels\nCâmeras traseiras: 200 MP + 50 MP ultrawide + 10 MP teleobjetiva (3x óptico)\nCâmera frontal: 10 MP interna e 10 MP externa\nBateria: 5.000 mAh (capacidade típica)\nRede móvel: 5G e LTE\nWi-Fi: Wi-Fi 7\nBluetooth: 6.0\nProteção: IP48 em testes de laboratório, sem indicação para praia ou piscina\nDimensões dobrado (L × A × E): 72,8 × 158,4 × 8,9 mm\nDimensões aberto (L × A × E): 143,2 × 158,4 × 4,1 mm\nPeso: 215 g",
+      "fontes": [
+        "https://www.samsung.com/br/business/smartphones/galaxy-z/galaxy-z-fold8-ultra-graphite-512gb-sm-f976bzkxzto/",
+        "https://news.samsung.com/br/samsung-apresenta-os-novos-galaxy-z-fold8-galaxy-z-fold8-ultra-e-galaxy-z-flip8-no-brasil",
+        "https://news.samsung.com/br/samsung-galaxy-z-fold8-ultra-fold8-e-flip8-dobraveis-perfeitos-para-todos-os-estilos-de-vida"
+      ]
+    },
+    {
+      "id": 661,
+      "nome": "Samsung Galaxy Z Fold8 512GB 12GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB",
+      "fichaProposta": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 512GB\nRAM física: 12GB\nModelo: Galaxy Z Fold8\nProcessador: Snapdragon 8 Elite Gen 5 for Galaxy\nTela principal: 7,6″ no retângulo completo, AMOLED Dinâmico 2X, 1848 × 2448 pixels, 1 a 120 Hz\nTela externa: 5,5″ no retângulo completo, AMOLED Dinâmico 2X, 1248 × 1972 pixels\nCâmeras traseiras: 50 MP + 50 MP ultrawide\nCâmera frontal: 10 MP interna e 10 MP externa\nBateria: 4.800 mAh (capacidade típica)\nRede móvel: 5G e LTE\nWi-Fi: Wi-Fi 7\nBluetooth: 6.0\nProteção: IP48 em testes de laboratório, sem indicação para praia ou piscina\nDimensões dobrado (L × A × E): 81,9 × 123,9 × 9,7 mm\nDimensões aberto (L × A × E): 161,4 × 123,9 × 4,5 mm\nPeso: 201 g",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-apresenta-os-novos-galaxy-z-fold8-galaxy-z-fold8-ultra-e-galaxy-z-flip8-no-brasil",
+        "https://news.samsung.com/br/samsung-galaxy-z-fold8-ultra-fold8-e-flip8-dobraveis-perfeitos-para-todos-os-estilos-de-vida"
+      ]
+    },
+    {
+      "id": 660,
+      "nome": "Samsung Galaxy Z Flip8 256GB 12GB RAM",
+      "fichaAnterior": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 256GB\nRAM física: 12GB",
+      "fichaProposta": "Marca: Samsung\nLinha: Galaxy Z\nFormato: smartphone dobrável\nArmazenamento: 256GB\nRAM física: 12GB\nModelo: Galaxy Z Flip8\nProcessador: Exynos 2600\nTela principal: 6,9″ no retângulo completo, AMOLED Dinâmico 2X, 1080 × 2520 pixels, 1 a 120 Hz\nTela externa: 4,1″ no retângulo completo, Super AMOLED, 948 × 1048 pixels\nCâmeras traseiras: 50 MP + 12 MP ultrawide\nCâmera frontal: 10 MP\nBateria: 4.300 mAh (capacidade típica)\nRede móvel: 5G e LTE\nWi-Fi: Wi-Fi 7\nBluetooth: 5.4\nProteção: IP48 em testes de laboratório, sem indicação para praia ou piscina\nDimensões dobrado (L × A × E): 75,4 × 85,7 × 13,1 mm\nDimensões aberto (L × A × E): 75,4 × 166,9 × 6,1 mm\nPeso: 180 g",
+      "fontes": [
+        "https://news.samsung.com/br/samsung-apresenta-os-novos-galaxy-z-fold8-galaxy-z-fold8-ultra-e-galaxy-z-flip8-no-brasil",
+        "https://news.samsung.com/br/samsung-galaxy-z-fold8-ultra-fold8-e-flip8-dobraveis-perfeitos-para-todos-os-estilos-de-vida"
+      ]
+    },
+    {
+      "id": 659,
+      "nome": "Cartão de Expansão WD_BLACK C50 512GB para Xbox Series X|S",
+      "fichaAnterior": "Marca: WD_BLACK\nCompatibilidade: Xbox Series X e Xbox Series S\nTipo: cartão SSD de expansão\nLinha: C50\nCapacidade: 512GB\nModelo: WDBMPH5120ANC-WCSN\nInstalação: slot de expansão do console",
+      "fichaProposta": "Marca: WD_BLACK\nCompatibilidade: Xbox Series X e Xbox Series S\nTipo: cartão SSD de expansão\nLinha: C50\nCapacidade: 512GB\nModelo: WDBMPH5120ANC-WCSN\nInstalação: slot de expansão do console\nArquitetura: Xbox Velocity Architecture\nQuick Resume: Compatível em jogos com suporte ao recurso",
+      "fontes": [
+        "https://www.sandisk.com/pt-br/products/ssd/external-ssd/wd-black-c50-expansion-card-for-xbox-ssd",
+        "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/wd/product/external-storage/wd-black-c50-expansion-card-for-xbox-ssd/data-sheet-wd-black-c50-expansion-card-for-xbox-ssd.pdf#page=2"
+      ]
+    },
+    {
+      "id": 658,
+      "nome": "Cartão de Expansão Seagate 1TB para Xbox Series X|S",
+      "fichaAnterior": "Marca: Seagate\nCompatibilidade: Xbox Series X e Xbox Series S\nTipo: cartão SSD de expansão\nCapacidade: 1TB\nModelo: STJR1000400\nInstalação: slot de expansão do console",
+      "fichaProposta": "Marca: Seagate\nCompatibilidade: Xbox Series X e Xbox Series S\nTipo: cartão SSD de expansão\nCapacidade: 1TB\nModelo: STJR1000400\nInstalação: slot de expansão do console\nLinha: Storage Expansion Card for Xbox Series X|S\nArquitetura: Xbox Velocity Architecture\nQuick Resume: Compatível em jogos com suporte ao recurso",
+      "fontes": [
+        "https://www.seagate.com/content/dam/seagate/pt_br/content-fragments/products/datasheets/xbox-expansion-card-series/xbox-expansion-card-series-DS2081-4-2504US-pt_BR.pdf#page=2",
+        "https://www.seagate.com/www-content/datasheets/pdfs/xbox-expansion-card-series-DS2042-3-2009-BR-pt_BR.pdf#page=2",
+        "https://www.seagate.com/content/dam/seagate/en/content-fragments/products/datasheets/xbox-expansion-card-series/xbox-expansion-card-series-DS2081-4-2504US-en_US.pdf#page=2"
+      ]
+    }
+  ]
+}
