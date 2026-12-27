@@ -1,0 +1,235 @@
+{
+  "lote": "031",
+  "data": "2026-12-27",
+  "estado": "backup_publico_sem_gravacao",
+  "base": "2c460fd77f5d296b4b6cc528d6efb3382c816b6f",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "catalogo_total": 1024,
+  "controle": "Duas leituras idênticas da API para os 20 registros, inclusive preços e links. Nomes, linhas técnicas e destino de afiliado conferidos nas 20 páginas. ASIN de referência não comprova variante. Controle individual sobre nome + LF + fichaAnterior, com comprimento UTF-16 e acumulador iniciado em zero (31 × anterior + valor do caractere) módulo 2^32. Controle do lote sobre o JSON compacto de tuplas [id, nome, asinReferencia, fichaAnterior] em ordem decrescente. Revalidar literalmente antes da prévia e gerar nova cópia em caso de divergência.",
+  "controle_lote": 1481332014,
+  "produtos": [
+    {
+      "id": 657,
+      "nome": "Câmbio Logitech G Driving Force para Volantes G920 e G923",
+      "fichaAnterior": "Marca: Logitech\nCompatibilidade: Volantes Logitech G920 e G923 compatíveis; também G29 na respectiva plataforma\nTipo: câmbio manual\nMarchas: 6 e ré\nMontagem: mesa ou suporte compatível",
+      "asinReferencia": "B00Z0UWV3O",
+      "controle": [
+        242,
+        1472354803
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 656,
+      "nome": "Clipe Ajustável de Celular para Controle Xbox Series X|S",
+      "fichaAnterior": "Marca: Sunmike\nCompatibilidade: Controles Xbox Series X|S; celulares de 67 a 115mm de largura\nTipo: clipe de celular\nAjuste: ângulo regulável\nEstrutura: dobrável\nLargura de celular anunciada: 67 a 115mm",
+      "asinReferencia": "B0CZ47TTLT",
+      "controle": [
+        259,
+        4118973651
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 655,
+      "nome": "Kit GXTrust 267 com 4 Thumb Grips para Xbox Series X|S",
+      "fichaAnterior": "Marca: Trust\nCompatibilidade: Controles Xbox Series X|S\nTipo: capas para analógicos\nModelo: GXT 267\nQuantidade: 4 unidades\nMaterial: silicone",
+      "asinReferencia": "B08ZM56ZQJ",
+      "controle": [
+        196,
+        1116139522
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 654,
+      "nome": "Bateria Recarregável com Cabo USB 3m para Controle Xbox Series",
+      "fichaAnterior": "Marca: Genérico\nCompatibilidade: Controles Xbox Series X e Series S\nTipo: bateria recarregável\nCapacidade anunciada: 1200mAh\nCabo: USB-C de 3 metros\nIndicador: LED",
+      "asinReferencia": "B07SXCWWYQ",
+      "controle": [
+        226,
+        989231576
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 653,
+      "nome": "Base OIVO com 2 Baterias 1300mAh para Controles Xbox",
+      "fichaAnterior": "Marca: OIVO\nCompatibilidade: Controles Xbox Series X|S e Xbox One, com tampas compatíveis\nTipo: base dupla de recarga\nInclusos: 2 baterias recarregáveis e tampas de bateria\nConexão de alimentação: USB\nIndicadores: LED",
+      "asinReferencia": "B07T4NH1W4",
+      "controle": [
+        270,
+        345414112
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 652,
+      "nome": "Headset sem Fio Xbox para Series X|S e One",
+      "fichaAnterior": "Marca: Microsoft\nCompatibilidade: Xbox Series X|S, Xbox One e Windows (conforme anúncio)\nTipo: headset sem fio\nLinha: Xbox Wireless",
+      "asinReferencia": "B0FTZY2PCV",
+      "controle": [
+        174,
+        4152209902
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 651,
+      "nome": "Headset Skullcandy SLYR com Fio para Xbox",
+      "fichaAnterior": "Marca: Skullcandy\nCompatibilidade: Xbox e dispositivos com áudio 3,5mm compatível\nTipo: headset com fio\nModelo: SLYR\nConexão: 3,5mm\nMicrofone: removível",
+      "asinReferencia": "B0B649R9XK",
+      "controle": [
+        194,
+        4191365385
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 650,
+      "nome": "Headset Havit H2002D 3,5mm para Xbox",
+      "fichaAnterior": "Marca: Havit\nCompatibilidade: Xbox One e dispositivos com entrada 3,5mm compatível\nTipo: headset com fio\nModelo: H2002D\nConexão: 3,5mm\nRecursos: microfone e arco ajustável",
+      "asinReferencia": "B07Y2G7VX5",
+      "controle": [
+        208,
+        2962207153
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 649,
+      "nome": "Controle 8BitDo Ultimate C com Fio para Xbox",
+      "fichaAnterior": "Marca: 8BitDo\nCompatibilidade: Xbox Series X|S, Xbox One e Windows\nTipo: controle com fio\nAnalógicos: Hall Effect\nGatilhos: Hall Effect com vibração\nIluminação: RGB",
+      "asinReferencia": "B0D1T96W4L",
+      "controle": [
+        209,
+        1929583870
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 648,
+      "nome": "Controle GameSir Kaleid com Fio para Xbox",
+      "fichaAnterior": "Marca: GameSir\nCompatibilidade: Xbox (conforme anúncio)\nTipo: controle com fio\nAnalógicos: sensores Hall Effect\nGatilhos: analógicos",
+      "asinReferencia": "B0CY1PJ2CN",
+      "controle": [
+        174,
+        1547718848
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 647,
+      "nome": "Volante Thrustmaster Ferrari 458 Spider para Xbox",
+      "fichaAnterior": "Marca: Thrustmaster\nCompatibilidade: Xbox Series X|S e Xbox One\nTipo: volante com pedais\nLicença: Ferrari\nRecursos: sensibilidade ajustável e alavancas sequenciais",
+      "asinReferencia": "B00IVHQ0KI",
+      "controle": [
+        213,
+        493940691
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 646,
+      "nome": "Volante HORI Racing Wheel Overdrive para Xbox",
+      "fichaAnterior": "Marca: HORI\nCompatibilidade: Xbox Series X|S (conforme anúncio)\nTipo: volante com pedais\nConexão: USB\nLicença: Microsoft",
+      "asinReferencia": "B08LGWJ219",
+      "controle": [
+        166,
+        3577321929
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 645,
+      "nome": "Volante Logitech G923 TRUEFORCE com Pedais para Xbox",
+      "fichaAnterior": "Marca: Logitech\nCompatibilidade: Xbox Series X|S, Xbox One e PC\nTipo: volante com pedais\nTecnologia: TRUEFORCE\nFreio: mola progressiva",
+      "asinReferencia": "B08F7FKQ8P",
+      "controle": [
+        187,
+        1795427069
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 644,
+      "nome": "Volante Logitech G920 Driving Force com Pedais para Xbox",
+      "fichaAnterior": "Marca: Logitech\nCompatibilidade: Xbox Series X|S, Xbox One e PC\nTipo: volante com pedais\nForce Feedback: dois motores",
+      "asinReferencia": "B01DY7E8GW",
+      "controle": [
+        174,
+        113284688
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 643,
+      "nome": "Console Microsoft Xbox One X 1TB — Usado",
+      "fichaAnterior": "Marca: Microsoft\nModelo: Console Microsoft Xbox One X 1TB — Usado\nArmazenamento: 1TB\nCondição da oferta consultada: Usado",
+      "asinReferencia": "B078CXX533",
+      "controle": [
+        162,
+        1152441765
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 642,
+      "nome": "Console Microsoft Xbox One S 1TB Battlefield V — Usado",
+      "fichaAnterior": "Marca: Microsoft\nModelo: Console Microsoft Xbox One S 1TB Battlefield V — Usado\nArmazenamento: 1TB\nCondição da oferta consultada: Usado",
+      "asinReferencia": "B07LBN7BY4",
+      "controle": [
+        190,
+        2458671691
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 641,
+      "nome": "Console Microsoft Xbox Series S 1TB Digital",
+      "fichaAnterior": "Marca: Microsoft\nModelo: Console Microsoft Xbox Series S 1TB Digital\nArmazenamento: 1TB SSD\nCondição da oferta consultada: Novo",
+      "asinReferencia": "B0DDT2QZKZ",
+      "controle": [
+        171,
+        2431750401
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 640,
+      "nome": "Console Microsoft Xbox Series X 1TB com Leitor de Disco",
+      "fichaAnterior": "Marca: Microsoft\nModelo: Console Microsoft Xbox Series X 1TB com Leitor de Disco\nArmazenamento: 1TB SSD\nCondição da oferta consultada: Novo",
+      "asinReferencia": "B088GHBH92",
+      "controle": [
+        195,
+        3055165505
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 639,
+      "nome": "Console Sony PlayStation 4 Pro 1TB",
+      "fichaAnterior": "Marca: Sony\nModelo: Console Sony PlayStation 4 Pro 1TB\nArmazenamento: 1TB\nCondição da oferta consultada: Sem estoque",
+      "asinReferencia": "B07K14XKZH",
+      "controle": [
+        151,
+        3565285351
+      ],
+      "loteOrigem": "031"
+    },
+    {
+      "id": 638,
+      "nome": "Console Sony PlayStation 4 Slim 1TB FIFA 19 — Usado",
+      "fichaAnterior": "Marca: Sony\nModelo: Console Sony PlayStation 4 Slim 1TB FIFA 19 — Usado\nArmazenamento: 1TB\nCondição da oferta consultada: Usado",
+      "asinReferencia": "B07K1Q2ZQZ",
+      "controle": [
+        179,
+        883121276
+      ],
+      "loteOrigem": "031"
+    }
+  ],
+  "linhas": 99,
+  "novos_ids": 20,
+  "gravacoes": 0
+}
