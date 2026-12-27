@@ -1,0 +1,235 @@
+{
+  "lote": "032",
+  "data": "2026-12-27",
+  "estado": "backup_publico_sem_gravacao",
+  "base": "a92a2d497ee59805952c12bfb40c7d6ccefb9bc8",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "catalogo_total": 1024,
+  "controle": "Duas leituras idênticas da API para os 20 registros, inclusive preços e links. Nomes, fichas e destinos de afiliado conferidos nas 20 páginas individuais. ASIN de referência não comprova variante. Controle individual sobre nome + LF + fichaAnterior, com comprimento UTF-16 e acumulador iniciado em zero (31 × anterior + valor do caractere) módulo 2^32. Controle do lote sobre o JSON compacto de tuplas [id, nome, asinReferencia, fichaAnterior] em ordem decrescente. Revalidar literalmente antes da prévia e gerar nova cópia em caso de divergência.",
+  "controle_lote": 789711684,
+  "produtos": [
+    {
+      "id": 637,
+      "nome": "Console Sony PlayStation 4 Slim 500GB",
+      "fichaAnterior": "Marca: Sony\nModelo: Console Sony PlayStation 4 Slim 500GB\nArmazenamento: 500GB\nCondição da oferta consultada: Novo",
+      "asinReferencia": "B09BM8C7NX",
+      "controle": [
+        152,
+        3565425139
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 636,
+      "nome": "Console Sony PlayStation 3 Super Slim 500GB com GTA V",
+      "fichaAnterior": "Marca: Sony\nModelo: Console Sony PlayStation 3 Super Slim 500GB com GTA V\nArmazenamento: 500GB\nCondição da oferta consultada: Sem estoque",
+      "asinReferencia": "B00BF6D48I",
+      "controle": [
+        191,
+        3531771900
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 635,
+      "nome": "Console Sony PlayStation 3 Slim 320GB",
+      "fichaAnterior": "Marca: Sony\nModelo: Console Sony PlayStation 3 Slim 320GB\nArmazenamento: 320GB\nCondição da oferta consultada: Sem estoque",
+      "asinReferencia": "B00383629Y",
+      "controle": [
+        159,
+        1544617752
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 634,
+      "nome": "Microfone HyperX QuadCast 2 USB",
+      "fichaAnterior": "Marca: HyperX\nProduto: Microfone HyperX QuadCast 2 USB\nTipo: Microfone\nRecursos anunciados: USB, Condensador",
+      "asinReferencia": "B0D9MCK4R8",
+      "controle": [
+        140,
+        3474104354
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 633,
+      "nome": "Microfone HyperX QuadCast 2 S USB RGB",
+      "fichaAnterior": "Marca: HyperX\nProduto: Microfone HyperX QuadCast 2 S USB RGB\nTipo: Microfone\nRecursos anunciados: USB, RGB",
+      "asinReferencia": "B0DG9X4WHW",
+      "controle": [
+        144,
+        1474291425
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 632,
+      "nome": "Microfone FIFINE K688 USB XLR",
+      "fichaAnterior": "Marca: FIFINE\nProduto: Microfone FIFINE K688 USB XLR\nTipo: Microfone\nRecursos anunciados: USB, XLR, Dinâmico",
+      "asinReferencia": "B0B8SNVK5K",
+      "controle": [
+        138,
+        2070100118
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 631,
+      "nome": "Microfone Havit GK52 USB RGB",
+      "fichaAnterior": "Marca: Havit\nProduto: Microfone Havit GK52 USB RGB\nTipo: Microfone\nRecursos anunciados: USB, RGB, Cardióide, Mute",
+      "asinReferencia": "B0CLS18CRQ",
+      "controle": [
+        142,
+        2219153994
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 630,
+      "nome": "Microfone Logitech G Yeti Orb USB RGB",
+      "fichaAnterior": "Marca: Logitech\nProduto: Microfone Logitech G Yeti Orb USB RGB\nTipo: Microfone\nRecursos anunciados: USB, RGB, Cardioide, Condensador",
+      "asinReferencia": "B0D1LGBJJM",
+      "controle": [
+        170,
+        128021036
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 629,
+      "nome": "Kit Microfone FIFINE A6T USB RGB",
+      "fichaAnterior": "Marca: FIFINE\nProduto: Kit Microfone FIFINE A6T USB RGB\nTipo: Microfone\nRecursos anunciados: USB, RGB",
+      "asinReferencia": "B09Q2ZZGH2",
+      "controle": [
+        134,
+        3335657738
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 628,
+      "nome": "Microfone PCYES Hylia RGB USB",
+      "fichaAnterior": "Marca: PCYES\nProduto: Microfone PCYES Hylia RGB USB\nTipo: Microfone\nRecursos anunciados: USB, RGB, Condensador",
+      "asinReferencia": "B0GYFG8RNW",
+      "controle": [
+        140,
+        2017952569
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 627,
+      "nome": "Microfone FIFINE A8 USB RGB",
+      "fichaAnterior": "Marca: FIFINE\nProduto: Microfone FIFINE A8 USB RGB\nTipo: Microfone\nRecursos anunciados: USB",
+      "asinReferencia": "B09YLM3FNC",
+      "controle": [
+        119,
+        37211817
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 626,
+      "nome": "Microfone FIFINE AM8 USB XLR",
+      "fichaAnterior": "Marca: FIFINE\nProduto: Microfone FIFINE AM8 USB XLR\nTipo: Microfone\nRecursos anunciados: USB, XLR, Dinâmico",
+      "asinReferencia": "B0BMFQP2ZZ",
+      "controle": [
+        136,
+        1568739320
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 625,
+      "nome": "Microfone Trust GXT 232 Mantis USB",
+      "fichaAnterior": "Marca: Trust\nProduto: Microfone Trust GXT 232 Mantis USB\nTipo: Microfone\nRecursos anunciados: USB",
+      "asinReferencia": "B07CZ6LWW4",
+      "controle": [
+        132,
+        328819018
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 624,
+      "nome": "Webcam EMEET NOVA 4K",
+      "fichaAnterior": "Marca: EMEET\nProduto: Webcam EMEET NOVA 4K\nTipo: Webcam\nRecursos anunciados: 4K, USB, PDAF, Microfone",
+      "asinReferencia": "B0CY2C7H6S",
+      "controle": [
+        122,
+        2115855973
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 623,
+      "nome": "Webcam UGREEN 2K QHD",
+      "fichaAnterior": "Marca: UGREEN\nProduto: Webcam UGREEN 2K QHD\nTipo: Webcam\nRecursos anunciados: 2K, Microfone",
+      "asinReferencia": "B0DGXFNVLD",
+      "controle": [
+        112,
+        1174253012
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 622,
+      "nome": "Webcam Logitech Brio 100 Full HD",
+      "fichaAnterior": "Marca: Logitech\nProduto: Webcam Logitech Brio 100 Full HD\nTipo: Webcam\nRecursos anunciados: Full HD, Microfone",
+      "asinReferencia": "B0CJRXT3L6",
+      "controle": [
+        143,
+        2814434423
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 621,
+      "nome": "Webcam EMEET S600 4K com Tripé",
+      "fichaAnterior": "Marca: EMEET\nProduto: Webcam EMEET S600 4K com Tripé\nTipo: Webcam\nRecursos anunciados: 4K, PDAF, Microfone, Tripé",
+      "asinReferencia": "B0D6BMY9PC",
+      "controle": [
+        144,
+        1944036287
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 620,
+      "nome": "Webcam EMEET S600L 4K com Luz de Anel",
+      "fichaAnterior": "Marca: EMEET\nProduto: Webcam EMEET S600L 4K com Luz de Anel\nTipo: Webcam\nRecursos anunciados: 4K, PDAF, Microfone",
+      "asinReferencia": "B0G6L2WHKG",
+      "controle": [
+        151,
+        2033383319
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 619,
+      "nome": "Webcam Intelbras WCI1080P Full HD 60 FPS",
+      "fichaAnterior": "Marca: Intelbras\nProduto: Webcam Intelbras WCI1080P Full HD 60 FPS\nTipo: Webcam\nRecursos anunciados: 1080p, Full HD",
+      "asinReferencia": "B0DZXW5XJ3",
+      "controle": [
+        156,
+        4090252271
+      ],
+      "loteOrigem": "032"
+    },
+    {
+      "id": 618,
+      "nome": "Webcam UGREEN Full HD 1080p USB",
+      "fichaAnterior": "Marca: UGREEN\nProduto: Webcam UGREEN Full HD 1080p USB\nTipo: Webcam\nRecursos anunciados: 1080p, Full HD, USB, Microfone",
+      "asinReferencia": "B0C76ZD7KV",
+      "controle": [
+        151,
+        4200682911
+      ],
+      "loteOrigem": "032"
+    }
+  ],
+  "linhas": 80,
+  "novos_ids": 20,
+  "gravacoes": 0
+}
