@@ -1,0 +1,1147 @@
+{
+  "lote": "029",
+  "data": "2026-12-27",
+  "estado": "pesquisa_com_proposta_focal_sem_gravacao",
+  "base_conferida": {
+    "commit": "e48162eebdd3a5e50a4c39658c394fcc05040dc3",
+    "arquivo": "lote-028-pesquisa-eletrodomesticos-ssds.json",
+    "ids_ineditos": [
+      703,
+      702,
+      701,
+      700,
+      699,
+      698,
+      697,
+      696,
+      689,
+      688,
+      687,
+      686,
+      685,
+      684,
+      683,
+      682,
+      681,
+      680,
+      679,
+      678
+    ],
+    "ultima_referencia": "3ae77ca97eef42e80619874197b6171507500ae2",
+    "controle": "Na retomada havia backup e proposta focal, sem relatório consolidado de 029. Contados uma única vez. IDs 695 a 690 já verificados anteriormente. Os 208 IDs registrados até 028 estão entre os 1.024 da leitura pública do lote."
+  },
+  "publicacao": {
+    "auditoria": {
+      "pr": 8,
+      "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/7MuR555txuL1WuebDpc6LTJ2og8b"
+    },
+    "importacao": {
+      "commit": "c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/J5xDxAHvChwymjARJFVCEJGGJkvA"
+    },
+    "alcance": "Reconfirmado o status success do projeto Vercel – guia-tech nos dois commits pelo GitHub. Acesso à prévia administrativa não confirmado nesta execução."
+  },
+  "acesso": {
+    "url": "https://guia-tech.vercel.app/admin/produtos/auditoria/lote",
+    "estado": "Conexão com Edge indisponível antes de listar abas. Sessão não verificada. Não houve login alternativo, acesso a edições pendentes nem envio ao painel.",
+    "previa_administrativa": false,
+    "gravacoes": 0,
+    "verificacoes_pos_gravacao": 0
+  },
+  "backup": {
+    "arquivo": "lote-029-backup-acessorios-echo-controles.json",
+    "commit": "48742cb45a903e1cec1b0713cb7247bb329ed6da",
+    "origem": "https://guia-tech.vercel.app/api/produtos",
+    "registros": 20,
+    "linhas": 84,
+    "controle_lote": 1193810359,
+    "controle": "Duas leituras idênticas na API durante a preparação do lote, incluindo preços e links. Todas as fichas, títulos e destinos de afiliados conferidos nas 20 páginas. Cópia do GitHub relida, com controles individuais e do conjunto reproduzidos. Revalidar literalmente antes da prévia e gerar nova cópia se algo mudou."
+  },
+  "propostas": {
+    "arquivo": "lote-029-propostas-echo-show-para-previa.json",
+    "commit": "3ae77ca97eef42e80619874197b6171507500ae2",
+    "ids": [
+      689,
+      688,
+      686,
+      685,
+      684
+    ],
+    "demais_estudos_sem_remessa": [
+      703,
+      702,
+      701,
+      700,
+      699,
+      698,
+      697,
+      696,
+      687,
+      683,
+      682,
+      681,
+      680,
+      679,
+      678
+    ],
+    "linhas_anteriores": 20,
+    "linhas_propostas": 25,
+    "controle": "Rascunho para prévia somente. Acrescenta uma linha a cada uma das cinco fichas, sem retirar ou alterar linhas. Nome e ficha anterior coincidem literalmente com o backup. As cinco páginas individuais voltaram a mostrar as fichas antigas na consulta indexada. Reconfirmar ASIN, variante e estado atual na API e no painel. Nenhuma gravação autorizada por esta simulação."
+  },
+  "controle_comercial": "Somente documentação na branch de auditoria. Nenhum item excluído ou alterado no catálogo. Não foram gravados preços, links de afiliados ou destaques.",
+  "comparacoes_antes": [
+    {
+      "ids": [
+        703,
+        702
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=703,702",
+      "lacunas_antes": [],
+      "lacunas_simuladas_apos_proposta_focal": [],
+      "lacunas_simuladas_expansao_integral": []
+    },
+    {
+      "ids": [
+        701,
+        699,
+        698
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=701,699,698",
+      "lacunas_antes": [],
+      "lacunas_simuladas_apos_proposta_focal": [],
+      "lacunas_simuladas_expansao_integral": []
+    },
+    {
+      "ids": [
+        697,
+        696,
+        700
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=697,696,700",
+      "lacunas_antes": [],
+      "lacunas_simuladas_apos_proposta_focal": [],
+      "lacunas_simuladas_expansao_integral": [
+        [
+          700,
+          "Peso"
+        ],
+        [
+          700,
+          "Cabo"
+        ]
+      ]
+    },
+    {
+      "ids": [
+        689,
+        686,
+        685
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=689,686,685",
+      "lacunas_antes": [
+        [
+          689,
+          "Tela"
+        ],
+        [
+          686,
+          "Conexão"
+        ],
+        [
+          685,
+          "Conexão"
+        ]
+      ],
+      "lacunas_simuladas_apos_proposta_focal": [],
+      "lacunas_simuladas_expansao_integral": [
+        [
+          685,
+          "Memória RAM"
+        ],
+        [
+          685,
+          "Armazenamento"
+        ],
+        [
+          685,
+          "Microfones"
+        ]
+      ]
+    },
+    {
+      "ids": [
+        688,
+        684,
+        685
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=688,684,685",
+      "lacunas_antes": [
+        [
+          688,
+          "Tela"
+        ],
+        [
+          684,
+          "Conexão"
+        ],
+        [
+          685,
+          "Conexão"
+        ]
+      ],
+      "lacunas_simuladas_apos_proposta_focal": [],
+      "lacunas_simuladas_expansao_integral": [
+        [
+          688,
+          "Processador"
+        ]
+      ]
+    },
+    {
+      "ids": [
+        683,
+        682,
+        681
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=683,682,681",
+      "lacunas_antes": [],
+      "lacunas_simuladas_apos_proposta_focal": [],
+      "lacunas_simuladas_expansao_integral": [
+        [
+          683,
+          "Peso"
+        ],
+        [
+          683,
+          "Dimensões"
+        ],
+        [
+          683,
+          "Botões de ação"
+        ],
+        [
+          683,
+          "Direcional circular"
+        ],
+        [
+          683,
+          "Iluminação Razer Chroma RGB"
+        ],
+        [
+          682,
+          "Botões de ação"
+        ],
+        [
+          682,
+          "Direcional circular"
+        ],
+        [
+          682,
+          "Iluminação Razer Chroma RGB"
+        ],
+        [
+          681,
+          "Vibração"
+        ],
+        [
+          681,
+          "Peso"
+        ],
+        [
+          681,
+          "Dimensões"
+        ]
+      ]
+    },
+    {
+      "ids": [
+        681,
+        680
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=681,680",
+      "lacunas_antes": [],
+      "lacunas_simuladas_apos_proposta_focal": [],
+      "lacunas_simuladas_expansao_integral": []
+    },
+    {
+      "ids": [
+        679,
+        678
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=679,678",
+      "lacunas_antes": [],
+      "lacunas_simuladas_apos_proposta_focal": [],
+      "lacunas_simuladas_expansao_integral": []
+    }
+  ],
+  "analise_comparador": {
+    "tabelas_publicas": 8,
+    "ids_distintos": 19,
+    "sem_par": [
+      687
+    ],
+    "celulas_nao_informado": 6,
+    "pendencias_unicas": 5,
+    "simulacao_focal": 0,
+    "simulacao_expansao_integral": 17,
+    "metodo": "Oito tabelas distintas lidas antes da edição. O par ID 685 e Conexão aparece em duas delas. As listas mostram [ID, campo]. A simulação compara a união dos títulos das fichas dos grupos, preservando as chaves antigas. Nos cinco Echo Show a proposta cobre as seis ocorrências. Nas demais categorias não foi aplicada nenhuma simulação de correção focal. A união das 236 linhas potenciais de todos os estudos, sem validar as revisões, abriria 17 lacunas. Mantidas no relatório para nova pesquisa. A ausência de linha na tabela pública não prova completude."
+  },
+  "limites": "O comparador e a API foram lidos no navegador público durante a preparação deste lote. Na retomada, a consulta indexada não abriu esses endereços dinâmicos. Evidências da preparação não contam como pós-gravação. O ASIN do link é referência e não prova variante. A consulta direta à loja Amazon Brasil não estava disponível. Não associar cor, acessórios ou revisão a um ASIN sem confirmação. Os dados para conferência são pesquisa e não constituem arquivo de importação.",
+  "total_lote": 20,
+  "produtos_revalidados": 0,
+  "novos_ids": 20,
+  "gravacoes": 0,
+  "novas_verificacoes_producao": 0,
+  "catalogo_total": 1024,
+  "producao_verificada": 73,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824
+  ],
+  "gravados_sem_comparador": [
+    825
+  ],
+  "pesquisados_sem_gravacao": 154,
+  "ids_pesquisados_sem_gravacao": [
+    1028,
+    1023,
+    947,
+    946,
+    1041,
+    1035,
+    1034,
+    1033,
+    1042,
+    1040,
+    942,
+    941,
+    827,
+    826,
+    823,
+    822,
+    821,
+    820,
+    819,
+    818,
+    817,
+    816,
+    815,
+    814,
+    813,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    806,
+    805,
+    804,
+    803,
+    802,
+    801,
+    800,
+    799,
+    798,
+    797,
+    796,
+    795,
+    794,
+    793,
+    792,
+    791,
+    790,
+    789,
+    788,
+    787,
+    786,
+    785,
+    784,
+    783,
+    782,
+    781,
+    780,
+    779,
+    778,
+    777,
+    776,
+    775,
+    774,
+    773,
+    772,
+    771,
+    770,
+    769,
+    768,
+    767,
+    766,
+    765,
+    764,
+    763,
+    762,
+    761,
+    760,
+    759,
+    758,
+    757,
+    756,
+    755,
+    754,
+    753,
+    752,
+    751,
+    750,
+    749,
+    748,
+    747,
+    746,
+    745,
+    744,
+    743,
+    742,
+    741,
+    740,
+    739,
+    738,
+    737,
+    736,
+    735,
+    734,
+    733,
+    732,
+    731,
+    730,
+    729,
+    728,
+    727,
+    726,
+    725,
+    724,
+    723,
+    722,
+    721,
+    720,
+    719,
+    718,
+    717,
+    716,
+    715,
+    714,
+    713,
+    712,
+    711,
+    710,
+    709,
+    708,
+    707,
+    706,
+    705,
+    704,
+    703,
+    702,
+    701,
+    700,
+    699,
+    698,
+    697,
+    696,
+    689,
+    688,
+    687,
+    686,
+    685,
+    684,
+    683,
+    682,
+    681,
+    680,
+    679,
+    678
+  ],
+  "total_ids_documentados_disjuntos": 228,
+  "sem_pesquisa_documentada": 796,
+  "total_restante_producao": 951,
+  "criterio": "73 verificações anteriores em produção e 1 gravação aguardando comparador (825). As 20 pesquisas inéditas elevam as 134 sem gravação para 154. São 228 IDs com algum registro e 796 sem pesquisa documentada. Faltam 951 verificações em produção.",
+  "produtos": [
+    {
+      "id": 703,
+      "nome": "Samsung T7 Shield 2TB",
+      "asinReferencia": "B09VLHR4JC",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/703",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "T7 Shield 2 TB",
+        "Capacidade": "2 TB",
+        "Conexão": "USB 3.2 Gen 2 (10 Gb/s)",
+        "Leitura": "Sequencial até 1.050 MB/s",
+        "Gravação": "Sequencial até 1.000 MB/s",
+        "Requisitos para velocidade máxima": "Host e cabo USB 3.2 Gen 2 com UASP habilitado",
+        "Proteção": "IP65, em condições de teste",
+        "Resistência a quedas": "Até 3 m em teste controlado",
+        "Peso": "Até 98 g, conforme a capacidade",
+        "Criptografia": "AES de 256 bits em hardware",
+        "Temperatura de operação": "0 °C a 60 °C"
+      },
+      "evidencia": "A página da Samsung Brasil e a ficha Rev. 2.0, p. 3, distinguem o T7 Shield 2 TB do T7 convencional e confirmam a escrita máxima de 1.000 MB/s. IP65 não significa resistência a imersão.",
+      "pendencias": "Confirmar cor e sufixo do SKU da oferta. A página MU-PE2T0S/WW e a ficha da série trazem 59 × 88 × 13 mm. O manual em inglês v1.1, p. 25, traz 57 × 86 × 12,5 mm. Medidas e garantia regional retidas.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/memory-storage/portable-ssd/t7-shield-3-84tb-black-external-storage-nvme-1050-mb-s-mu-pe2t0s-ww/",
+        "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_Portable_SSD_T7_Shield_Datasheet_Rev.2.0.pdf#page=3",
+        "https://download.semiconductor.samsung.com/resources/user-manual/Samsung_Portable_SSD_T7_Shield_User_Manual_Portuguese_ver_1_1.pdf#page=26",
+        "https://download.semiconductor.samsung.com/resources/user-manual/Samsung_Portable_SSD_T7_Shield_User_Manual_English_ver_1_1_10129203010946.pdf#page=25"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 702,
+      "nome": "Samsung T7 Shield 1TB",
+      "asinReferencia": "B09VLK9W3S",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/702",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "T7 Shield 1 TB",
+        "Capacidade": "1 TB",
+        "Conexão": "USB 3.2 Gen 2 (10 Gb/s)",
+        "Leitura": "Sequencial até 1.050 MB/s",
+        "Gravação": "Sequencial até 1.000 MB/s",
+        "Requisitos para velocidade máxima": "Host e cabo USB 3.2 Gen 2 com UASP habilitado",
+        "Proteção": "IP65, em condições de teste",
+        "Resistência a quedas": "Até 3 m em teste controlado",
+        "Peso": "Até 98 g, conforme a capacidade",
+        "Criptografia": "AES de 256 bits em hardware",
+        "Temperatura de operação": "0 °C a 60 °C"
+      },
+      "evidencia": "A página da Samsung Brasil e a ficha Rev. 2.0, p. 3, distinguem o T7 Shield 1 TB do T7 convencional e confirmam a escrita máxima de 1.000 MB/s. IP65 não significa resistência a imersão.",
+      "pendencias": "Confirmar cor e sufixo do SKU da oferta. A página MU-PE1T0S/WW e a ficha da série trazem 59 × 88 × 13 mm. O manual em inglês v1.1, p. 25, traz 57 × 86 × 12,5 mm. Medidas e garantia regional retidas.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/memory-storage/portable-ssd/t7-shield-1tb-black-external-storage-nvme-1050-mb-s-mu-pe1t0s-ww/",
+        "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_Portable_SSD_T7_Shield_Datasheet_Rev.2.0.pdf#page=3",
+        "https://download.semiconductor.samsung.com/resources/user-manual/Samsung_Portable_SSD_T7_Shield_User_Manual_Portuguese_ver_1_1.pdf#page=26",
+        "https://download.semiconductor.samsung.com/resources/user-manual/Samsung_Portable_SSD_T7_Shield_User_Manual_English_ver_1_1_10129203010946.pdf#page=25"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 701,
+      "nome": "Elgato Stream Deck + XL",
+      "asinReferencia": "B0G7Y65YT9",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/701",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "Stream Deck + XL",
+        "Comandos": "36 teclas LCD, 6 seletores de 360° com clique e faixa LCD tátil de 161 × 14 mm (1.200 × 100 pixels)",
+        "Conexão": "USB-C 3.0",
+        "Compatibilidade": "Windows e macOS",
+        "Dimensões": "205 × 147 × 175 mm",
+        "Suporte": "Integrado",
+        "Peso": "1.085 g",
+        "Cabo": "USB-C para USB-C de 1,5 m"
+      },
+      "evidencia": "O artigo 44835542537617 e a página 10GBX9901 identificam o + XL. O XL do ID 699 tem 32 teclas.",
+      "pendencias": "Conferir código da oferta. Os dados de corrente, tensão e potência publicados no suporte são inconsistentes. Não atribuir potência nem compatibilidade com acessórios do modelo + menor.",
+      "referencias_oficiais": [
+        "https://help.elgato.com/hc/pt-br/articles/44835542537617-Elgato-Stream-Deck-XL-Especifica%C3%A7%C3%B5es-T%C3%A9cnicas",
+        "https://www.elgato.com/us/en/p/stream-deck-plus-xl"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 700,
+      "nome": "Elgato Stream Deck Pedal",
+      "asinReferencia": "B09PRMCTGB",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/700",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "Stream Deck Pedal",
+        "Comandos": "3 pedais programáveis com tensão ajustável, 4 molas leves, 4 médias, 4 firmes e 2 limitadores",
+        "Conexão": "USB 2.0",
+        "Compatibilidade": "Windows e macOS",
+        "Dimensões": "244 × 175 × 49 mm (base e altura)",
+        "Suporte": "Base de chão com pés antiderrapantes"
+      },
+      "evidencia": "O suporte e a página do produto coincidem na interface, nos pedais, nas molas e nas medidas, com as duas dimensões da base em ordem inversa.",
+      "pendencias": "O suporte informa 930 g e cabo USB-C para USB-A. A página do SKU 10GBF9901 indica 960 g e cabo USB-C para USB-C de 2,5 m. Confirmar revisão e versões mínimas do sistema antes de especificar peso ou cabo.",
+      "referencias_oficiais": [
+        "https://help.elgato.com/hc/pt-br/articles/4422763341581-Elgato-Stream-Deck-Pedal-Especifica%C3%A7%C3%B5es-T%C3%A9cnicas",
+        "https://www.elgato.com/us/en/p/stream-deck-pedal"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 699,
+      "nome": "Elgato Stream Deck XL",
+      "asinReferencia": "B07RL8H55Z",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/699",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "Stream Deck XL",
+        "Comandos": "32 teclas LCD personalizáveis",
+        "Conexão": "USB",
+        "Compatibilidade": "Windows e macOS",
+        "Dimensões": "182 × 112 × 34 mm sem suporte",
+        "Suporte": "Magnético",
+        "Peso": "410 g sem suporte ou 690 g com suporte",
+        "Cabo": "1,5 m na edição atual"
+      },
+      "evidencia": "O artigo 18170516758157 e a página do XL identificam o modelo de 32 teclas, sem os seis seletores do + XL. A comparação da fabricante diferencia peso com e sem suporte.",
+      "pendencias": "Suporte indica USB 3.0 e página comercial USB 2.0. Cabo USB-C para USB-A em lotes antigos e USB-C para USB-C em novos. Confirmar revisão e sistema mínimo.",
+      "referencias_oficiais": [
+        "https://help.elgato.com/hc/pt-br/articles/18170516758157-Elgato-Stream-Deck-XL-Especifica%C3%A7%C3%B5es-T%C3%A9cnicas",
+        "https://www.elgato.com/us/en/p/stream-deck-xl"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 698,
+      "nome": "Elgato Stream Deck MK.2",
+      "asinReferencia": "B09738CV2G",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/698",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "Stream Deck MK.2",
+        "Comandos": "15 teclas LCD personalizáveis",
+        "Conexão": "USB 2.0",
+        "Compatibilidade": "Windows e macOS",
+        "Dimensões": "118 × 84 × 25 mm sem suporte",
+        "Suporte": "De mesa",
+        "Peso": "145 g sem suporte ou 270 g com suporte",
+        "Cabo": "1,5 m na edição atual"
+      },
+      "evidencia": "O suporte 18208816152333 e a página do MK.2 confirmam interface e medidas com as condições de pesagem.",
+      "pendencias": "Confirmar revisão do kit, cor e versão do aplicativo. A marca informa mudança de cabo USB-C para USB-A para um cabo com duas pontas USB-C.",
+      "referencias_oficiais": [
+        "https://help.elgato.com/hc/pt-br/articles/18208816152333-Elgato-Stream-Deck-MK-2-Especifica%C3%A7%C3%B5es-T%C3%A9cnicas",
+        "https://www.elgato.com/us/en/p/stream-deck"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 697,
+      "nome": "Elgato Stream Deck Mini",
+      "asinReferencia": "B07DYRS1WH",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/697",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "Stream Deck Mini",
+        "Comandos": "6 teclas LCD personalizáveis",
+        "Conexão": "USB 2.0",
+        "Compatibilidade": "Windows e macOS",
+        "Dimensões": "84 × 60 × 58 mm",
+        "Suporte": "Integrado",
+        "Peso": "160 g",
+        "Cabo": "Integrado de 1,5 m"
+      },
+      "evidencia": "As dimensões e o peso da seção técnica do produto coincidem com os campos específicos do artigo 10836894087309.",
+      "pendencias": "O suporte inglês registra a troca de USB-A para USB-C em 2026. Confirmar revisão. O segundo conjunto 140 × 138 × 110 mm não está definido como dimensões da unidade. Requisitos de sistema dependem da versão.",
+      "referencias_oficiais": [
+        "https://help.elgato.com/hc/pt-br/articles/10836894087309-Elgato-Stream-Deck-Mini-Especifica%C3%A7%C3%B5es-T%C3%A9cnicas",
+        "https://help.elgato.com/hc/en-us/articles/10836894087309-Elgato-Stream-Deck-Mini-Technical-Specifications",
+        "https://www.elgato.com/us/en/p/stream-deck-mini"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 696,
+      "nome": "Elgato Stream Deck Neo",
+      "asinReferencia": "B0CVY4566H",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/696",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "Stream Deck Neo",
+        "Comandos": "8 teclas LCD personalizáveis, 2 pontos táteis e barra de informações configurável",
+        "Conexão": "USB-C 2.0",
+        "Compatibilidade": "Windows e macOS",
+        "Dimensões": "107 × 26 × 78 mm",
+        "Suporte": "Ajustável em três posições",
+        "Peso": "210 g",
+        "Cabo": "Fixo, trançado, de 90 cm"
+      },
+      "evidencia": "O suporte 25920614901261 e a página do Neo distinguem as oito teclas dos dois sensores de toque.",
+      "pendencias": "Cor e código da oferta não constam da ficha. Há diferentes requisitos de sistema entre a página comercial e o suporte.",
+      "referencias_oficiais": [
+        "https://help.elgato.com/hc/pt-br/articles/25920614901261-Elgato-Stream-Deck-Neo-Especifica%C3%A7%C3%B5es-T%C3%A9cnicas",
+        "https://www.elgato.com/us/en/p/stream-deck-neo"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 689,
+      "nome": "Amazon Echo Show 15 (1ª geração)",
+      "asinReferencia": "B0BHXB4LQS",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/689",
+      "loteOrigem": "029",
+      "estado": "proposta_focal_pendente_de_previa",
+      "campo_proposto": "Tela: 15,6″ Full HD",
+      "dados_para_conferencia": {
+        "Modelo": "Echo Show 15 (1ª geração, 2021)",
+        "Tela": "15,6″ Full HD (1.920 × 1.080), sensível ao toque",
+        "Conexão": "Wi-Fi de banda dupla 802.11a/b/g/n/ac e Bluetooth 5.0",
+        "Câmera frontal": "5 MP",
+        "Áudio": "2 alto-falantes de faixa completa de 1,6″",
+        "Privacidade": "Tampa física da câmera e botão de microfones e câmera",
+        "Casa inteligente": "Compatível com Matter",
+        "Memória RAM": "3 GB",
+        "Armazenamento": "16 GB eMMC totais",
+        "Processador": "Amlogic PopcornA (Pop1), SoC principal",
+        "Microfones": "6"
+      },
+      "evidencia": "O quadro AEOHY de 2021 inclui o mercado brasileiro. A Amazon confirma tela de 15,6″ Full HD e câmera de 5 MP também no lançamento.",
+      "pendencias": "Confirmar primeira geração da oferta e acessórios. O processador neural AZ2 mencionado no lançamento não substitui o SoC da ficha. Não atribuir Wi-Fi 6E, Zigbee ou roteador de borda Thread com base na edição de 2024.",
+      "referencias_oficiais": [
+        "https://developer.amazon.com/docs/device-specs/device-specifications-echo-show?v=echoshow2021",
+        "https://press.aboutamazon.com/2021/9/amazon-introduces-echo-show-15-to-help-keep-families-organized-connected-and-entertained",
+        "https://www.developer.amazon.com/docs/device-specs/device-specifications-echo-show?v=echoshow2021",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 688,
+      "nome": "Amazon Echo Show 8 (3ª geração)",
+      "asinReferencia": "B0BLS36SHC",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/688",
+      "loteOrigem": "029",
+      "estado": "proposta_focal_pendente_de_previa",
+      "campo_proposto": "Tela: 8″ HD",
+      "dados_para_conferencia": {
+        "Modelo": "Echo Show 8 (3ª geração)",
+        "Tela": "8″ HD, sensível ao toque",
+        "Conexão": "Wi-Fi e Bluetooth",
+        "Câmera frontal": "13 MP, centralizada, com enquadramento automático",
+        "Áudio": "Áudio espacial com adaptação ao ambiente",
+        "Privacidade": "Tampa manual da câmera e botão do microfone",
+        "Casa inteligente": "Hub com Matter, Thread e Zigbee"
+      },
+      "evidencia": "Amazon Brasil identifica a terceira geração e a tela HD de 8″. A configuração oficial confirma Wi-Fi.",
+      "pendencias": "A tabela genérica de resolução do Echo Show 8 não discrimina a geração. Confirmar pixels, processador, RAM, armazenamento, microfones, versão do Wi-Fi e cor. Não copiar a tela de 8,7″.",
+      "referencias_oficiais": [
+        "https://www.aboutamazon.com.br/noticias/dispositivos/echo-show-8-novo-design-audio-espacial-e-um-hub-de-casa-inteligente-integrado",
+        "https://digprjsurvey.amazon.co.uk/csad/help/node/Tg5QWRNDN7gW3Q968N",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/zigbee-support",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 687,
+      "nome": "Amazon Echo Studio (2025)",
+      "asinReferencia": "B0DXNFVJ9H",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/687",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "Echo Studio (2ª geração, 2025)",
+        "Conexão": "Wi-Fi",
+        "Processador": "Amazon AZ3 Pro",
+        "Áudio": "Áudio espacial com Dolby Atmos",
+        "Alto-falantes": "1 woofer de alta excursão e 3 alto-falantes de faixa completa",
+        "Casa inteligente": "Hub com Matter, Thread e Zigbee",
+        "Privacidade": "Botão de microfone"
+      },
+      "evidencia": "O lançamento brasileiro nomeia a segunda geração. O guia de 2025 confirma a conexão.",
+      "pendencias": "Confirmar cor, revisão, potência de áudio, versão do Wi-Fi, medidas e massa. Não inferir o adaptador nacional pela documentação britânica. Único alto-falante inteligente do lote, sem par do mesmo tipo.",
+      "referencias_oficiais": [
+        "https://www.aboutamazon.com.br/noticias/dispositivos/novo-amazon-echo-studio-com-alexa-chega-ao-brasil-oferecendo-experiencia-premium-em-audio-e-design-iconico",
+        "https://digprjsurvey.amazon.co.uk/csad/help/node/TKENUr2vVfnF3uteo0",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/zigbee-support",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 686,
+      "nome": "Amazon Echo Show 15 (2ª geração)",
+      "asinReferencia": "B0C7XPTW5K",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/686",
+      "loteOrigem": "029",
+      "estado": "proposta_focal_pendente_de_previa",
+      "campo_proposto": "Conexão: Wi-Fi 6E",
+      "dados_para_conferencia": {
+        "Modelo": "Echo Show 15 (2ª geração, 2024)",
+        "Tela": "15,6″ Full HD (1.920 × 1.080), sensível ao toque",
+        "Conexão": "Wi-Fi 6E",
+        "Câmera frontal": "13 MP, campo diagonal de 124° e enquadramento automático",
+        "Áudio": "2 woofers de 2″ e 2 tweeters de 0,6″",
+        "Privacidade": "Tampa física da câmera e botão de microfones e câmera",
+        "Casa inteligente": "Hub com Matter, Thread e Zigbee",
+        "Memória RAM": "3 GB",
+        "Armazenamento": "16 GB eMMC totais",
+        "Processador": "Amlogic PopcornA (Pop1), SoC principal",
+        "Microfones": "4"
+      },
+      "evidencia": "A tabela AEOCY inclui o mercado brasileiro. A apresentação nacional confirma Wi-Fi 6E para o novo Echo Show 15.",
+      "pendencias": "Confirmar edição de 2024, acessórios da oferta, espaço livre e versão Bluetooth. Não transpor dados do Echo Show 21.",
+      "referencias_oficiais": [
+        "https://www.developer.amazon.com/docs/device-specs/device-specifications-echo-show?v=echoshow_15_2024",
+        "https://www.aboutamazon.com.br/noticias/dispositivos/amazon-apresenta-o-novo-echo-show-15",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/zigbee-support",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 685,
+      "nome": "Amazon Echo Show 11",
+      "asinReferencia": "B0DYC5S7DK",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/685",
+      "loteOrigem": "029",
+      "estado": "proposta_focal_pendente_de_previa",
+      "campo_proposto": "Conexão: Wi-Fi",
+      "dados_para_conferencia": {
+        "Modelo": "Echo Show 11 (2025)",
+        "Tela": "11″ Full HD, sensível ao toque",
+        "Conexão": "Wi-Fi",
+        "Câmera frontal": "13 MP",
+        "Áudio": "Alto-falantes estéreo frontais e woofer para áudio espacial",
+        "Privacidade": "Botão para microfones e câmera",
+        "Casa inteligente": "Hub com Matter, Thread e Zigbee",
+        "Processador": "Amazon AZ3 Pro"
+      },
+      "evidencia": "A Amazon Brasil distingue o Echo Show 11 (2025) no lançamento de 12/11/2025. O guia do modelo 2025 confirma conexão Wi-Fi e câmera de 13 MP. A Amazon Índia especifica 11″ Full HD.",
+      "pendencias": "Revalidar variante brasileira. Não inferir resolução em pixels, versão Wi-Fi, RAM, armazenamento, número de microfones ou acessórios regionais. Suporte ajustável opcional no Brasil.",
+      "referencias_oficiais": [
+        "https://www.aboutamazon.com.br/noticias/dispositivos/alexa-ganha-novos-dispositivos-no-brasil-amazon-lanca-echo-show-8-e-echo-show-11-com-design-revolucionario-e-audio-premium",
+        "https://digprjsurvey.amazon.co.uk/csad/help/node/TWt5KgH2NryrpzptJZ",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/zigbee-support",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support",
+        "https://www.aboutamazon.in/news/devices/amazon-echo-show-11-echo-show-8-launch-india"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 684,
+      "nome": "Amazon Echo Show 8 (4ª geração)",
+      "asinReferencia": "B0DYC2GV1Z",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/684",
+      "loteOrigem": "029",
+      "estado": "proposta_focal_pendente_de_previa",
+      "campo_proposto": "Conexão: Wi-Fi",
+      "dados_para_conferencia": {
+        "Modelo": "Echo Show 8 (4ª geração, 2025)",
+        "Tela": "8,7″ HD, sensível ao toque",
+        "Conexão": "Wi-Fi",
+        "Câmera frontal": "13 MP",
+        "Áudio": "Alto-falantes estéreo frontais e woofer para áudio espacial",
+        "Privacidade": "Botão para microfones e câmera",
+        "Casa inteligente": "Hub com Matter, Thread e Zigbee",
+        "Processador": "Amazon AZ3 Pro"
+      },
+      "evidencia": "A Amazon Brasil distingue o Echo Show 8 (4ª geração, 2025) no lançamento de 12/11/2025. O guia do modelo 2025 confirma conexão Wi-Fi e câmera de 13 MP. A Amazon Índia especifica 8,7″ HD.",
+      "pendencias": "Revalidar variante brasileira. Não inferir resolução em pixels, versão Wi-Fi, RAM, armazenamento, número de microfones ou acessórios regionais. Suporte ajustável opcional no Brasil.",
+      "referencias_oficiais": [
+        "https://www.aboutamazon.com.br/noticias/dispositivos/alexa-ganha-novos-dispositivos-no-brasil-amazon-lanca-echo-show-8-e-echo-show-11-com-design-revolucionario-e-audio-premium",
+        "https://digprjsurvey.amazon.co.uk/csad/help/node/T57xOIjRG5FLoczPDn?theme=light",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/zigbee-support",
+        "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support",
+        "https://www.aboutamazon.in/news/devices/amazon-echo-show-11-echo-show-8-launch-india"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 683,
+      "nome": "PowerA FUSION Pro 2",
+      "asinReferencia": "B08XXWJ787",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/683",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "FUSION Pro 2 com fio para Xbox",
+        "Compatibilidade": "Xbox Series X|S, Xbox One e PC com Windows",
+        "Conexão": "USB com fio, cabo USB-C trançado de 3 m",
+        "Comandos adicionais": "4 alavancas programáveis no Pro Pack",
+        "Analógicos": "ALPS com ponteiras intercambiáveis",
+        "Gatilhos": "Travas em 3 posições e impulso magnético",
+        "Áudio": "Conector de 3,5 mm para headset",
+        "Vibração": "Dois motores",
+        "Controle de áudio": "Ajuste de volume e silenciamento do microfone",
+        "Aplicativo": "PowerA Gamer HQ para atualização de firmware"
+      },
+      "evidencia": "A PowerA detalha o 1516954-01 e o manual confirma a conexão USB-C e o controle de áudio. A linha com fio para Series X|S é compatível com Windows.",
+      "pendencias": "Não definir versão do Windows, dimensões, massa, mecanismos dos botões, formato do direcional ou RGB sem comprovação individual. Conferir SKU e kit.",
+      "referencias_oficiais": [
+        "https://www.powera.com/p/fusion/controllers/wired/fusion-pro-2-wired-controller-for-xbox/",
+        "https://www.powera.com/siteassets/user-manuals/fusion/1516954-01_xbx-fusion-pro2-controller_manual-2022_1650641193.pdf#page=8",
+        "https://www.powera.com/c/xbox/xbox-series-xs/controllers/wired/",
+        "https://www.powera.com/product-support/xbox-pc-support/wired-controllers-xbox/fusion-pro-2/"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 682,
+      "nome": "PowerA FUSION Pro 4",
+      "asinReferencia": "B0D8T82K5C",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/682",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "FUSION Pro 4 com fio para Xbox",
+        "Compatibilidade": "Xbox Series X|S, Xbox One e Windows 10/11",
+        "Conexão": "USB com fio, cabo USB-C trançado de 3 m",
+        "Comandos adicionais": "4 botões programáveis",
+        "Analógicos": "Efeito Hall e Quick-Twist com 3 alturas",
+        "Gatilhos": "Travas em 3 posições e gatilhos de impulso",
+        "Áudio": "Conector de 3,5 mm para headset",
+        "Vibração": "Dois motores",
+        "Controle de áudio": "Ajuste de volume e silenciamento do microfone",
+        "Aplicativo": "PowerA Gamer HQ",
+        "Peso": "290 g",
+        "Dimensões": "155,9 × 107 × 60,6 mm (C × L × A)"
+      },
+      "evidencia": "A ficha do XBGP0325-01 indica 0,29 kg e 15,59 × 10,7 × 6,06 cm. Os sensores Hall dos analógicos diferenciam esta versão do Pro 2.",
+      "pendencias": "Vincular o SKU à oferta antes de aplicar massa e dimensões. Confirmar mecanismo dos botões, formato do direcional, iluminação e kit. LED de estado não comprova RGB.",
+      "referencias_oficiais": [
+        "https://www.powera.com/p/xbox/xbox-series-xs/controllers/wired/fusion-pro-4-wired-controller-for-xbox-xbgp0325-01/",
+        "https://www.powera.com/siteassets/user-manuals/fusion/xbgp0325-01_xbx_fusion_pro4_um_v1_en_1726615352.pdf#page=9"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 681,
+      "nome": "Razer Wolverine V2",
+      "asinReferencia": "B09C13DWYL",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/681",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "Wolverine V2",
+        "Compatibilidade": "Xbox Series X|S, Xbox One e PC com Windows 10 ou superior",
+        "Conexão": "USB com fio, cabo fixo",
+        "Comandos adicionais": "2 superiores",
+        "Analógicos": "Sem personalização física",
+        "Gatilhos": "Limitadores de curso",
+        "Áudio": "Conector de 3,5 mm para headset",
+        "Botões de ação": "Razer táteis e mecânicos",
+        "Direcional circular": "Não",
+        "Iluminação Razer Chroma RGB": "Não",
+        "Aplicativo": "Razer Controller Setup for Xbox",
+        "Controle de áudio": "Volume e balanço entre jogo e conversa"
+      },
+      "evidencia": "A coluna V2 na tabela da Razer Brasil confirma cabo fixo e dois comandos. A FAQ informa Windows 10 ou superior.",
+      "pendencias": "A variante preta 5552543900 tem cabo de 3 m, aproximadamente 274 g e 161,5 × 105,8 × 65 mm. Confirmar SKU e cor antes de atribuir as medidas. Vibração pendente.",
+      "referencias_oficiais": [
+        "https://www.razer.com/br-pt/console-controllers/razer-wolverine-v2",
+        "https://www.razer.com/br-pt/console-controllers/razer-wolverine-v2/5552543900?specs=1",
+        "https://dl.razerzone.com/master-guides/RazerControllerSetupForXbox/WolverineV2/WolverineV2-zh-CN.pdf#page=9"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 680,
+      "nome": "Razer Wolverine V2 Chroma",
+      "asinReferencia": "B09CKFSRK7",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/680",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "Wolverine V2 Chroma",
+        "Compatibilidade": "Xbox Series X|S, Xbox One e PC com Windows",
+        "Conexão": "USB com fio, cabo removível USB-C para USB-A",
+        "Comandos adicionais": "2 superiores e 4 traseiros",
+        "Analógicos": "Ponteiras intercambiáveis",
+        "Gatilhos": "Limitadores de curso",
+        "Áudio": "Conector de 3,5 mm para headset",
+        "Botões de ação": "Razer táteis e mecânicos",
+        "Direcional circular": "Sim",
+        "Iluminação Razer Chroma RGB": "Sim",
+        "Aplicativo": "Razer Controller Setup for Xbox",
+        "Controle de áudio": "Botão de configuração de áudio"
+      },
+      "evidencia": "O comparativo da Razer Brasil e o guia em português do Chroma, pp. 4 e 8, identificam os comandos M1–M6, a conexão e a porta de 3,5 mm.",
+      "pendencias": "Verificar cor, Windows mínimo, peso, dimensões, comprimento de cabo, vibração e funções do controle de áudio. Não usar o V2 Pro.",
+      "referencias_oficiais": [
+        "https://www.razer.com/br-pt/console-controllers/razer-wolverine-v2",
+        "https://dl.razerzone.com/master-guides/RazerControllerSetupForXbox/WolverineV2Chroma/WolverineV2Chroma-pt-BR.pdf#page=4",
+        "https://dl.razerzone.com/master-guides/RazerControllerSetupForXbox/WolverineV2Chroma/WolverineV2Chroma-pt-BR.pdf#page=8"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 679,
+      "nome": "Xbox Elite Series 2 Core",
+      "asinReferencia": "B0B789CGGQ",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/679",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "Xbox Elite Wireless Controller Series 2 – Core",
+        "Compatibilidade": "Xbox Series X|S, Xbox One, PC com Windows e dispositivos Android e iOS compatíveis",
+        "Conexão": "Xbox Wireless, Bluetooth e USB-C com fio",
+        "Comandos adicionais": "Compatível com 4 alavancas, vendidas à parte no kit Core",
+        "Analógicos": "Tensão ajustável em 3 níveis",
+        "Gatilhos": "Travas para reduzir o curso",
+        "Áudio": "Conector de 3,5 mm para headset",
+        "Bateria": "Interna recarregável",
+        "Autonomia": "Até 40 h por carga, conforme o uso",
+        "Perfis": "Até 3 personalizados e 1 padrão",
+        "Aplicativo": "Acessórios Xbox",
+        "Acessórios do kit padrão": "Cabo USB-C e ferramenta de ajuste dos analógicos"
+      },
+      "evidencia": "A Microsoft separa o pacote completo, vendido à parte, dos itens do Core. A ficha em inglês especifica conector de 3,5 mm, sem afirmar que o fone acompanha.",
+      "pendencias": "Conferir se a oferta é o kit Core básico e confirmar cor e dimensões. Os 345 g (±15 g) se referem à configuração com quatro alavancas, direcional facetado e analógicos padrão. A compatibilidade de algumas funções depende da plataforma.",
+      "referencias_oficiais": [
+        "https://www.xbox.com/pt-BR/accessories/controllers/xbox-elite-wireless-controller-series-2-core",
+        "https://www.xbox.com/en-US/accessories/controllers/xbox-elite-wireless-controller-series-2-core",
+        "https://www.microsoft.com/en-us/p/xbox-elite-2-core/91clrv3tfh04"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    },
+    {
+      "id": 678,
+      "nome": "Xbox Elite Wireless Controller Series 2",
+      "asinReferencia": "B07SFKTLZM",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/678",
+      "loteOrigem": "029",
+      "estado": "pesquisa_pendente_de_validacao",
+      "campo_proposto": null,
+      "dados_para_conferencia": {
+        "Modelo": "Xbox Elite Wireless Controller Series 2",
+        "Compatibilidade": "Xbox Series X|S, Xbox One, PC com Windows e dispositivos Android e iOS compatíveis",
+        "Conexão": "Xbox Wireless, Bluetooth e USB-C com fio",
+        "Comandos adicionais": "4 alavancas intercambiáveis no kit padrão",
+        "Analógicos": "Tensão ajustável em 3 níveis",
+        "Gatilhos": "Travas para reduzir o curso",
+        "Áudio": "Conector de 3,5 mm para headset",
+        "Bateria": "Interna recarregável",
+        "Autonomia": "Até 40 h por carga, conforme o uso",
+        "Perfis": "Até 3 personalizados e 1 padrão",
+        "Aplicativo": "Acessórios Xbox",
+        "Acessórios do kit padrão": "Cabo USB-C, ferramenta de ajuste, base de carregamento, estojo, 4 alavancas, 4 ponteiras extras e direcional adicional"
+      },
+      "evidencia": "As listas Xbox e Xbox Wire distinguem a caixa do Series 2 completo da edição Core.",
+      "pendencias": "Conferir se a oferta é o kit completo padrão e confirmar cor e dimensões. Os 345 g (±15 g) se referem à configuração com quatro alavancas, direcional facetado e analógicos padrão. A compatibilidade de algumas funções depende da plataforma.",
+      "referencias_oficiais": [
+        "https://www.xbox.com/en-US/accessories/controllers/elite-wireless-controller-series-2",
+        "https://news.xbox.com/pt-br/2022/09/07/xbox-elite-series-2-esta-evoluindo-com-mais-maneiras-para-voce-jogar-como-um-profissional/"
+      ],
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false
+    }
+  ],
+  "proximos": [
+    "Conferir branch, API, acesso ao Edge e fila dos lotes 010–020, inclusive revalidações de 025–027. Priorizar as propostas anteriores com variante comprovada e comparar o ID 825 com par adequado.",
+    "Para 029, validar as cinco ofertas Echo Show antes de usar o arquivo focal. Preservar backup atual, verificar prévia, aplicar só itens prontos e conferir resultado por ID, leitura administrativa, API, ficha pública, comparador, preço e links. As divergências do relatório permanecem em aberto.",
+    "Sem acesso ao painel, selecionar até 20 inéditos a partir do ID 677, excluindo os três conjuntos documentados. Não contar pesquisa ou prévia como gravação."
+  ]
+}
