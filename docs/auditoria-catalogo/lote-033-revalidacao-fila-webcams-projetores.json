@@ -1,0 +1,1547 @@
+{
+  "lote": "033",
+  "data": "2026-12-27",
+  "estado": "pesquisa_e_revalidacao_documental_sem_previa_ou_gravacao",
+  "base_conferida": {
+    "commit": "5e9b676972fd7149f35b039914149b2dc55e309f",
+    "arquivo": "lote-032-conferencia-producao-playstation-microfones-webcams.json",
+    "referencia_anterior": "ec703e0e6215cb1201bee31c2eb480be47c008fa",
+    "controle": "O registro inicial de 64 produtos verificados foi sucedido por nove confirmações em 025-B e 14 em 032. A base de 032 contém 87 verificados, 825 gravado sem par e 200 pesquisados sem gravação. Todos os 288 IDs distintos continuavam no catálogo. As 15 revalidações já pertenciam aos 200. Somar apenas os cinco inéditos.",
+    "ids_ineditos": [
+      617,
+      616,
+      615,
+      614,
+      613
+    ]
+  },
+  "fila_010_020": {
+    "total": 55,
+    "verificados_antes": 9,
+    "gravados_sem_par": [
+      825
+    ],
+    "rascunhos_anteriores_para_revalidar": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "pendentes_sem_envio": [
+      1041,
+      1035,
+      1034,
+      1033,
+      1042,
+      1040,
+      942,
+      941,
+      827,
+      826,
+      819,
+      818,
+      814,
+      812,
+      811,
+      809,
+      808,
+      806,
+      805,
+      804,
+      803,
+      802,
+      800,
+      799,
+      796,
+      794,
+      792,
+      791,
+      790,
+      789
+    ],
+    "controle": "Das 55 pesquisas, nove já verificadas e uma gravada sem par. Das 45 sem gravação, 15 foram revalidadas documentalmente nesta etapa e 30 aguardam revisão complementar. As 15 estão em rascunhos_anteriores_para_revalidar, com origem nos arquivos de propostas 026 e 027. Das 15, 14 constam no arquivo de prévia 033 e a 815 ficou retida. Os cinco inéditos de 033 ficam fora dessas 55.",
+    "revalidados_sem_envio": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "sem_gravacao": 45,
+    "retidos_na_revalidacao": [
+      815
+    ]
+  },
+  "publicacao": {
+    "auditoria": {
+      "pr": 8,
+      "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/7MuR555txuL1WuebDpc6LTJ2og8b"
+    },
+    "importacao": {
+      "commit": "c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/J5xDxAHvChwymjARJFVCEJGGJkvA"
+    },
+    "alcance": "O GitHub registra o PR 8 integrado e status success no projeto Vercel – guia-tech para a auditoria e a importação. Há falhas em três contextos de outros projetos. O registro 032 contém a confirmação funcional de uso do formulário em produção. A conexão desta etapa não permitiu inspecionar o formulário novamente."
+  },
+  "acesso": {
+    "url": "https://guia-tech.vercel.app/admin/produtos/auditoria/lote",
+    "estado": "O conector do Edge respondeu com erro -32001, ferramenta browser.js indisponível antes da listagem de abas. As tentativas não chegaram ao login. Permissão prévia mantida, validade da sessão não determinada. Nenhuma aba existente ou edição não salva foi manipulada.",
+    "previa_administrativa": false,
+    "gravacoes": 0,
+    "verificacoes_pos_gravacao": 0
+  },
+  "backup": {
+    "arquivo": "lote-033-backup-fila-webcams-projetores.json",
+    "commit": "5fc26a319a55d5e9a84ca065780cf59cd484fb35",
+    "fonte": "https://guia-tech.vercel.app/api/produtos",
+    "registros": 20,
+    "linhas": 126,
+    "controle_lote": [
+      5768,
+      2143697913
+    ],
+    "controle_prioridade": [
+      4686,
+      1120932871
+    ],
+    "validacao": "As 15 fichas anteriores e respectivos nomes conferem literalmente com as propostas 026 e 027. As duas leituras públicas de 27/12 foram retomadas nesta etapa. Os 20 registros estavam estáveis entre as leituras. O backup representa essa leitura. Relê-lo e confrontar com a API e o painel antes de qualquer gravação futura."
+  },
+  "propostas": {
+    "arquivo": "lote-033-propostas-para-previa.json",
+    "commit": "ec3311d43ec65a1740ca6f65ffe1624325cbc881",
+    "ids": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801,
+      616,
+      614
+    ],
+    "retidos": [
+      815,
+      617,
+      615,
+      613
+    ],
+    "linhas_anteriores": 106,
+    "linhas_propostas": 315,
+    "linhas_adicionais": 209,
+    "previa": "Não executada. São 16 candidatas para conferência. A presença no arquivo não autoriza envio sem validação atual da identidade, dos dados e da prévia por ID.",
+    "resultado": "Nenhum envio administrativo. Não usar os rascunhos antigos para substituir a retenção do ID 815.",
+    "controle_json": [
+      19574,
+      3117307834
+    ]
+  },
+  "releitura_final": null,
+  "controle_comercial": {
+    "escopo": "Antes de qualquer intervenção. Duas leituras públicas com os mesmos 1.024 IDs. Conferidas 20 páginas com a API, campos técnicos, marca, nome, preço e destinos das ofertas. Não foram incluídos preços nem destinos de compra nos arquivos para prévia.",
+    "paginas": 20,
+    "destinos_amazon": 20,
+    "ids_com_shopee": [
+      615,
+      614
+    ],
+    "alteracoes_de_preco_ou_link": 0,
+    "exclusoes": 0,
+    "controle_pos_gravacao": null
+  },
+  "comparacoes_antes": [
+    {
+      "ids": [
+        797,
+        795,
+        793
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=797,795,793",
+      "linhas": 6,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        815,
+        801
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=815,801",
+      "linhas": 10,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        617,
+        616,
+        615
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=617,616,615",
+      "linhas": 6,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        614,
+        613
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=614,613",
+      "linhas": 6,
+      "lacunas_antes": [
+        [
+          614,
+          "Recursos anunciados"
+        ]
+      ]
+    }
+  ],
+  "comparacoes_producao": [],
+  "analise_comparador": {
+    "tabelas_publicas": 4,
+    "ids_distintos": 10,
+    "celulas_nao_informado": 1,
+    "tabelas_sem_celulas_em_aberto": 3,
+    "metodo": "Leitura pública anterior a gravações, com IDs das colunas, marca, categoria, preço, rótulos e valores confrontados com a API. Excluídos destaques, pontos positivos e de atenção. A única ausência nessas quatro combinações foi Recursos anunciados em 614. Tabelas com poucos atributos podem apresentar zero lacunas mesmo com fichas insuficientes.",
+    "comparacao_recusada": {
+      "url": "https://guia-tech.vercel.app/comparar?ids=822,798",
+      "ids": [
+        822,
+        798
+      ],
+      "motivo": "O site exige tipos compatíveis. Extrator de sucos e espremedor de frutas pertencem à mesma subcategoria, mas têm tipos distintos. A classificação foi preservada."
+    },
+    "sem_par_identificado": [
+      823,
+      822,
+      817,
+      816,
+      810,
+      798
+    ],
+    "com_par_fora_do_lote": [
+      821,
+      820,
+      813,
+      807
+    ],
+    "ressalvas": "815 e 801 aparecem como mixers, com usos e alimentação diferentes. Para 810, o tipo Aspirador de pó e a subcategoria Limpeza não coincidem com os aspiradores verticais 755 e 754. Na triagem por tipo, 825 continua como única panificadora. Nenhum produto externo ao lote foi incluído como nova revisão.",
+    "simulacao_documental": {
+      "metodo": "Projeção local da união dos rótulos das fichas propostas e das fichas atuais dos retidos. Marca, categoria e preço considerados comuns e Dimensões do produto agrupado com Dimensões. Cada par indica um rótulo ausente na ficha daquela coluna. Não equivale à prévia do painel ou a uma tabela publicada. O cálculo pode incluir características exclusivas de outra tecnologia.",
+      "celulas_potenciais": 75,
+      "tabelas": [
+        {
+          "ids": [
+            797,
+            795,
+            793
+          ],
+          "linhas": 32,
+          "lacunas": [
+            [
+              797,
+              "Modo Extreme Performance"
+            ],
+            [
+              797,
+              "Núcleos CUDA"
+            ],
+            [
+              797,
+              "Consumo da placa"
+            ],
+            [
+              797,
+              "HDCP"
+            ],
+            [
+              797,
+              "G-SYNC"
+            ],
+            [
+              797,
+              "Peso da placa"
+            ],
+            [
+              797,
+              "Clock base"
+            ],
+            [
+              797,
+              "Espaço ocupado"
+            ],
+            [
+              795,
+              "Clock de jogo"
+            ],
+            [
+              795,
+              "Processadores de fluxo"
+            ],
+            [
+              795,
+              "Clock base"
+            ],
+            [
+              795,
+              "Espaço ocupado"
+            ],
+            [
+              793,
+              "Modo Extreme Performance"
+            ],
+            [
+              793,
+              "Núcleos CUDA"
+            ],
+            [
+              793,
+              "Consumo da placa"
+            ],
+            [
+              793,
+              "G-SYNC"
+            ]
+          ]
+        },
+        {
+          "ids": [
+            815,
+            801
+          ],
+          "linhas": 19,
+          "lacunas": [
+            [
+              815,
+              "Modelo"
+            ],
+            [
+              815,
+              "Tensão"
+            ],
+            [
+              815,
+              "Potência"
+            ],
+            [
+              815,
+              "Capacidade"
+            ],
+            [
+              815,
+              "Capacidade do triturador"
+            ],
+            [
+              815,
+              "Acessórios"
+            ],
+            [
+              815,
+              "Lâminas"
+            ],
+            [
+              815,
+              "Desmontável"
+            ],
+            [
+              815,
+              "Garantia"
+            ]
+          ]
+        },
+        {
+          "ids": [
+            617,
+            616,
+            615
+          ],
+          "linhas": 22,
+          "lacunas": [
+            [
+              617,
+              "Modelo"
+            ],
+            [
+              617,
+              "Resolução"
+            ],
+            [
+              617,
+              "Foco"
+            ],
+            [
+              617,
+              "Campo de visão"
+            ],
+            [
+              617,
+              "Microfone"
+            ],
+            [
+              617,
+              "Conexão"
+            ],
+            [
+              617,
+              "Privacidade"
+            ],
+            [
+              617,
+              "Iluminação"
+            ],
+            [
+              617,
+              "Fixação"
+            ],
+            [
+              617,
+              "Dimensões"
+            ],
+            [
+              617,
+              "Peso do produto"
+            ],
+            [
+              617,
+              "UVC"
+            ],
+            [
+              617,
+              "Alimentação"
+            ],
+            [
+              617,
+              "Consumo médio"
+            ],
+            [
+              617,
+              "Sensor"
+            ],
+            [
+              617,
+              "Formatos de vídeo"
+            ],
+            [
+              615,
+              "Modelo"
+            ],
+            [
+              615,
+              "Resolução"
+            ],
+            [
+              615,
+              "Foco"
+            ],
+            [
+              615,
+              "Campo de visão"
+            ],
+            [
+              615,
+              "Microfone"
+            ],
+            [
+              615,
+              "Conexão"
+            ],
+            [
+              615,
+              "Privacidade"
+            ],
+            [
+              615,
+              "Iluminação"
+            ],
+            [
+              615,
+              "Fixação"
+            ],
+            [
+              615,
+              "Dimensões"
+            ],
+            [
+              615,
+              "Peso do produto"
+            ],
+            [
+              615,
+              "UVC"
+            ],
+            [
+              615,
+              "Alimentação"
+            ],
+            [
+              615,
+              "Consumo médio"
+            ],
+            [
+              615,
+              "Sensor"
+            ],
+            [
+              615,
+              "Formatos de vídeo"
+            ]
+          ]
+        },
+        {
+          "ids": [
+            614,
+            613
+          ],
+          "linhas": 24,
+          "lacunas": [
+            [
+              613,
+              "Modelo"
+            ],
+            [
+              613,
+              "Resolução nativa"
+            ],
+            [
+              613,
+              "Brilho"
+            ],
+            [
+              613,
+              "Tamanho da imagem"
+            ],
+            [
+              613,
+              "Proporção de tela"
+            ],
+            [
+              613,
+              "Contraste"
+            ],
+            [
+              613,
+              "Sistema de projeção"
+            ],
+            [
+              613,
+              "Foco"
+            ],
+            [
+              613,
+              "Correção trapezoidal"
+            ],
+            [
+              613,
+              "Wi-Fi"
+            ],
+            [
+              613,
+              "Bluetooth"
+            ],
+            [
+              613,
+              "Espelhamento de tela"
+            ],
+            [
+              613,
+              "Entradas"
+            ],
+            [
+              613,
+              "Saída de áudio"
+            ],
+            [
+              613,
+              "Alto-falantes"
+            ],
+            [
+              613,
+              "Alimentação"
+            ],
+            [
+              613,
+              "Consumo máximo"
+            ],
+            [
+              613,
+              "Dimensões"
+            ]
+          ]
+        }
+      ],
+      "orientacao": "Revalidar e coordenar propostas por categoria. Há mais atributos nos rascunhos do que nas fichas atuais. Não ocultar ausências, usar valores genéricos ou igualar núcleos CUDA a processadores de fluxo. Conferir a tabela real após cada envio."
+    }
+  },
+  "limites": "Leituras públicas do estado anterior, cópias, pesquisas e propostas não entram no total de produção. O ASIN serve para localizar a oferta. Apenas a documentação da variante exata fundamenta acréscimos. As pendências individuais registram divergências e limites. Os códigos e itens de conjuntos em dúvida ficam fora da importação.",
+  "total_lote": 20,
+  "produtos_revalidados": 15,
+  "novos_ids": 5,
+  "gravacoes": 0,
+  "operacoes_de_atualizacao_por_id_incluindo_complementos": 0,
+  "novas_verificacoes_producao": 0,
+  "catalogo_total": 1024,
+  "producao_verificada": 87,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824,
+    634,
+    633,
+    632,
+    630,
+    629,
+    628,
+    627,
+    626,
+    625,
+    624,
+    622,
+    621,
+    620,
+    619
+  ],
+  "gravados_sem_comparador": [
+    825
+  ],
+  "pesquisados_sem_gravacao": 205,
+  "ids_pesquisados_sem_gravacao": [
+    1028,
+    1023,
+    947,
+    946,
+    1041,
+    1035,
+    1034,
+    1033,
+    1042,
+    1040,
+    942,
+    941,
+    827,
+    826,
+    823,
+    822,
+    821,
+    820,
+    819,
+    818,
+    817,
+    816,
+    815,
+    814,
+    813,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    806,
+    805,
+    804,
+    803,
+    802,
+    801,
+    800,
+    799,
+    798,
+    797,
+    796,
+    795,
+    794,
+    793,
+    792,
+    791,
+    790,
+    789,
+    788,
+    787,
+    786,
+    785,
+    784,
+    783,
+    782,
+    781,
+    780,
+    779,
+    778,
+    777,
+    776,
+    775,
+    774,
+    773,
+    772,
+    771,
+    770,
+    769,
+    768,
+    767,
+    766,
+    765,
+    764,
+    763,
+    762,
+    761,
+    760,
+    759,
+    758,
+    757,
+    756,
+    755,
+    754,
+    753,
+    752,
+    751,
+    750,
+    749,
+    748,
+    747,
+    746,
+    745,
+    744,
+    743,
+    742,
+    741,
+    740,
+    739,
+    738,
+    737,
+    736,
+    735,
+    734,
+    733,
+    732,
+    731,
+    730,
+    729,
+    728,
+    727,
+    726,
+    725,
+    724,
+    723,
+    722,
+    721,
+    720,
+    719,
+    718,
+    717,
+    716,
+    715,
+    714,
+    713,
+    712,
+    711,
+    710,
+    709,
+    708,
+    707,
+    706,
+    705,
+    704,
+    703,
+    702,
+    701,
+    700,
+    699,
+    698,
+    697,
+    696,
+    689,
+    688,
+    687,
+    686,
+    685,
+    684,
+    683,
+    682,
+    681,
+    680,
+    679,
+    678,
+    677,
+    676,
+    675,
+    674,
+    673,
+    672,
+    671,
+    670,
+    669,
+    668,
+    667,
+    666,
+    665,
+    664,
+    663,
+    662,
+    661,
+    660,
+    659,
+    658,
+    657,
+    656,
+    655,
+    654,
+    653,
+    652,
+    651,
+    650,
+    649,
+    648,
+    647,
+    646,
+    645,
+    644,
+    643,
+    642,
+    641,
+    640,
+    639,
+    638,
+    637,
+    636,
+    635,
+    631,
+    623,
+    618,
+    617,
+    616,
+    615,
+    614,
+    613
+  ],
+  "total_ids_documentados_disjuntos": 293,
+  "sem_pesquisa_documentada": 731,
+  "total_restante_producao": 937,
+  "criterio": "87 IDs com conferência em produção, um gravado sem par e 205 pesquisados sem gravação. São 293 IDs documentados sem sobreposição. Restam 731 sem pesquisa registrada e 937 sem verificação completa. Nenhum dos 20 desta etapa teve verificação após gravação.",
+  "produtos": [
+    {
+      "id": 823,
+      "nome": "Torradeira tostador Electrolux 8 niveis de tostagem função descongelar reaquecer bandeja coletora migalhas botões luminosos ETS10 preto 127v",
+      "asinReferencia": "B09CC5DN5C",
+      "loteOrigem": 14,
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/823",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "A ETS10 individual de 127 V tem 800 W, oito níveis e bandeja removível. A fonte que apresenta o kit discrimina dados da torradeira de 19,1 × 28,3 × 17,1 cm (A × L × P) e 1,06 kg.",
+      "evidencia": "A ficha separa as dimensões da torradeira daquelas da cafeteira. Deixei explícitas as divergências de cor e medidas. Reconfirmar a unidade avulsa de 127 V.",
+      "pendencias": "Conferir código individual, EAN e número de aberturas. O suporte indica preto/inox e o kit menciona Granite Gray. A medida antiga reaparece nos destaques. Não usar o código do kit nem tratar as medidas antigas como embalagem por suposição.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/kit-cafeteira-e-torradeira-eletrica-electrolux-efficient--ect10-/p",
+        "https://content.electrolux.com.br/brasil/electrolux/patch/electrolux/ets10/index.html",
+        "https://cuida.electrolux.com.br/produtos/torradeira/ETS10",
+        "https://loja.electrolux.com.br/torradeira-eletrica-electrolux-efficient-ets10-/p"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 18,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": null,
+        "lacunas_observadas": null,
+        "motivo_sem_tabela": "Nenhum outro item do mesmo tipo e subcategoria localizado na triagem.",
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 822,
+      "nome": "MONDIAL Extrator de Sucos Turbo Premium Preto/Inox, 250W, Bivolt - E-10",
+      "asinReferencia": "B0764H7W59",
+      "loteOrigem": 14,
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/822",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "E-10 bivolt 127/220 V, 250 W, jarra de 1 L, dois cones, polipropileno e inox.",
+      "evidencia": "Dados de bivolt, cones, jarra, potência e massa corroborados. Não inferir seleção automática.",
+      "pendencias": "Seleção manual ou automática da tensão sem confirmação. As medidas no rascunho são as do cadastro, acompanhadas de ressalva.",
+      "referencias_oficiais": [
+        "https://parceiros.mondial.com.br/extrator-de-sucos-mondial-turbo-premium-e-10/p",
+        "https://colaborador.mondial.com.br/extrator-de-sucos-mondial-turbo-premium-e-10/p"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 19,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": null,
+        "lacunas_observadas": null,
+        "motivo_sem_tabela": "Nenhum outro item do mesmo tipo e subcategoria localizado na triagem.",
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 821,
+      "nome": "MONDIAL Liquidificador Turbo Full, 900W, 220V - L-900 FB",
+      "asinReferencia": "B07C91RQZ4",
+      "loteOrigem": 14,
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/821",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "L-900 FB de 220 V com 900 W, 5 velocidades, 2,7 L totais e 1,75 L úteis.",
+      "evidencia": "Conferidos o código FB, a versão de 220 V, os cinco níveis e as capacidades total e útil. Mantida a ressalva nas medidas.",
+      "pendencias": "A tabela indica 26 × 34,8 × 19 cm e o cadastro 40,5 × 21 × 21,5 cm (A × L × P). Confirmar produto ou embalagem e peso líquido antes de usar 2,5 kg. Alça ergonômica sem comprovação.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/liquidificador-turbo-full-mondial-preto-900w-l-900-fb-1/p"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 17,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": null,
+        "lacunas_observadas": null,
+        "motivo_sem_tabela": "Possível par externo ao lote. Não testado.",
+        "pares_candidatos_nao_testados": [
+          802
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 820,
+      "nome": "MONDIAL Fritadeira Sem Óleo Grand Family Inox - 5L, 220V, 1900W - AFN-50-BI",
+      "asinReferencia": "B08HZFC8C2",
+      "loteOrigem": 14,
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/820",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "AFN-50-BI de 220 V e 1.900 W, cesto de 5 L, até 200 °C e 60 minutos.",
+      "evidencia": "A tabela agora esclarece a tomada da AFN-50-BI. São 10 A para 220 V. Os 20 A dizem respeito à versão de 127 V.",
+      "pendencias": "Ilustração de 33 × 28,5 × 36 cm com puxador e 4,6 kg. Tabela de 36 × 36,5 × 36 cm e 5,25 kg. Não eleger peso nem presumir embalagem. Ainda falta a composição completa.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/fritadeira-sem-oleo-air-fryer-5l-mondial-preto-inox-1900w-afn-50-bi/p"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 19,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": null,
+        "lacunas_observadas": null,
+        "motivo_sem_tabela": "Possível par externo ao lote. Não testado.",
+        "pares_candidatos_nao_testados": [
+          819
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 817,
+      "nome": "Electrolux Purificador de Água Gelada Fria e Natural Elétrico Compacto Eletronico placa Filtro refil 6 meses ou 3000l Painel Touch Bivolt grafite PE12G",
+      "asinReferencia": "B08X66RQ48",
+      "loteOrigem": 15,
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/817",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "PE12G bivolt com painel sensível ao toque, reservatório de 0,8 L, água natural, fria e gelada. A fonte mais recente indica 35 × 16 × 42 cm.",
+      "evidencia": "Confirmados 0,8 L, 50/60 Hz e troca do refil. A cor na loja é cinza e o título usa grafite. A proposta mantém explícitas ambas as designações e a divergência de altura.",
+      "pendencias": "Há material anterior com altura de 34 cm e pesos de 4,3 e 4,5 kg em fontes distintas. Confirmar revisão, peso, unidade de pressão, potência e vazão. A palavra Manual também aparece nos destaques.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/pe12g-pe12g-purif-agua-pelt-bivolt/p",
+        "https://cuida.electrolux.com.br/produtos/purificador-de-agua-e-bebedouro/PE12G",
+        "https://content.electrolux.com.br/brasil/electrolux/PE12G-23/index.html"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 19,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": null,
+        "lacunas_observadas": null,
+        "motivo_sem_tabela": "Nenhum outro item do mesmo tipo e subcategoria localizado na triagem.",
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 816,
+      "nome": "Churrasqueira Elétrica Cadence Grill Menu - 127V",
+      "asinReferencia": "B07S2Z8VSC",
+      "loteOrigem": 15,
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/816",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "A Grill Menu GRL810-127 de 127 V indica 1.800 W e 9 × 51,3 × 36 cm (A × L × P). A grelha tem 41 × 24 cm.",
+      "evidencia": "O fabricante diferencia expressamente as duas tensões. Conservados 1.800 W e 127 V.",
+      "pendencias": "Não aplicar 2.000 W da outra versão. Confirmar tomada, cor, composição e consumo. Não tratar tolerâncias de temperatura como precisão garantida.",
+      "referencias_oficiais": [
+        "https://www.cadence.com.br/churrasqueira-eletrica-cadence-grill-menu/p"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 18,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": null,
+        "lacunas_observadas": null,
+        "motivo_sem_tabela": "Nenhum outro item do mesmo tipo e subcategoria localizado na triagem.",
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 815,
+      "nome": "BLACK+DECKER Mixer Multiuso Sem Fio com Haste Removível M150",
+      "asinReferencia": "B08BG687L9",
+      "loteOrigem": 15,
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/815",
+      "estado": "retido_por_identificacao_ou_variante",
+      "evidencia_anterior": "O M150-BR é um misturador portátil de bebidas e molhos de 90 g com haste removível de inox e duas pilhas AAA não inclusas.",
+      "evidencia": "O código do fabricante tem sufixo BR e a ficha atual não o identifica. A referência da fabricante mostra 90 g e duas pilhas AAA. Retido para esclarecer a variante e medidas.",
+      "pendencias": "Checar sufixo BR do M150. Preservar os eixos informados pela marca (40 mm de altura, 40 de comprimento, 230 de largura). Não generalizar inox para o corpo. Cor, rotação e potência sem confirmação. Não atribuir a capacidade de um copo de outro mixer.",
+      "referencias_oficiais": [
+        "https://eletro.blackanddecker.com.br/produto/m150-br/misturador-multiuso?tid=592296"
+      ],
+      "dados_para_conferencia": {
+        "Código da fonte": "M150-BR",
+        "Alimentação": "2 pilhas AAA não inclusas",
+        "Haste": "Inox removível",
+        "Dimensões": "40 mm de altura, 40 mm de comprimento e 230 mm de largura na tabela do fabricante. No cadastro constam 6 cm de largura e 8 cm de altura.",
+        "Acionamento": "Botão liga/desliga",
+        "Peso do produto": "90 g",
+        "Garantia": "Limitada de 1 ano"
+      },
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 8,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=815,801",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null,
+        "pares_candidatos_nao_testados": [
+          824,
+          808,
+          804
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 813,
+      "nome": "Pipoqueira Popflix, Mondial, Vermelho, 1200W, 220V - PP-03",
+      "asinReferencia": "B07G1FHPDR",
+      "loteOrigem": 16,
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/813",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "Pipoqueira PP-03 vermelha de 220 V e 1.200 W, ar quente, dosador e cerca de 100 g de milho por preparo.",
+      "evidencia": "Confirmadas a versão vermelha de 220 V e a capacidade aproximada. Mantida a origem do material cadastrado.",
+      "pendencias": "Polipropileno permanece atribuído ao cadastro. Não prometer prazo de preparo. A informação comercial de tempo não é consistente com a tabela técnica.",
+      "referencias_oficiais": [
+        "https://parceiros.mondial.com.br/pipoqueira-mondial-popflix-pp-03/p",
+        "https://www.mondial.com.br/pipoqueira-mondial-popflix-pp-03/p"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 16,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": null,
+        "lacunas_observadas": null,
+        "motivo_sem_tabela": "Possível par externo ao lote. Não testado.",
+        "pares_candidatos_nao_testados": [
+          814
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 810,
+      "nome": "Aspirador pó vertical com fio portátil de mão 2 em 1 1100W cabo 5m capacidade 1,2L filtro HEPA Electrolux STK12 preto 220v STK",
+      "asinReferencia": "B08SBP4GY6",
+      "loteOrigem": 16,
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/810",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "A variante preta STK12 de 220 V tem 1.100 W, cabo de 5 m, filtro HEPA, reservatório de 1,2 L e 2 kg. O suporte identifica a referência 3015AKG0501 e EAN 7896347162104.",
+      "evidencia": "A descrição e a capacidade total da loja confirmam 1,2 L. Verificados ainda 1.100 W, filtro HEPA, cabo de 5 m, frequência e versão de 220 V. As inconsistências de classificação ficam registradas.",
+      "pendencias": "Não atribuir código ou EAN ao anúncio sem vínculo confirmado. Campos de reservatório e tecnologia sem saco inconsistentes. Usar capacidade corroborada na descrição. Ruído sem confirmação específica.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/aspirador-de-po-vertical-1100w-electrolux-2-em-1-filtro-hepa-cabo-eletrico-5m--stk12-/p",
+        "https://content.electrolux.com.br/brasil/electrolux/stk12-25/index.html",
+        "https://cuida.electrolux.com.br/produtos/aspirador-de-po/STK12"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 22,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": null,
+        "lacunas_observadas": null,
+        "motivo_sem_tabela": "Nenhum outro item do mesmo tipo e subcategoria localizado na triagem.",
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 807,
+      "nome": "Sanduicheira grill chapa ondulada elétrico Electrolux antiaderente inox ESG20 127v",
+      "asinReferencia": "B0CCBYBPPQ",
+      "loteOrigem": 17,
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/807",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "ESG20 de 127 V e 750 W, 1,42 kg, referência 4510AEBR402 no suporte. Duas chapas antiaderentes aquecidas e acabamento em inox.",
+      "evidencia": "Confirmados no material da ESG20 os 1,42 kg e os recursos das chapas. O valor de 750 W do registro anterior não reapareceu nas páginas acessíveis e ficou fora da proposta. Explicitadas as três orientações das medidas.",
+      "pendencias": "Em A × L × P, o suporte indica 22 × 23 × 9 cm, a divulgação 22 × 9 × 23 cm e o cadastro 9 × 23 × 22 cm. Não eleger uma orientação. Confirmar composição e não afirmar resistência a riscos ou leveza. Os termos em inglês também estão nos destaques. Reconfirmar 750 W para a referência de 127 V.",
+      "referencias_oficiais": [
+        "https://loja.electrolux.com.br/sanduicheira-electrolux-efficient-inox--esg20-/p?skuId=310120432",
+        "https://content.electrolux.com.br/brasil/electrolux/esg20/pagina.html",
+        "https://cuida.electrolux.com.br/produtos/sanduicheira/ESG20"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 16,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": null,
+        "lacunas_observadas": null,
+        "motivo_sem_tabela": "Possível par externo ao lote. Não testado.",
+        "pares_candidatos_nao_testados": [
+          812,
+          806
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 797,
+      "nome": "Gigabyte Placa gráfica Radeon RX 9070 XT Gaming 16G - 16GB GDDR6, 256bit, PCI-E 5.0, 2970 MHz Core Clock, 2 x DisplayPort 2.1a, 2 x HDMI 2.1b, GV-R9070XTGAMING-16GD",
+      "asinReferencia": "B0F3ZS44MH",
+      "loteOrigem": "019",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/797",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "A especificação exata GV-R9070XTGAMING-16GD confirma 16 GB GDDR6, 256 bits, 2 DisplayPort 2.1a e 2 HDMI 2.1b. Boost de até 2.970 MHz e clock de jogo de até 2.400 MHz. A ficha atual só informa DisplayPort.",
+      "evidencia": "O cadastro omite HDMI. A versão sem OC confirma dois conectores de cada tipo. Página específica indica RDNA 4 e ventoinhas Hawk. Contagem de ventoinhas a confirmar.",
+      "pendencias": "Não confundir com GAMING OC. Não há confirmação de consumo específico da placa, massa, garantia brasileira ou número de slots. A fonte recomendada de 850 W não é o consumo.",
+      "referencias_oficiais": [
+        "https://www.gigabyte.com/Graphics-Card/GV-R9070XTGAMING-16GD/sp",
+        "https://www.gigabyte.com/Graphics-Card/GV-R9070XTGAMING-16GD"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 22,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=797,795,793",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null,
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 795,
+      "nome": "MSI Placa gráfica GeForce RTX 5060 8G Gaming Trio OC VD9201",
+      "asinReferencia": "B09728V47N",
+      "loteOrigem": "019",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/795",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "MSI Brasil confirma exatamente RTX 5060 8G GAMING TRIO OC, 8 GB GDDR7, três DisplayPort 2.1b e HDMI 2.1b, 155 W e fonte de 550 W. O código VD9201 pertence ao catálogo da distribuidora ASK, não à identificação de fabricante usada na ficha.",
+      "evidencia": "Além da ficha brasileira, a loja oficial do mesmo modelo identifica a arquitetura Blackwell, 3.840 núcleos CUDA e as ventoinhas STORMFORCE. A quantidade de pás não mede a quantidade de ventoinhas.",
+      "pendencias": "Não publicar o código da distribuidora como MPN ou EAN do anúncio brasileiro. Garantia local e largura em slots pendentes. Não confundir com Ti ou com a versão sem OC.",
+      "referencias_oficiais": [
+        "https://br.msi.com/Graphics-Card/GeForce-RTX-5060-8G-GAMING-TRIO-OC/Specification",
+        "https://storage-asset.msi.com/datasheet/vga/latam/GeForce-RTX-5060-8G-GAMING-TRIO-OC.pdf",
+        "https://us-store.msi.com/GeForce-RTX-5060-8G-GAMING-TRIO-OC"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 26,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=797,795,793",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null,
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 793,
+      "nome": "Placa de Vídeo ASRock Radeon RX 6400 Challenger ITX, 4GB, GDDR6, 64-Bit",
+      "asinReferencia": "B09YRXYDTT",
+      "loteOrigem": "020",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/793",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "A ASRock identifica RX6400 CLI 4G, Challenger ITX 4 GB GDDR6 de 64 bits, PCIe 4.0 x4, uma saída HDMI e uma DisplayPort. A página confirma 275 g, dois slots, dois monitores e 350 W de fonte recomendada.",
+      "evidencia": "O comunicado específico da ASRock confirma uma ventoinha e dispensa do conector adicional de 8 pinos. Não generalizar para outros conectores.",
+      "pendencias": "Não afirmar consumo da placa ou garantia brasileira sem confirmação específica. Fonte recomendada e consumo são grandezas distintas.",
+      "referencias_oficiais": [
+        "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%206400%20Challenger%20ITX%204GB/",
+        "https://www.asrock.com/news/?id=4930"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 26,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=797,795,793",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null,
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 798,
+      "nome": "MONDIAL Espremedor Premium, 30W, 220V - E-02",
+      "asinReferencia": "B076FGHHNG",
+      "loteOrigem": "019",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/798",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "O E-02 de 30 W é oferecido em 127 e 220 V. A ficha comum confirma 1,25 L, rotação nos dois sentidos, acionamento por pressão, peneira, dois cones, cabo de 1,5 m, PP e 800 g.",
+      "evidencia": "Confirmados 30 W, 1,25 L e 800 g. A variante selecionada é 220 V. A proposta mantém as medidas como informação do cadastro.",
+      "pendencias": "Não atribuir referência _110 nem EAN à oferta de 220 V. Material da peneira, frequência e dimensões sem confirmação. Preservar origem das medidas. A tabela não identifica filtro de aço.",
+      "referencias_oficiais": [
+        "https://www.mondial.com.br/espremedor-mondial-premium-e-02/p",
+        "https://parceiros.mondial.com.br/espremedor-mondial-premium-e-02/p"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 7,
+      "linhas_propostas": 18,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": null,
+        "lacunas_observadas": null,
+        "motivo_sem_tabela": "Nenhum outro item do mesmo tipo e subcategoria localizado na triagem.",
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 801,
+      "nome": "Mixer Vertical Turbo Chef Elgin 3 em 1 200W Preto 110v",
+      "asinReferencia": "B09VQ39F41",
+      "loteOrigem": "018",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/801",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia_anterior": "A Elgin lista o Turbo Chef 3 em 1 preto em 110 V e 220 V. Potência de 200 W, copo de 700 ml e batedor. Há menção de 300 ml para o triturador.",
+      "evidencia": "A página atual indica 300 ml para o triturador. O valor de 400 ml é registro histórico sem confirmação para esta variante. A capacidade permanece pendente. Copo de 700 ml, lâminas de inox e batedor corroborados.",
+      "pendencias": "Conflito com os 400 ml da tabela anotada no lote 018, que não reapareceu integralmente. Manter a divergência visível. Não afirmar que o código MIX20, SKU, EAN, composição, peso, frequência, cabo, desligamento e eixos das medidas estão validados para 110 V.",
+      "referencias_oficiais": [
+        "https://www.elgin.com.br/mixer-turbo-chef-3-em-1-preto-mistura-tritura-e-bate-200w/p",
+        "https://www.elgin.com.br/Mixer-Turbo-Chef-3-em-1-Preto-Mistura-Tritura-e-Bate-200W/p"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 17,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=815,801",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null,
+        "pares_candidatos_nao_testados": [
+          824,
+          808,
+          804
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 617,
+      "nome": "Webcam UGREEN 4K UHD PDAF",
+      "asinReferencia": "B0DT9MMZTL",
+      "loteOrigem": "033",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/617",
+      "estado": "retido_por_identificacao_ou_variante",
+      "evidencia": "A página da UGREEN consultada identifica a webcam 65381. O nome da oferta contém 4K e PDAF, sem código de modelo. Não foi encontrado vínculo oficial entre a referência da oferta e esse código.",
+      "pendencias": "Obter código do produto ou etiqueta. Continuam sem confirmação para a oferta a resolução por taxa de quadros, tipo de foco, ângulo, microfone, conexão, privacidade e demais atributos. Não transferir especificações da 65381 ou de outras webcams UGREEN.",
+      "referencias_oficiais": [
+        "https://www.ugreen.com/en-ca/products/ca-65381"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=617,616,615",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null,
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 616,
+      "nome": "Webcam EMEET C960 Full HD 1080p",
+      "asinReferencia": "B07M6Y7355",
+      "loteOrigem": "033",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/616",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia": "A tabela da EMEET para a C960 Full HD registra 1080p a 30 fps, foco fixo e 90° na diagonal. Confirma a tampa física, os dois microfones, a rosca, a alimentação e o peso de 125 g. Os rótulos comuns seguem a série do lote 032.",
+      "pendencias": "O texto comercial cita até 2,5 m e a tabela dá 2,4 m como alcance ideal. São critérios diferentes. Não publicar um alcance único. Confirmar a versão Full HD e o conteúdo da oferta antes da prévia, sem usar a C960 4K.",
+      "referencias_oficiais": [
+        "https://emeet.com/pt-br/products/webcam-c960"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 20,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=617,616,615",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null,
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 615,
+      "nome": "Webcam Logitech C922 Pro Stream Full HD com Tripé",
+      "asinReferencia": "B01MTTMPKT",
+      "loteOrigem": "033",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/615",
+      "estado": "retido_por_identificacao_ou_variante",
+      "evidencia": "A Logitech confirma as especificações do corpo da C922 Pro Stream V-U0028. A documentação distingue a rosca para tripé do acessório. O guia em português nas páginas 12 e 13 informa que o tripé não está incluído, enquanto o título do catálogo o inclui.",
+      "pendencias": "Falta vincular o código do conjunto vendido à relação de acessórios. Um conjunto comercial pode ter tripé à parte. Não alterar o título, não afirmar que o acessório vem ou que falta no kit. Confirmar dimensões com ou sem base antes de transcrever.",
+      "referencias_oficiais": [
+        "https://support.logi.com/hc/en-au/articles/360023462473-C922-Pro-Stream-Webcam-Technical-Specifications",
+        "https://www.logitech.com/pt-br/shop/p/c922-pro-stream-webcam",
+        "https://www.logitech.com/assets/64889/c922-pro-stream-webcam.pdf#page=13"
+      ],
+      "dados_para_conferencia": {
+        "Modelo": "C922 Pro Stream, câmera V-U0028",
+        "Resolução": "1080p a 30 fps e 720p a 60 ou 30 fps",
+        "Foco": "Automático de 20 passos",
+        "Campo de visão": "78° na diagonal",
+        "Microfone": "2 omnidirecionais integrados para som estéreo",
+        "Conexão": "USB 2.0, cabo USB-A de 1,5 m",
+        "Privacidade": "Sem obturador integrado",
+        "Iluminação": "Ajuste automático para pouca luz",
+        "Fixação": "Rosca de 1/4 de polegada",
+        "Peso do produto": "162 g",
+        "UVC": "1.1"
+      },
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=617,616,615",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null,
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 614,
+      "nome": "Projetor Intelbras PFL5211 Full HD 5200 Lúmens",
+      "asinReferencia": "B0F51BMYK7",
+      "loteOrigem": "033",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/614",
+      "estado": "proposta_documental_sem_previa_administrativa",
+      "evidencia": "O manual do PFL 5211, página 5, e a página do produto distinguem 450 lúmens ANSI de 5.200 lúmens. Resolução nativa Full HD, foco manual, três HDMI 1.4, dois USB-A 2.0, Wi-Fi de duas bandas e áudio de 2 × 5 W. A proposta inclui Recursos anunciados, campo ausente na tabela pública.",
+      "pendencias": "Não converter nem rotular os 5.200 lúmens como ANSI. O folheto com identificação interna divergente PFL 5210 foi descartado. Peso e versão única de Bluetooth não confirmados. Compatibilidade de espelhamento depende do aparelho e do aplicativo.",
+      "referencias_oficiais": [
+        "https://www.intelbras.com/pt-br/projetor-pfl-5211-pt",
+        "https://backend.intelbras.com/sites/default/files/2026-05/Manual_PFL5211_02-26_site.pdf#page=5"
+      ],
+      "documento_descartado": "https://backend.intelbras.com/sites/default/files/2026-11/Datasheet%20PFL5211%20%282%29_0.pdf#page=1",
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 3,
+      "linhas_propostas": 22,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=614,613",
+        "lacunas_observadas": [
+          "Recursos anunciados"
+        ],
+        "motivo_sem_tabela": null,
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 613,
+      "nome": "Projetor BYINTEK U4 400 ANSI Wi-Fi Bluetooth",
+      "asinReferencia": "B0DDKL8JXP",
+      "loteOrigem": "033",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/613",
+      "estado": "retido_por_identificacao_ou_variante",
+      "evidencia": "O suporte da BYINTEK para U4 aborda conexão Wi-Fi, Bluetooth, seleção da entrada HDMI, zoom digital e espelhamento em dispositivos compatíveis. O procedimento de atualização do Android distingue a edição Smart.",
+      "pendencias": "Sem vínculo entre a oferta e uma edição inequívoca do U4. Faltam confirmação dos 400 ANSI anunciados, resolução nativa, sistema, interfaces da variante, alimentação, áudio, dimensões, foco, contraste e demais parâmetros de projeção. Não atribuir Android ou firmware de outra edição.",
+      "referencias_oficiais": [
+        "https://www.byintek.com/u4/"
+      ],
+      "dados_para_conferencia": {
+        "Família": "U4",
+        "Referências do suporte": "Wi-Fi, Bluetooth, HDMI, zoom digital e espelhamento com restrições de aparelho e aplicativo"
+      },
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=614,613",
+        "lacunas_observadas": [],
+        "motivo_sem_tabela": null,
+        "pares_candidatos_nao_testados": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    }
+  ],
+  "proximos": [
+    "Reconciliar a ponta da branch e o catálogo antes de selecionar até 20 IDs. Se a sessão do Edge estiver acessível, priorizar as 14 propostas da fila em 033, confirmar o código do 815 e verificar se 825 ganhou par válido. Avaliar também 616 e 614. Só escolher itens com variante confirmada.",
+    "Comparar ID, nome, versão e ficha anterior. Preservar nova cópia em caso de alteração. Conferir a prévia do painel antes de gravar. Depois, reler painel, API, página, preços, destinos e tabelas correspondentes. Manter pendentes os casos sem par ou com divergência.",
+    "Se o Edge continuar indisponível, avançar na pesquisa de até 20 inéditos a partir de 612 em ordem decrescente, excluindo IDs já documentados. Evitar repetir os 15 revalidados sem evidência nova. Não somar propostas ao total verificado."
+  ]
+}
