@@ -1,0 +1,170 @@
+{
+  "itens": [
+    {
+      "id": 515,
+      "nome": "Interruptor Smart Wi-Fi Touch Compatível com Alexa Com 4 Teclas EWS 1004 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EWS 1004\nCaracterísticas anunciadas: Wi-Fi, Alexa, Touch",
+      "fichaProposta": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EWS 1004\nCaracterísticas anunciadas: Wi-Fi, Alexa, Touch\nTeclas touch: 4\nInstalação: Caixa de passagem 4 × 4 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A no total (FP = 1)\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 4.2\nAplicativo: Izy Smart\nAssistentes de voz: Amazon Alexa e Google Assistente\nHub de automação: Dispensável\nTemperatura de operação: 0 a 40 °C\nDimensões: 118 × 118 × 40 mm",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-01/EWS%201004%20-%20Datasheet.pdf"
+      ]
+    },
+    {
+      "id": 514,
+      "nome": "Interruptor Sensor de Presença para Iluminação ESPI 360 A Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: ESPI 360",
+      "fichaProposta": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: ESPi 360 A\nFunção: Detecção de movimento para acionar a iluminação\nInstalação: Interna, de 2,2 a 4 m de altura\nAlimentação: 100 a 240 V CA, 50/60 Hz\nÂngulo de detecção: 360°\nAlcance de detecção: Até 10 m a 24 °C\nTemporização: 10 s, 30 s, 1 min, 5 min ou 10 min (±20%)\nLuminosidade: Dia e noite ou somente à noite\nProteção: IP20\nTemperatura de operação: 0 a 40 °C",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-03/datasheet-espi-360-a-03.24_2.pdf"
+      ]
+    },
+    {
+      "id": 513,
+      "nome": "Câmera Inteligente Interna iM3 C Intelbras, WiFi, Full HD, Compatível com Alexa e OK Google, Visão Noturna",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM3\nCaracterísticas anunciadas: Full HD, Alexa, Google",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM3 C\nCaracterísticas anunciadas: Full HD, Alexa, Google\nInstalação: Interna\nResolução: Full HD (1080p), 2 MP\nLente: 2,8 mm\nÂngulo de visão: 131° na diagonal\nAlcance infravermelho: Até 10 m\nTaxa de quadros: Adaptável, até 20 fps\nCompressão de vídeo: H.264\nÁudio: Bidirecional\nArmazenamento local: microSD de 8 a 256 GB, classe 10\nWi-Fi: 2,4 GHz\nRede cabeada: Não\nAlimentação: 5 V CC por USB",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-11/Datasheet%20-%20iM3%20e%20iM3%20C%20-%20C%C3%A2mera%20Inteligente%20Interna%20Wi-Fi%20Full%20HD_0.pdf",
+        "https://www.intelbras.com/pt-br/camera-interna-wi-fi-full-hd-im3-c",
+        "https://www.intelbras.com/en/wi-fi-indoor-full-hd-camera-im3-c"
+      ]
+    },
+    {
+      "id": 512,
+      "nome": "Sensor de Temperatura e Umidade Inteligente Mibo Smart MTU 1001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: MTU 1001",
+      "fichaProposta": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: MTU 1001\nFunção: Medição de temperatura e umidade do ar\nInstalação: Interna\nAlimentação: 2 pilhas AAA de 1,5 V\nComunicação: Zigbee 2,4 GHz (IEEE 802.15.4)\nHub de automação: Necessário, a ficha indica o MCA 1001\nAplicativo: Mibo Smart\nAlcance de comunicação: 100 m sem barreiras\nTemperatura de operação: −10 a 55 °C\nTolerância de temperatura: ±0,5 °C\nUmidade do ar: 0 a 99%\nTolerância de umidade: ±3%\nDimensões: 61,2 × 61,2 × 23 mm",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2023-07/datasheet-mtu-1001-pt.pdf"
+      ]
+    },
+    {
+      "id": 511,
+      "nome": "Câmera Inteligente 3MP IM4 Dual Full Color Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IM4\nCaracterísticas anunciadas: 3MP",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM4 Dual\nCaracterísticas anunciadas: 3MP\nInstalação: Interna\nResolução: 3 MP em cada uma das duas câmeras\nÂngulo de visão: 101° na diagonal por lente\nVisão noturna: Full Color\nRastreamento automático: Sim\nDetecção: Pessoas e animais de estimação\nÁudio: Bidirecional\nArmazenamento local: microSD de 8 a 256 GB\nWi-Fi: Wi-Fi 6, configuração em rede de 2,4 GHz\nAplicativo: Mibo Smart\nAlimentação: Cabo USB de 3 m e fonte",
+      "fontes": [
+        "https://www.intelbras.com/pt-br/camera-interna-inteligente-wi-fi-360deg-im4-dual",
+        "https://backend.intelbras.com/sites/default/files/2026-09/Guia_iM4_Dual_03-26_impresso.pdf"
+      ]
+    },
+    {
+      "id": 510,
+      "nome": "Interruptor Inteligente Touch WI-FI 2 Teclas EIW 1002 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1002\nCaracterísticas anunciadas: Wi-Fi, Touch",
+      "fichaProposta": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1002\nCaracterísticas anunciadas: Wi-Fi, Touch\nTeclas touch: 2\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart\nAssistentes de voz: Amazon Alexa e Google Assistente\nHub de automação: Dispensável\nTemperatura de operação: 0 a 40 °C\nDimensões: 72 × 118 × 39 mm",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-04/EIW%201002%20-%20Datasheet%2008.10.pdf"
+      ]
+    },
+    {
+      "id": 509,
+      "nome": "Tomada Inteligente com 1 Interruptor Wi-Fi ETW 1011 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1011\nCaracterísticas anunciadas: Wi-Fi",
+      "fichaProposta": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1011\nCaracterísticas anunciadas: Wi-Fi\nTeclas touch: 1\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A no conjunto da tomada e do interruptor\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart\nAssistentes de voz: Amazon Alexa e Google Assistente\nHub de automação: Dispensável\nMedição de consumo: Sim\nAcionamento: Controle independente da tomada e da iluminação\nTemperatura de operação: 0 a 40 °C\nDimensões: 72 × 120 × 45 mm",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-04/ETW%201011%20-%20Datasheet%2008.10.pdf"
+      ]
+    },
+    {
+      "id": 507,
+      "nome": "Tomada Inteligente com Interruptor Wi-Fi ETW 1021 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1021\nCaracterísticas anunciadas: Wi-Fi",
+      "fichaProposta": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1021\nCaracterísticas anunciadas: Wi-Fi\nTeclas touch: 2\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A no conjunto da tomada e do interruptor\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart\nAssistentes de voz: Amazon Alexa e Google Assistente\nHub de automação: Dispensável\nMedição de consumo: Sim\nAcionamento: Controle independente da tomada e da iluminação\nTemperatura de operação: 0 a 40 °C\nDimensões: 72 × 120 × 45 mm",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-04/ETW%201021%20-%20Datasheet%2008.10.pdf"
+      ]
+    },
+    {
+      "id": 506,
+      "nome": "Câmera Inteligente Full HD iM5 SC Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM5\nCaracterísticas anunciadas: Full HD",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM5 SC\nCaracterísticas anunciadas: Full HD\nInstalação: Interna e externa\nResolução: Full HD (1080p), 2 MP\nLente: 2,8 mm\nÂngulo de visão: 125° na diagonal\nAlcance infravermelho: Até 30 m\nTaxa de quadros: Adaptável, até 20 fps\nCompressão de vídeo: H.264\nÁudio: Microfone interno\nArmazenamento local: microSD de 8 a 256 GB, classe 10\nWi-Fi: 2,4 GHz\nRede cabeada: Sim, RJ45\nAlimentação: 12 V CC\nProteção: IP67",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-11/Datasheet%20-%20iM5%20S%20e%20iM5%20SC%20-%20C%C3%A2mera%20externa%20inteligente%20Wi-Fi%20Full%20HD_0.pdf"
+      ]
+    },
+    {
+      "id": 505,
+      "nome": "Câmera de Segurança Inteligente IM7 + 3MP Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IM7\nCaracterísticas anunciadas: 3MP",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM7+ 3MP\nCaracterísticas anunciadas: 3MP\nInstalação: Interna e externa\nResolução: 3 MP (1296p)\nLente: 3,6 mm\nÂngulo de visão: 121° na diagonal\nAlcance infravermelho: Até 30 m\nTaxa de quadros: Adaptável, até 30 fps\nCompressão de vídeo: H.264 e H.265\nÁudio: Bidirecional\nArmazenamento local: microSD de até 256 GB\nWi-Fi: 2,4 GHz\nRede cabeada: Sim, RJ45\nAlimentação: 12 V CC\nProteção: IP66\nRastreamento automático: Sim\nRotação: 0° a 355° na horizontal e 0° a 90° na vertical",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-11/Datasheet%20-%20iM7%2B%203MP%20-%20C%C3%A2mera%20externa%20inteligente%203MP%20Wi-Fi%20Full%20Color.pdf"
+      ]
+    },
+    {
+      "id": 504,
+      "nome": "Tomada Inteligente Wi-Fi 10A ETW 3001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 3001\nCaracterísticas anunciadas: Wi-Fi, 10A",
+      "fichaProposta": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 3001\nCaracterísticas anunciadas: Wi-Fi, 10A\nInstalação: Conector para tomada NBR 14136 em ambiente interno seco\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart\nAssistentes de voz: Amazon Alexa e Google Assistente\nTemperatura de operação: 0 a 40 °C\nDimensões: 62,5 × 82 × 40 mm com pinos",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-10/Manual_Site_ETW_3001-01.26.pdf"
+      ]
+    },
+    {
+      "id": 503,
+      "nome": "Interruptor Inteligente Touch WI-FI 1 Tecla EIW 1001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1001\nCaracterísticas anunciadas: Wi-Fi, Touch",
+      "fichaProposta": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1001\nCaracterísticas anunciadas: Wi-Fi, Touch\nTeclas touch: 1\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart\nAssistentes de voz: Amazon Alexa e Google Assistente\nHub de automação: Dispensável\nTemperatura de operação: 0 a 40 °C\nDimensões: 72 × 118 × 39 mm",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-03/EIW%201001%20-%20Datasheet%2008.10.pdf"
+      ]
+    },
+    {
+      "id": 502,
+      "nome": "Fechadura Inteligente de Embutir MFR 3000 V Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 3000",
+      "fichaProposta": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 3000 V\nInstalação: Embutir com maçaneta\nPortas compatíveis: Pivotantes e de giro\nEspessura da porta: 30 a 60 mm\nAutenticação: Senha, biometria e aplicativo com hub\nBiometrias: Até 100 digitais\nSenhas sem aplicativo: 1 de administrador, 100 de usuários e 4 de visitantes\nSenhas no modo inteligente: 1 de administrador, 100 de usuários e 10 temporárias\nAplicativo: Mibo, requer hub MCA vendido separadamente\nTravamento automático: Sim\nAlimentação: 4 pilhas alcalinas AA (6 V CC)\nAlimentação de emergência: USB-C, 5 V CC\nAutonomia: 10 meses com 10 acessos diários, segundo a tabela técnica\nTemperatura de operação: −10 a 55 °C\nDimensões externas: 66,8 × 229,8 × 26 mm\nDimensões internas: 66,8 × 229,8 × 32 mm",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-02/Data%20Sheet%20-%20MFR%203000%20V.pdf"
+      ]
+    },
+    {
+      "id": 500,
+      "nome": "Fechadura Inteligente de Sobrepor MFR 2020 V Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 2020",
+      "fichaProposta": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 2020 V\nInstalação: Sobrepor\nPortas compatíveis: Pivotantes, de giro e de correr\nEspessura da porta: 25 a 70 mm\nAutenticação: Senha, biometria, tag (até 100 tags) e aplicativo com hub\nBiometrias: Até 100 digitais\nSenhas sem aplicativo: 1 de administrador, 100 de usuários e 4 de visitantes\nSenhas no modo inteligente: 1 de administrador, 100 de usuários e 10 temporárias\nAplicativo: Mibo, requer hub MCA vendido separadamente\nTravamento automático: Sim\nAlimentação: 4 pilhas alcalinas AA (6 V CC)\nAlimentação de emergência: USB-C, 5 V CC\nAutonomia: 10 meses com 10 acessos diários, segundo a tabela técnica\nTemperatura de operação: −10 a 55 °C\nDimensões externas: 73 × 171 × 20 mm\nDimensões internas: 75 × 200 × 49 mm",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-01/datasheet-mfr-2020-v-pt.pdf"
+      ]
+    },
+    {
+      "id": 499,
+      "nome": "Hub de Automação Residencial até 32 dispositivos MCA 1002",
+      "fichaAnterior": "Marca: intelbras\nTipo: Hub de automação\nModelo: MCA 1002",
+      "fichaProposta": "Marca: Intelbras\nTipo: Hub de automação\nModelo: MCA 1002\nFunção: Central de automação para até 32 dispositivos Zigbee\nInstalação: Interna\nComunicação: Zigbee 2,4 GHz (IEEE 802.15.4) e Wi-Fi\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nAplicativo: Mibo Smart\nAssistentes de voz: Alexa e Ok Google\nAlimentação: Micro USB, 5 V CC (±10%)\nConsumo máximo: 5 W\nTemperatura de operação: −10 a 55 °C\nDimensões: 126 × 30 × 126 mm",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-07/Datasheet-MCA-1002.pdf"
+      ]
+    },
+    {
+      "id": 498,
+      "nome": "Interruptor Inteligente Touch WI-FI 3 Teclas EIW 1003 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1003\nCaracterísticas anunciadas: Wi-Fi, Touch",
+      "fichaProposta": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1003\nCaracterísticas anunciadas: Wi-Fi, Touch\nTeclas touch: 3\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart\nAssistentes de voz: Amazon Alexa e Google Assistente\nHub de automação: Dispensável\nTemperatura de operação: 0 a 40 °C\nDimensões: 72 × 118 × 39 mm",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-04/EIW%201003%20-%20Datasheet%2008.10.pdf"
+      ]
+    },
+    {
+      "id": 497,
+      "nome": "Tomada com Interruptor Inteligente Wi-Fi ETS 2001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETS 2001\nCaracterísticas anunciadas: Wi-Fi",
+      "fichaProposta": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETS 2001\nCaracterísticas anunciadas: Wi-Fi\nTeclas touch: 1\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A no conjunto da tomada e do interruptor (FP = 1)\nPotência máxima: 1.100 W em 110 V ou 2.200 W em 220 V no total (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 4.2\nAplicativo: Izy Smart ou Mibo Smart\nAssistentes de voz: Amazon Alexa e Google Assistente\nTemperatura de operação: 0 a 40 °C",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-01/Manual_ETS_2001_01-26_site.pdf",
+        "https://backend.intelbras.com/sites/default/files/2024-09/ETS%202001%20-%20Datasheet.pdf#page=1"
+      ]
+    },
+    {
+      "id": 496,
+      "nome": "Controle Remoto Universal Inteligente IR MCR 1001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Controlador inteligente\nModelo: MCR 1001",
+      "fichaProposta": "Marca: Intelbras\nTipo: Controlador inteligente\nModelo: MCR 1001\nFunção: Controle de aparelhos por infravermelho\nComunicação: Infravermelho de 38 kHz e Wi-Fi\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nDiretividade infravermelha: 360°\nAlcance infravermelho: Até 15 m sem obstáculos\nAlcance Wi-Fi: Até 50 m sem obstáculos\nAlimentação: 5 V, mínimo de 1 A\nConsumo máximo: 0,4 W\nTemperatura de operação: 0 a 50 °C\nDimensões: 68 × 27 × 68 mm",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2025-05/Datasheet-MCR1001_0.pdf"
+      ]
+    }
+  ]
+}
