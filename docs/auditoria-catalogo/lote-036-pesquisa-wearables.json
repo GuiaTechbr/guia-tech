@@ -1,0 +1,1248 @@
+{
+  "lote": "036",
+  "data": "2026-12-27",
+  "estado": "pesquisa_documental_sem_gravacao",
+  "base_conferida": {
+    "arquivo": "lote-035-pesquisa-soundbars-relogios.json",
+    "commit": "4aa6005f7e344739317e5cd05843877d6f531fdd",
+    "controle": "333 IDs anteriores disjuntos. Os 20 desta seleção são inéditos.",
+    "ids_ineditos": [
+      555,
+      554,
+      553,
+      552,
+      551,
+      550,
+      549,
+      548,
+      547,
+      546,
+      545,
+      544,
+      543,
+      542,
+      541,
+      540,
+      539,
+      538,
+      537,
+      536
+    ]
+  },
+  "fila_010_020": {
+    "total": 55,
+    "verificados_antes": 9,
+    "gravados_sem_par": [
+      825
+    ],
+    "rascunhos_anteriores_para_revalidar": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "pendentes_sem_envio": [
+      1041,
+      1035,
+      1034,
+      1033,
+      1042,
+      1040,
+      942,
+      941,
+      827,
+      826,
+      819,
+      818,
+      814,
+      812,
+      811,
+      809,
+      808,
+      806,
+      805,
+      804,
+      803,
+      802,
+      800,
+      799,
+      796,
+      794,
+      792,
+      791,
+      790,
+      789
+    ],
+    "controle": "Posição herdada de 033. Das 55 pesquisas, nove verificadas, 825 sem par e 45 sem gravação. Priorizar as 14 propostas da fila preservadas em 033. O ID 815 continua retido.",
+    "revalidados_sem_envio": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "sem_gravacao": 45,
+    "retidos_na_revalidacao": [
+      815
+    ]
+  },
+  "publicacao": {
+    "auditoria": {
+      "pr": 8,
+      "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/7MuR555txuL1WuebDpc6LTJ2og8b"
+    },
+    "importacao": {
+      "commit": "c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/J5xDxAHvChwymjARJFVCEJGGJkvA"
+    },
+    "alcance": "O GitHub registra o PR 8 integrado e status success no projeto Vercel – guia-tech para a auditoria e a importação. Há falhas em três contextos de outros projetos. O registro 032 contém a confirmação funcional de uso do formulário em produção. A conexão desta etapa não permitiu inspecionar o formulário novamente."
+  },
+  "acesso": {
+    "edge": "Conexão local indisponível. Sem confirmação de sessão e sem uso de outro navegador para o painel.",
+    "previa": false,
+    "gravacao": false
+  },
+  "backup": {
+    "arquivo": "lote-036-backup-wearables.json",
+    "commit": "cbbcc1097d7884026acd97bc09119eee4f642da5",
+    "registros": 20,
+    "linhas": 73,
+    "controle_lote": [
+      2955,
+      1306202382
+    ],
+    "fonte": "https://guia-tech.vercel.app/api/produtos"
+  },
+  "propostas": {
+    "arquivo": "lote-036-propostas-para-previa.json",
+    "commit": "d3fa40fe93edcca1de38aef1150da174d5cf35a4",
+    "ids": [
+      553,
+      552,
+      551,
+      548,
+      546,
+      544,
+      543,
+      542,
+      541,
+      539,
+      538,
+      536
+    ],
+    "sem_rascunho": [
+      555,
+      554,
+      550,
+      549,
+      547,
+      545,
+      540,
+      537
+    ],
+    "retidos": [
+      555,
+      554,
+      550,
+      549,
+      547,
+      545,
+      540,
+      538,
+      537
+    ],
+    "linhas_anteriores": 38,
+    "linhas_propostas": 167,
+    "linhas_adicionais": 129,
+    "controle_json": [
+      9614,
+      3080393257
+    ],
+    "previa": "Pendente. Excluir 538 do envio enquanto houver conflito. Validar individualmente variantes, pendências, fontes e fichas atuais. Não aplicar o arquivo integralmente."
+  },
+  "controle_comercial": {
+    "leitura": "Duas leituras da API com 1.024 IDs únicos idênticos e 20 registros selecionados estáveis. Na página de cada produto foram comparados título, ficha completa com espaços normalizados, preço e URL literal de compra. Os links não foram acionados.",
+    "paginas": 20,
+    "destinos_amazon": 20,
+    "ids_com_shopee": [],
+    "alteracoes_de_preco_ou_link": 0,
+    "exclusoes": 0,
+    "controle_pos_gravacao": null
+  },
+  "comparacoes_antes": [
+    {
+      "ids": [
+        555,
+        554,
+        542
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=555,554,542",
+      "linhas_tecnicas": 3,
+      "lacunas_antes": [
+        {
+          "id": 555,
+          "campo": "Recursos anunciados"
+        },
+        {
+          "id": 542,
+          "campo": "Tela"
+        },
+        {
+          "id": 542,
+          "campo": "Recursos anunciados"
+        }
+      ]
+    },
+    {
+      "ids": [
+        553,
+        550,
+        541
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=553,550,541",
+      "linhas_tecnicas": 3,
+      "lacunas_antes": [
+        {
+          "id": 553,
+          "campo": "Tela"
+        },
+        {
+          "id": 553,
+          "campo": "Recursos anunciados"
+        },
+        {
+          "id": 541,
+          "campo": "Tela"
+        },
+        {
+          "id": 541,
+          "campo": "Recursos anunciados"
+        }
+      ]
+    },
+    {
+      "ids": [
+        552,
+        551,
+        549
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=552,551,549",
+      "linhas_tecnicas": 4,
+      "lacunas_antes": [
+        {
+          "id": 552,
+          "campo": "Tela"
+        },
+        {
+          "id": 552,
+          "campo": "Compatibilidade anunciada"
+        },
+        {
+          "id": 549,
+          "campo": "Tela"
+        },
+        {
+          "id": 549,
+          "campo": "Compatibilidade anunciada"
+        }
+      ]
+    },
+    {
+      "ids": [
+        548,
+        547,
+        544
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=548,547,544",
+      "linhas_tecnicas": 4,
+      "lacunas_antes": [
+        {
+          "id": 544,
+          "campo": "Tela"
+        }
+      ]
+    },
+    {
+      "ids": [
+        546,
+        538
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=546,538",
+      "linhas_tecnicas": 1,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        545,
+        540,
+        543
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=545,540,543",
+      "linhas_tecnicas": 3,
+      "lacunas_antes": [
+        {
+          "id": 543,
+          "campo": "Compatibilidade anunciada"
+        }
+      ]
+    },
+    {
+      "ids": [
+        539,
+        537,
+        536
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=539,537,536",
+      "linhas_tecnicas": 3,
+      "lacunas_antes": [
+        {
+          "id": 536,
+          "campo": "Compatibilidade anunciada"
+        }
+      ]
+    }
+  ],
+  "comparacoes_producao": [],
+  "analise_comparador": {
+    "tabelas_publicas": 7,
+    "ids_distintos": 20,
+    "celulas_nao_informado": 14,
+    "tabelas_sem_celulas_em_aberto": 1,
+    "metodo": "Cabeçalhos e valores da API, marca, categoria e preço conferidos nas sete tabelas. Tela agrega Tela anunciada e Display. Sem divergências. Excluídas as linhas editoriais. Em 546,538 o único campo técnico além dos dados básicos é Modelo. A ausência de células vazias não comprova completude. Leitura anterior às propostas."
+  },
+  "total_lote": 20,
+  "produtos_revalidados": 0,
+  "novos_ids": 20,
+  "gravacoes": 0,
+  "novas_verificacoes_producao": 0,
+  "catalogo_total": 1024,
+  "producao_verificada": 87,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824,
+    634,
+    633,
+    632,
+    630,
+    629,
+    628,
+    627,
+    626,
+    625,
+    624,
+    622,
+    621,
+    620,
+    619
+  ],
+  "gravados_sem_comparador": [
+    825
+  ],
+  "pesquisados_sem_gravacao": 265,
+  "ids_pesquisados_sem_gravacao": [
+    1028,
+    1023,
+    947,
+    946,
+    1041,
+    1035,
+    1034,
+    1033,
+    1042,
+    1040,
+    942,
+    941,
+    827,
+    826,
+    823,
+    822,
+    821,
+    820,
+    819,
+    818,
+    817,
+    816,
+    815,
+    814,
+    813,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    806,
+    805,
+    804,
+    803,
+    802,
+    801,
+    800,
+    799,
+    798,
+    797,
+    796,
+    795,
+    794,
+    793,
+    792,
+    791,
+    790,
+    789,
+    788,
+    787,
+    786,
+    785,
+    784,
+    783,
+    782,
+    781,
+    780,
+    779,
+    778,
+    777,
+    776,
+    775,
+    774,
+    773,
+    772,
+    771,
+    770,
+    769,
+    768,
+    767,
+    766,
+    765,
+    764,
+    763,
+    762,
+    761,
+    760,
+    759,
+    758,
+    757,
+    756,
+    755,
+    754,
+    753,
+    752,
+    751,
+    750,
+    749,
+    748,
+    747,
+    746,
+    745,
+    744,
+    743,
+    742,
+    741,
+    740,
+    739,
+    738,
+    737,
+    736,
+    735,
+    734,
+    733,
+    732,
+    731,
+    730,
+    729,
+    728,
+    727,
+    726,
+    725,
+    724,
+    723,
+    722,
+    721,
+    720,
+    719,
+    718,
+    717,
+    716,
+    715,
+    714,
+    713,
+    712,
+    711,
+    710,
+    709,
+    708,
+    707,
+    706,
+    705,
+    704,
+    703,
+    702,
+    701,
+    700,
+    699,
+    698,
+    697,
+    696,
+    689,
+    688,
+    687,
+    686,
+    685,
+    684,
+    683,
+    682,
+    681,
+    680,
+    679,
+    678,
+    677,
+    676,
+    675,
+    674,
+    673,
+    672,
+    671,
+    670,
+    669,
+    668,
+    667,
+    666,
+    665,
+    664,
+    663,
+    662,
+    661,
+    660,
+    659,
+    658,
+    657,
+    656,
+    655,
+    654,
+    653,
+    652,
+    651,
+    650,
+    649,
+    648,
+    647,
+    646,
+    645,
+    644,
+    643,
+    642,
+    641,
+    640,
+    639,
+    638,
+    637,
+    636,
+    635,
+    631,
+    623,
+    618,
+    617,
+    616,
+    615,
+    614,
+    613,
+    612,
+    611,
+    610,
+    609,
+    608,
+    607,
+    606,
+    605,
+    604,
+    603,
+    602,
+    601,
+    600,
+    599,
+    598,
+    597,
+    596,
+    595,
+    594,
+    593,
+    592,
+    591,
+    590,
+    589,
+    588,
+    587,
+    586,
+    585,
+    567,
+    566,
+    565,
+    564,
+    563,
+    562,
+    561,
+    560,
+    559,
+    558,
+    557,
+    556,
+    555,
+    554,
+    553,
+    552,
+    551,
+    550,
+    549,
+    548,
+    547,
+    546,
+    545,
+    544,
+    543,
+    542,
+    541,
+    540,
+    539,
+    538,
+    537,
+    536
+  ],
+  "total_ids_documentados_disjuntos": 353,
+  "sem_pesquisa_documentada": 671,
+  "total_restante_producao": 937,
+  "criterio": "87 verificados, 825 gravado sem par, 265 pesquisados sem gravação, incluindo retidos. Só contabilizar nova verificação após confirmar gravação, API, página e comparador.",
+  "produtos": [
+    {
+      "id": 555,
+      "nome": "PEJE Band 1",
+      "asinReferencia": "B0FW4MZYLQ",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/555",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A pesquisa Band 1 e Band1 na loja PEJE não identificou a ficha correspondente ao anúncio.",
+      "pendencias": "Confirmar o código da pulseira, diagonal de 1,45 polegada, tipo e resolução do painel, bateria, aplicativo e proteção.",
+      "referencias_oficiais": [
+        "https://www.pejesmart.com/collections/smart-watch"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=555,554,542",
+        "lacunas_observadas": [
+          "Recursos anunciados"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 554,
+      "nome": "PEJE G13 GPS AMOLED",
+      "asinReferencia": "B0GVSZ5M1D",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/554",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "O G13 aparece na loja da marca. A descrição técnica está em imagens que não puderam ser conferidas.",
+      "pendencias": "Obter manual ou imagens legíveis para validar AMOLED de 1,43 polegada, GPS independente, resistência, bateria e compatibilidade.",
+      "referencias_oficiais": [
+        "https://www.pejesmart.com/products/peje-g13"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 5,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=555,554,542",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 553,
+      "nome": "Haylou Watch 4S",
+      "asinReferencia": "B0FMWKMFZ7",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/553",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A Haylou confirma rastreamento por GPS, notificações e divulgação de 18 dias de bateria para o 4S.",
+      "pendencias": "Sem perfil de autonomia, resolução, tipo de painel, proteção e sistemas mínimos confirmados. Não reutilizar a ficha do Watch 4.",
+      "referencias_oficiais": [
+        "https://haylou.com/products/haylou-watch-4s"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 2,
+      "linhas_propostas": 5,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=553,550,541",
+        "lacunas_observadas": [
+          "Tela",
+          "Recursos anunciados"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 552,
+      "nome": "Amazfit T-Rex 3 48mm GPS",
+      "asinReferencia": "B0DCZ9PRCP",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/552",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Amazfit Brasil especifica 48,5 mm de largura para o T-Rex 3, GPS de banda dupla e 700 mAh.",
+      "pendencias": "Verificar se 48 mm é arredondamento no anúncio, excluindo Pro e outras versões. Não usar autonomia GPS econômica como modo preciso.",
+      "referencias_oficiais": [
+        "https://br.amazfit.com/products/amazfit-t-rex-3"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 3,
+      "linhas_propostas": 18,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=552,551,549",
+        "lacunas_observadas": [
+          "Tela",
+          "Compatibilidade anunciada"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 551,
+      "nome": "Amazfit Bip Max AMOLED 2,07 Polegadas",
+      "asinReferencia": "B0H98RHRR4",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/551",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Amazfit Brasil indica 2,07 polegadas, 432 × 514 pixels, 5 ATM, 550 mAh e 4 GB.",
+      "pendencias": "Confirmar SKU brasileiro e pulseira antes de atribuir peso do conjunto. Não confundir com Bip 6.",
+      "referencias_oficiais": [
+        "https://br.amazfit.com/products/bip-max"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 17,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=552,551,549",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 550,
+      "nome": "Haylou S6",
+      "asinReferencia": "B0DQC1V49B",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/550",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "Não encontrei ficha S6 nas buscas da Haylou. O Watch Faro também é anunciado com 2,01 polegadas.",
+      "pendencias": "Confirmar código e fabricante na caixa. Não herdar especificações do Faro. Pendentes painel, Bluetooth, IP68, bateria e suporte a sistemas.",
+      "referencias_oficiais": [
+        "https://haylou.com/collections/smartwatches",
+        "https://haylou.com/products/haylou-watch-faro"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 5,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=553,550,541",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 549,
+      "nome": "Amazfit GTS 4 Mini New",
+      "asinReferencia": "B0DS9H55DQ",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/549",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A documentação localizada é do GTS 4 Mini original. Não comprovou equivalência com o sufixo New.",
+      "pendencias": "Confirmar revisão, código, região e disponibilidade de Alexa. Reter tela, GNSS, bateria, dimensões e proteção.",
+      "referencias_oficiais": [
+        "https://us.amazfit.com/blogs/news/amazfit-unveils-its-newest-compact-and-power-packed-smartwatch-the-amazfit-gts-4-mini"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 3,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=552,551,549",
+        "lacunas_observadas": [
+          "Tela",
+          "Compatibilidade anunciada"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 548,
+      "nome": "Huawei Band 11 Pro GNSS",
+      "asinReferencia": "B0GL9C7WJD",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/548",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A Band 11 Pro tem GNSS autônomo, AMOLED de 60 Hz e autonomia normal de até 8 dias na página brasileira.",
+      "pendencias": "Confirmar variante de pulseira. Capacidade em mAh e lista exata de constelações não confirmadas.",
+      "referencias_oficiais": [
+        "https://consumer.huawei.com/br/wearables/band11-pro/specs/",
+        "https://consumer.huawei.com/br/wearables/band11-pro/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 6,
+      "linhas_propostas": 15,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=548,547,544",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 547,
+      "nome": "Huawei Watch Fit 5 64GB",
+      "asinReferencia": "B0GYQKB2GB",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/547",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A ficha brasileira Watch Fit 5 confirma 1,82 polegada, 480 × 408, GPS L1/L5, 5 ATM, Bluetooth 6.0 e até 7 dias normais.",
+      "pendencias": "O título menciona 64 GB sem confirmação nas duas páginas da Huawei. Reter por variante até validar a capacidade e o SKU. Não alterar o título.",
+      "referencias_oficiais": [
+        "https://consumer.huawei.com/br/wearables/watch-fit5/specs/",
+        "https://consumer.huawei.com/br/wearables/watch-fit5/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 6,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=548,547,544",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 546,
+      "nome": "Xiaomi Smart Band 10 Pro",
+      "asinReferencia": "B0GQ3FLTL5",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/546",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Smart Band 10 Pro global tem GNSS independente, 350 mAh e AMOLED de 1,74 polegada. A versão padrão e a de cerâmica têm dimensões distintas.",
+      "pendencias": "Identificar edição, material, região e versão NFC antes de atribuir peso, dimensões ou serviços. Rascunho limitado aos atributos comuns.",
+      "referencias_oficiais": [
+        "https://www.mi.com/global/product/xiaomi-smart-band-10-pro/specs/",
+        "https://www.mi.com/global/product/xiaomi-smart-band-10-pro/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 2,
+      "linhas_propostas": 14,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=546,538",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 545,
+      "nome": "Blackview Smartwatch Militar GPS com Lanterna e Bússola",
+      "asinReferencia": "B0GLNL44ZC",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/545",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A Blackview tem W80 Pro com GPS e lanterna e W60 com lanterna e bússola. O anúncio não traz código do relógio.",
+      "pendencias": "Confirmar modelo e distinguir do 540. GPS, IP68, sensores, tela, bateria e compatibilidade não podem ser inferidos dos candidatos.",
+      "referencias_oficiais": [
+        "https://store.blackview.hk/products/w60-smartwatch-price",
+        "https://store.blackview.hk/products/w80-pro-price"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=545,540,543",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 544,
+      "nome": "Huawei Watch GT Runner 2 GPS",
+      "asinReferencia": "B0GNGQFM6V",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/544",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "GT Runner 2 com 34,5 g sem pulseira, AMOLED de 466 × 466 pixels, GNSS multibanda e até 32 horas de treino ao ar livre.",
+      "pendencias": "Capacidade em mAh e acabamento da unidade não confirmados. Não extrapolar autonomia moderada para treinos.",
+      "referencias_oficiais": [
+        "https://consumer.huawei.com/br/wearables/watch-gt-runner-2/specs/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 14,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=548,547,544",
+        "lacunas_observadas": [
+          "Tela"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 543,
+      "nome": "Haiz My Watch I Fit HZ-ZL02D 44mm",
+      "asinReferencia": "B0BWSDKSB2",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/543",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A Haiz confirma HZ-ZL02D com caixa de 44 mm, IPS de 1,3 polegada e GPS dependente do celular.",
+      "pendencias": "Versões mínimas de Android e iOS e resolução não especificadas na página. Não prometer GPS autônomo.",
+      "referencias_oficiais": [
+        "https://haiz.ai/produto/smartwatch-relogio-inteligente-haiz-my-watch-i-fit/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 3,
+      "linhas_propostas": 13,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=545,540,543",
+        "lacunas_observadas": [
+          "Compatibilidade anunciada"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 542,
+      "nome": "PEJE ZW02",
+      "asinReferencia": "B0DGPVPW72",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/542",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A PEJE confirma ZW02, TFT de 240 × 240, BLE 5.2, 230 mAh, IP67 e GPS via aplicativo.",
+      "pendencias": "Não há confirmação de GNSS independente. Verificar requisitos atuais do aplicativo separadamente dos requisitos originais.",
+      "referencias_oficiais": [
+        "https://www.pejesmart.com/products/peje-zw02"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 2,
+      "linhas_propostas": 15,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=555,554,542",
+        "lacunas_observadas": [
+          "Tela",
+          "Recursos anunciados"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 541,
+      "nome": "Haylou Solar Ultra",
+      "asinReferencia": "B0GJSQLMP3",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/541",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Solar Ultra com GPS integrado confirmado nas perguntas frequentes da Haylou, 5 ATM e divulgação de 22 dias.",
+      "pendencias": "Faltam perfil de autonomia, capacidade, tela, versão Bluetooth e compatibilidade. Não usar especificações do carrossel de outros modelos.",
+      "referencias_oficiais": [
+        "https://haylou.com/products/haylou-solar-ultra"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 2,
+      "linhas_propostas": 6,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=553,550,541",
+        "lacunas_observadas": [
+          "Tela",
+          "Recursos anunciados"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 540,
+      "nome": "Blackview Smartwatch Militar com Lanterna e Bússola",
+      "asinReferencia": "B0GLN3G2S1",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/540",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "O W60 apresenta lanterna, bússola, IP68 e chamadas Bluetooth. Não há vínculo suficiente entre código e anúncio.",
+      "pendencias": "Confirmar código do relógio, painel, bateria, GNSS e compatibilidade. Não duplicar o produto 545 por semelhança.",
+      "referencias_oficiais": [
+        "https://store.blackview.hk/products/w60-smartwatch-price"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=545,540,543",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 539,
+      "nome": "Huawei Watch D2 GPS",
+      "asinReferencia": "B0DJH2LQ1T",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/539",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Watch D2 brasileiro com AMOLED de 1,82 polegada e GNSS. A Huawei distingue até seis dias normais de até um dia com monitorização ambulatorial.",
+      "pendencias": "O nome do anúncio indica GPS. As páginas brasileiras consultadas confirmam GNSS sem listar as constelações. Conferir pulseira e serviços NFC regionais.",
+      "referencias_oficiais": [
+        "https://consumer.huawei.com/br/wearables/watch-d2/specs/",
+        "https://consumer.huawei.com/br/wearables/watch-d2/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 15,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=539,537,536",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 538,
+      "nome": "Xiaomi Redmi Watch 6 Active",
+      "asinReferencia": "B0H6WPFMTN",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/538",
+      "estado": "rascunho_retido_por_conflito",
+      "evidencia": "Redmi Watch 6 Active aparece com AMOLED de 1,85 polegada, bateria de 470 mAh e IP68 em ambas as fontes Xiaomi.",
+      "pendencias": "Conflito de resolução entre ficha global de 390 × 450 e FAQ de 320 × 385 pixels. A proposta explicita a divergência. Reter para confirmação do SKU, da resolução e da modalidade de GPS.",
+      "referencias_oficiais": [
+        "https://www.mi.com/global/product/redmi-watch-6-active/specs/",
+        "https://www.mi.com/global/support/faq/details/KA-728115/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 2,
+      "linhas_propostas": 15,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=546,538",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 537,
+      "nome": "Zeblaze Stratos 4 GPS",
+      "asinReferencia": "B0FXWT7BJK",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/537",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A loja Zeblaze confirma AMOLED de 1,43 polegada, bússola, altímetro e até 15 dias. Há diferenças entre descrições do Stratos 4 em domínios distintos.",
+      "pendencias": "Obter manual do SKU. Não usar autonomia de 30 dias de outra página ou inferir compatibilidade, GPS, Bluetooth, resolução e 5 ATM sem conciliação.",
+      "referencias_oficiais": [
+        "https://www.zeblaze.com/products/zeblaze-stratos-4"
+      ],
+      "referencia_em_conflito_nao_usada_para_preenchimento": "https://zeblaze.info/stratos4.html",
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=539,537,536",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 536,
+      "nome": "Samsung Galaxy Watch Ultra 2025 47mm LTE",
+      "asinReferencia": "B0FJPQ3VPM",
+      "loteOrigem": "036",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/536",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Samsung Brasil confirma Watch Ultra 2025 LTE 47 mm, memória de 2 GB, 64 GB totais e 590 mAh. A central confirma Android 11 e RAM mínima de 1,5 GB.",
+      "pendencias": "Confirmar código de cor e região da unidade. A referência é a edição cinza brasileira. Não presumir habilitação do LTE pela operadora.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/watches/galaxy-watch/galaxy-watch-ultra-2025-47mm-titanium-gray-lte-sm-l705fzapzto/",
+        "https://www.samsung.com/br/support/mobile-devices/devices-and-operating-systems-that-work-with-samsung-galaxy-watch/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 3,
+      "linhas_propostas": 20,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=539,537,536",
+        "lacunas_observadas": [
+          "Compatibilidade anunciada"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    }
+  ],
+  "proximos": [
+    "Reconciliar o histórico e testar o Edge. Priorizar as 14 propostas de 010–020 em 033 mediante revalidação. Manter 815 retido e procurar par para 825.",
+    "Sem acesso, seguir com até 20 inéditos a partir de 535 em ordem decrescente, excluindo todos os IDs já documentados."
+  ]
+}
