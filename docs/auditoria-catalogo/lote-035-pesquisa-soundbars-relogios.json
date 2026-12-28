@@ -1,0 +1,1188 @@
+{
+  "lote": "035",
+  "data": "2026-12-27",
+  "estado": "pesquisa_documental_sem_gravacao",
+  "base_conferida": {
+    "arquivo": "lote-034-pesquisa-projetores-soundbars-microfone.json",
+    "commit": "48c10c3ab09df0882255a9e52d83504fc0f61d04",
+    "controle": "313 IDs anteriores disjuntos. Os 20 desta seleção são inéditos.",
+    "ids_ineditos": [
+      592,
+      591,
+      590,
+      589,
+      588,
+      587,
+      586,
+      585,
+      567,
+      566,
+      565,
+      564,
+      563,
+      562,
+      561,
+      560,
+      559,
+      558,
+      557,
+      556
+    ]
+  },
+  "fila_010_020": {
+    "total": 55,
+    "verificados_antes": 9,
+    "gravados_sem_par": [
+      825
+    ],
+    "rascunhos_anteriores_para_revalidar": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "pendentes_sem_envio": [
+      1041,
+      1035,
+      1034,
+      1033,
+      1042,
+      1040,
+      942,
+      941,
+      827,
+      826,
+      819,
+      818,
+      814,
+      812,
+      811,
+      809,
+      808,
+      806,
+      805,
+      804,
+      803,
+      802,
+      800,
+      799,
+      796,
+      794,
+      792,
+      791,
+      790,
+      789
+    ],
+    "controle": "Posição herdada de 033. Das 55 pesquisas, nove verificadas, 825 sem par e 45 sem gravação. Priorizar as 14 propostas da fila preservadas em 033. O ID 815 continua retido.",
+    "revalidados_sem_envio": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "sem_gravacao": 45,
+    "retidos_na_revalidacao": [
+      815
+    ]
+  },
+  "publicacao": {
+    "auditoria": {
+      "pr": 8,
+      "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/7MuR555txuL1WuebDpc6LTJ2og8b"
+    },
+    "importacao": {
+      "commit": "c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/J5xDxAHvChwymjARJFVCEJGGJkvA"
+    },
+    "alcance": "O GitHub registra o PR 8 integrado e status success no projeto Vercel – guia-tech para a auditoria e a importação. Há falhas em três contextos de outros projetos. O registro 032 contém a confirmação funcional de uso do formulário em produção. A conexão desta etapa não permitiu inspecionar o formulário novamente."
+  },
+  "acesso": {
+    "edge": "Conexão local indisponível. Não foi possível confirmar sessão administrativa. Sem tentativa de acesso administrativo por outro navegador.",
+    "previa": false,
+    "gravacao": false
+  },
+  "backup": {
+    "arquivo": "lote-035-backup-soundbars-relogios.json",
+    "commit": "0cd2853d285709a49cf548ecc9c43ac00927ef53",
+    "registros": 20,
+    "linhas": 89,
+    "controle_lote": [
+      3559,
+      313963383
+    ],
+    "fonte": "https://guia-tech.vercel.app/api/produtos"
+  },
+  "propostas": {
+    "arquivo": "lote-035-propostas-para-previa.json",
+    "commit": "2fc827b7543a597b381792b0b51e5691e6ff6b3c",
+    "ids": [
+      592,
+      591,
+      589,
+      587,
+      585,
+      564,
+      563,
+      562,
+      560,
+      558,
+      557
+    ],
+    "retidos": [
+      590,
+      588,
+      586,
+      567,
+      566,
+      565,
+      561,
+      559,
+      556
+    ],
+    "linhas_anteriores": 46,
+    "linhas_propostas": 178,
+    "linhas_adicionais": 132,
+    "controle_json": [
+      9032,
+      1825949218
+    ],
+    "previa": "Pendente. Validar individualmente os códigos, variantes e a ficha anterior antes de selecionar rascunhos para prévia. Apenas incluir itens sem conflitos."
+  },
+  "controle_comercial": {
+    "leitura": "Duas leituras da API com 1.024 IDs únicos idênticos e 20 registros selecionados estáveis. Na página de cada produto foram comparados título, ficha completa com espaços normalizados, preço e URL literal de compra. Os links não foram acionados.",
+    "paginas": 20,
+    "destinos_amazon": 20,
+    "ids_com_shopee": [],
+    "alteracoes_de_preco_ou_link": 0,
+    "exclusoes": 0,
+    "controle_pos_gravacao": null
+  },
+  "comparacoes_antes": [
+    {
+      "ids": [
+        592,
+        591,
+        590
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=592,591,590",
+      "linhas_tecnicas": 5,
+      "lacunas_antes": [
+        {
+          "id": 592,
+          "campo": "Potência anunciada"
+        },
+        {
+          "id": 591,
+          "campo": "Potência anunciada"
+        }
+      ]
+    },
+    {
+      "ids": [
+        589,
+        588,
+        587
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=589,588,587",
+      "linhas_tecnicas": 5,
+      "lacunas_antes": [
+        {
+          "id": 589,
+          "campo": "Potência anunciada"
+        },
+        {
+          "id": 588,
+          "campo": "Recursos anunciados"
+        },
+        {
+          "id": 588,
+          "campo": "Potência anunciada"
+        },
+        {
+          "id": 587,
+          "campo": "Recursos anunciados"
+        }
+      ]
+    },
+    {
+      "ids": [
+        586,
+        585
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=586,585",
+      "linhas_tecnicas": 4,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        567,
+        564,
+        562
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=567,564,562",
+      "linhas_tecnicas": 1,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        566,
+        565,
+        556
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=566,565,556",
+      "linhas_tecnicas": 4,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        563,
+        560,
+        557
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=563,560,557",
+      "linhas_tecnicas": 3,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        561,
+        559,
+        558
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=561,559,558",
+      "linhas_tecnicas": 4,
+      "lacunas_antes": [
+        {
+          "id": 561,
+          "campo": "Tela"
+        },
+        {
+          "id": 559,
+          "campo": "Compatibilidade anunciada"
+        },
+        {
+          "id": 558,
+          "campo": "Compatibilidade anunciada"
+        },
+        {
+          "id": 558,
+          "campo": "Tela"
+        }
+      ]
+    }
+  ],
+  "comparacoes_producao": [],
+  "analise_comparador": {
+    "tabelas_publicas": 7,
+    "ids_distintos": 20,
+    "celulas_nao_informado": 10,
+    "tabelas_sem_celulas_em_aberto": 4,
+    "metodo": "Cabeçalhos e valores das linhas da API, marca, categoria e preço conferidos em tabela. Tela agrega Tela anunciada e Display. Sem divergências. Excluídas linhas editoriais. Em 567,564,562 só aparece Modelo após o preço. Contar apenas células vazias não mede completude. Comparações anteriores a qualquer alteração."
+  },
+  "total_lote": 20,
+  "produtos_revalidados": 0,
+  "novos_ids": 20,
+  "gravacoes": 0,
+  "novas_verificacoes_producao": 0,
+  "catalogo_total": 1024,
+  "producao_verificada": 87,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824,
+    634,
+    633,
+    632,
+    630,
+    629,
+    628,
+    627,
+    626,
+    625,
+    624,
+    622,
+    621,
+    620,
+    619
+  ],
+  "gravados_sem_comparador": [
+    825
+  ],
+  "pesquisados_sem_gravacao": 245,
+  "ids_pesquisados_sem_gravacao": [
+    1028,
+    1023,
+    947,
+    946,
+    1041,
+    1035,
+    1034,
+    1033,
+    1042,
+    1040,
+    942,
+    941,
+    827,
+    826,
+    823,
+    822,
+    821,
+    820,
+    819,
+    818,
+    817,
+    816,
+    815,
+    814,
+    813,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    806,
+    805,
+    804,
+    803,
+    802,
+    801,
+    800,
+    799,
+    798,
+    797,
+    796,
+    795,
+    794,
+    793,
+    792,
+    791,
+    790,
+    789,
+    788,
+    787,
+    786,
+    785,
+    784,
+    783,
+    782,
+    781,
+    780,
+    779,
+    778,
+    777,
+    776,
+    775,
+    774,
+    773,
+    772,
+    771,
+    770,
+    769,
+    768,
+    767,
+    766,
+    765,
+    764,
+    763,
+    762,
+    761,
+    760,
+    759,
+    758,
+    757,
+    756,
+    755,
+    754,
+    753,
+    752,
+    751,
+    750,
+    749,
+    748,
+    747,
+    746,
+    745,
+    744,
+    743,
+    742,
+    741,
+    740,
+    739,
+    738,
+    737,
+    736,
+    735,
+    734,
+    733,
+    732,
+    731,
+    730,
+    729,
+    728,
+    727,
+    726,
+    725,
+    724,
+    723,
+    722,
+    721,
+    720,
+    719,
+    718,
+    717,
+    716,
+    715,
+    714,
+    713,
+    712,
+    711,
+    710,
+    709,
+    708,
+    707,
+    706,
+    705,
+    704,
+    703,
+    702,
+    701,
+    700,
+    699,
+    698,
+    697,
+    696,
+    689,
+    688,
+    687,
+    686,
+    685,
+    684,
+    683,
+    682,
+    681,
+    680,
+    679,
+    678,
+    677,
+    676,
+    675,
+    674,
+    673,
+    672,
+    671,
+    670,
+    669,
+    668,
+    667,
+    666,
+    665,
+    664,
+    663,
+    662,
+    661,
+    660,
+    659,
+    658,
+    657,
+    656,
+    655,
+    654,
+    653,
+    652,
+    651,
+    650,
+    649,
+    648,
+    647,
+    646,
+    645,
+    644,
+    643,
+    642,
+    641,
+    640,
+    639,
+    638,
+    637,
+    636,
+    635,
+    631,
+    623,
+    618,
+    617,
+    616,
+    615,
+    614,
+    613,
+    612,
+    611,
+    610,
+    609,
+    608,
+    607,
+    606,
+    605,
+    604,
+    603,
+    602,
+    601,
+    600,
+    599,
+    598,
+    597,
+    596,
+    595,
+    594,
+    593,
+    592,
+    591,
+    590,
+    589,
+    588,
+    587,
+    586,
+    585,
+    567,
+    566,
+    565,
+    564,
+    563,
+    562,
+    561,
+    560,
+    559,
+    558,
+    557,
+    556
+  ],
+  "total_ids_documentados_disjuntos": 333,
+  "sem_pesquisa_documentada": 691,
+  "total_restante_producao": 937,
+  "criterio": "87 verificados, 825 gravado sem par, 245 pesquisados sem gravação, incluindo retidos. Só contar nova verificação após conferir gravação, API, página e comparação pública.",
+  "produtos": [
+    {
+      "id": 592,
+      "nome": "Soundbar Samsung HW-B555 2.1 Canais",
+      "asinReferencia": "B0156Q93RI",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/592",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "HW-B555/ZD no Brasil, 2.1, 5 alto-falantes, ARC, Bluetooth e subwoofer sem fio.",
+      "pendencias": "Validar sufixo /ZD no anúncio. Potência de saída e versão Bluetooth sem confirmação. Não usar consumo como RMS.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/audio-devices/soundbar/b550-black-hw-b555-zd/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 19,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=592,591,590",
+        "lacunas_observadas": [
+          "Potência anunciada"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 591,
+      "nome": "Soundbar Samsung HW-Q990H 11.1.4 Canais",
+      "asinReferencia": "B0H2NGMNB8",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/591",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "HW-Q990H/ZD de 2026, 23 alto-falantes, traseiras, 2 entradas HDMI e eARC.",
+      "pendencias": "Validar sufixo /ZD do item. A ficha informa consumo por componente, sem potência RMS total confirmada.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/audio-devices/soundbar/q990h-q-series-soundbar-subwoofer-rear-speaker-black-hw-q990h-zd/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 23,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=592,591,590",
+        "lacunas_observadas": [
+          "Potência anunciada"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 590,
+      "nome": "Soundbar Goldentec 2.0 Canais 120W",
+      "asinReferencia": "B0DV9VTXW9",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/590",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A antiga loja Goldentec indica a Get 2.0 de 120 W RMS e controle remoto.",
+      "pendencias": "A ficha do catálogo não traz o código do modelo. Confirmar equivalência entre marcas, SKU, HDMI ARC e potência RMS antes de transferir dados.",
+      "referencias_oficiais": [
+        "https://www.goldentec.com.br/audio-e-video/soundbar"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 6,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=592,591,590",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 589,
+      "nome": "Soundbar LG S90TY 5.1.3 Canais Dolby Atmos",
+      "asinReferencia": "B0DFQFZN5V",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/589",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "LG Brasil S90TY de 570 W RMS e 11 alto-falantes, Wi-Fi, ARC e eARC.",
+      "pendencias": "Conferir versão brasileira do anúncio. Não presumir kit adicional de caixas traseiras.",
+      "referencias_oficiais": [
+        "https://www.lg.com/br/audio/soundbars/s90ty/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 22,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=589,588,587",
+        "lacunas_observadas": [
+          "Potência anunciada"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 588,
+      "nome": "Soundbar AOC ACS2410 2.0 Canais",
+      "asinReferencia": "B0G4MKWQ37",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/588",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A central AOC permite pesquisa por modelo. Não se localizou ficha oficial ACS2410 nas buscas AOC e TPV.",
+      "pendencias": "Obter manual e código completo, potência, canais, entradas, Bluetooth e medidas.",
+      "referencias_oficiais": [
+        "https://www.aoc.com.br/suporte/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=589,588,587",
+        "lacunas_observadas": [
+          "Recursos anunciados",
+          "Potência anunciada"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 587,
+      "nome": "Soundbar LG SH5A 4.1 Canais 600W",
+      "asinReferencia": "B0FXHQ977Q",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/587",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "SH5A de 600 W RMS em 4.1, com HDMI ARC, óptico e Bluetooth 5.3.",
+      "pendencias": "Entrada HDMI independente, eARC e Wi-Fi sem confirmação. Ausência na ficha não implica incompatibilidade.",
+      "referencias_oficiais": [
+        "https://www.lg.com/br/audio/soundbars/sh5a/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 16,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=589,588,587",
+        "lacunas_observadas": [
+          "Recursos anunciados"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 586,
+      "nome": "Soundbar TCL Q85 Pro 7.1.4 Canais",
+      "asinReferencia": "B0G2SZ3Z48",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/586",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "TCL Brasil identifica Q85H Pro com 7.1.4, e o cadastro traz Q85 Pro.",
+      "pendencias": "Divergência na letra H. Conferir etiqueta ou documento de equivalência antes de atribuir canais, subwoofer, potência ou conexões.",
+      "referencias_oficiais": [
+        "https://www.tcl.com/br/pt/soundbar/q85h-pro"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 5,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=586,585",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 585,
+      "nome": "Soundbar TCL Q65H 5.1 Canais",
+      "asinReferencia": "B0G2SYDSQ7",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/585",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Q65H de 5.1 canais. A TCL distingue 580 W de pico do sistema e 150 W de pico do subwoofer.",
+      "pendencias": "Potência RMS, dimensões e pesos sem confirmação neste levantamento. Não somar os dois valores de pico.",
+      "referencias_oficiais": [
+        "https://www.tcl.com/br/pt/soundbar/q65h"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 15,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=586,585",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 567,
+      "nome": "PEJE HXW06",
+      "asinReferencia": "B0GD7D9VY7",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/567",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A busca por HXW06 e HXW-06 no site PEJE não identificou o manual correspondente.",
+      "pendencias": "Confirmar código e variante, tela, bateria, aplicativo, compatibilidade, proteção e GPS.",
+      "referencias_oficiais": [
+        "https://www.pejesmart.com/pages/support"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 2,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=567,564,562",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 566,
+      "nome": "Blackview Smartwatch HD 1,85 Polegadas",
+      "asinReferencia": "B0H6WQSVG5",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/566",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "O Z40 Pro infantil também tem 1,85 polegada e IP68. Essa combinação não identifica o aparelho.",
+      "pendencias": "Exigir código da unidade antes de atribuir GPS, telefonia, resolução, bateria ou sistemas compatíveis.",
+      "referencias_oficiais": [
+        "https://store.blackview.hk/collections/smart-watch",
+        "https://www.blackview.hk/products/item/z40-pro"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 6,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=566,565,556",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 565,
+      "nome": "Blackview Smartwatch Redondo 1,26 Polegadas",
+      "asinReferencia": "B0H6WTG3RX",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/565",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "O X20 redondo mede 1,43 polegada, diferente da indicação de 1,26. Nenhuma correspondência exata identificada.",
+      "pendencias": "Faltam código, resolução, painel, autonomia, proteção e compatibilidade comprovada.",
+      "referencias_oficiais": [
+        "https://store.blackview.hk/collections/smart-watch",
+        "https://www.blackview.hk/products/item/x20"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 5,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=566,565,556",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 564,
+      "nome": "PEJE ZW04",
+      "asinReferencia": "B0FWC81VK6",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/564",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "ZW04 com tela TFT de 360 × 360, 220 mAh e IP67. GPS descrito via aplicativo.",
+      "pendencias": "Sem prova de GNSS autônomo. Revalidar os requisitos atuais do aplicativo DaFit, distintos dos declarados na ficha.",
+      "referencias_oficiais": [
+        "https://www.pejesmart.com/products/peje-zw04"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 2,
+      "linhas_propostas": 14,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=567,564,562",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 563,
+      "nome": "Amazfit Balance 2 47mm",
+      "asinReferencia": "B0FC2SMDFK",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/563",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "O Balance 2 brasileiro mede 47,4 mm de largura. A ficha especifica 10 ATM, GPS de banda dupla e 658 mAh.",
+      "pendencias": "Confirmar versão padrão e acessórios do SKU. Não transferir dados da edição XT.",
+      "referencias_oficiais": [
+        "https://br.amazfit.com/products/balance-2"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 17,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=563,560,557",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 562,
+      "nome": "Haylou Watch 4",
+      "asinReferencia": "B0F4NCJH3G",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/562",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A Haylou confirma GPS independente, rotas, chamadas Bluetooth e mais de 120 modalidades.",
+      "pendencias": "Confirmar painel, resolução, autonomia, certificação e sistemas compatíveis no manual. Não copiar dados de outros relógios exibidos na página.",
+      "referencias_oficiais": [
+        "https://haylou.com/products/haylou-watch-4"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 2,
+      "linhas_propostas": 5,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=567,564,562",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 561,
+      "nome": "Huawei Watch Fit 5 Pro GPS NFC",
+      "asinReferencia": "B0GX21X37X",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/561",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "FIT 5 Pro brasileiro com AMOLED de 1,92 polegada, 480 × 408, BT 6.0, GPS L1/L5, 5 ATM, Android 9 ou iOS 13 em diante. Autonomia de até 10 dias leves, 7 normais ou 4 com AOD.",
+      "pendencias": "A página brasileira não confirmou o NFC presente no título e na ficha. Conferir variante regional e suporte antes de editar. Não inferir pagamentos.",
+      "referencias_oficiais": [
+        "https://consumer.huawei.com/br/wearables/watch-fit5-pro/specs/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=561,559,558",
+        "lacunas_observadas": [
+          "Tela"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 560,
+      "nome": "Amazfit Active 3 Premium",
+      "asinReferencia": "B0H8378Z61",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/560",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Active 3 Premium com safira, AMOLED de 466 × 466, 365 mAh e resistência de 5 ATM.",
+      "pendencias": "Validar edição Premium do anúncio antes da prévia. Não assumir pulseira ou acessórios específicos.",
+      "referencias_oficiais": [
+        "https://br.amazfit.com/products/active-3-premium"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 16,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=563,560,557",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 559,
+      "nome": "Kieslect Actor Ultra GPS",
+      "asinReferencia": "B00WRN06X4",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/559",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "A página da Kieslect Egypt cita Actor Ultra, mas o texto não comprova as especificações anunciadas. A página americana é do Actor.",
+      "pendencias": "Confirmar SKU regional, GPS, tela LTPO, 5 ATM, autonomia e compatibilidade do Ultra sem extrapolar do Actor.",
+      "referencias_oficiais": [
+        "https://eg.kieslect.com/products/kieslect-calling-watch-actor-leading",
+        "https://us.kieslect.com/products/kieslect-smart-calling-watch-actor"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 5,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=561,559,558",
+        "lacunas_observadas": [
+          "Compatibilidade anunciada"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 558,
+      "nome": "Apple Watch SE 3 GPS 44mm Pulseira M/G",
+      "asinReferencia": "B0FQFLZ5RB",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/558",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Apple Watch SE 3 GPS de 44 mm pesa 32,9 g. Versão Cellular pesa 33 g. Resolução de 368 × 448.",
+      "pendencias": "Confirmar conjunto M/G, cor e código. Não converter a área da tela em diagonal. Revalidar requisito de iOS vigente na publicação.",
+      "referencias_oficiais": [
+        "https://support.apple.com/pt-br/125094"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 3,
+      "linhas_propostas": 16,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=561,559,558",
+        "lacunas_observadas": [
+          "Compatibilidade anunciada",
+          "Tela"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 557,
+      "nome": "Amazfit Active Max AMOLED 1,5 Polegadas",
+      "asinReferencia": "B0GR4YCP3K",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/557",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Active Max com 658 mAh, AMOLED de 480 × 480, 5 ATM e até 25 dias de uso típico.",
+      "pendencias": "Confirmar SKU e região. Não estender os 25 dias a uso com GPS contínuo.",
+      "referencias_oficiais": [
+        "https://br.amazfit.com/collections/active/products/active-max"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 15,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=563,560,557",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 556,
+      "nome": "Blackview Smartwatch AMOLED 1,43 Polegadas",
+      "asinReferencia": "B0GGYNTMCZ",
+      "loteOrigem": "035",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/556",
+      "estado": "retido_por_identidade_ou_fonte_insuficiente",
+      "evidencia": "O X20 tem tela AMOLED de 1,43 polegada, insuficiente para relacionar o ASIN ao modelo.",
+      "pendencias": "Obter código da caixa. Não atribuir os 380 mAh, resolução, proteção ou sensores do X20 sem correspondência.",
+      "referencias_oficiais": [
+        "https://store.blackview.hk/en-us/products/x20-smartwatch-price",
+        "https://store.blackview.hk/collections/smart-watch"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 6,
+      "linhas_propostas": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=566,565,556",
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    }
+  ],
+  "proximos": [
+    "Reconciliar o histórico e checar a conexão com Edge. Priorizar as 14 propostas de 010–020 em 033 quando disponíveis as condições de conferência e gravação. Manter 815 retido e procurar par para 825.",
+    "Sem acesso, seguir com até 20 inéditos a partir de 555 em ordem decrescente, descontando todos os IDs já documentados."
+  ]
+}
