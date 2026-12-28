@@ -1,0 +1,132 @@
+{
+  "lote": "040",
+  "data": "2026-12-28",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    3507,
+    1691864327
+  ],
+  "observacao": "Cópia pública antes das propostas. Revalidar no painel. ASIN é referência do anúncio e não prova a variante.",
+  "itens": [
+    {
+      "id": 475,
+      "nome": "PRAGMATA - PlayStation 5",
+      "asinReferencia": "B0GS35BTFZ",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: PRAGMATA - PlayStation 5\nMarca no anúncio: Capcom"
+    },
+    {
+      "id": 474,
+      "nome": "Ghost of Yōtei - PlayStation 5",
+      "asinReferencia": "B0F6F6MYP1",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Ghost of Yōtei - PlayStation 5\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 473,
+      "nome": "Marvel's Spider-Man: Miles Morales Edição Padrão - PlayStation 5",
+      "asinReferencia": "B08QV3XK76",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Marvel's Spider-Man: Miles Morales Edição Padrão - PlayStation 5\nEdição: Padrão\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 472,
+      "nome": "Mortal Kombat 11 Ultimate - PlayStation 5",
+      "asinReferencia": "B08M511L1B",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Mortal Kombat 11 Ultimate - PlayStation 5\nEdição: Ultimate\nMarca no anúncio: Warner"
+    },
+    {
+      "id": 471,
+      "nome": "Red Dead Redemption - PlayStation 5",
+      "asinReferencia": "B0H2KBN3K1",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Red Dead Redemption - PlayStation 5\nMarca no anúncio: Rockstar Games"
+    },
+    {
+      "id": 470,
+      "nome": "Bundle The Last of Us I+II - PlayStation 5",
+      "asinReferencia": "B0G1TMZ4JS",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Bundle The Last of Us I+II - PlayStation 5\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 469,
+      "nome": "The Last of Us Part II Remastered",
+      "asinReferencia": "B0CP689L59",
+      "fichaAnterior": "Plataforma: PlayStation 5 (conforme anúncio)\nTítulo: The Last of Us Part II Remastered\nEdição: Remastered\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 468,
+      "nome": "Sackbo: Uma Grande Aventura Ps5-padrão-playstation_5",
+      "asinReferencia": "B08QTSFCHX",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Sackbo: Uma Grande Aventura Ps5-padrão-playstation_5\nEdição: padrão\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 467,
+      "nome": "EA Sports FC 27 - PlayStation 5",
+      "asinReferencia": "B0HGGNZY3Y",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: EA Sports FC 27 - PlayStation 5\nMarca no anúncio: Electronic Arts"
+    },
+    {
+      "id": 466,
+      "nome": "BANDAI NAMCO Entertainment Elden Ring - Playstation 5",
+      "asinReferencia": "B09743F8P6",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: BANDAI NAMCO Entertainment Elden Ring - Playstation 5\nMarca no anúncio: Bandai Namco"
+    },
+    {
+      "id": 465,
+      "nome": "007 First Light - Specialist Edition (Exclusivo Amazon) - PlayStation 5",
+      "asinReferencia": "B0FZDSXJMY",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: 007 First Light - Specialist Edition (Exclusivo Amazon) - PlayStation 5\nMarca no anúncio: IOI"
+    },
+    {
+      "id": 464,
+      "nome": "Black Myth Wukong - Playstation 5",
+      "asinReferencia": "B0DKFX8THB",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Black Myth Wukong - Playstation 5\nMarca no anúncio: PM Studios"
+    },
+    {
+      "id": 463,
+      "nome": "Resident Evil 2 Remake - PlayStation 5",
+      "asinReferencia": "B0FC3219FN",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Resident Evil 2 Remake - PlayStation 5\nMarca no anúncio: Capcom"
+    },
+    {
+      "id": 462,
+      "nome": "Balatro Special Edition PS5",
+      "asinReferencia": "B0D7DL6NPQ",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Balatro Special Edition PS5\nEdição: Special Edition\nMarca no anúncio: Fireshine Games"
+    },
+    {
+      "id": 461,
+      "nome": "Edens Zero Day 1 Edition PS5",
+      "asinReferencia": "B0F2GPBQC7",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Edens Zero Day 1 Edition PS5\nEdição: Day 1 Edition\nMarca no anúncio: Konami"
+    },
+    {
+      "id": 460,
+      "nome": "Albatroz PS5",
+      "asinReferencia": "B0D7DTWNYZ",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Albatroz PS5\nMarca no anúncio: Soedesco"
+    },
+    {
+      "id": 459,
+      "nome": "Jurassic World Evolution 3 - PlayStation 5",
+      "asinReferencia": "B0FDHYBT31",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Jurassic World Evolution 3 - PlayStation 5\nMarca no anúncio: Fireshine Games"
+    },
+    {
+      "id": 458,
+      "nome": "Mafia: The Old Country - PlayStation 5",
+      "asinReferencia": "B0FFDF32QK",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Mafia: The Old Country - PlayStation 5\nMarca no anúncio: TAKE TWO"
+    },
+    {
+      "id": 457,
+      "nome": "Street Fighter 6 - PlayStation 5",
+      "asinReferencia": "B0C4BG535B",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Street Fighter 6 - PlayStation 5\nMarca no anúncio: Capcom"
+    },
+    {
+      "id": 456,
+      "nome": "Resident Evil Village – Gold Edition - Playstation 5",
+      "asinReferencia": "B0BLVY24Z3",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Resident Evil Village – Gold Edition - Playstation 5\nEdição: Gold Edition\nMarca no anúncio: Capcom"
+    }
+  ]
+}
