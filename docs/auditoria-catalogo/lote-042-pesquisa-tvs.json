@@ -1,0 +1,1534 @@
+{
+  "lote": "042",
+  "data": "2026-12-28",
+  "estado": "pesquisa_documental_sem_gravacao",
+  "base_conferida": {
+    "arquivo": "lote-041-pesquisa-games-tvs.json",
+    "commit": "8b79bbc8aa7433b5bd78e38b6a168d1299f20558",
+    "controle": "453 IDs anteriores disjuntos. Só havia o backup do lote 042 depois do relatório 041. Recuperados os 20 sem duplicação e reconferidos no catálogo público.",
+    "ids_ineditos": [
+      435,
+      434,
+      433,
+      432,
+      431,
+      430,
+      429,
+      428,
+      427,
+      426,
+      425,
+      424,
+      423,
+      422,
+      421,
+      420,
+      419,
+      418,
+      417,
+      416
+    ]
+  },
+  "fila_010_020": {
+    "total": 55,
+    "verificados_antes": 9,
+    "gravados_sem_par": [
+      825
+    ],
+    "rascunhos_anteriores_para_revalidar": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "pendentes_sem_envio": [
+      1041,
+      1035,
+      1034,
+      1033,
+      1042,
+      1040,
+      942,
+      941,
+      827,
+      826,
+      819,
+      818,
+      814,
+      812,
+      811,
+      809,
+      808,
+      806,
+      805,
+      804,
+      803,
+      802,
+      800,
+      799,
+      796,
+      794,
+      792,
+      791,
+      790,
+      789
+    ],
+    "controle": "Posição herdada de 033. Das 55 pesquisas, nove verificadas, 825 sem par e 45 sem gravação. Priorizar as 14 propostas da fila preservadas em 033. O ID 815 continua retido.",
+    "revalidados_sem_envio": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "sem_gravacao": 45,
+    "retidos_na_revalidacao": [
+      815
+    ]
+  },
+  "publicacao": {
+    "auditoria": {
+      "pr": 8,
+      "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/7MuR555txuL1WuebDpc6LTJ2og8b"
+    },
+    "importacao": {
+      "commit": "c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/J5xDxAHvChwymjARJFVCEJGGJkvA"
+    },
+    "alcance": "O GitHub registra o PR 8 integrado e status success no projeto Vercel – guia-tech para a auditoria e a importação. Há falhas em três contextos de outros projetos. O registro 032 contém a confirmação funcional de uso do formulário em produção. A conexão desta etapa não permitiu inspecionar o formulário novamente."
+  },
+  "acesso": {
+    "edge": "A captura de Cristiano de 28/12 mostra o importador publicado com limite de 20. A conexão ao Edge retornou Unknown tool (browser.js). Não foi possível operar o painel nesta execução. Navegador remoto usado apenas nas consultas públicas.",
+    "previa": false,
+    "gravacao": false
+  },
+  "backup": {
+    "arquivo": "lote-042-backup-tvs.json",
+    "commit": "fcb451d948554eae13977afc415bfea9cf721871",
+    "registros": 20,
+    "linhas": 80,
+    "controle_lote": [
+      3459,
+      2461188692
+    ],
+    "fonte": "https://guia-tech.vercel.app/api/produtos"
+  },
+  "propostas": {
+    "arquivo": "lote-042-propostas-para-previa.json",
+    "commit": "269f92660940b5301758897e90a21ec1668f65d8",
+    "ids": [
+      435,
+      433,
+      424,
+      423,
+      421,
+      420,
+      418,
+      417
+    ],
+    "retidos": [
+      434,
+      432,
+      431,
+      430,
+      429,
+      428,
+      427,
+      426,
+      425,
+      422,
+      419,
+      416
+    ],
+    "sem_rascunho": [
+      434,
+      432,
+      431,
+      430,
+      429,
+      428,
+      427,
+      426,
+      425,
+      422,
+      419,
+      416
+    ],
+    "linhas_anteriores": 30,
+    "linhas_propostas": 126,
+    "linhas_adicionais": 96,
+    "controle_json": [
+      7270,
+      1192239809
+    ],
+    "previa": "Não executada. Revalidar variantes, pendências e ficha anterior no painel. Renovar o backup antes de gravar e excluir itens com divergências da prévia.",
+    "televisores": "A validação estrutural do arquivo não substitui a prévia do ADM. Algumas linhas de registros Inmetro e tabelas de manuais oficiais foram lidas em resultados indexados, inclusive nos PDFs da LG e Hisense que não reabriram diretamente. Reconfirmar as fontes, os campos legados, a variante da oferta e o backup atual antes de gravar. Estudos fora do arquivo de importação não devem ser enviados."
+  },
+  "controle_comercial": {
+    "leitura": "Duas leituras da API com os mesmos 1.024 IDs distintos e 20 registros estáveis. Conferidos os títulos, fichas com espaços normalizados, preços e destinos exatos das ofertas Amazon nas 20 páginas sem acionar os links. Nenhum destino Shopee neste grupo.",
+    "paginas": 20,
+    "destinos_amazon": 20,
+    "ids_com_shopee": [],
+    "alteracoes_de_preco_ou_link": 0,
+    "exclusoes": 0,
+    "controle_pos_gravacao": null
+  },
+  "comparacoes_antes": [
+    {
+      "ids": [
+        432,
+        430,
+        416
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=432,430,416",
+      "linhas_tecnicas": 2,
+      "lacunas_antes": []
+    },
+    {
+      "ids": [
+        434,
+        431
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=434,431",
+      "linhas_tecnicas": 5,
+      "lacunas_antes": [
+        {
+          "id": 431,
+          "campo": "Atualização anunciada"
+        },
+        {
+          "id": 431,
+          "campo": "Sistema operacional"
+        }
+      ]
+    },
+    {
+      "ids": [
+        429,
+        427,
+        426
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=429,427,426",
+      "linhas_tecnicas": 3,
+      "lacunas_antes": [
+        {
+          "id": 427,
+          "campo": "Tecnologia"
+        }
+      ]
+    },
+    {
+      "ids": [
+        435,
+        422
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=435,422",
+      "linhas_tecnicas": 3,
+      "lacunas_antes": [
+        {
+          "id": 435,
+          "campo": "Recursos"
+        },
+        {
+          "id": 435,
+          "campo": "Sistema"
+        }
+      ]
+    },
+    {
+      "ids": [
+        424,
+        419
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=424,419",
+      "linhas_tecnicas": 5,
+      "lacunas_antes": [
+        {
+          "id": 424,
+          "campo": "Resolução"
+        }
+      ]
+    },
+    {
+      "ids": [
+        428,
+        425
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=428,425",
+      "linhas_tecnicas": 6,
+      "lacunas_antes": [
+        {
+          "id": 428,
+          "campo": "Atualização anunciada"
+        },
+        {
+          "id": 428,
+          "campo": "Recursos"
+        },
+        {
+          "id": 428,
+          "campo": "Sistema operacional"
+        },
+        {
+          "id": 428,
+          "campo": "Tecnologia"
+        }
+      ]
+    },
+    {
+      "ids": [
+        418,
+        417
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=418,417",
+      "linhas_tecnicas": 4,
+      "lacunas_antes": [
+        {
+          "id": 417,
+          "campo": "Recursos"
+        },
+        {
+          "id": 417,
+          "campo": "Resolução"
+        },
+        {
+          "id": 418,
+          "campo": "Tecnologia"
+        }
+      ]
+    },
+    {
+      "ids": [
+        423,
+        421,
+        420
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=423,421,420",
+      "linhas_tecnicas": 4,
+      "lacunas_antes": [
+        {
+          "id": 420,
+          "campo": "Recursos"
+        },
+        {
+          "id": 421,
+          "campo": "Tecnologia"
+        },
+        {
+          "id": 423,
+          "campo": "Recursos"
+        },
+        {
+          "id": 423,
+          "campo": "Tecnologia"
+        }
+      ]
+    },
+    {
+      "ids": [
+        433,
+        426,
+        429
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=433,426,429",
+      "linhas_tecnicas": 4,
+      "lacunas_antes": [
+        {
+          "id": 426,
+          "campo": "Recursos"
+        },
+        {
+          "id": 429,
+          "campo": "Recursos"
+        }
+      ]
+    }
+  ],
+  "comparacoes_producao": [],
+  "analise_comparador": {
+    "tabelas_publicas": 9,
+    "ids_distintos": 20,
+    "celulas_nao_informado": 19,
+    "tabelas_sem_celulas_em_aberto": 1,
+    "metodo": "Comparação de nomes, marcas, categorias, preços e conteúdo técnico com a API antes de qualquer mudança. Linhas técnicas excluem marca, categoria e preço. Os IDs 429 e 426 aparecem em duas tabelas e contam uma vez no catálogo.",
+    "diagnostico": "Tizen, Android 14 e Roku TV aparecem em Sistema operacional nos IDs 434, 425, 424 e 419, enquanto webOS 25 fica em Sistema no 422. As três U8000H têm apenas Tela e Resolução em comum e nenhuma célula em aberto, o que não atesta completude. Não houve alteração no comparador."
+  },
+  "total_lote": 20,
+  "produtos_revalidados": 0,
+  "novos_ids": 20,
+  "gravacoes": 0,
+  "novas_verificacoes_producao": 0,
+  "catalogo_total": 1024,
+  "producao_verificada": 87,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824,
+    634,
+    633,
+    632,
+    630,
+    629,
+    628,
+    627,
+    626,
+    625,
+    624,
+    622,
+    621,
+    620,
+    619
+  ],
+  "gravados_sem_comparador": [
+    825
+  ],
+  "pesquisados_sem_gravacao": 385,
+  "ids_pesquisados_sem_gravacao": [
+    1028,
+    1023,
+    947,
+    946,
+    1041,
+    1035,
+    1034,
+    1033,
+    1042,
+    1040,
+    942,
+    941,
+    827,
+    826,
+    823,
+    822,
+    821,
+    820,
+    819,
+    818,
+    817,
+    816,
+    815,
+    814,
+    813,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    806,
+    805,
+    804,
+    803,
+    802,
+    801,
+    800,
+    799,
+    798,
+    797,
+    796,
+    795,
+    794,
+    793,
+    792,
+    791,
+    790,
+    789,
+    788,
+    787,
+    786,
+    785,
+    784,
+    783,
+    782,
+    781,
+    780,
+    779,
+    778,
+    777,
+    776,
+    775,
+    774,
+    773,
+    772,
+    771,
+    770,
+    769,
+    768,
+    767,
+    766,
+    765,
+    764,
+    763,
+    762,
+    761,
+    760,
+    759,
+    758,
+    757,
+    756,
+    755,
+    754,
+    753,
+    752,
+    751,
+    750,
+    749,
+    748,
+    747,
+    746,
+    745,
+    744,
+    743,
+    742,
+    741,
+    740,
+    739,
+    738,
+    737,
+    736,
+    735,
+    734,
+    733,
+    732,
+    731,
+    730,
+    729,
+    728,
+    727,
+    726,
+    725,
+    724,
+    723,
+    722,
+    721,
+    720,
+    719,
+    718,
+    717,
+    716,
+    715,
+    714,
+    713,
+    712,
+    711,
+    710,
+    709,
+    708,
+    707,
+    706,
+    705,
+    704,
+    703,
+    702,
+    701,
+    700,
+    699,
+    698,
+    697,
+    696,
+    689,
+    688,
+    687,
+    686,
+    685,
+    684,
+    683,
+    682,
+    681,
+    680,
+    679,
+    678,
+    677,
+    676,
+    675,
+    674,
+    673,
+    672,
+    671,
+    670,
+    669,
+    668,
+    667,
+    666,
+    665,
+    664,
+    663,
+    662,
+    661,
+    660,
+    659,
+    658,
+    657,
+    656,
+    655,
+    654,
+    653,
+    652,
+    651,
+    650,
+    649,
+    648,
+    647,
+    646,
+    645,
+    644,
+    643,
+    642,
+    641,
+    640,
+    639,
+    638,
+    637,
+    636,
+    635,
+    631,
+    623,
+    618,
+    617,
+    616,
+    615,
+    614,
+    613,
+    612,
+    611,
+    610,
+    609,
+    608,
+    607,
+    606,
+    605,
+    604,
+    603,
+    602,
+    601,
+    600,
+    599,
+    598,
+    597,
+    596,
+    595,
+    594,
+    593,
+    592,
+    591,
+    590,
+    589,
+    588,
+    587,
+    586,
+    585,
+    567,
+    566,
+    565,
+    564,
+    563,
+    562,
+    561,
+    560,
+    559,
+    558,
+    557,
+    556,
+    555,
+    554,
+    553,
+    552,
+    551,
+    550,
+    549,
+    548,
+    547,
+    546,
+    545,
+    544,
+    543,
+    542,
+    541,
+    540,
+    539,
+    538,
+    537,
+    536,
+    535,
+    534,
+    533,
+    532,
+    531,
+    530,
+    529,
+    528,
+    527,
+    526,
+    525,
+    524,
+    523,
+    522,
+    521,
+    520,
+    519,
+    518,
+    517,
+    516,
+    515,
+    514,
+    513,
+    512,
+    511,
+    510,
+    509,
+    508,
+    507,
+    506,
+    505,
+    504,
+    503,
+    502,
+    501,
+    500,
+    499,
+    498,
+    497,
+    496,
+    495,
+    494,
+    493,
+    492,
+    491,
+    490,
+    489,
+    488,
+    487,
+    486,
+    485,
+    484,
+    483,
+    482,
+    481,
+    480,
+    479,
+    478,
+    477,
+    476,
+    475,
+    474,
+    473,
+    472,
+    471,
+    470,
+    469,
+    468,
+    467,
+    466,
+    465,
+    464,
+    463,
+    462,
+    461,
+    460,
+    459,
+    458,
+    457,
+    456,
+    455,
+    454,
+    453,
+    452,
+    451,
+    450,
+    449,
+    448,
+    447,
+    446,
+    445,
+    444,
+    443,
+    442,
+    441,
+    440,
+    439,
+    438,
+    437,
+    436,
+    435,
+    434,
+    433,
+    432,
+    431,
+    430,
+    429,
+    428,
+    427,
+    426,
+    425,
+    424,
+    423,
+    422,
+    421,
+    420,
+    419,
+    418,
+    417,
+    416
+  ],
+  "total_ids_documentados_disjuntos": 473,
+  "sem_pesquisa_documentada": 551,
+  "total_restante_producao": 937,
+  "criterio": "87 verificados, ID 825 gravado sem par, 385 pesquisados sem gravação, incluindo retidos. Só contabilizar nova verificação após confirmar gravação, API, página e comparador.",
+  "produtos": [
+    {
+      "id": 435,
+      "nome": "Smart TV LG 43\" 43LR671C0SA ThinQ AI Amazon Alexa Apple Airplay 2 HDR 10 Otimizador de Games AI Sound",
+      "asinReferencia": "B0DFMJ4F89",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/435",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "LG identifica 43LR671C0SA como LR67 profissional Full HD, webOS 23, α5 de sexta geração, modo hotel e HDR10 Pro. Inmetro 005433/2017, p. 6, identifica Direct LED.",
+      "pendencias": "Conferir HDMI, USB, potência de áudio, frequência nativa, Alexa e AirPlay 2 no manual específico. Não transferir dados da linha doméstica.",
+      "referencias_oficiais": [
+        "https://www.lg.com/br/business/paineis-profissionais/commercial-tv/43lr671c0sa/",
+        "https://www.lg.com/br/lousa-digital/43lr671c0sa/",
+        "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=005433%2F2017&pag=6"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 2,
+      "linhas_propostas": 12,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=435,422",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=435,422"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Recursos",
+          "Sistema"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 434,
+      "nome": "Samsung Smart TV Mini LED 4K de 75 polegadas, UA75M70HAUXSA, 120Hz, Tizen OS, UHD",
+      "asinReferencia": "B0H5QPC27R",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/434",
+      "estado": "retido_sem_envio",
+      "evidencia": "Samsung da Arábia Saudita identifica o código UA75M70HAUXSA. A ficha distingue 50 Hz de painel, DLG de 120 Hz em 2K e HDMI de até 4K a 60 Hz. Alimentação de 220 a 240 V.",
+      "pendencias": "Reter até confirmar a etiqueta do produto vendido no Brasil e a região do ASIN. Não anunciar 120 Hz nativos nem bivolt. Se o código for confirmado, substituir o rótulo genérico de atualização pelos dois dados específicos no estudo.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/sa_en/tvs/mini-led-tv/m70h-75-inch-4k-smart-tv-ua75m70hauxsa/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 6,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Modelo: UA75M70HAUXSA\nMercado da ficha oficial: Arábia Saudita\nTaxa de atualização: 50 Hz (painel)\nModo de jogo: DLG de até 120 Hz em 2K\nProcessador: Mini LED Processor 4K\nHDR: Mini LED HDR e HDR10+\nÁudio: 20 W RMS em 2 canais\nHDMI: 3 entradas de até 4K a 60 Hz\nRetorno de áudio: eARC\nUSB: 1 porta USB-A\nWi-Fi: Wi-Fi 5\nBluetooth: 5.3\nEthernet: 1 porta\nAlimentação: 220 a 240 V CA, 50/60 Hz\nPotência máxima: 220 W\nVESA: 400 × 300 mm\nDimensões sem base (L × A × P): 1668,1 × 957,8 × 77 mm\nDimensões com base (L × A × P): 1668,1 × 1007,9 × 280 mm\nPeso sem base: 21,6 kg\nPeso com base: 22 kg",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=434,431",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=434,431"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 433,
+      "nome": "Hisense Smart TV UHD 4K Hi-QLED 55\" Polegadas 55Q6QV com HDR10+, Dolby Atmos, Sports Mode, Game Mode Plus e Compatível com Alexa",
+      "asinReferencia": "B0FL531G5G",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/433",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Guia Q6 da Hisense inclui a 55Q6QV e discrimina a coluna de 55 polegadas na p. 16. O áudio é de 2 × 10 W. Inmetro 004201/2025 identifica a alimentação e o consumo.",
+      "pendencias": "A página de família abriu na variante de 43 polegadas, com 2 × 7 W. Não transferir a versão do VIDAA, brilho, entradas ou tipo de iluminação. Revalidar HDR10, HDR10+ e Dolby Atmos legados. A frequência de alimentação ou entrada HDMI não determina a do painel.",
+      "referencias_oficiais": [
+        "https://hisense.com.br/wp-content/uploads/2026/03/Q6_manual.pdf",
+        "https://hisense.com.br/wp-content/uploads/2026/03/Q6_manual.pdf#page=16",
+        "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=004201%2F2025&pag=1",
+        "https://www.hisense.com.br/modelo/q6q/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 16,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=433,426,429",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=433,426,429"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 432,
+      "nome": "Samsung Smart TV 65\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+      "asinReferencia": "B0HBYBB54N",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/432",
+      "estado": "retido_sem_envio",
+      "evidencia": "A loja e o suporte Samsung Brasil associam U8000H de 65 polegadas a UN65U8000HGXZD. O Inmetro confirma a diagonal.",
+      "pendencias": "Falta identificar o código completo da unidade anunciada. Não inferir taxa, DLG, portas ou sistema apenas com base nas demais U8000H.",
+      "referencias_oficiais": [
+        "https://shop.samsung.com/br/samsung-smart-tv-65-crystal-uhd-4k-u8000h/p",
+        "https://www.samsung.com/br/support/model/UN65U8000HGXZD/",
+        "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=005993%2F2017&pag=4"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 3,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Referência brasileira UN65U8000HGXZD, Crystal UHD 4K, 65 polegadas, classe A. Sem extrapolar características das diagonais de 55, 70 e 75 polegadas.",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=432,430,416",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=432,430,416"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 431,
+      "nome": "Smart TV LG QNED Mini LED AI 4K QNED70 75 polegadas 2026",
+      "asinReferencia": "B0H4HL624G",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/431",
+      "estado": "retido_sem_envio",
+      "evidencia": "LG Brasil confirma 75QNED70BSA, webOS 26, Mini LED e α7 de nona geração. A frequência nativa é 60 Hz.",
+      "pendencias": "Confirmar sufixo BSA e região. Não replicar os 120 Hz de outra televisão de 75 polegadas.",
+      "referencias_oficiais": [
+        "https://www.lg.com/br/tvs-e-soundbars/qned/75qned70bsa/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Referência brasileira: 75QNED70BSA\nResolução em pixels: 3840 × 2160\nSistema operacional: webOS 26\nTaxa de atualização: 60 Hz (painel)\nProcessador: α7 AI 4K de 9ª geração\nHDR: HDR10 e HLG\nÁudio: 20 W\nHDMI: 3 entradas com suporte a eARC e ALLM\nUSB: 1 porta USB 2.0\nWi-Fi: Wi-Fi 5\nEthernet: 1 porta\nBluetooth: 5.3",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=434,431",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=434,431"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Atualização anunciada",
+          "Sistema operacional"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 430,
+      "nome": "Samsung Smart TV 70\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+      "asinReferencia": "B0H6N4P465",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/430",
+      "estado": "retido_sem_envio",
+      "evidencia": "Samsung documenta UN70U8000HGXZD com 60 Hz de painel e DLG de 120 Hz. O limite de entrada 4K é 60 Hz.",
+      "pendencias": "Confirmar o sufixo da U8000H de 70 polegadas comercializada. Manter os dados técnicos fora da importação até obter o código completo.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000h-70-inch-crystal-uhd-4k-smart-tv-un70u8000hgxzd/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 3,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Referência brasileira: UN70U8000HGXZD\nResolução em pixels: 3840 × 2160\nSistema operacional: Tizen\nTaxa de atualização: 60 Hz (painel)\nDLG: 120 Hz\nProcessador: Crystal 4K\nHDR: HDR10+\nÁudio: 20 W RMS\nHDMI: 3 entradas de até 4K a 60 Hz\nRetorno de áudio: eARC\nUSB: 1 porta USB-A\nEthernet: 1 porta\nWi-Fi: Wi-Fi 5\nBluetooth: 5.3",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=432,430,416",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=432,430,416"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 429,
+      "nome": "Samsung Smart TV 55\" Mini LED 4K M75H 26/2027, Vision AI Companion, Modo Futebol, Xbox Cloud Gaming, Canais Gratuitos, 7 Anos de Atualização",
+      "asinReferencia": "B0H7Z2YW38",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/429",
+      "estado": "retido_sem_envio",
+      "evidencia": "Samsung especifica painel de 60 Hz e DLG de 120 Hz para UN55M75HAGXZD. Mini LED Processor 4K e HDR10+ constam na ficha.",
+      "pendencias": "O anúncio identifica M75H sem o código completo. Confirmar região e condições dos serviços e atualizações.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/tvs/mini-led-tv/m75h-55-inch-4k-smart-tv-un55m75hagxzd/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Referência brasileira: UN55M75HAGXZD\nResolução em pixels: 3840 × 2160\nSistema operacional: Tizen\nTaxa de atualização: 60 Hz (painel)\nDLG: 120 Hz\nProcessador: Mini LED Processor 4K\nHDR: Mini LED HDR e HDR10+\nÁudio: 20 W RMS\nHDMI: 3 entradas de até 4K a 60 Hz\nRetorno de áudio: eARC\nUSB: 1 porta USB-A\nEthernet: 1 porta\nWi-Fi: Wi-Fi 5\nBluetooth: 5.3",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=429,427,426",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=429,427,426",
+          "https://guia-tech.vercel.app/comparar?ids=433,426,429"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Recursos"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 428,
+      "nome": "Smart TV HQ 32\" HD tela sem bordas Androind 12 design slim HQS32NKHM",
+      "asinReferencia": "B0DGB2FM65",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/428",
+      "estado": "retido_sem_envio",
+      "evidencia": "No site HQ a descrição inclui HQS32NKHM, mas o modelo da tabela é HQS32NKH. A mesma página menciona Android 12 e Android 11. Há inclusão e exclusão de HQS32NKHM no Inmetro em 27/01/2025.",
+      "pendencias": "Confirmar modelo com M final, Android, painel, conexão sem fio, HDMI e USB. Manter o título original com a grafia Androind até revisão editorial.",
+      "referencias_oficiais": [
+        "https://www.hqeletro.com.br/smart-tv-hq-32-hd-android-12-frameless-slim-hqs32nkhm/p",
+        "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=001042%2F2024&pag=1"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 3,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "O registro do Inmetro lista HQS32NKHM como TV LED Smart de 32 polegadas. O texto de inclusão aponta 100 a 240 V e 50 W, mas há também exclusão na mesma data. Conferir a etiqueta antes de usar qualquer dado.",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=428,425",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=428,425"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Atualização anunciada",
+          "Recursos",
+          "Sistema operacional",
+          "Tecnologia"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 427,
+      "nome": "'Samsung Smart TV 55\" Crystal UHD 4K U8100F 2025",
+      "asinReferencia": "B0F5X5GYK3",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/427",
+      "estado": "retido_sem_envio",
+      "evidencia": "A página oficial de UN55U8100FGXZD identifica U8100F no título e no código, embora o endereço diga U8000F. A especificação indica Bluetooth 5.2.",
+      "pendencias": "Confirmar o código da unidade. Não substituir por U8000F. O apóstrofo inicial do nome no catálogo foi preservado.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000f-55-inch-crystal-uhd-4k-smart-tv-un55u8100fgxzd/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 3,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Referência brasileira: UN55U8100FGXZD\nResolução em pixels: 3840 × 2160\nSistema operacional: Tizen\nTaxa de atualização: 60 Hz (painel)\nProcessador: Crystal 4K\nHDR: HDR10+\nÁudio: 20 W RMS\nHDMI: 3 entradas de até 4K a 60 Hz\nRetorno de áudio: eARC e ARC\nUSB: 1 porta USB-A\nEthernet: 1 porta\nWi-Fi: Wi-Fi 5\nBluetooth: 5.2",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=429,427,426",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=429,427,426"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Tecnologia"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 426,
+      "nome": "Samsung Vision AI TV 55\" QLED ULTRA 4K QEF1 2025",
+      "asinReferencia": "B0F5X6Y8R6",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/426",
+      "estado": "retido_sem_envio",
+      "evidencia": "Samsung identifica a QN55QEF1AGXZD como QLED com processador IA Q4, Quantum HDR, 60 Hz e Bluetooth 5.3.",
+      "pendencias": "Confirmar o código brasileiro da oferta. A palavra ULTRA no título não comprova outra variante nem características extras.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/tvs/qled-tv/qef1-55-inch-qled-4k-smart-tv-qn55qef1agxzd/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Referência brasileira: QN55QEF1AGXZD\nResolução em pixels: 3840 × 2160\nSistema operacional: Tizen\nTaxa de atualização: 60 Hz (painel)\nProcessador: IA Q4\nHDR: Quantum HDR e HDR10+\nÁudio: 20 W RMS\nHDMI: 3 entradas de até 4K a 60 Hz\nRetorno de áudio: eARC\nUSB: 1 porta USB-A\nEthernet: 1 porta\nWi-Fi: Wi-Fi 5\nBluetooth: 5.3",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=429,427,426",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=429,427,426",
+          "https://guia-tech.vercel.app/comparar?ids=433,426,429"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Recursos"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 425,
+      "nome": "Smart Tv 32'' Led Hd Wi-fi Weyon Tv 60hz 32wdsnbx 100/240v Android 14",
+      "asinReferencia": "B0F66G9K7L",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/425",
+      "estado": "retido_sem_envio",
+      "evidencia": "O Inmetro lista 32WDSNBX no registro 017658/2024 da família LED 100-240 WEYON. O registro confirma a marca, o código e o tamanho.",
+      "pendencias": "Falta ficha oficial do produto com Android 14, Wi-Fi, resolução, frequência, portas e potência. Não usar o PDF de terceiros nem deduzir dados só pela família.",
+      "referencias_oficiais": [
+        "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=017658%2F2024&pag=1"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 7,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "O registro 017658/2024 do Inmetro inclui a WEYON 32WDSNBX como TV LED de 32 polegadas. O nome da família informa 100–240. Não extrapolar dados de software a partir deste registro.",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=428,425",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=428,425"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 424,
+      "nome": "Smart TV 43” Britânia BTV43VA4REGB Roku TV LED Dolby Audio",
+      "asinReferencia": "B0DPGJHKS8",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/424",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "O catálogo Britânia p. 22 e a loja identificam BTV43VA4REGB, código 099433040, Full HD, 60 Hz, Roku e 3 HDMI. Registro 000403/2018, p. 8, confirma o consumo.",
+      "pendencias": "O fabricante cita HDR genérico. Não assumir HDR10 ou Dolby Vision. Bluetooth e versão do Roku pendentes.",
+      "referencias_oficiais": [
+        "https://www.britania.com.br/tv-btv43va4regb-099433040/p",
+        "https://sac.britania.com.br/catalogos/catalogobritania_someimagem.pdf#page=22",
+        "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=000403%2F2018&pag=8"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 22,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=424,419",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=424,419"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Resolução"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 423,
+      "nome": "SMART TV 65\" SAMSUNG CRYSTAL PROCESSOR 4K LH65BEFH4GGXZD",
+      "asinReferencia": "B0GMR9TZQY",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/423",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Samsung identifica LH65BEFH4GGXZD, linha profissional BEFX-H. Operação 16/7, 20 W, Tizen e três entradas HDMI. Inmetro confirma a classe A.",
+      "pendencias": "Crystal UHD designa a linha comercial. Subtipo de painel, frequência nativa e tensão nominal ainda não confirmados.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/smart-signage/uhd-4k-signage/tv-befx-h-65-inch-lh65befh4ggxzd/",
+        "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=005993%2F2017&pag=4"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 3,
+      "linhas_propostas": 20,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=423,421,420",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=423,421,420"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Recursos",
+          "Tecnologia"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 422,
+      "nome": "Smart TV LG UHD AI UA75 43 polegadas HDR10 Pro Processador α7 AI Ger 8 webOS 25",
+      "asinReferencia": "B0F8KWK492",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/422",
+      "estado": "retido_sem_envio",
+      "evidencia": "LG confirma a referência 43UA7500PSA, 4K, α7 de oitava geração, webOS 25 e 60 Hz.",
+      "pendencias": "O nome UA75 de 43 polegadas não informa o sufixo. Não preencher a resolução ou misturar a série profissional antes de validar o código.",
+      "referencias_oficiais": [
+        "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/43ua7500psa/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 4,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Referência brasileira: 43UA7500PSA\nResolução em pixels: 3840 × 2160\nSistema operacional: webOS 25\nTaxa de atualização: 60 Hz (painel)\nProcessador: α7 AI 4K de 8ª geração\nHDR: HDR10 e HLG\nÁudio: 20 W\nHDMI: 3 entradas com suporte a eARC e ALLM\nUSB: 1 porta USB 2.0\nWi-Fi: Wi-Fi 5\nEthernet: 1 porta\nBluetooth: 5.0",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=435,422",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=435,422"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 421,
+      "nome": "Smart TV 50\" LG 50AU801C0SA 4K HDR10 UHD",
+      "asinReferencia": "B0FRHV3HCG",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/421",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "O manual LG inclui 50AU801C0SA e separa as medidas das outras diagonais. As tabelas das páginas 13 e 29 indicam 1122 mm de largura e 120 W.",
+      "pendencias": "Reabrir o PDF original para a prévia. Sistema, HDR10 legado, resolução 4K legada, frequência e portas exigem validação complementar. Não usar características comerciais da UA75.",
+      "referencias_oficiais": [
+        "https://gscs-b2c.lge.com/open/downloadFile?fileId=JtyVvRGANwzwTubPeTdg8w",
+        "https://gscs-b2c.lge.com/open/downloadFile?fileId=JtyVvRGANwzwTubPeTdg8w#page=13",
+        "https://gscs-b2c.lge.com/open/downloadFile?fileId=JtyVvRGANwzwTubPeTdg8w#page=29"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 11,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=423,421,420",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=423,421,420"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Tecnologia"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 420,
+      "nome": "TV LG 55\" LED 4K UHD Smart Pro 55AU801C0SA",
+      "asinReferencia": "B0FVFZDYG7",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/420",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "O suporte LG identifica 55AU801C0SA.BWZ. O manual comum separa a linha de 55 polegadas, de 1236 mm e 140 W.",
+      "pendencias": "Confirmar sufixo da unidade, 4K legado, sistema, taxas e conexões. Não inferir HDR10 da TV de 50 polegadas. Conferir o diagrama do manual antes de aplicar.",
+      "referencias_oficiais": [
+        "https://www.lg.com/br/suporte/suporte-ao-producto/cs-55AU801C0SA.BWZ/",
+        "https://gscs-b2c.lge.com/open/downloadFile?fileId=JtyVvRGANwzwTubPeTdg8w",
+        "https://gscs-b2c.lge.com/open/downloadFile?fileId=JtyVvRGANwzwTubPeTdg8w#page=13",
+        "https://gscs-b2c.lge.com/open/downloadFile?fileId=JtyVvRGANwzwTubPeTdg8w#page=29"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 10,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=423,421,420",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=423,421,420"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Recursos"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 419,
+      "nome": "Multi Roku TV 43\" Smart DLED FHD Wi-fi 3 HDMI Alexa e Google Home",
+      "asinReferencia": "B0FLRQWH96",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/419",
+      "estado": "retido_sem_envio",
+      "evidencia": "A Multi apresenta a Essencial de 43 polegadas e a TL056M com especificações comerciais semelhantes. A página do kit TL056M1K discrimina televisor e suporte de parede.",
+      "pendencias": "O catálogo não identifica o código da TV avulsa. Reter portas, potência, assistentes, taxa e dimensões até vincular o ASIN ao modelo correto.",
+      "referencias_oficiais": [
+        "https://www.multilaser.com.br/smart-tv-dled-43-fhd-multi-essencial-roku-3hdmi-2usb-wi-fi/p",
+        "https://www.multilaser.com.br/kit-smart-tv-multi-roku-43-dled-full-hd-suporte-universal-de-parede-multi-tl056m1k/p",
+        "https://www.trocafacil.multilaser.com.br/roku-tv-43-smart-dled-fhd-multi-3-hdmi-wifi-tl056m/p"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 6,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "O conjunto TL056M1K especifica o televisor TL056M com Roku TV, três HDMI e duas USB. Falta o código da TV avulsa do catálogo.",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=424,419",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=424,419"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 418,
+      "nome": "PHILIPS, Smart TV, 32\" HD, 32PHG6910/78, HDR10, HDMI, USB, Dolby Audio, Wi-Fi",
+      "asinReferencia": "B0FPBPPYBR",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/418",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A ficha Philips 32PHG6910/78, páginas 3 e 4, confirma painel HD de 1366 × 768 a 60 Hz, Titan OS, 10 W, 3 HDMI e 2 USB. Inmetro registra LCD Direct LED.",
+      "pendencias": "O suporte a entrada 1080p não transforma o painel em Full HD. Não inferir Bluetooth. Conferir tensão e versão regional /78 na prévia.",
+      "referencias_oficiais": [
+        "https://www.philips.com.br/c-p/32PHG6910_78/6900-series-tv-led-smart",
+        "https://www.documents.philips.com/assets/20250407/338baddc3c62400583c8b2b800ec0aaa.pdf#page=3",
+        "https://www.documents.philips.com/assets/20250407/338baddc3c62400583c8b2b800ec0aaa.pdf#page=4",
+        "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=005486%2F2017&pag=1"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 24,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=418,417",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=418,417"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Tecnologia"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 417,
+      "nome": "Fast Smart TV Britânia BTV32G7PR2CSBLH 32” Led Dolby Áudio",
+      "asinReferencia": "B0C7W3XMWM",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/417",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Britânia confirma BTV32G7PR2CSBLH, quad-core, Dolby Audio, Midia Cast e bivolt. Registro 000403/2018, p. 6, confirma Wi-Fi, Ginga e consumo.",
+      "pendencias": "Resolução, sistema, frequência nativa, potência e portas não confirmados. Conservar a lacuna de resolução até localizar o manual exato. Não atribuir Roku por analogia.",
+      "referencias_oficiais": [
+        "https://www.britania.com.br/tv-btv32g7pr2csblh-led-099323109/p",
+        "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=000403%2F2018&pag=6"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 3,
+      "linhas_propostas": 11,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=418,417",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=418,417"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Recursos",
+          "Resolução"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 416,
+      "nome": "Samsung Smart TV 55\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+      "asinReferencia": "B0HBYMG565",
+      "loteOrigem": "042",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/416",
+      "estado": "retido_sem_envio",
+      "evidencia": "A referência Samsung UN55U8000HGXZD possui painel de 60 Hz e DLG de 120 Hz, HDMI de até 4K a 60 Hz e Tizen.",
+      "pendencias": "Validar o código regional da unidade de 55 polegadas antes da importação. A expressão 26/2027 não confirma por si só a variante.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000h-55-inch-crystal-uhd-4k-smart-tv-un55u8000hgxzd/"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 3,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Referência brasileira: UN55U8000HGXZD\nResolução em pixels: 3840 × 2160\nSistema operacional: Tizen\nTaxa de atualização: 60 Hz (painel)\nDLG: 120 Hz\nProcessador: Crystal 4K\nHDR: HDR10+\nÁudio: 20 W RMS\nHDMI: 3 entradas de até 4K a 60 Hz\nRetorno de áudio: eARC\nUSB: 1 porta USB-A\nEthernet: 1 porta\nWi-Fi: Wi-Fi 5\nBluetooth: 5.3",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=432,430,416",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=432,430,416"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    }
+  ],
+  "proximos": [
+    "Reconciliar o histórico e testar o Edge. Priorizar as 14 propostas de 010–020 em 033 mediante revalidação. Manter 815 retido e procurar par para 825.",
+    "Sem acesso, seguir com até 20 inéditos a partir de 415 em ordem decrescente, excluindo todos os IDs já documentados."
+  ]
+}
