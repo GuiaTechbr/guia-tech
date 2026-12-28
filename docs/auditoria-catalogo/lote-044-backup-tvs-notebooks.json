@@ -1,0 +1,132 @@
+{
+  "lote": "044",
+  "data": "2026-12-28",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    4542,
+    2239716361
+  ],
+  "controle": "FNV-1a de JSON.stringify das tuplas id, nome, asinReferencia e fichaAnterior, em unidades UTF-16. Reconferir antes de gravar.",
+  "itens": [
+    {
+      "id": 395,
+      "nome": "Toshiba Smart TV QLED FHD 50\" Polegadas 50V45SS com Processador HG Inteligência Toshiba AI e Áudio Potente multicanal",
+      "asinReferencia": "B0HCRDWF9C",
+      "fichaAnterior": "Marca: Toshiba\nTela: 50 polegadas\nResolução: Full HD\nTecnologia: QLED"
+    },
+    {
+      "id": 394,
+      "nome": "Smart TV 49\" Philco UHD 4K DLED Roku P49CRA",
+      "asinReferencia": "B07YQGD9MG",
+      "fichaAnterior": "Marca: Philco\nTela: 49 polegadas\nResolução: 4K\nTecnologia: DLED"
+    },
+    {
+      "id": 393,
+      "nome": "Smart TV TCL 85 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby Vision 85P7K",
+      "asinReferencia": "B0FPDV86FF",
+      "fichaAnterior": "Marca: TCL\nTela: 85 polegadas\nResolução: 4K\nTecnologia: QLED\nSistema: Google TV\nRecursos: Bluetooth, HDR10+, HDR10, Dolby Atmos, Dolby Vision"
+    },
+    {
+      "id": 392,
+      "nome": "Smart TV LG 43\" 4K UHD NANO AI 43UN85CBPSA.AWZ",
+      "asinReferencia": "B0HCR619M3",
+      "fichaAnterior": "Marca: LG\nTela: 43 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 391,
+      "nome": "Smart TV 24” Philco PTV24G5YR2CP Roku TV Dolby Audio",
+      "asinReferencia": "B0D2RXBBL3",
+      "fichaAnterior": "Marca: Philco\nTela: 24 polegadas\nSistema: Roku TV\nRecursos: Dolby Audio"
+    },
+    {
+      "id": 390,
+      "nome": "Smart TV 40” Philco Roku TV LED Dolby Audio PTV40M9GR2CGB",
+      "asinReferencia": "B0DPGLPJHJ",
+      "fichaAnterior": "Marca: Philco\nTela: 40 polegadas\nTecnologia: LED\nSistema: Roku TV\nRecursos: Dolby Audio"
+    },
+    {
+      "id": 389,
+      "nome": "Smart TV Semp 32 Polegadas LED Full HD S42R Roku TV Wi-Fi Dolby Audio Brilho até 220 Nits 32S42R",
+      "asinReferencia": "B0HC8LP3JZ",
+      "fichaAnterior": "Marca: Semp\nTela: 32 polegadas\nResolução: Full HD\nTecnologia: LED\nSistema: Roku TV\nRecursos: Wi-Fi, Dolby Audio"
+    },
+    {
+      "id": 388,
+      "nome": "Smart TV 58\" 4K UHD LED Philips 58PUG7019/78 Wi-Fi Bluetooth Google Assistente 3 HDMI 2 USB",
+      "asinReferencia": "B0HLLYF4MP",
+      "fichaAnterior": "Marca: Philips\nTela: 58 polegadas\nResolução: 4K\nTecnologia: LED\nRecursos: Wi-Fi, Bluetooth, HDMI, USB"
+    },
+    {
+      "id": 387,
+      "nome": "Smart TV LCD LED 32\" AOC 32S5155/78G - Wi-Fi, HD, Quad Core, Dolby Áudio, 60 Hz",
+      "asinReferencia": "B0FVY9MD19",
+      "fichaAnterior": "Marca: AOC\nTela: 32 polegadas\nResolução: HD\nTecnologia: LED\nTaxa de atualização anunciada: 60 Hz\nRecursos: Wi-Fi"
+    },
+    {
+      "id": 386,
+      "nome": "SMART TV RIG VIZZION 32 BR32E3HA",
+      "asinReferencia": "B0HK4Q23GR",
+      "fichaAnterior": "Marca: RIG\nTela: 32 polegadas"
+    },
+    {
+      "id": 385,
+      "nome": "Smart TV TCL 65 Polegadas QD-Mini LED 4K C6K WiFi Bluetooth Google TV 4 HDMI 144Hz HDR10+ 65C6K",
+      "asinReferencia": "B0F7K7B2PD",
+      "fichaAnterior": "Marca: TCL\nTela: 65 polegadas\nResolução: 4K\nTecnologia: QD-Mini LED\nTaxa de atualização anunciada: 144Hz\nSistema: Google TV\nRecursos: Bluetooth, HDR10+, HDR10, HDMI"
+    },
+    {
+      "id": 384,
+      "nome": "Notebook ASUS TUF Gaming A15 FA506NCG-HN217W Ryzen 7 RTX 3050 16GB 512GB SSD Windows 11 Home",
+      "asinReferencia": "B0G4DV2ZPJ",
+      "fichaAnterior": "Modelo: ASUS TUF Gaming A15 FA506NCG-HN217W Ryzen 7 RTX 3050\nMemória RAM: 16GB\nArmazenamento: 512GB SSD\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas IPS 144Hz"
+    },
+    {
+      "id": 383,
+      "nome": "Notebook ASUS TUF Gaming F16 FX607VU-RL054 Core 5 RTX 4050 8GB 512GB SSD Linux KeepOS",
+      "asinReferencia": "B0F6GGBRYR",
+      "fichaAnterior": "Modelo: ASUS TUF Gaming F16 FX607VU-RL054 Core 5 RTX 4050\nMemória RAM: 8GB\nArmazenamento: 512GB SSD\nSistema operacional: Linux KeepOS\nTela: 16 polegadas IPS Full HD 144Hz"
+    },
+    {
+      "id": 382,
+      "nome": "Notebook Acer Nitro V 15 Core i5 RTX 4060 16GB 512GB SSD Linux",
+      "asinReferencia": "B0FY7JCHQ8",
+      "fichaAnterior": "Modelo: Acer Nitro V 15 Core i5 RTX 4060\nMemória RAM: 16GB\nArmazenamento: 512GB SSD\nSistema operacional: Linux\nTela: 15,6 polegadas IPS Full HD 165Hz"
+    },
+    {
+      "id": 381,
+      "nome": "Notebook Acer Nitro V 15 Core i9 RTX 4060 16GB 512GB SSD Windows 11",
+      "asinReferencia": "B0FY3WHPDH",
+      "fichaAnterior": "Modelo: Acer Nitro V 15 Core i9 RTX 4060\nMemória RAM: 16GB\nArmazenamento: 512GB SSD\nSistema operacional: Windows 11\nTela: 15,6 polegadas IPS 165Hz"
+    },
+    {
+      "id": 380,
+      "nome": "Notebook ASUS Vivobook Go 15 E1504FA-NJ1288 Ryzen 5 7520U 16GB 512GB SSD Linux KeepOS",
+      "asinReferencia": "B0DJWQKLS7",
+      "fichaAnterior": "Modelo: ASUS Vivobook Go 15 E1504FA-NJ1288 Ryzen 5 7520U\nMemória RAM: 16GB\nArmazenamento: 512GB SSD\nSistema operacional: Linux KeepOS\nTela: 15,6 polegadas Full HD"
+    },
+    {
+      "id": 379,
+      "nome": "Notebook ASUS Vivobook Go 15 E1504FA-BQ5315WS Athlon 8GB 128GB SSD Windows 11 Home",
+      "asinReferencia": "B0H1T13C26",
+      "fichaAnterior": "Modelo: ASUS Vivobook Go 15 E1504FA-BQ5315WS Athlon\nMemória RAM: 8GB\nArmazenamento: 128GB SSD\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas Full HD IPS"
+    },
+    {
+      "id": 378,
+      "nome": "Notebook Lenovo IdeaPad Slim 3x 83TW0000BO Snapdragon X 16GB 512GB SSD Windows 11 Copilot+",
+      "asinReferencia": "B0G3BSDRVS",
+      "fichaAnterior": "Modelo: Lenovo IdeaPad Slim 3x 83TW0000BO Snapdragon X\nMemória RAM: 16GB\nArmazenamento: 512GB SSD\nSistema operacional: Windows 11 Copilot+\nTela: 15,3 polegadas IPS WUXGA"
+    },
+    {
+      "id": 377,
+      "nome": "Notebook Dell 15 15-I1300-A80P Core i7-1355U 16GB 1TB SSD Windows 11 Home",
+      "asinReferencia": "B0F7J4NR3G",
+      "fichaAnterior": "Modelo: Dell 15 15-I1300-A80P Core i7-1355U\nMemória RAM: 16GB\nArmazenamento: 1TB SSD\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas IPS Full HD"
+    },
+    {
+      "id": 376,
+      "nome": "Notebook ASUS Vivobook Go 15 E1504GA-NJ438 Core i3-N305 8GB 512GB SSD Linux KeepOS",
+      "asinReferencia": "B0CZ9Q79HB",
+      "fichaAnterior": "Modelo: ASUS Vivobook Go 15 E1504GA-NJ438 Core i3-N305\nMemória RAM: 8GB\nArmazenamento: 512GB SSD\nSistema operacional: Linux KeepOS\nTela: 15,6 polegadas Full HD"
+    }
+  ]
+}
