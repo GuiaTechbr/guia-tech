@@ -1,0 +1,132 @@
+{
+  "lote": "035",
+  "data": "2026-12-27",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    3559,
+    313963383
+  ],
+  "observacao": "Cópia pública anterior à proposta. Conferir novamente no painel antes de gravar. O ASIN identifica o anúncio, não comprova variante.",
+  "itens": [
+    {
+      "id": 592,
+      "nome": "Soundbar Samsung HW-B555 2.1 Canais",
+      "asinReferencia": "B0156Q93RI",
+      "fichaAnterior": "Marca: Samsung\nProduto: Soundbar Samsung HW-B555 2.1 Canais\nTipo: Soundbar\nConfiguração: 2.1 Canais\nRecursos anunciados: Bluetooth, Subwoofer"
+    },
+    {
+      "id": 591,
+      "nome": "Soundbar Samsung HW-Q990H 11.1.4 Canais",
+      "asinReferencia": "B0H2NGMNB8",
+      "fichaAnterior": "Marca: Samsung\nProduto: Soundbar Samsung HW-Q990H 11.1.4 Canais\nTipo: Soundbar\nConfiguração: 11.1.4 Canais\nRecursos anunciados: Dolby Atmos"
+    },
+    {
+      "id": 590,
+      "nome": "Soundbar Goldentec 2.0 Canais 120W",
+      "asinReferencia": "B0DV9VTXW9",
+      "fichaAnterior": "Marca: Goldentec\nProduto: Soundbar Goldentec 2.0 Canais 120W\nTipo: Soundbar\nConfiguração: 2.0 Canais\nPotência anunciada: 120W\nRecursos anunciados: Bluetooth, HDMI, ARC"
+    },
+    {
+      "id": 589,
+      "nome": "Soundbar LG S90TY 5.1.3 Canais Dolby Atmos",
+      "asinReferencia": "B0DFQFZN5V",
+      "fichaAnterior": "Marca: LG\nProduto: Soundbar LG S90TY 5.1.3 Canais Dolby Atmos\nTipo: Soundbar\nConfiguração: 5.1.3 Canais\nRecursos anunciados: Dolby Atmos, DTS:X"
+    },
+    {
+      "id": 588,
+      "nome": "Soundbar AOC ACS2410 2.0 Canais",
+      "asinReferencia": "B0G4MKWQ37",
+      "fichaAnterior": "Marca: AOC\nProduto: Soundbar AOC ACS2410 2.0 Canais\nTipo: Soundbar\nConfiguração: 2.0 Canais"
+    },
+    {
+      "id": 587,
+      "nome": "Soundbar LG SH5A 4.1 Canais 600W",
+      "asinReferencia": "B0FXHQ977Q",
+      "fichaAnterior": "Marca: LG\nProduto: Soundbar LG SH5A 4.1 Canais 600W\nTipo: Soundbar\nConfiguração: 4.1 Canais\nPotência anunciada: 600W"
+    },
+    {
+      "id": 586,
+      "nome": "Soundbar TCL Q85 Pro 7.1.4 Canais",
+      "asinReferencia": "B0G2SZ3Z48",
+      "fichaAnterior": "Marca: TCL\nProduto: Soundbar TCL Q85 Pro 7.1.4 Canais\nTipo: Soundbar\nConfiguração: 7.1.4 Canais\nRecursos anunciados: Bluetooth, HDMI, ARC, Subwoofer"
+    },
+    {
+      "id": 585,
+      "nome": "Soundbar TCL Q65H 5.1 Canais",
+      "asinReferencia": "B0G2SYDSQ7",
+      "fichaAnterior": "Marca: TCL\nProduto: Soundbar TCL Q65H 5.1 Canais\nTipo: Soundbar\nConfiguração: 5.1 Canais\nRecursos anunciados: Bluetooth, HDMI, ARC, Subwoofer"
+    },
+    {
+      "id": 567,
+      "nome": "PEJE HXW06",
+      "asinReferencia": "B0GD7D9VY7",
+      "fichaAnterior": "Marca: PEJE\nModelo: PEJE HXW06"
+    },
+    {
+      "id": 566,
+      "nome": "Blackview Smartwatch HD 1,85 Polegadas",
+      "asinReferencia": "B0H6WQSVG5",
+      "fichaAnterior": "Marca: Blackview\nModelo: Blackview Smartwatch HD 1,85 Polegadas\nTela anunciada: 1.85\"\nDisplay: Tela HD\nRecursos anunciados: Bluetooth, IP68\nCompatibilidade anunciada: Android e iOS"
+    },
+    {
+      "id": 565,
+      "nome": "Blackview Smartwatch Redondo 1,26 Polegadas",
+      "asinReferencia": "B0H6WTG3RX",
+      "fichaAnterior": "Marca: Blackview\nModelo: Blackview Smartwatch Redondo 1,26 Polegadas\nTela anunciada: 1.26\"\nRecursos anunciados: Bluetooth\nCompatibilidade anunciada: Android e iOS"
+    },
+    {
+      "id": 564,
+      "nome": "PEJE ZW04",
+      "asinReferencia": "B0FWC81VK6",
+      "fichaAnterior": "Marca: PEJE\nModelo: PEJE ZW04"
+    },
+    {
+      "id": 563,
+      "nome": "Amazfit Balance 2 47mm",
+      "asinReferencia": "B0FC2SMDFK",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit Balance 2 47mm\nDisplay: AMOLED\nRecursos anunciados: GPS"
+    },
+    {
+      "id": 562,
+      "nome": "Haylou Watch 4",
+      "asinReferencia": "B0F4NCJH3G",
+      "fichaAnterior": "Marca: Haylou\nModelo: Haylou Watch 4"
+    },
+    {
+      "id": 561,
+      "nome": "Huawei Watch Fit 5 Pro GPS NFC",
+      "asinReferencia": "B0GX21X37X",
+      "fichaAnterior": "Marca: Huawei\nModelo: Huawei Watch Fit 5 Pro GPS NFC\nRecursos anunciados: GPS, NFC, 5 ATM\nCompatibilidade anunciada: Android e iOS"
+    },
+    {
+      "id": 560,
+      "nome": "Amazfit Active 3 Premium",
+      "asinReferencia": "B0H8378Z61",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit Active 3 Premium\nTela anunciada: 1.32\"\nDisplay: AMOLED\nRecursos anunciados: 5 ATM"
+    },
+    {
+      "id": 559,
+      "nome": "Kieslect Actor Ultra GPS",
+      "asinReferencia": "B00WRN06X4",
+      "fichaAnterior": "Marca: Kieslect\nModelo: Kieslect Actor Ultra GPS\nTela anunciada: 1,6 polegadas\nDisplay: LTPO AMOLED\nRecursos anunciados: GPS, Bluetooth, 5ATM"
+    },
+    {
+      "id": 558,
+      "nome": "Apple Watch SE 3 GPS 44mm Pulseira M/G",
+      "asinReferencia": "B0FQFLZ5RB",
+      "fichaAnterior": "Marca: Apple\nModelo: Apple Watch SE 3 GPS 44mm Pulseira M/G\nRecursos anunciados: GPS"
+    },
+    {
+      "id": 557,
+      "nome": "Amazfit Active Max AMOLED 1,5 Polegadas",
+      "asinReferencia": "B0GR4YCP3K",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit Active Max AMOLED 1,5 Polegadas\nTela anunciada: 1.5\"\nDisplay: AMOLED\nRecursos anunciados: GPS"
+    },
+    {
+      "id": 556,
+      "nome": "Blackview Smartwatch AMOLED 1,43 Polegadas",
+      "asinReferencia": "B0GGYNTMCZ",
+      "fichaAnterior": "Marca: Blackview\nModelo: Blackview Smartwatch AMOLED 1,43 Polegadas\nTela anunciada: 1.43\"\nDisplay: AMOLED\nRecursos anunciados: Bluetooth\nCompatibilidade anunciada: Android e iOS"
+    }
+  ]
+}
