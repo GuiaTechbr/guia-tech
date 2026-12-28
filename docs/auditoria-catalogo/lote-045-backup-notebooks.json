@@ -1,0 +1,132 @@
+{
+  "lote": "045",
+  "data": "2026-12-28",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    5212,
+    2095047109
+  ],
+  "controle": "FNV-1a de JSON.stringify das tuplas id, nome, asinReferencia e fichaAnterior, em unidades UTF-16. Reconferir antes de gravar.",
+  "itens": [
+    {
+      "id": 375,
+      "nome": "Notebook Multi Ultra UB365 Pentium Gold 6500Y 4GB 128GB eMMC Windows 11 Home",
+      "asinReferencia": "B0GTRTH7CQ",
+      "fichaAnterior": "Modelo: Multi Ultra UB365 Pentium Gold 6500Y\nMemória RAM: 4GB\nArmazenamento: 128GB eMMC\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas Full HD"
+    },
+    {
+      "id": 374,
+      "nome": "Notebook Dell 15 I15-I1300-A60P Core i5-1334U 16GB 1TB SSD Windows 11 Home",
+      "asinReferencia": "B0FHCY7WLF",
+      "fichaAnterior": "Modelo: Dell 15 I15-I1300-A60P Core i5-1334U\nMemória RAM: 16GB\nArmazenamento: 1TB SSD\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas IPS Full HD"
+    },
+    {
+      "id": 373,
+      "nome": "Notebook Lenovo IdeaPad Slim 3 83MMS00300 Ryzen 5 7535HS 8GB 512GB SSD Linux",
+      "asinReferencia": "B0H7H2K9Q8",
+      "fichaAnterior": "Modelo: Lenovo IdeaPad Slim 3 83MMS00300 Ryzen 5 7535HS\nMemória RAM: 8GB\nArmazenamento: 512GB SSD\nSistema operacional: Linux\nTela: 15,3 polegadas WUXGA"
+    },
+    {
+      "id": 372,
+      "nome": "Notebook Acer Aspire 5 A515-45-R478 Ryzen 5 5500U 16GB 512GB SSD Linux",
+      "asinReferencia": "B082Y9F21N",
+      "fichaAnterior": "Modelo: Acer Aspire 5 A515-45-R478 Ryzen 5 5500U\nMemória RAM: 16GB\nArmazenamento: 512GB SSD\nSistema operacional: Linux\nTela: 15,6 polegadas IPS Full HD"
+    },
+    {
+      "id": 371,
+      "nome": "Notebook Lenovo IdeaPad Slim 3 Touch Core i5-13420H 8GB 512GB SSD Windows 11 Home",
+      "asinReferencia": "B0FCW79ZM3",
+      "fichaAnterior": "Modelo: Lenovo IdeaPad Slim 3 Touch Core i5-13420H\nMemória RAM: 8GB\nArmazenamento: 512GB SSD\nSistema operacional: Windows 11 Home\nTela: 15,3 polegadas IPS WUXGA touchscreen"
+    },
+    {
+      "id": 370,
+      "nome": "Notebook Dell 15 DC15-I51334U-A50 Core i5-1334U 8GB 512GB SSD Windows 11 Home",
+      "asinReferencia": "B0GYFRGPZY",
+      "fichaAnterior": "Modelo: Dell 15 DC15-I51334U-A50 Core i5-1334U\nMemória RAM: 8GB\nArmazenamento: 512GB SSD\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas Full HD 120Hz"
+    },
+    {
+      "id": 369,
+      "nome": "Notebook ASUS Vivobook Go 15 E510KA-BR1375WS Celeron N4500 8GB 128GB eMMC Windows 11 Home",
+      "asinReferencia": "B0H7SPC64J",
+      "fichaAnterior": "Modelo: ASUS Vivobook Go 15 E510KA-BR1375WS Celeron N4500\nMemória RAM: 8GB\nArmazenamento: 128GB eMMC\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas"
+    },
+    {
+      "id": 368,
+      "nome": "Notebook Acer Aspire 5 A515-45-R043 Ryzen 5 5500U 16GB 512GB SSD Windows 11",
+      "asinReferencia": "B083LGFDGJ",
+      "fichaAnterior": "Modelo: Acer Aspire 5 A515-45-R043 Ryzen 5 5500U\nMemória RAM: 16GB\nArmazenamento: 512GB SSD\nSistema operacional: Windows 11\nTela: 15,6 polegadas Full HD"
+    },
+    {
+      "id": 367,
+      "nome": "Notebook ASUS Vivobook Go 15 E1504FA-BQ5312WS Athlon 4GB 128GB SSD Windows 11 Home",
+      "asinReferencia": "B0H1T463T6",
+      "fichaAnterior": "Modelo: ASUS Vivobook Go 15 E1504FA-BQ5312WS Athlon\nMemória RAM: 4GB\nArmazenamento: 128GB SSD\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas Full HD IPS"
+    },
+    {
+      "id": 366,
+      "nome": "Notebook Positivo Vision C15M Celeron N4500 8GB 128GB eMMC Linux",
+      "asinReferencia": "B0FQPFKYBR",
+      "fichaAnterior": "Modelo: Positivo Vision C15M Celeron N4500\nMemória RAM: 8GB\nArmazenamento: 128GB eMMC\nSistema operacional: Linux\nTela: 15,6 polegadas IPS Full HD"
+    },
+    {
+      "id": 365,
+      "nome": "Notebook Positivo Vision C15M Celeron N4500 4GB 128GB eMMC Windows 11 Home",
+      "asinReferencia": "B0FPGNT1S1",
+      "fichaAnterior": "Modelo: Positivo Vision C15M Celeron N4500\nMemória RAM: 4GB\nArmazenamento: 128GB eMMC\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas IPS Full HD"
+    },
+    {
+      "id": 364,
+      "nome": "Notebook ASUS Vivobook 15 M1502YA-BQ966W Ryzen 7 5825U 8GB 512GB SSD Windows 11 Home",
+      "asinReferencia": "B0GYGFVBSX",
+      "fichaAnterior": "Modelo: ASUS Vivobook 15 M1502YA-BQ966W Ryzen 7 5825U\nMemória RAM: 8GB\nArmazenamento: 512GB SSD\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas Full HD nível IPS"
+    },
+    {
+      "id": 363,
+      "nome": "Notebook Lenovo IdeaPad 1 82X5S00600 Ryzen 3 7320U 4GB 256GB SSD Linux",
+      "asinReferencia": "B0CR1L2ZZD",
+      "fichaAnterior": "Modelo: Lenovo IdeaPad 1 82X5S00600 Ryzen 3 7320U\nMemória RAM: 4GB\nArmazenamento: 256GB SSD\nSistema operacional: Linux\nTela: 15,6 polegadas HD"
+    },
+    {
+      "id": 362,
+      "nome": "Notebook Lenovo IdeaPad Slim 3i Core i5-13420H 8GB 256GB SSD Linux",
+      "asinReferencia": "B0GL39RFGC",
+      "fichaAnterior": "Modelo: Lenovo IdeaPad Slim 3i Core i5-13420H\nMemória RAM: 8GB\nArmazenamento: 256GB SSD\nSistema operacional: Linux\nTela: 15,3 polegadas"
+    },
+    {
+      "id": 361,
+      "nome": "Notebook Positivo Vision C14 Celeron 4GB 128GB eMMC Windows 11 Home",
+      "asinReferencia": "B0CCC27GWY",
+      "fichaAnterior": "Modelo: Positivo Vision C14 Celeron\nMemória RAM: 4GB\nArmazenamento: 128GB eMMC\nSistema operacional: Windows 11 Home\nTela: 14,1 polegadas HD antirreflexo"
+    },
+    {
+      "id": 360,
+      "nome": "Notebook Acer Nitro V 15 Core i7 RTX 4050 16GB 512GB SSD Windows 11 Home",
+      "asinReferencia": "B0B8Z8LHKX",
+      "fichaAnterior": "Modelo: Acer Nitro V 15 Core i7 RTX 4050\nMemória RAM: 16GB\nArmazenamento: 512GB SSD\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas IPS Full HD 165Hz"
+    },
+    {
+      "id": 359,
+      "nome": "Notebook Dell Alienware 15 DA15-C7240H-A60 Core 7 240H RTX 3050 16GB 1TB SSD Windows 11",
+      "asinReferencia": "B0HFBK4N88",
+      "fichaAnterior": "Modelo: Dell Alienware 15 DA15-C7240H-A60 Core 7 240H RTX 3050\nMemória RAM: 16GB\nArmazenamento: 1TB SSD\nSistema operacional: Windows 11\nTela: 15,3 polegadas WUXGA 165Hz"
+    },
+    {
+      "id": 358,
+      "nome": "Notebook Samsung Galaxy Book Go Snapdragon 7c 4GB 128GB UFS Windows 11 Home",
+      "asinReferencia": "B0HD7RD8F1",
+      "fichaAnterior": "Modelo: Samsung Galaxy Book Go Snapdragon 7c\nMemória RAM: 4GB\nArmazenamento: 128GB UFS\nSistema operacional: Windows 11 Home\nTela: 14 polegadas Full HD"
+    },
+    {
+      "id": 357,
+      "nome": "Notebook ASUS Vivobook Go 15 E510KA-BR833WS Celeron N4500 4GB 128GB SSD Windows 11 Home",
+      "asinReferencia": "B0DD64JXK1",
+      "fichaAnterior": "Modelo: ASUS Vivobook Go 15 E510KA-BR833WS Celeron N4500\nMemória RAM: 4GB\nArmazenamento: 128GB SSD\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas LED"
+    },
+    {
+      "id": 356,
+      "nome": "Notebook Lenovo IdeaPad Slim 3 15AMN8 83V8S00000 Ryzen 3 7320U 8GB 256GB SSD Linux",
+      "asinReferencia": "B0HFPW41JF",
+      "fichaAnterior": "Modelo: Lenovo IdeaPad Slim 3 15AMN8 83V8S00000 Ryzen 3 7320U\nMemória RAM: 8GB\nArmazenamento: 256GB SSD\nSistema operacional: Linux\nTela: 15,6 polegadas"
+    }
+  ]
+}
