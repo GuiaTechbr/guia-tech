@@ -1,0 +1,132 @@
+{
+  "lote": "037",
+  "data": "2026-12-27",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    3590,
+    1031217025
+  ],
+  "observacao": "Cópia pública antes das propostas. Revalidar no painel. ASIN é referência do anúncio e não prova a variante.",
+  "itens": [
+    {
+      "id": 535,
+      "nome": "Samsung Galaxy Watch8 40mm LTE",
+      "asinReferencia": "B0FDXB22BL",
+      "fichaAnterior": "Marca: Samsung\nModelo: Samsung Galaxy Watch8 40mm LTE\nRecursos anunciados: LTE"
+    },
+    {
+      "id": 534,
+      "nome": "Kit 2 Tomadas Inteligente Smart Automação Wifi Google Home Alexa - NovaDigital",
+      "asinReferencia": "B0DSJVW72K",
+      "fichaAnterior": "Marca: NovaDigital\nTipo: Tomada inteligente\nCaracterísticas anunciadas: Alexa, Google"
+    },
+    {
+      "id": 533,
+      "nome": "Lâmpada LED Spot Smart Wi-Fi Compatível com Alexa EWS 440 Intelbras",
+      "asinReferencia": "B09SBTGKVP",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Iluminação inteligente\nModelo: EWS 440\nCaracterísticas anunciadas: Wi-Fi, Alexa"
+    },
+    {
+      "id": 532,
+      "nome": "Interruptor Touch Inteligente Compatível Com Alexa Com 3 Teclas EWS 1003 Intelbras",
+      "asinReferencia": "B09L9S28F6",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EWS 1003\nCaracterísticas anunciadas: Alexa, Touch"
+    },
+    {
+      "id": 531,
+      "nome": "Minicontrolador Inteligente WI-FI ECW 1001 Intelbras",
+      "asinReferencia": "B0GQ78WVKF",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Controlador inteligente\nModelo: ECW 1001\nCaracterísticas anunciadas: Wi-Fi"
+    },
+    {
+      "id": 530,
+      "nome": "Interruptor Touch Inteligente Compatível com Alexa Com 1 Tecla EWS 1001 Intelbras",
+      "asinReferencia": "B09L9N88TW",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EWS 1001\nCaracterísticas anunciadas: Alexa, Touch"
+    },
+    {
+      "id": 529,
+      "nome": "Câmera Inteligente Full HD Compatível com Alexa IM3C com MicroSD 32GB Intelbras",
+      "asinReferencia": "B09Q3J23BY",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IM3C\nCaracterísticas anunciadas: Full HD, Alexa, MicroSD, 32GB"
+    },
+    {
+      "id": 528,
+      "nome": "Câmera Inteligente iM5 SC com cartão MicroSD 32GB Intelbras",
+      "asinReferencia": "B09YDNFPFT",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM5\nCaracterísticas anunciadas: MicroSD, 32GB"
+    },
+    {
+      "id": 527,
+      "nome": "Sensor de Abertura Magnético Sem Fio Para Porta e Janela MSA 1001 Intelbras",
+      "asinReferencia": "B0CGVQ6R4J",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: MSA 1001"
+    },
+    {
+      "id": 526,
+      "nome": "Tomada Inteligente Wi-Fi ETW 1001 Intelbras",
+      "asinReferencia": "B0GPZDG76R",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1001\nCaracterísticas anunciadas: Wi-Fi"
+    },
+    {
+      "id": 525,
+      "nome": "Tomada Inteligente Wi-Fi ETS 1001 Intelbras",
+      "asinReferencia": "B0D96MN638",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETS 1001\nCaracterísticas anunciadas: Wi-Fi"
+    },
+    {
+      "id": 524,
+      "nome": "Controlador Smart WI-FI para Ambientes ECW 1000 Intelbras",
+      "asinReferencia": "B0GPXVKS95",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Controlador inteligente\nModelo: ECW 1000\nCaracterísticas anunciadas: Wi-Fi"
+    },
+    {
+      "id": 523,
+      "nome": "Interruptor Sensor p/Iluminação Intelbras ESPI 360S",
+      "asinReferencia": "B0CRRVN6NL",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: ESPI 360S"
+    },
+    {
+      "id": 522,
+      "nome": "Interruptor Inteligente Touch WI-FI 6 Teclas EIW 1006 Intelbras",
+      "asinReferencia": "B0GPRM2HVL",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1006\nCaracterísticas anunciadas: Wi-Fi, Touch"
+    },
+    {
+      "id": 521,
+      "nome": "Lâmpada Inteligente de LED WI-FI RGB 10W ELW 1001 Intelbras",
+      "asinReferencia": "B0GZ5GK5PQ",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Iluminação inteligente\nModelo: ELW 1001\nCaracterísticas anunciadas: Wi-Fi, RGB, 10W"
+    },
+    {
+      "id": 520,
+      "nome": "Tomada Inteligente Wi-Fi ETS 2002 ()",
+      "asinReferencia": "B0DJHGD4H4",
+      "fichaAnterior": "Marca: intelbras\nTipo: Tomada inteligente\nModelo: ETS 2002\nCaracterísticas anunciadas: Wi-Fi"
+    },
+    {
+      "id": 519,
+      "nome": "Câmera Inteligente iM7+3MP de Resolução com Cartão MicroSD 64GB Intelbras",
+      "asinReferencia": "B0DV9Z668X",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM7\nCaracterísticas anunciadas: 3MP, MicroSD, 64GB"
+    },
+    {
+      "id": 518,
+      "nome": "Fechadura Inteligente de Embutir com Maçaneta MFR 7000V Intelbras",
+      "asinReferencia": "B0H4S4V6XF",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 7000V"
+    },
+    {
+      "id": 517,
+      "nome": "Câmera Inteligente Visão 360° Intelbras IME 360 3MP",
+      "asinReferencia": "B0FGKPMV28",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IME 360 3\nCaracterísticas anunciadas: 3MP, 360°"
+    },
+    {
+      "id": 516,
+      "nome": "Tomada Inteligente WI-FI 10A ETW 1002 Intelbras",
+      "asinReferencia": "B0GPXRJVKR",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1002\nCaracterísticas anunciadas: Wi-Fi, 10A"
+    }
+  ]
+}
