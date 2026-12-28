@@ -1,0 +1,132 @@
+{
+  "lote": "043",
+  "data": "2026-12-28",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    3391,
+    3026213197
+  ],
+  "controle": "FNV-1a de JSON.stringify das tuplas id, nome, asinReferencia e fichaAnterior, em unidades UTF-16. Reconferir antes de gravar.",
+  "itens": [
+    {
+      "id": 415,
+      "nome": "Smart TV LG 65\" 4K UHD NANO AI 65UN85CBPSA.BWZ",
+      "asinReferencia": "B0HCRCQ1F3",
+      "fichaAnterior": "Marca: LG\nTela: 65 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 414,
+      "nome": "SMART TV 50\" SAMSUNG CRYSTAL PROCESSOR 4K LH50BEFH4GGXZD",
+      "asinReferencia": "B0GMR9YD3C",
+      "fichaAnterior": "Marca: SAMSUNG\nTela: 50 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 413,
+      "nome": "Smart TV TCL 98 Polegadas QD-Mini LED 4K P8L WiFi Bluetooth Google TV HDR10+ 144 Hz VRR 98P8L",
+      "asinReferencia": "B0H3WKCKVP",
+      "fichaAnterior": "Marca: TCL\nTela: 98 polegadas\nResolução: 4K\nTecnologia: QD-Mini LED\nAtualização anunciada: 144 Hz\nSistema: Google TV\nRecursos: Bluetooth, HDR10+, HDR10"
+    },
+    {
+      "id": 412,
+      "nome": "Smart TV Semp 32 Polegadas LED HD S42 WiFi Bluetooth Google TV 2 HDMI HDR10 Dolby Audio 32S42",
+      "asinReferencia": "B0FPRFPZTG",
+      "fichaAnterior": "Marca: Semp\nTela: 32 polegadas\nResolução: HD\nTecnologia: LED\nSistema: Google TV\nRecursos: Bluetooth, HDR10, Dolby Audio, HDMI"
+    },
+    {
+      "id": 411,
+      "nome": "Smart TV Semp 43 Polegadas LED Full HD S42R Roku TV Wi-Fi Dolby Audio Brilho até 240 Nits 43S42R",
+      "asinReferencia": "B0HC8MGM1Q",
+      "fichaAnterior": "Marca: Semp\nTela: 43 polegadas\nResolução: Full HD\nTecnologia: LED\nSistema: Roku TV\nRecursos: Wi-Fi, Dolby Audio"
+    },
+    {
+      "id": 410,
+      "nome": "Smart TV LG UHD AI UA75 50 polegadas HDR10 Pro Processador α7 AI Ger 8 webOS 25",
+      "asinReferencia": "B0F8KGXJ44",
+      "fichaAnterior": "Marca: LG\nTela: 50 polegadas\nSistema: webOS 25\nRecursos: HDR10"
+    },
+    {
+      "id": 409,
+      "nome": "Smart TV LG 50\" 4K UHD NANO AI 50UN85CBPSA.BWZ",
+      "asinReferencia": "B0HCRMFQ3B",
+      "fichaAnterior": "Marca: LG\nTela: 50 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 408,
+      "nome": "Smart TV HQ 24\" HD tela sem bordas Android 12 design slim HQS24NKHM",
+      "asinReferencia": "B0F4KYP1QD",
+      "fichaAnterior": "Marca: HQ\nTela: 24 polegadas\nResolução: HD\nSistema: Android 12"
+    },
+    {
+      "id": 407,
+      "nome": "Hisense Smart TV FHD 40\" Polegadas 40A4NV",
+      "asinReferencia": "B0FNYPP9BW",
+      "fichaAnterior": "Marca: Hisense\nTela: 40 polegadas\nResolução: Full HD"
+    },
+    {
+      "id": 406,
+      "nome": "Smart TV 40\" AOC Full HD DLED Série 5045 40S5045/78G Roku TV 2024",
+      "asinReferencia": "B0DKG7FQGL",
+      "fichaAnterior": "Marca: AOC\nTela: 40 polegadas\nResolução: Full HD\nTecnologia: DLED\nSistema: Roku TV"
+    },
+    {
+      "id": 405,
+      "nome": "Samsung Smart TV 50\" Crystal UHD 4K U8600F 2025",
+      "asinReferencia": "B0F5X4LL89",
+      "fichaAnterior": "Marca: Samsung\nTela: 50 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 404,
+      "nome": "Smart TV TCL 40 Polegadas QLED Full HD S5K WiFi Bluetooth Google TV 2 HDMI HDR10 Dolby Audio 40S5K",
+      "asinReferencia": "B0FTGJDF9R",
+      "fichaAnterior": "Marca: TCL\nTela: 40 polegadas\nResolução: Full HD\nTecnologia: QLED\nSistema: Google TV\nRecursos: Bluetooth, HDR10, Dolby Audio, HDMI"
+    },
+    {
+      "id": 403,
+      "nome": "Samsung Smart TV QLED 32\" Full HD QN32LS03C - Gaming Hub, Tela Matte, Modo Arte, Suporte de parede incluso",
+      "asinReferencia": "B0C15434GB",
+      "fichaAnterior": "Marca: Samsung\nTela: 32 polegadas\nResolução: Full HD\nTecnologia: QLED"
+    },
+    {
+      "id": 402,
+      "nome": "SMART TV SAMSUNG LED 43\" FHD LS43F6000FGXZD 2025 FHD PLATAFORMA TIZEN MOBILE TO TV SOUND MIRRORING",
+      "asinReferencia": "B0FF676FXT",
+      "fichaAnterior": "Marca: SAMSUNG\nTela: 43 polegadas\nResolução: Full HD\nTecnologia: LED\nSistema: TIZEN"
+    },
+    {
+      "id": 401,
+      "nome": "Smart TV 40\" Britânia Roku TV HDR10 Dolby Audio B40CRA",
+      "asinReferencia": "B0GYPJM92X",
+      "fichaAnterior": "Marca: Britânia\nTela: 40 polegadas\nSistema: Roku TV\nRecursos: HDR10, Dolby Audio"
+    },
+    {
+      "id": 400,
+      "nome": "Samsung Smart TV 43\" QLED Full HD Q5F 2025, Xbox Cloud Gaming, Canais Gratuitos, HDR, Som em Movimento Virtual",
+      "asinReferencia": "B0GC17K7K7",
+      "fichaAnterior": "Marca: Samsung\nTela: 43 polegadas\nResolução: Full HD\nTecnologia: QLED"
+    },
+    {
+      "id": 399,
+      "nome": "Smart TV 40\" Philco Roku TV HDR10 Dolby Áudio P40CRA",
+      "asinReferencia": "B0GJTCF75W",
+      "fichaAnterior": "Marca: Philco\nTela: 40 polegadas\nSistema: Roku TV\nRecursos: HDR10"
+    },
+    {
+      "id": 398,
+      "nome": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
+      "asinReferencia": "B0HCRPPXB1",
+      "fichaAnterior": "Marca: LG\nTela: 55 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 397,
+      "nome": "Smart TV 43' LG 43AU801C0SA 4K",
+      "asinReferencia": "B0FRJV1B75",
+      "fichaAnterior": "Marca: LG\nTela: 43 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 396,
+      "nome": "Hisense Smart TV HD 32\" Polegadas 32A4NV",
+      "asinReferencia": "B0FNXXLVFJ",
+      "fichaAnterior": "Marca: Hisense\nTela: 32 polegadas\nResolução: HD"
+    }
+  ]
+}
