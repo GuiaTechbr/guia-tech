@@ -1,0 +1,132 @@
+{
+  "lote": "042",
+  "data": "2026-12-28",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    3459,
+    2461188692
+  ],
+  "observacao": "Cópia pública antes das propostas. Revalidar no painel. ASIN é referência do anúncio e não prova a variante.",
+  "itens": [
+    {
+      "id": 435,
+      "nome": "Smart TV LG 43\" 43LR671C0SA ThinQ AI Amazon Alexa Apple Airplay 2 HDR 10 Otimizador de Games AI Sound",
+      "asinReferencia": "B0DFMJ4F89",
+      "fichaAnterior": "Marca: LG\nTela: 43 polegadas"
+    },
+    {
+      "id": 434,
+      "nome": "Samsung Smart TV Mini LED 4K de 75 polegadas, UA75M70HAUXSA, 120Hz, Tizen OS, UHD",
+      "asinReferencia": "B0H5QPC27R",
+      "fichaAnterior": "Marca: Samsung\nTela: 75 polegadas\nResolução: 4K\nTecnologia: Mini LED\nAtualização anunciada: 120Hz\nSistema: Tizen"
+    },
+    {
+      "id": 433,
+      "nome": "Hisense Smart TV UHD 4K Hi-QLED 55\" Polegadas 55Q6QV com HDR10+, Dolby Atmos, Sports Mode, Game Mode Plus e Compatível com Alexa",
+      "asinReferencia": "B0FL531G5G",
+      "fichaAnterior": "Marca: Hisense\nTela: 55 polegadas\nResolução: 4K\nTecnologia: Hi-QLED\nRecursos: HDR10+, HDR10, Dolby Atmos"
+    },
+    {
+      "id": 432,
+      "nome": "Samsung Smart TV 65\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+      "asinReferencia": "B0HBYBB54N",
+      "fichaAnterior": "Marca: Samsung\nTela: 65 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 431,
+      "nome": "Smart TV LG QNED Mini LED AI 4K QNED70 75 polegadas 2026",
+      "asinReferencia": "B0H4HL624G",
+      "fichaAnterior": "Marca: LG\nTela: 75 polegadas\nResolução: 4K\nTecnologia: Mini LED"
+    },
+    {
+      "id": 430,
+      "nome": "Samsung Smart TV 70\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+      "asinReferencia": "B0H6N4P465",
+      "fichaAnterior": "Marca: Samsung\nTela: 70 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 429,
+      "nome": "Samsung Smart TV 55\" Mini LED 4K M75H 26/2027, Vision AI Companion, Modo Futebol, Xbox Cloud Gaming, Canais Gratuitos, 7 Anos de Atualização",
+      "asinReferencia": "B0H7Z2YW38",
+      "fichaAnterior": "Marca: Samsung\nTela: 55 polegadas\nResolução: 4K\nTecnologia: Mini LED"
+    },
+    {
+      "id": 428,
+      "nome": "Smart TV HQ 32\" HD tela sem bordas Androind 12 design slim HQS32NKHM",
+      "asinReferencia": "B0DGB2FM65",
+      "fichaAnterior": "Marca: HQ\nTela: 32 polegadas\nResolução: HD"
+    },
+    {
+      "id": 427,
+      "nome": "'Samsung Smart TV 55\" Crystal UHD 4K U8100F 2025",
+      "asinReferencia": "B0F5X5GYK3",
+      "fichaAnterior": "Marca: Samsung\nTela: 55 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 426,
+      "nome": "Samsung Vision AI TV 55\" QLED ULTRA 4K QEF1 2025",
+      "asinReferencia": "B0F5X6Y8R6",
+      "fichaAnterior": "Marca: Samsung\nTela: 55 polegadas\nResolução: 4K\nTecnologia: QLED"
+    },
+    {
+      "id": 425,
+      "nome": "Smart Tv 32'' Led Hd Wi-fi Weyon Tv 60hz 32wdsnbx 100/240v Android 14",
+      "asinReferencia": "B0F66G9K7L",
+      "fichaAnterior": "Marca: Weyon\nTela: 32 polegadas\nResolução: HD\nTecnologia: Led\nAtualização anunciada: 60hz\nSistema: Android 14\nRecursos: Wi-Fi"
+    },
+    {
+      "id": 424,
+      "nome": "Smart TV 43” Britânia BTV43VA4REGB Roku TV LED Dolby Audio",
+      "asinReferencia": "B0DPGJHKS8",
+      "fichaAnterior": "Marca: Britânia\nTela: 43 polegadas\nTecnologia: LED\nSistema: Roku TV\nRecursos: Dolby Audio"
+    },
+    {
+      "id": 423,
+      "nome": "SMART TV 65\" SAMSUNG CRYSTAL PROCESSOR 4K LH65BEFH4GGXZD",
+      "asinReferencia": "B0GMR9TZQY",
+      "fichaAnterior": "Marca: SAMSUNG\nTela: 65 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 422,
+      "nome": "Smart TV LG UHD AI UA75 43 polegadas HDR10 Pro Processador α7 AI Ger 8 webOS 25",
+      "asinReferencia": "B0F8KWK492",
+      "fichaAnterior": "Marca: LG\nTela: 43 polegadas\nSistema: webOS 25\nRecursos: HDR10"
+    },
+    {
+      "id": 421,
+      "nome": "Smart TV 50\" LG 50AU801C0SA 4K HDR10 UHD",
+      "asinReferencia": "B0FRHV3HCG",
+      "fichaAnterior": "Marca: LG\nTela: 50 polegadas\nResolução: 4K\nRecursos: HDR10"
+    },
+    {
+      "id": 420,
+      "nome": "TV LG 55\" LED 4K UHD Smart Pro 55AU801C0SA",
+      "asinReferencia": "B0FVFZDYG7",
+      "fichaAnterior": "Marca: LG\nTela: 55 polegadas\nResolução: 4K\nTecnologia: LED"
+    },
+    {
+      "id": 419,
+      "nome": "Multi Roku TV 43\" Smart DLED FHD Wi-fi 3 HDMI Alexa e Google Home",
+      "asinReferencia": "B0FLRQWH96",
+      "fichaAnterior": "Marca: Multi\nTela: 43 polegadas\nResolução: Full HD\nTecnologia: DLED\nSistema: Roku TV\nRecursos: Wi-Fi, HDMI"
+    },
+    {
+      "id": 418,
+      "nome": "PHILIPS, Smart TV, 32\" HD, 32PHG6910/78, HDR10, HDMI, USB, Dolby Audio, Wi-Fi",
+      "asinReferencia": "B0FPBPPYBR",
+      "fichaAnterior": "Marca: PHILIPS\nTela: 32 polegadas\nResolução: HD\nRecursos: Wi-Fi, HDR10, Dolby Audio, HDMI, USB"
+    },
+    {
+      "id": 417,
+      "nome": "Fast Smart TV Britânia BTV32G7PR2CSBLH 32” Led Dolby Áudio",
+      "asinReferencia": "B0C7W3XMWM",
+      "fichaAnterior": "Marca: Britânia\nTela: 32 polegadas\nTecnologia: Led"
+    },
+    {
+      "id": 416,
+      "nome": "Samsung Smart TV 55\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+      "asinReferencia": "B0HBYMG565",
+      "fichaAnterior": "Marca: Samsung\nTela: 55 polegadas\nResolução: 4K"
+    }
+  ]
+}
