@@ -1,0 +1,132 @@
+{
+  "lote": "039",
+  "data": "2026-12-28",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    3455,
+    2572229318
+  ],
+  "observacao": "Cópia pública antes das propostas. Revalidar no painel. ASIN é referência do anúncio e não prova a variante.",
+  "itens": [
+    {
+      "id": 495,
+      "nome": "Câmera de Segurança Interna Wi-FI FULL HD IMX C - Intelbras",
+      "asinReferencia": "B0BCJ6RV9G",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IMX C\nCaracterísticas anunciadas: Wi-Fi, Full HD"
+    },
+    {
+      "id": 494,
+      "nome": "Star Wars Outlaws - PlayStation 5",
+      "asinReferencia": "B0D9HKTGZ7",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Star Wars Outlaws - PlayStation 5\nMarca no anúncio: Ubisoft"
+    },
+    {
+      "id": 493,
+      "nome": "Jogo Dead of Darkness - PS5 / PlayStation 5",
+      "asinReferencia": "B0FT5HJBZ8",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Jogo Dead of Darkness - PS5 / PlayStation 5\nMarca no anúncio: GS2 Games"
+    },
+    {
+      "id": 492,
+      "nome": "Humanity PS5",
+      "asinReferencia": "B0F85NCJLL",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Humanity PS5\nMarca no anúncio: Limited Run"
+    },
+    {
+      "id": 491,
+      "nome": "Final Fantasy VII Rebirth - PlayStation 5",
+      "asinReferencia": "B0CQ9KPHT9",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Final Fantasy VII Rebirth - PlayStation 5\nMarca no anúncio: SQUARE ENIX"
+    },
+    {
+      "id": 490,
+      "nome": "Horizon Forbidden West™ Complete Edition",
+      "asinReferencia": "B0CKD98ZHR",
+      "fichaAnterior": "Plataforma: PlayStation 5 (conforme anúncio)\nTítulo: Horizon Forbidden West™ Complete Edition\nEdição: Complete Edition\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 489,
+      "nome": "Lego Batman: O Legado do Cavaleiro das Trevas - PlayStation 5",
+      "asinReferencia": "B0GW9HCT5L",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Lego Batman: O Legado do Cavaleiro das Trevas - PlayStation 5\nMarca no anúncio: Warner Bros"
+    },
+    {
+      "id": 488,
+      "nome": "SEGA Sonic Superstars - Playstation 5",
+      "asinReferencia": "B0C915HKTK",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: SEGA Sonic Superstars - Playstation 5\nMarca no anúncio: SEGA"
+    },
+    {
+      "id": 487,
+      "nome": "Death Stranding Versão Do Diretor - PlayStation 5",
+      "asinReferencia": "B09D4T7VT6",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Death Stranding Versão Do Diretor - PlayStation 5\nEdição: Versão Do Diretor\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 486,
+      "nome": "Bundle Horizon Zero Dawn™ Remastered + Horizon Forbidden West™ Complete Edition - PlayStation 5",
+      "asinReferencia": "B0HLMP791T",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Bundle Horizon Zero Dawn™ Remastered + Horizon Forbidden West™ Complete Edition - PlayStation 5\nEdição: Remastered\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 485,
+      "nome": "Bundle Death Stranding 1+2 - PlayStation 5",
+      "asinReferencia": "B0G1TMXHRZ",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Bundle Death Stranding 1+2 - PlayStation 5\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 484,
+      "nome": "Godfall - (PS5) Playstation 5",
+      "asinReferencia": "B08JF5HQF1",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Godfall - (PS5) Playstation 5\nMarca no anúncio: YOFOKO"
+    },
+    {
+      "id": 483,
+      "nome": "Stellar Blade PS5",
+      "asinReferencia": "B0CZ7CDRSV",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Stellar Blade PS5\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 482,
+      "nome": "Lost Soul Aside – PS5",
+      "asinReferencia": "B0DX7HNLRM",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Lost Soul Aside – PS5\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 481,
+      "nome": "ASTRO BOT – PS5",
+      "asinReferencia": "B0D6HPB6SF",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: ASTRO BOT – PS5\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 480,
+      "nome": "Death Stranding 2: On the beach - PlayStation 5",
+      "asinReferencia": "B0DZQF2ZX4",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Death Stranding 2: On the beach - PlayStation 5\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 479,
+      "nome": "Coleção NIOH - PlayStation 5",
+      "asinReferencia": "B08SSC2GHR",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Coleção NIOH - PlayStation 5\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 478,
+      "nome": "Metaphor: Refantazio – PlayStation 5",
+      "asinReferencia": "B0DGLX2Y5S",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Metaphor: Refantazio – PlayStation 5\nMarca no anúncio: Atlus"
+    },
+    {
+      "id": 477,
+      "nome": "Ghost of Tsushima Versão Do Diretor - PlayStation 5",
+      "asinReferencia": "B099H1RFQR",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Ghost of Tsushima Versão Do Diretor - PlayStation 5\nEdição: Versão Do Diretor\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 476,
+      "nome": "Marvel's Spider-Man 2 PS5",
+      "asinReferencia": "B0CHZ18WJW",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Marvel's Spider-Man 2 PS5\nMarca no anúncio: PlayStation"
+    }
+  ]
+}
