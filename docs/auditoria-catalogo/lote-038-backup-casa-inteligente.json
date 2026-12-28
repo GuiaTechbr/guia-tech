@@ -1,0 +1,132 @@
+{
+  "lote": "038",
+  "data": "2026-12-28",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    3524,
+    1907553970
+  ],
+  "observacao": "Cópia pública antes das propostas. Revalidar no painel. ASIN é referência do anúncio e não prova a variante.",
+  "itens": [
+    {
+      "id": 515,
+      "nome": "Interruptor Smart Wi-Fi Touch Compatível com Alexa Com 4 Teclas EWS 1004 Intelbras",
+      "asinReferencia": "B0BYFZ34MV",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EWS 1004\nCaracterísticas anunciadas: Wi-Fi, Alexa, Touch"
+    },
+    {
+      "id": 514,
+      "nome": "Interruptor Sensor de Presença para Iluminação ESPI 360 A Intelbras",
+      "asinReferencia": "B095SX55VD",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: ESPI 360"
+    },
+    {
+      "id": 513,
+      "nome": "Câmera Inteligente Interna iM3 C Intelbras, WiFi, Full HD, Compatível com Alexa e OK Google, Visão Noturna",
+      "asinReferencia": "B09Q3K4YLS",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM3\nCaracterísticas anunciadas: Full HD, Alexa, Google"
+    },
+    {
+      "id": 512,
+      "nome": "Sensor de Temperatura e Umidade Inteligente Mibo Smart MTU 1001 Intelbras",
+      "asinReferencia": "B0CGVRSV7K",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: MTU 1001"
+    },
+    {
+      "id": 511,
+      "nome": "Câmera Inteligente 3MP IM4 Dual Full Color Intelbras",
+      "asinReferencia": "B0HBCZS5RS",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IM4\nCaracterísticas anunciadas: 3MP"
+    },
+    {
+      "id": 510,
+      "nome": "Interruptor Inteligente Touch WI-FI 2 Teclas EIW 1002 Intelbras",
+      "asinReferencia": "B0GPHGND4Q",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1002\nCaracterísticas anunciadas: Wi-Fi, Touch"
+    },
+    {
+      "id": 509,
+      "nome": "Tomada Inteligente com 1 Interruptor Wi-Fi ETW 1011 Intelbras",
+      "asinReferencia": "B0GQ1B6YJV",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1011\nCaracterísticas anunciadas: Wi-Fi"
+    },
+    {
+      "id": 508,
+      "nome": "Interruptor Inteligente Wi-Fi 4x4 AGL – 6 Teclas, 5 Teclas + 1 Tomada ou 4 Teclas + 2 Tomadas",
+      "asinReferencia": "B0D96K35X7",
+      "fichaAnterior": "Marca: AGL\nTipo: Tomada inteligente\nCaracterísticas anunciadas: Wi-Fi"
+    },
+    {
+      "id": 507,
+      "nome": "Tomada Inteligente com Interruptor Wi-Fi ETW 1021 Intelbras",
+      "asinReferencia": "B0GPZ88T6S",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1021\nCaracterísticas anunciadas: Wi-Fi"
+    },
+    {
+      "id": 506,
+      "nome": "Câmera Inteligente Full HD iM5 SC Intelbras",
+      "asinReferencia": "B0C6B19HQ9",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM5\nCaracterísticas anunciadas: Full HD"
+    },
+    {
+      "id": 505,
+      "nome": "Câmera de Segurança Inteligente IM7 + 3MP Intelbras",
+      "asinReferencia": "B0DVW39PFS",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IM7\nCaracterísticas anunciadas: 3MP"
+    },
+    {
+      "id": 504,
+      "nome": "Tomada Inteligente Wi-Fi 10A ETW 3001 Intelbras",
+      "asinReferencia": "B0H6R3GBVW",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 3001\nCaracterísticas anunciadas: Wi-Fi, 10A"
+    },
+    {
+      "id": 503,
+      "nome": "Interruptor Inteligente Touch WI-FI 1 Tecla EIW 1001 Intelbras",
+      "asinReferencia": "B0GPH99RKN",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1001\nCaracterísticas anunciadas: Wi-Fi, Touch"
+    },
+    {
+      "id": 502,
+      "nome": "Fechadura Inteligente de Embutir MFR 3000 V Intelbras",
+      "asinReferencia": "B0GXBQW3DP",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 3000"
+    },
+    {
+      "id": 501,
+      "nome": "Câmera Inteligente iM6 com Conector E27 e Sensor Autotracking Intelbras",
+      "asinReferencia": "B0DPJSL6N9",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM6\nCaracterísticas anunciadas: Autotracking, E27"
+    },
+    {
+      "id": 500,
+      "nome": "Fechadura Inteligente de Sobrepor MFR 2020 V Intelbras",
+      "asinReferencia": "B0GJDT6PN2",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 2020"
+    },
+    {
+      "id": 499,
+      "nome": "Hub de Automação Residencial até 32 dispositivos MCA 1002",
+      "asinReferencia": "B0DB6GM9WT",
+      "fichaAnterior": "Marca: intelbras\nTipo: Hub de automação\nModelo: MCA 1002"
+    },
+    {
+      "id": 498,
+      "nome": "Interruptor Inteligente Touch WI-FI 3 Teclas EIW 1003 Intelbras",
+      "asinReferencia": "B0GPRP4456",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1003\nCaracterísticas anunciadas: Wi-Fi, Touch"
+    },
+    {
+      "id": 497,
+      "nome": "Tomada com Interruptor Inteligente Wi-Fi ETS 2001 Intelbras",
+      "asinReferencia": "B0DHZ7CCKD",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETS 2001\nCaracterísticas anunciadas: Wi-Fi"
+    },
+    {
+      "id": 496,
+      "nome": "Controle Remoto Universal Inteligente IR MCR 1001 Intelbras",
+      "asinReferencia": "B0CN9GLWF3",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Controlador inteligente\nModelo: MCR 1001"
+    }
+  ]
+}
