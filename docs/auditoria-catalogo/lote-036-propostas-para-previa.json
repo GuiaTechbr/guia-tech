@@ -1,0 +1,117 @@
+{
+  "itens": [
+    {
+      "id": 553,
+      "nome": "Haylou Watch 4S",
+      "fichaAnterior": "Marca: Haylou\nModelo: Haylou Watch 4S",
+      "fichaProposta": "Marca: Haylou\nModelo: Haylou Watch 4S\nRecursos anunciados: Rastreamento por GPS e notificações inteligentes\nGPS: Sim\nAutonomia: Até 18 dias segundo a Haylou, sem perfil de uso especificado",
+      "fontes": [
+        "https://haylou.com/products/haylou-watch-4s"
+      ]
+    },
+    {
+      "id": 552,
+      "nome": "Amazfit T-Rex 3 48mm GPS",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit T-Rex 3 48mm GPS\nRecursos anunciados: GPS",
+      "fichaProposta": "Marca: Amazfit\nModelo: Amazfit T-Rex 3 48mm GPS\nRecursos anunciados: GPS\nTela anunciada: 1,5 polegada\nDisplay: AMOLED\nResolução: 480 × 480 pixels\nBrilho máximo: 2.000 nits\nVidro: Gorilla Glass\nDimensões: 48,5 × 48,5 × 13,75 mm sem a base do sensor cardíaco\nPeso: 68,3 g sem a pulseira\nBluetooth: 5.2 e BLE\nWi-Fi: 2,4 GHz\nGPS: Banda dupla e seis sistemas de posicionamento\nBateria: 700 mAh nominais\nAutonomia: Até 27 dias em uso típico e 13 dias em uso intenso\nAutonomia com GPS: Até 42 horas no modo de precisão e 72 horas no modo de economia\nResistência à água: 10 ATM\nCompatibilidade anunciada: Android 7.0 ou posterior e iOS 14.0 ou posterior",
+      "fontes": [
+        "https://br.amazfit.com/products/amazfit-t-rex-3"
+      ]
+    },
+    {
+      "id": 551,
+      "nome": "Amazfit Bip Max AMOLED 2,07 Polegadas",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit Bip Max AMOLED 2,07 Polegadas\nDisplay: Amoled\nRecursos anunciados: 5 ATM\nCompatibilidade anunciada: Android e iOS",
+      "fichaProposta": "Marca: Amazfit\nModelo: Amazfit Bip Max AMOLED 2,07 Polegadas\nDisplay: AMOLED\nRecursos anunciados: 5 ATM\nCompatibilidade anunciada: Android 7.0 ou posterior e iOS 15.0 ou posterior\nTela anunciada: 2,07 polegadas\nResolução: 432 × 514 pixels\nBrilho máximo: 3.000 nits\nDimensões: Caixa de 42,76 × 49,58 mm com espessura de 10,93 mm sem o sensor cardíaco\nPeso: 52,6 g com a pulseira\nBluetooth: Sim, com BLE 5.3\nGPS: Sim, com cinco sistemas de posicionamento\nArmazenamento: 4 GB\nBateria: 550 mAh nominais\nAutonomia: Até 20 dias em uso típico e 10 dias em uso intenso\nAutonomia com GPS: Até 40 horas de uso contínuo\nResistência à água: 5 ATM",
+      "fontes": [
+        "https://br.amazfit.com/products/bip-max"
+      ]
+    },
+    {
+      "id": 548,
+      "nome": "Huawei Band 11 Pro GNSS",
+      "fichaAnterior": "Marca: Huawei\nModelo: Huawei Band 11 Pro GNSS\nTela anunciada: 1,62\"\nDisplay: AMOLED\nRecursos anunciados: GNSS\nCompatibilidade anunciada: Android e iOS",
+      "fichaProposta": "Marca: Huawei\nModelo: Huawei Band 11 Pro GNSS\nTela anunciada: 1,62\"\nDisplay: AMOLED\nRecursos anunciados: GNSS\nCompatibilidade anunciada: Android 9.0 ou posterior e iOS 13.0 ou posterior\nResolução: 286 × 482 pixels\nBrilho máximo: 2.000 nits\nTaxa de atualização: 60 Hz\nDimensões: 43,5 × 28,2 × 8,99 mm no ponto mais fino, sem o sensor\nPeso: Aproximadamente 18 g sem a pulseira\nBluetooth: 6.0 e BLE\nPosicionamento: GNSS autônomo\nAutonomia: Até 14 dias no máximo, 8 dias em uso normal ou 3 dias com tela sempre ativa\nResistência à água: 5 ATM",
+      "fontes": [
+        "https://consumer.huawei.com/br/wearables/band11-pro/specs/",
+        "https://consumer.huawei.com/br/wearables/band11-pro/"
+      ]
+    },
+    {
+      "id": 546,
+      "nome": "Xiaomi Smart Band 10 Pro",
+      "fichaAnterior": "Marca: Xiaomi\nModelo: Xiaomi Smart Band 10 Pro",
+      "fichaProposta": "Marca: Xiaomi\nModelo: Xiaomi Smart Band 10 Pro\nTela anunciada: 1,74 polegada\nDisplay: AMOLED\nResolução: 480 × 336 pixels\nBrilho máximo: 2.000 nits de pico e 1.500 nits no modo de alto brilho\nVidro: Curvo 2.5D\nBluetooth: 5.4\nGPS: GNSS autônomo com GPS, GLONASS, BeiDou, Galileo e QZSS\nBateria: 350 mAh\nAutonomia: Até 21 dias em uso leve\nResistência à água: 5 ATM\nAplicativo: Mi Fitness\nCompatibilidade anunciada: Android 8.0 ou posterior e iOS 14 ou posterior",
+      "fontes": [
+        "https://www.mi.com/global/product/xiaomi-smart-band-10-pro/specs/",
+        "https://www.mi.com/global/product/xiaomi-smart-band-10-pro/"
+      ]
+    },
+    {
+      "id": 544,
+      "nome": "Huawei Watch GT Runner 2 GPS",
+      "fichaAnterior": "Marca: Huawei\nModelo: Huawei Watch GT Runner 2 GPS\nRecursos anunciados: GPS\nCompatibilidade anunciada: Android e iOS",
+      "fichaProposta": "Marca: Huawei\nModelo: Huawei Watch GT Runner 2 GPS\nRecursos anunciados: GPS\nCompatibilidade anunciada: Android 9.0 ou posterior e iOS 13.0 ou posterior\nTela anunciada: 1,32 polegada\nDisplay: AMOLED\nResolução: 466 × 466 pixels\nDimensões: 43,5 × 43,5 × 10,7 mm\nPeso: Aproximadamente 34,5 g sem a pulseira\nBluetooth: 6.0 com BR e BLE\nGPS: Banda dupla L1 e L5\nPosicionamento: GNSS com GPS, GLONASS, BeiDou, Galileo, QZSS e NavIC\nAutonomia: Até 14 dias em uso moderado, 7 dias em uso normal ou 32 horas em treino ao ar livre\nResistência à água: 5 ATM",
+      "fontes": [
+        "https://consumer.huawei.com/br/wearables/watch-gt-runner-2/specs/"
+      ]
+    },
+    {
+      "id": 543,
+      "nome": "Haiz My Watch I Fit HZ-ZL02D 44mm",
+      "fichaAnterior": "Marca: Haiz\nModelo: Haiz My Watch I Fit HZ-ZL02D 44mm\nRecursos anunciados: IP67",
+      "fichaProposta": "Marca: Haiz\nModelo: Haiz My Watch I Fit HZ-ZL02D 44mm\nRecursos anunciados: IP67\nTela anunciada: 1,3 polegada\nDisplay: IPS sensível ao toque\nCaixa: 44 mm\nBluetooth: 4.0\nGPS: Depende do GPS do celular para registrar o trajeto\nBateria: 220 mAh\nAutonomia: Até 48 horas de uso constante, 7 dias de uso comum ou 25 dias em espera\nResistência à água: IP67\nAplicativo: Haiz\nCompatibilidade anunciada: Android e iOS",
+      "fontes": [
+        "https://haiz.ai/produto/smartwatch-relogio-inteligente-haiz-my-watch-i-fit/"
+      ]
+    },
+    {
+      "id": 542,
+      "nome": "PEJE ZW02",
+      "fichaAnterior": "Marca: PEJE\nModelo: PEJE ZW02",
+      "fichaProposta": "Marca: PEJE\nModelo: PEJE ZW02\nTela anunciada: 1,28 polegada\nDisplay: TFT colorido\nResolução: 240 × 240 pixels\nProcessador: Jeli7012F6\nRecursos anunciados: Chamadas de voz e GPS pelo aplicativo\nBluetooth: BLE 5.2\nGPS: Pelo aplicativo do celular\nBateria: 230 mAh\nAutonomia: De 10 a 15 dias em uso típico ou de 5 a 7 dias em uso intenso, segundo a PEJE\nCarregamento: Aproximadamente 2,5 a 3 horas\nResistência à água: IP67\nAplicativo: DaFit\nCompatibilidade anunciada: Android 5.0 ou posterior e iOS 9.0 ou posterior, conforme a ficha do relógio",
+      "fontes": [
+        "https://www.pejesmart.com/products/peje-zw02"
+      ]
+    },
+    {
+      "id": 541,
+      "nome": "Haylou Solar Ultra",
+      "fichaAnterior": "Marca: Haylou\nModelo: Haylou Solar Ultra",
+      "fichaProposta": "Marca: Haylou\nModelo: Haylou Solar Ultra\nRecursos anunciados: GPS e assistente de inteligência artificial\nGPS: Integrado\nAutonomia: Até 22 dias segundo a Haylou, sem perfil de uso especificado\nResistência à água: 5 ATM",
+      "fontes": [
+        "https://haylou.com/products/haylou-solar-ultra"
+      ]
+    },
+    {
+      "id": 539,
+      "nome": "Huawei Watch D2 GPS",
+      "fichaAnterior": "Marca: Huawei\nModelo: Huawei Watch D2 GPS\nRecursos anunciados: GPS\nCompatibilidade anunciada: Android e iOS",
+      "fichaProposta": "Marca: Huawei\nModelo: Huawei Watch D2 GPS\nRecursos anunciados: GPS no anúncio, com GNSS confirmado pela Huawei e sem detalhamento das constelações na ficha brasileira\nCompatibilidade anunciada: Android 8.0 ou posterior e iOS 13.0 ou posterior\nTela anunciada: 1,82 polegada\nDisplay: AMOLED\nResolução: 480 × 408 pixels\nDimensões: 48 × 38 × 13,3 mm no ponto mais fino, sem o sensor\nPeso: Aproximadamente 40 g sem a pulseira\nBluetooth: 5.2 com BR e BLE\nNFC: Sim, com serviços sujeitos à disponibilidade regional\nPosicionamento: GNSS em tempo real\nAutonomia: Até 6 dias em uso normal ou 1 dia com monitorização ambulatorial de pressão arterial ativada\nCarregamento: Sem fio\nResistência à água: IP68, sem indicação para natação",
+      "fontes": [
+        "https://consumer.huawei.com/br/wearables/watch-d2/specs/",
+        "https://consumer.huawei.com/br/wearables/watch-d2/"
+      ]
+    },
+    {
+      "id": 538,
+      "nome": "Xiaomi Redmi Watch 6 Active",
+      "fichaAnterior": "Marca: Xiaomi\nModelo: Xiaomi Redmi Watch 6 Active",
+      "fichaProposta": "Marca: Xiaomi\nModelo: Xiaomi Redmi Watch 6 Active\nTela anunciada: 1,85 polegada\nDisplay: AMOLED\nResolução: A confirmar. A ficha global informa 390 × 450 pixels e o suporte da Xiaomi indica 320 × 385 pixels.\nBrilho máximo: 1.200 nits de pico\nDimensões: 44,5 × 39,4 × 9,9 mm sem a pulseira e saliências\nPeso: 26 g sem a pulseira\nBluetooth: 5.3 com chamadas\nBateria: 470 mAh\nAutonomia: Até 18 dias em uso leve, 12 dias em uso normal ou 6 dias em uso intenso\nResistência à água: IP68\nSistema operacional: Xiaomi HyperOS\nAplicativo: Mi Fitness\nCompatibilidade anunciada: Android 8.0 ou posterior e iOS 14 ou posterior",
+      "fontes": [
+        "https://www.mi.com/global/product/redmi-watch-6-active/specs/",
+        "https://www.mi.com/global/support/faq/details/KA-728115/"
+      ]
+    },
+    {
+      "id": 536,
+      "nome": "Samsung Galaxy Watch Ultra 2025 47mm LTE",
+      "fichaAnterior": "Marca: Samsung\nModelo: Samsung Galaxy Watch Ultra 2025 47mm LTE\nRecursos anunciados: LTE",
+      "fichaProposta": "Marca: Samsung\nModelo: Samsung Galaxy Watch Ultra 2025 47mm LTE\nRecursos anunciados: LTE\nTela anunciada: 1,5 polegada\nDisplay: Super AMOLED\nResolução: 480 × 480 pixels\nDimensões: 47,4 × 47,1 × 12,1 mm\nPeso: 60,5 g\nProcessador: Cinco núcleos, 1,6 GHz e 1,5 GHz\nMemória RAM: 2 GB\nArmazenamento: 64 GB totais, 50 GB disponíveis na ficha brasileira\nBluetooth: 5.3\nWi-Fi: 802.11 a/b/g/n em 2,4 e 5 GHz\nGPS: Dupla frequência\nPosicionamento: GPS, GLONASS, BeiDou e Galileo\nNFC: Sim\nBateria: 590 mAh típicos\nAutonomia: Até 80 horas com a função de tela sempre ativa desativada ou 60 horas com a função ativada\nResistência à água: 10 ATM e IP68\nCompatibilidade anunciada: Smartphone com Android 11 ou posterior e pelo menos 1,5 GB de RAM",
+      "fontes": [
+        "https://www.samsung.com/br/watches/galaxy-watch/galaxy-watch-ultra-2025-47mm-titanium-gray-lte-sm-l705fzapzto/",
+        "https://www.samsung.com/br/support/mobile-devices/devices-and-operating-systems-that-work-with-samsung-galaxy-watch/"
+      ]
+    }
+  ]
+}
