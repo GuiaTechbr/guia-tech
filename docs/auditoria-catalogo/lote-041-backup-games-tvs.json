@@ -1,0 +1,132 @@
+{
+  "lote": "041",
+  "data": "2026-12-28",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    3746,
+    2444092264
+  ],
+  "observacao": "Cópia pública antes das propostas. Revalidar no painel. ASIN é referência do anúncio e não prova a variante.",
+  "itens": [
+    {
+      "id": 455,
+      "nome": "Mortal Kombat 1 - PlayStation 5",
+      "asinReferencia": "B0CD2RBWM6",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Mortal Kombat 1 - PlayStation 5\nMarca no anúncio: Warner Bros"
+    },
+    {
+      "id": 454,
+      "nome": "Resident Evil 3 Remake - PlayStation 5",
+      "asinReferencia": "B0HHK2V9C7",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Resident Evil 3 Remake - PlayStation 5\nMarca no anúncio: Capcom"
+    },
+    {
+      "id": 453,
+      "nome": "Horizon Zero Dawn™ - Remastered Edition",
+      "asinReferencia": "B0DJMLBPS1",
+      "fichaAnterior": "Plataforma: PlayStation 5 (conforme anúncio)\nTítulo: Horizon Zero Dawn™ - Remastered Edition\nEdição: Remastered\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 452,
+      "nome": "God of War Ragnarök - Edição Standard - PlayStation 5",
+      "asinReferencia": "B0BH59HP23",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: God of War Ragnarök - Edição Standard - PlayStation 5\nEdição: Standard\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 451,
+      "nome": "Gran Turismo 7 Edição Padrão - PlayStation 5",
+      "asinReferencia": "B09C4T66X3",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Gran Turismo 7 Edição Padrão - PlayStation 5\nEdição: Padrão\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 450,
+      "nome": "Bundle Marvel's Spider-Man 2 + Miles Morales - PlayStation 5",
+      "asinReferencia": "B0G1TS4K54",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Bundle Marvel's Spider-Man 2 + Miles Morales - PlayStation 5\nMarca no anúncio: PlayStation"
+    },
+    {
+      "id": 449,
+      "nome": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
+      "asinReferencia": "B0FHWYPYF4",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5\nEdição: Fighters Edition\nMarca no anúncio: Capcom"
+    },
+    {
+      "id": 448,
+      "nome": "Tekken 8 (PS5)",
+      "asinReferencia": "B0CV1C6P2P",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Tekken 8 (PS5)\nMarca no anúncio: Bandai Namco"
+    },
+    {
+      "id": 447,
+      "nome": "CATAN Standard Edition - PS5",
+      "asinReferencia": "B0D7MFVP5Y",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: CATAN Standard Edition - PS5\nEdição: Standard\nMarca no anúncio: Dovetail Games"
+    },
+    {
+      "id": 446,
+      "nome": "EA Sports UFC 5 Playstation 5",
+      "asinReferencia": "B0CJ3DCCGN",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: EA Sports UFC 5 Playstation 5\nMarca no anúncio: Electronic Arts"
+    },
+    {
+      "id": 445,
+      "nome": "Resident Evil Requiem - PlayStation 5",
+      "asinReferencia": "B0GGLJCJQM",
+      "fichaAnterior": "Plataforma: PlayStation 5\nTítulo: Resident Evil Requiem - PlayStation 5\nMarca no anúncio: Capcom"
+    },
+    {
+      "id": 444,
+      "nome": "Samsung Smart TV 75\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+      "asinReferencia": "B0HBYBFFFM",
+      "fichaAnterior": "Marca: Samsung\nTela: 75 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 443,
+      "nome": "Smart TV Semp 55 Polegadas LED 4K S62R Roku TV Wi-Fi HDR10 Dolby Audio Brilho até 270 Nits 55S62R",
+      "asinReferencia": "B0HC8SDZLC",
+      "fichaAnterior": "Marca: Semp\nTela: 55 polegadas\nResolução: 4K\nTecnologia: LED\nSistema: Roku TV\nRecursos: Wi-Fi, HDR10, Dolby Audio"
+    },
+    {
+      "id": 442,
+      "nome": "Smart TV Semp 50 Polegadas LED Full HD S42R 50S42R",
+      "asinReferencia": "B0HC83LGJ2",
+      "fichaAnterior": "Marca: Semp\nTela: 50 polegadas\nResolução: Full HD\nTecnologia: LED"
+    },
+    {
+      "id": 441,
+      "nome": "Smart TV TCL 65 Polegadas QLED 4K P7L WiFi Bluetooth Google TV HDR10+ 120 Hz VRR AIPQ 65P7L",
+      "asinReferencia": "B0H4P6ZRK6",
+      "fichaAnterior": "Marca: TCL\nTela: 65 polegadas\nResolução: 4K\nTecnologia: QLED\nAtualização anunciada: 120 Hz\nSistema: Google TV\nRecursos: Bluetooth, HDR10+, HDR10"
+    },
+    {
+      "id": 440,
+      "nome": "Samsung Vision AI TV 55\" Neo QLED 4K QN70H 26/2027, Mini LED",
+      "asinReferencia": "B0H7YX7WQJ",
+      "fichaAnterior": "Marca: Samsung\nTela: 55 polegadas\nResolução: 4K\nTecnologia: QLED"
+    },
+    {
+      "id": 439,
+      "nome": "Smart TV 4K 55\" LG QNED73 Portal de Games Processador AI α7 Gen8 4K Super Upscaling Google Cast Integrado Controle AI Magic WebOS 25 Modo Esportes Alerta de Esportes",
+      "asinReferencia": "B0GL9BNY9W",
+      "fichaAnterior": "Marca: LG\nTela: 55 polegadas\nResolução: 4K\nSistema: WebOS 25"
+    },
+    {
+      "id": 438,
+      "nome": "Smart TV TCL 55 Polegadas QLED 4K T6C WiFi Bluetooth Google TV Tela HVA e HDR10+ 55T6C",
+      "asinReferencia": "B0H3Q1R7P4",
+      "fichaAnterior": "Marca: TCL\nTela: 55 polegadas\nResolução: 4K\nTecnologia: QLED\nSistema: Google TV\nRecursos: Bluetooth, HDR10+, HDR10"
+    },
+    {
+      "id": 437,
+      "nome": "SMART TV 55\" SAMSUNG CRYSTAL PROCESSOR 4K LH55BEFH4GGXZD",
+      "asinReferencia": "B0G7MJPFCD",
+      "fichaAnterior": "Marca: SAMSUNG\nTela: 55 polegadas\nResolução: 4K"
+    },
+    {
+      "id": 436,
+      "nome": "Smart TV AOC 50 Polegadas, DLED, 4K, Roku TV - 50U7045/78G",
+      "asinReferencia": "B0FRPG7Z1F",
+      "fichaAnterior": "Marca: AOC\nTela: 50 polegadas\nResolução: 4K\nTecnologia: DLED\nSistema: Roku TV"
+    }
+  ]
+}
