@@ -1,0 +1,132 @@
+{
+  "lote": "036",
+  "data": "2026-12-27",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    2955,
+    1306202382
+  ],
+  "observacao": "Cópia pública antes das propostas. Revalidar no painel. O ASIN é referência do anúncio e não prova a variante.",
+  "itens": [
+    {
+      "id": 555,
+      "nome": "PEJE Band 1",
+      "asinReferencia": "B0FW4MZYLQ",
+      "fichaAnterior": "Marca: PEJE\nModelo: PEJE Band 1\nTela anunciada: 1,45”\nDisplay: Tela HD"
+    },
+    {
+      "id": 554,
+      "nome": "PEJE G13 GPS AMOLED",
+      "asinReferencia": "B0GVSZ5M1D",
+      "fichaAnterior": "Marca: PEJE\nModelo: PEJE G13 GPS AMOLED\nTela anunciada: 1.43”\nDisplay: AMOLED\nRecursos anunciados: GPS"
+    },
+    {
+      "id": 553,
+      "nome": "Haylou Watch 4S",
+      "asinReferencia": "B0FMWKMFZ7",
+      "fichaAnterior": "Marca: Haylou\nModelo: Haylou Watch 4S"
+    },
+    {
+      "id": 552,
+      "nome": "Amazfit T-Rex 3 48mm GPS",
+      "asinReferencia": "B0DCZ9PRCP",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit T-Rex 3 48mm GPS\nRecursos anunciados: GPS"
+    },
+    {
+      "id": 551,
+      "nome": "Amazfit Bip Max AMOLED 2,07 Polegadas",
+      "asinReferencia": "B0H98RHRR4",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit Bip Max AMOLED 2,07 Polegadas\nDisplay: Amoled\nRecursos anunciados: 5 ATM\nCompatibilidade anunciada: Android e iOS"
+    },
+    {
+      "id": 550,
+      "nome": "Haylou S6",
+      "asinReferencia": "B0DQC1V49B",
+      "fichaAnterior": "Marca: Haylou\nModelo: Haylou S6\nTela anunciada: 2,01\"\nDisplay: Tela HD\nRecursos anunciados: Bluetooth, IP68"
+    },
+    {
+      "id": 549,
+      "nome": "Amazfit GTS 4 Mini New",
+      "asinReferencia": "B0DS9H55DQ",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit GTS 4 Mini New\nRecursos anunciados: Alexa"
+    },
+    {
+      "id": 548,
+      "nome": "Huawei Band 11 Pro GNSS",
+      "asinReferencia": "B0GL9C7WJD",
+      "fichaAnterior": "Marca: Huawei\nModelo: Huawei Band 11 Pro GNSS\nTela anunciada: 1,62\"\nDisplay: AMOLED\nRecursos anunciados: GNSS\nCompatibilidade anunciada: Android e iOS"
+    },
+    {
+      "id": 547,
+      "nome": "Huawei Watch Fit 5 64GB",
+      "asinReferencia": "B0GYQKB2GB",
+      "fichaAnterior": "Marca: Huawei\nModelo: Huawei Watch Fit 5 64GB\nTela anunciada: 1,82\"\nDisplay: AMOLED\nRecursos anunciados: GPS\nCompatibilidade anunciada: Android e iOS"
+    },
+    {
+      "id": 546,
+      "nome": "Xiaomi Smart Band 10 Pro",
+      "asinReferencia": "B0GQ3FLTL5",
+      "fichaAnterior": "Marca: Xiaomi\nModelo: Xiaomi Smart Band 10 Pro"
+    },
+    {
+      "id": 545,
+      "nome": "Blackview Smartwatch Militar GPS com Lanterna e Bússola",
+      "asinReferencia": "B0GLNL44ZC",
+      "fichaAnterior": "Marca: Blackview\nModelo: Blackview Smartwatch Militar GPS com Lanterna e Bússola\nRecursos anunciados: GPS, IP68\nCompatibilidade anunciada: Android e iOS"
+    },
+    {
+      "id": 544,
+      "nome": "Huawei Watch GT Runner 2 GPS",
+      "asinReferencia": "B0GNGQFM6V",
+      "fichaAnterior": "Marca: Huawei\nModelo: Huawei Watch GT Runner 2 GPS\nRecursos anunciados: GPS\nCompatibilidade anunciada: Android e iOS"
+    },
+    {
+      "id": 543,
+      "nome": "Haiz My Watch I Fit HZ-ZL02D 44mm",
+      "asinReferencia": "B0BWSDKSB2",
+      "fichaAnterior": "Marca: Haiz\nModelo: Haiz My Watch I Fit HZ-ZL02D 44mm\nRecursos anunciados: IP67"
+    },
+    {
+      "id": 542,
+      "nome": "PEJE ZW02",
+      "asinReferencia": "B0DGPVPW72",
+      "fichaAnterior": "Marca: PEJE\nModelo: PEJE ZW02"
+    },
+    {
+      "id": 541,
+      "nome": "Haylou Solar Ultra",
+      "asinReferencia": "B0GJSQLMP3",
+      "fichaAnterior": "Marca: Haylou\nModelo: Haylou Solar Ultra"
+    },
+    {
+      "id": 540,
+      "nome": "Blackview Smartwatch Militar com Lanterna e Bússola",
+      "asinReferencia": "B0GLN3G2S1",
+      "fichaAnterior": "Marca: Blackview\nModelo: Blackview Smartwatch Militar com Lanterna e Bússola\nRecursos anunciados: Bluetooth, IP68\nCompatibilidade anunciada: Android e iOS"
+    },
+    {
+      "id": 539,
+      "nome": "Huawei Watch D2 GPS",
+      "asinReferencia": "B0DJH2LQ1T",
+      "fichaAnterior": "Marca: Huawei\nModelo: Huawei Watch D2 GPS\nRecursos anunciados: GPS\nCompatibilidade anunciada: Android e iOS"
+    },
+    {
+      "id": 538,
+      "nome": "Xiaomi Redmi Watch 6 Active",
+      "asinReferencia": "B0H6WPFMTN",
+      "fichaAnterior": "Marca: Xiaomi\nModelo: Xiaomi Redmi Watch 6 Active"
+    },
+    {
+      "id": 537,
+      "nome": "Zeblaze Stratos 4 GPS",
+      "asinReferencia": "B0FXWT7BJK",
+      "fichaAnterior": "Marca: Zeblaze\nModelo: Zeblaze Stratos 4 GPS\nRecursos anunciados: GPS, Bluetooth, 5ATM\nCompatibilidade anunciada: Android e iOS"
+    },
+    {
+      "id": 536,
+      "nome": "Samsung Galaxy Watch Ultra 2025 47mm LTE",
+      "asinReferencia": "B0FJPQ3VPM",
+      "fichaAnterior": "Marca: Samsung\nModelo: Samsung Galaxy Watch Ultra 2025 47mm LTE\nRecursos anunciados: LTE"
+    }
+  ]
+}
