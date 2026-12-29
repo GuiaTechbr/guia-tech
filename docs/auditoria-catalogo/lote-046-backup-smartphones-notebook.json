@@ -1,0 +1,132 @@
+{
+  "lote": "046",
+  "data": "2026-12-28",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    3789,
+    1373533458
+  ],
+  "metodo": "Controle sobre JSON dos vetores [id,nome,asinReferencia,fichaAnterior] na ordem abaixo. Leitura pública anterior, renovar antes de gravar.",
+  "itens": [
+    {
+      "id": 355,
+      "nome": "Notebook Lenovo IdeaPad Slim 3 Ryzen 7 7735HS 8GB 256GB SSD Linux",
+      "asinReferencia": "B0G22R3QLT",
+      "fichaAnterior": "Modelo: Lenovo IdeaPad Slim 3 Ryzen 7 7735HS\nMemória RAM: 8GB\nArmazenamento: 256GB SSD\nSistema operacional: Linux\nTela: 15,3 polegadas IPS WUXGA"
+    },
+    {
+      "id": 354,
+      "nome": "OPPO Reno14 F 5G 256GB 12GB RAM",
+      "asinReferencia": "B0FTG9XN48",
+      "fichaAnterior": "Tela: 6,57 polegadas AMOLED 120Hz\nProcessador: Snapdragon 6 Gen 1\nCâmera: 50MP\nBateria: 6000mAh\nCarregamento: 45W\nProteção: IP69\nSistema: ColorOS 15 Android 15"
+    },
+    {
+      "id": 353,
+      "nome": "Motorola Moto G05 4G 256GB 4GB RAM",
+      "asinReferencia": "B0FR499B9P",
+      "fichaAnterior": "Tela: 6,7 polegadas\nCâmera: 50MP Night Vision\nBateria: 5200mAh\nSistema: Android 15\nVidro: Gorilla Glass 3\nRAM física: 4GB; RAM Boost virtual: até 8GB"
+    },
+    {
+      "id": 352,
+      "nome": "Realme C85 Pro 256GB 8GB RAM",
+      "asinReferencia": "B0GJD75RDW",
+      "fichaAnterior": "Tela: 6,8 polegadas AMOLED 120Hz\nProcessador: Snapdragon 685\nBateria: 7000mAh\nCarregamento: 45W\nProteção: IP69\nSistema: Android 15\nConectividade: NFC, Dual SIM e 4G"
+    },
+    {
+      "id": 351,
+      "nome": "Xiaomi Redmi A5 128GB 4GB RAM",
+      "asinReferencia": "B0F3J3V6KX",
+      "fichaAnterior": "Tela: 6,88 polegadas IPS LCD 120Hz\nProcessador: Unisoc T7250\nCâmera: 32MP\nBateria: 5200mAh\nConectividade: Dual SIM, USB-C e Bluetooth"
+    },
+    {
+      "id": 350,
+      "nome": "Xiaomi Poco C71 4G 128GB 4GB RAM",
+      "asinReferencia": "B0F66PVK68",
+      "fichaAnterior": "Tela: 6,88 polegadas 1640 x 720\nCâmera: 32MP\nVídeo: Full HD\nSistema: Android 14\nConexão: USB-C"
+    },
+    {
+      "id": 349,
+      "nome": "Samsung Galaxy S25 FE 5G 128GB 8GB RAM",
+      "asinReferencia": "B0FTC96JJ5",
+      "fichaAnterior": "Processador: Exynos 2400 deca-core\nCâmera principal: 50MP\nSistema: Android 16\nProteção: IP68 e Gorilla Glass Victus+\nRecursos: Galaxy AI"
+    },
+    {
+      "id": 348,
+      "nome": "Apple iPhone 16 256GB 8GB RAM",
+      "asinReferencia": "B0DJFSKVZ5",
+      "fichaAnterior": "Processador: Apple A18\nCâmera: Fusion 48MP\nSistema: iOS\nRecursos: Controle da Câmera e macro\nRede: 5G"
+    },
+    {
+      "id": 347,
+      "nome": "JOVI V70 5G 512GB 8GB RAM",
+      "asinReferencia": "B0GPS6FC47",
+      "fichaAnterior": "Processador: Dimensity octa-core\nCâmera: 200MP\nBateria: 7000mAh\nSistema: Android 16\nRAM física: 8GB\nRAM virtual: até 8GB adicionais"
+    },
+    {
+      "id": 346,
+      "nome": "Motorola Edge 70 5G 512GB 12GB RAM",
+      "asinReferencia": "B0GM1JJD66",
+      "fichaAnterior": "Tela: 6,7 polegadas AMOLED 1.5K 120Hz\nProcessador: Snapdragon 7 Gen 4\nCâmeras: três de 50MP\nBateria: 4800mAh\nCarregamento: 68W com fio e 15W sem fio\nSistema: Android 16\nProteção: IP68 e IP69"
+    },
+    {
+      "id": 345,
+      "nome": "OPPO A5 256GB 6GB RAM",
+      "asinReferencia": "B0FTGDNGRL",
+      "fichaAnterior": "Tela: 6,67 polegadas\nCâmera: 50MP\nBateria: 6000mAh\nCarregamento: 45W\nProteção: IP65\nSistema: ColorOS 15 Android 15"
+    },
+    {
+      "id": 344,
+      "nome": "OPPO A60 256GB 8GB RAM",
+      "asinReferencia": "B0FTG99ZNH",
+      "fichaAnterior": "Tela: 6,67 polegadas\nCâmera: 50MP\nBateria: 5100mAh\nCarregamento: 45W\nSistema: ColorOS 15 Android 15\nRede: 4G"
+    },
+    {
+      "id": 343,
+      "nome": "Samsung Galaxy A37 5G 256GB 8GB RAM",
+      "asinReferencia": "B0GVSXJF6K",
+      "fichaAnterior": "Tela: 6,7 polegadas\nProcessador: Exynos 1480\nCâmera principal: 50MP\nSelfie: 12MP\nSistema: Android 16\nRecursos: Galaxy AI e Samsung Wallet"
+    },
+    {
+      "id": 342,
+      "nome": "Motorola Moto G67 5G 128GB 4GB RAM",
+      "asinReferencia": "B0GLQPPTLR",
+      "fichaAnterior": "Tela: 6,8 polegadas AMOLED 1.5K 120Hz\nProcessador: Dimensity 6300\nCâmeras: Sony LYTIA 600 50MP + 8MP\nSelfie: 32MP\nSistema: Android 15\nProteção: IP64"
+    },
+    {
+      "id": 341,
+      "nome": "Infinix Smart 10 256GB 4GB RAM",
+      "asinReferencia": "B0FTP4X8Z2",
+      "fichaAnterior": "Tela: 6,67 polegadas 120Hz\nProcessador: T7250\nCâmera: 8MP\nBateria: 5000mAh\nÁudio: estéreo DTS\nExpansão: microSD"
+    },
+    {
+      "id": 340,
+      "nome": "Motorola Moto G86 5G 512GB 12GB RAM",
+      "asinReferencia": "B0G26XRKV7",
+      "fichaAnterior": "Tela: pOLED 1.5K\nCâmera: Sony 50MP com OIS\nVídeo: 4K\nSistema: Android 15\nProteção: IP68 e IP69"
+    },
+    {
+      "id": 339,
+      "nome": "Xiaomi Redmi Note 15 Pro 5G 512GB 8GB RAM",
+      "asinReferencia": "B0GQD3W1R4",
+      "fichaAnterior": "Tela: AMOLED 1.5K 120Hz\nProcessador: Dimensity 7400 Ultra\nCâmera: 200MP com OIS\nVídeo: 4K\nBateria: 6580mAh"
+    },
+    {
+      "id": 338,
+      "nome": "Motorola Edge 60 Pro 5G 256GB 12GB RAM",
+      "asinReferencia": "B0F7J35H7W",
+      "fichaAnterior": "Tela: 6,7 polegadas 1.5K Quad Curve\nCâmera: Sony 50MP\nBateria: 6000mAh\nCarregamento: 90W\nSistema: Android 15\nProteção: IP68 e IP69"
+    },
+    {
+      "id": 337,
+      "nome": "Xiaomi Redmi 15C 4G 256GB 8GB RAM",
+      "asinReferencia": "B0FZDM7GT4",
+      "fichaAnterior": "Tela: 6,9 polegadas até 120Hz\nCâmera: 50MP\nBateria: 6000mAh\nCarregamento: 33W\nProteção: IP64"
+    },
+    {
+      "id": 336,
+      "nome": "Xiaomi Poco X8 Pro 512GB 12GB RAM",
+      "asinReferencia": "B0GR9QPJV4",
+      "fichaAnterior": "Armazenamento: 512GB\nRAM física: 12GB\nCâmeras: 50MP + 8MP\nConectividade: NFC\nVídeo: 4K"
+    }
+  ]
+}
