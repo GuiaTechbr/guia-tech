@@ -1,0 +1,50 @@
+{
+  "itens": [
+    {
+      "id": 821,
+      "nome": "MONDIAL Liquidificador Turbo Full, 900W, 220V - L-900 FB",
+      "fichaAnterior": "Tipo de produto: Liquidificador\nSubcategoria: Cozinha\nTipo: Liquidificador\nMarca: MONDIAL\nCor: Preto\nCaracterística Especial: Alça ergonômica, Múltiplas velocidades\nCapacidade: 2,7 Litros\nDimensões do produto: 21,5P x 21L x 40,5A centímetros",
+      "asinReferencia": "B07C91RQZ4",
+      "controle": [
+        298,
+        731943729
+      ],
+      "loteOrigem": 14
+    },
+    {
+      "id": 820,
+      "nome": "MONDIAL Fritadeira Sem Óleo Grand Family Inox - 5L, 220V, 1900W - AFN-50-BI",
+      "fichaAnterior": "Tipo de produto: Air Fryer\nSubcategoria: Cozinha\nTipo: Air Fryer\nCaracterística Especial: Controlo de temperatura, Desligamento automático\nDimensões do produto: 36P x 28,5L x 33A centímetros\nCor: Preto/Inox\nCapacidade: 5 Litros\nMaterial: Polipropileno (PP)",
+      "asinReferencia": "B08HZFC8C2",
+      "controle": [
+        332,
+        885270985
+      ],
+      "loteOrigem": 14
+    },
+    {
+      "id": 807,
+      "nome": "Sanduicheira grill chapa ondulada elétrico Electrolux antiaderente inox ESG20 127v",
+      "fichaAnterior": "Tipo de produto: Sanduicheira\nSubcategoria: Cozinha\nTipo: Sanduicheira\nCaracterística Especial: Revestimento antiaderente, lightweight, scratch_resistant\nCor: Inox\nMaterial: Aço inoxidável, Plástico\nMarca: Electrolux\nDimensões do produto: 22P x 23L x 9A centímetros",
+      "asinReferencia": "B0CCBYBPPQ",
+      "controle": [
+        348,
+        3723741606
+      ],
+      "loteOrigem": 17
+    },
+    {
+      "id": 801,
+      "nome": "Mixer Vertical Turbo Chef Elgin 3 em 1 200W Preto 110v",
+      "fichaAnterior": "Tipo de produto: Mixer\nSubcategoria: Cozinha\nTipo: Mixer\nMarca: Elgin\nCor: Preto\nDimensões do produto: 35P x 5L x 5A centímetros\nMaterial: Plástico\nCaracterística Especial: Multiuso",
+      "asinReferencia": "B09VQ39F41",
+      "controle": [
+        236,
+        2444148672
+      ],
+      "loteOrigem": "018"
+    }
+  ],
+  "origem": "lote-033-backup-fila-webcams-projetores.json",
+  "criterio": "Conferir com catálogo e prévia. Somente dados confirmados. Preservar ressalvas."
+}
