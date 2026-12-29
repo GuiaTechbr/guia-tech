@@ -1,0 +1,132 @@
+{
+  "lote": "047",
+  "data": "2026-12-28",
+  "fonte": "https://guia-tech.vercel.app/api/produtos",
+  "controle_lote": [
+    5399,
+    3641348682
+  ],
+  "metodo": "Controle sobre JSON dos vetores [id,nome,asinReferencia,fichaAnterior] na ordem abaixo. Leitura pública anterior, renovar antes de gravar.",
+  "itens": [
+    {
+      "id": 335,
+      "nome": "Motorola Moto G17 4G 256GB 4GB RAM",
+      "asinReferencia": "B0GKQH6BZF",
+      "fichaAnterior": "Tela: 6,7 polegadas Full HD+\nCâmera: Sony LYTIA 600 de 50MP\nBateria: 5200mAh\nSistema: Android 15"
+    },
+    {
+      "id": 334,
+      "nome": "Samsung Galaxy A57 5G 128GB 8GB RAM",
+      "asinReferencia": "B0GVT7QXF7",
+      "fichaAnterior": "Armazenamento: 128 GB\nRAM física: 8 GB\nRede móvel: 5G\nTela: 6,7 polegadas Super AMOLED\nProcessador: Exynos 1680\nCâmera principal: 50 MP com OIS\nCâmera frontal: 12 MP\nProteção: IP68\nSistema: Android 16\nNFC: sim"
+    },
+    {
+      "id": 333,
+      "nome": "Motorola Moto G37 5G 64GB 4GB RAM",
+      "asinReferencia": "B0HHNB2PBN",
+      "fichaAnterior": "Armazenamento: 64 GB\nRAM física: 4 GB\nRede móvel: 5G\nTela: 6,7 polegadas\nCâmera principal: 50 MP\nBateria: 5.200 mAh\nSistema: Android 16\nProteção: IP64\nVidro: Gorilla Glass 7i\nRAM Boost: até 8 GB virtuais"
+    },
+    {
+      "id": 332,
+      "nome": "Xiaomi Poco C85 NFC 256GB 8GB RAM",
+      "asinReferencia": "B0FZDVS62S",
+      "fichaAnterior": "Armazenamento: 256 GB\nRAM física: 8 GB\nRede móvel: 4G\nSistema: Android\nNFC: sim"
+    },
+    {
+      "id": 331,
+      "nome": "Xiaomi Redmi Note 15 4G 256GB 8GB RAM",
+      "asinReferencia": "B0GL9QPQYL",
+      "fichaAnterior": "Armazenamento: 256 GB\nRAM física: 8 GB\nRede móvel: 4G\nProcessador: MediaTek Helio G100 Turbo\nSistema: HyperOS\nModelo: 2510DRA23L"
+    },
+    {
+      "id": 330,
+      "nome": "Motorola Moto G06 4G 256GB 4GB RAM",
+      "asinReferencia": "B0FR5GGGWD",
+      "fichaAnterior": "Armazenamento: 256 GB\nRAM física: 4 GB\nRede móvel: 4G\nTela: 6,9 polegadas\nCâmera principal: 50 MP\nBateria: 5.200 mAh\nSistema: Android 15\nProteção: IP64\nRAM Boost: até 8 GB virtuais"
+    },
+    {
+      "id": 329,
+      "nome": "Motorola Moto G Max 5G 256GB 8GB RAM",
+      "asinReferencia": "B0GZQX7CBJ",
+      "fichaAnterior": "Armazenamento: 256 GB\nRAM física: 8 GB\nRede móvel: 5G\nTela: 6,8 polegadas AMOLED 1,5K, 120 Hz\nCâmera principal: 200 MP com OIS\nProteção: IP68 e IP69\nSistema: Android 16\nRAM Boost: até 16 GB virtuais"
+    },
+    {
+      "id": 328,
+      "nome": "Motorola Moto G17 4G 128GB 4GB RAM",
+      "asinReferencia": "B0GKD2XXVJ",
+      "fichaAnterior": "Armazenamento: 128 GB\nRAM física: 4 GB\nRede móvel: 4G\nTela: 6,7 polegadas Full HD+, 60 Hz\nCâmera principal: Sony LYTIA 600 de 50 MP\nCâmera frontal: 32 MP\nBateria: 5.200 mAh\nCarregamento: TurboPower 20 W\nSistema: Android 15\nProteção: IP64\nRAM Boost: até 8 GB virtuais"
+    },
+    {
+      "id": 327,
+      "nome": "Samsung Galaxy A17 5G 128GB 4GB RAM",
+      "asinReferencia": "B0FPPCBRML",
+      "fichaAnterior": "Armazenamento: 128 GB\nRAM física: 4 GB\nRede móvel: 5G\nTela: 6,7 polegadas\nProcessador: Exynos 1330\nCâmera traseira: tripla, principal de 50 MP com OIS\nSistema: Android 15\nRAM Plus: 4 GB virtuais"
+    },
+    {
+      "id": 326,
+      "nome": "Apple iPhone 18 Pro Max 256GB",
+      "asinReferencia": "B0HJB1C68N",
+      "fichaAnterior": "Armazenamento: 256 GB\nRede móvel: 5G\nResolução da tela: 2868 × 1320 pixels\nRede móvel: 5G\nWi-Fi: 7\nBluetooth: 6\nRecursos: Siri AI e Detecção de Acidente"
+    },
+    {
+      "id": 325,
+      "nome": "Motorola Moto G06 4G 64GB 4GB RAM",
+      "asinReferencia": "B0HHT9W4L9",
+      "fichaAnterior": "Armazenamento: 64 GB\nRAM física: 4 GB\nRede móvel: 4G\nTela: 6,9 polegadas\nCâmera principal: 50 MP\nBateria: 5.200 mAh\nSistema: Android 15"
+    },
+    {
+      "id": 324,
+      "nome": "Notebook ASUS Vivobook Go 15 E1504FA-NJ1942W 16GB 512GB Windows 11 Home",
+      "asinReferencia": "B0H2X3RVG6",
+      "fichaAnterior": "Processador: AMD Ryzen 5 7520U\nMemória RAM: 16 GB\nArmazenamento: 512 GB SSD\nTela: 15,6 polegadas Full HD\nSistema operacional: Windows 11 Home\nGráficos: Integrada\nRecursos: Tampa de privacidade da webcam; certificação MIL-STD-810H"
+    },
+    {
+      "id": 323,
+      "nome": "Notebook ASUS Vivobook 15 M1502YA-NJ655W 16GB 512GB Windows 11 Home",
+      "asinReferencia": "B0F85P7QB8",
+      "fichaAnterior": "Processador: AMD Ryzen 7\nMemória RAM: 16 GB\nArmazenamento: 512 GB SSD\nTela: 15,6 polegadas Full HD NanoEdge\nSistema operacional: Windows 11 Home\nGráficos: Integrada\nRecursos: USB, Bluetooth e HDMI"
+    },
+    {
+      "id": 322,
+      "nome": "Notebook ASUS Vivobook 15 X1504VA-NJ1741 8GB 512GB Linux",
+      "asinReferencia": "B0FS2CVM1T",
+      "fichaAnterior": "Processador: Intel Core i5 de 13ª geração\nMemória RAM: 8 GB\nArmazenamento: 512 GB SSD\nTela: 15,6 polegadas Full HD\nSistema operacional: KeepOS/Linux\nGráficos: Integrada\nRecursos: Cancelamento de ruído por IA; certificação MIL-STD-810H"
+    },
+    {
+      "id": 321,
+      "nome": "Notebook ASUS Vivobook 15 M1502YA-NJ611 8GB 512GB Linux",
+      "asinReferencia": "B0F84PXR9V",
+      "fichaAnterior": "Processador: AMD Ryzen 7 5825U\nMemória RAM: 8 GB\nArmazenamento: 512 GB SSD\nTela: 15,6 polegadas Full HD antirreflexo\nSistema operacional: KeepOS/Linux\nGráficos: Integrada\nRecursos: Teclado numérico"
+    },
+    {
+      "id": 320,
+      "nome": "Notebook Dell 15 DC15-C3100-A20 8GB 512GB Windows 11 Home",
+      "asinReferencia": "B0GYG4P437",
+      "fichaAnterior": "Processador: Intel Core 3 100U\nMemória RAM: 8 GB DDR5\nArmazenamento: 512 GB SSD\nTela: 15,6 polegadas Full HD WVA 120 Hz\nSistema operacional: Windows 11 Home\nGráficos: Intel UHD integrada\nRecursos: RAM expansível até 16 GB; teclado numérico em português"
+    },
+    {
+      "id": 319,
+      "nome": "Notebook ASUS Vivobook Go 15 E1504FA-NJ825W 8GB 256GB Windows 11 Home",
+      "asinReferencia": "B0CQ2XRTNQ",
+      "fichaAnterior": "Processador: AMD Ryzen 5 7520U\nMemória RAM: 8 GB\nArmazenamento: 256 GB SSD\nTela: 15,6 polegadas Full HD antirreflexo\nSistema operacional: Windows 11 Home\nGráficos: Integrada\nRecursos: HDMI e Bluetooth"
+    },
+    {
+      "id": 318,
+      "nome": "Notebook Lenovo IdeaPad Slim 3 15ARP10 8GB 256GB Linux",
+      "asinReferencia": "B0G22R3QLT",
+      "fichaAnterior": "Processador: AMD Ryzen 7 7735HS\nMemória RAM: 8 GB DDR5\nArmazenamento: 256 GB SSD\nTela: 15,3 polegadas IPS WUXGA, 1920 × 1200\nSistema operacional: Linux\nGráficos: AMD Radeon integrada\nRecursos: Wi-Fi 6; Bluetooth 5.2; peso de 1,59 kg"
+    },
+    {
+      "id": 317,
+      "nome": "Notebook Acer Aspire Go 15 AG15-71P-5939 8GB 256GB Windows 11 Home",
+      "asinReferencia": "B0B8MCB6KK",
+      "fichaAnterior": "Processador: Intel Core i5-13420H\nMemória RAM: 8 GB DDR5\nArmazenamento: 256 GB SSD\nTela: 15,6 polegadas Full HD TN\nSistema operacional: Windows 11 Home\nGráficos: Integrada\nRecursos: SSD NVMe; teclas AcerSense e Copilot"
+    },
+    {
+      "id": 316,
+      "nome": "Notebook Lenovo LOQ-e 15IAX9E 83ME0007BR 16GB 512GB Windows 11 Home",
+      "asinReferencia": "B0DSXN1XBL",
+      "fichaAnterior": "Processador: Intel Core i5-12450HX\nMemória RAM: 16 GB\nArmazenamento: 512 GB SSD\nTela: 15,6 polegadas Full HD 144 Hz\nSistema operacional: Windows 11 Home\nGráficos: NVIDIA GeForce RTX 3050\nRecursos: Teclado retroiluminado; bateria de 57 Wh"
+    }
+  ]
+}
