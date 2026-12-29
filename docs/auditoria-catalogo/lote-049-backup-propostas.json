@@ -1,0 +1,32 @@
+{
+  "origem": "lote-033-backup-fila-webcams-projetores.json",
+  "itens": [
+    {
+      "id": 797,
+      "nome": "Gigabyte Placa gráfica Radeon RX 9070 XT Gaming 16G - 16GB GDDR6, 256bit, PCI-E 5.0, 2970 MHz Core Clock, 2 x DisplayPort 2.1a, 2 x HDMI 2.1b, GV-R9070XTGAMING-16GD",
+      "fichaAnterior": "Coprocessador Gráfico: Radeon RX 9070 XT\nMarca: GIGABYTE\nTamanho da memória RAM da placa gráfica: 16 GB\nInterface de Saída de Vídeo: DisplayPort",
+      "fichaProposta": "Coprocessador Gráfico: AMD Radeon RX 9070 XT\nMarca: GIGABYTE\nTamanho da memória RAM da placa gráfica: 16 GB\nInterface de Saída de Vídeo: 2 × DisplayPort 2.1a e 2 × HDMI 2.1b\nFabricante do processador gráfico: AMD\nModelo: GV-R9070XTGAMING-16GD\nTipo de memória: GDDR6\nBarramento de memória: 256 bits\nVelocidade da memória: 20 Gbps\nInterface PCIe: PCI Express 5.0\nMonitores simultâneos: 4\nResolução digital máxima: 7680 × 4320\nFonte recomendada: 850 W\nDimensões: 288 × 132 × 56 mm\nOpenGL: 4.6\nClock boost: Até 2.970 MHz\nClock de jogo: Até 2.400 MHz\nProcessadores de fluxo: 4.096\nConectores de alimentação: 3 × 8 pinos\nDirectX: 12",
+      "fontes": [
+        "https://www.gigabyte.com/Graphics-Card/GV-R9070XTGAMING-16GD/sp"
+      ]
+    },
+    {
+      "id": 795,
+      "nome": "MSI Placa gráfica GeForce RTX 5060 8G Gaming Trio OC VD9201",
+      "fichaAnterior": "Coprocessador Gráfico: NVIDIA GeForce RTX 5060\nMarca: MSI\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: DisplayPort, HDMI",
+      "fichaProposta": "Coprocessador Gráfico: NVIDIA GeForce RTX 5060\nMarca: MSI\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: 3 × DisplayPort 2.1b e 1 × HDMI 2.1b\nFabricante do processador gráfico: NVIDIA\nModelo: GeForce RTX 5060 8G GAMING TRIO OC\nTipo de memória: GDDR7\nBarramento de memória: 128 bits\nVelocidade da memória: 28 Gbps\nInterface PCIe: PCI Express 5.0 x16, com 8 pistas em uso\nMonitores simultâneos: 4\nResolução digital máxima: 7680 × 4320\nFonte recomendada: 550 W\nDimensões: 300 × 125 × 44 mm\nOpenGL: 4.6\nClock boost: 2.625 MHz\nModo Extreme Performance: 2.640 MHz via MSI Center\nNúcleos CUDA: 3.840\nConsumo da placa: 155 W\nConectores de alimentação: 1 × 8 pinos\nDirectX: 12 Ultimate\nHDCP: Sim\nG-SYNC: Sim\nPeso da placa: 797 g",
+      "fontes": [
+        "https://br.msi.com/Graphics-Card/GeForce-RTX-5060-8G-GAMING-TRIO-OC/Specification"
+      ]
+    },
+    {
+      "id": 813,
+      "nome": "Pipoqueira Popflix, Mondial, Vermelho, 1200W, 220V - PP-03",
+      "fichaAnterior": "Tipo de produto: Pipoqueira\nSubcategoria: Cozinha\nTipo: Pipoqueira\nMarca: MONDIAL\nCor: Vermelho\nCapacidade: 100 Grams\nCaracterística Especial: Bocal direcionador\nMaterial: Polipropileno (PP)",
+      "fichaProposta": "Tipo de produto: Pipoqueira\nSubcategoria: Cozinha\nTipo: Pipoqueira\nMarca: MONDIAL\nCor: Vermelho\nCapacidade: Cerca de 100 g de milho por preparo\nCaracterística Especial: Bocal direcionador\nMaterial: Polipropileno segundo o cadastro, sem confirmação da Mondial\nModelo: PP-03\nTensão: 220 V\nPotência: 1.200 W\nPreparo: Circulação de ar quente, sem necessidade de óleo\nDosador: Colher medidora que também serve para derreter manteiga\nDimensões do produto: 31 × 23,7 × 16,5 cm (A × L × P)\nPeso do produto: 950 g\nGarantia: 12 meses",
+      "fontes": [
+        "https://parceiros.mondial.com.br/pipoqueira-mondial-popflix-pp-03/p"
+      ]
+    }
+  ]
+}
