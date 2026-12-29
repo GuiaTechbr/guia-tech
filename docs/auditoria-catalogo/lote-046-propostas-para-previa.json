@@ -1,0 +1,148 @@
+{
+  "itens": [
+    {
+      "id": 354,
+      "nome": "OPPO Reno14 F 5G 256GB 12GB RAM",
+      "fichaAnterior": "Tela: 6,57 polegadas AMOLED 120Hz\nProcessador: Snapdragon 6 Gen 1\nCâmera: 50MP\nBateria: 6000mAh\nCarregamento: 45W\nProteção: IP69\nSistema: ColorOS 15 Android 15",
+      "fichaProposta": "Tela: AMOLED de 6,57 polegadas, 2372 × 1080, até 120 Hz\nProcessador: Snapdragon 6 Gen 1\nMemória RAM: 12 GB LPDDR4X\nArmazenamento: 256 GB UFS 3.1\nCâmeras traseiras: Principal de 50 MP com OIS, ultrawide de 8 MP e macro de 2 MP\nCâmera frontal: 32 MP com foco automático\nVídeo: Traseiro em 4K a 30 fps\nBateria: 6.000 mAh (típica)\nCarregamento: SUPERVOOC de 45 W\nProteção: IP69\nSistema operacional: ColorOS 15 Android 15\nRede: 5G e 4G\nConectividade: Wi-Fi 5, Bluetooth 5.1, USB-C e NFC",
+      "fontes": [
+        "https://www.oppo.com/br/smartphones/series-reno/reno14-f-5g/specs/",
+        "https://www.oppo.com/br/smartphones/series-reno/reno14-f-5g/"
+      ]
+    },
+    {
+      "id": 353,
+      "nome": "Motorola Moto G05 4G 256GB 4GB RAM",
+      "fichaAnterior": "Tela: 6,7 polegadas\nCâmera: 50MP Night Vision\nBateria: 5200mAh\nSistema: Android 15\nVidro: Gorilla Glass 3\nRAM física: 4GB; RAM Boost virtual: até 8GB",
+      "fichaProposta": "Tela: IPS de 6,7 polegadas, 1612 × 720, 90 Hz\nMemória RAM: 4 GB físicos\nRAM virtual: Até 8 GB de RAM Boost\nArmazenamento: 256 GB\nExpansão: microSD de até 1 TB\nCâmeras traseiras: Principal de 50 MP com Night Vision\nCâmera frontal: 8 MP\nVídeo: Frontal em Full HD a 30 fps\nBateria: 5.200 mAh\nCarregador: 10 W\nSistema operacional: Android 15\nVidro: Gorilla Glass 3\nConectividade: Wi-Fi de 2,4 e 5 GHz, Bluetooth 5.4, sem NFC",
+      "fontes": [
+        "https://www.motorola.com.br/smartphone-moto-g05-256-gb/p",
+        "https://colaborador.motorola.com.br/smartphone-moto-g05-256-gb/p"
+      ]
+    },
+    {
+      "id": 351,
+      "nome": "Xiaomi Redmi A5 128GB 4GB RAM",
+      "fichaAnterior": "Tela: 6,88 polegadas IPS LCD 120Hz\nProcessador: Unisoc T7250\nCâmera: 32MP\nBateria: 5200mAh\nConectividade: Dual SIM, USB-C e Bluetooth",
+      "fichaProposta": "Tela: 6,88 polegadas IPS LCD, 1640 × 720, até 120 Hz\nProcessador: UNISOC T7250\nMemória RAM: 4 GB LPDDR4X\nRAM virtual: Até 4 GB adicionais com espaço livre no armazenamento\nArmazenamento: 128 GB eMMC 5.1\nExpansão: microSD\nCâmeras traseiras: Principal de 32 MP com lente auxiliar\nCâmera frontal: 8 MP\nVídeo: Full HD a 30 fps\nBateria: 5.200 mAh (típica)\nCarregamento: Até 15 W\nSistema operacional: Android 15 (Go Edition)\nRede: 4G, Dual SIM\nConectividade: Wi-Fi de 2,4 e 5 GHz, Bluetooth 5.2 e USB-C\nPeso: 193 g",
+      "fontes": [
+        "https://www.mi.com/global/product/redmi-a5/specs/"
+      ]
+    },
+    {
+      "id": 350,
+      "nome": "Xiaomi Poco C71 4G 128GB 4GB RAM",
+      "fichaAnterior": "Tela: 6,88 polegadas 1640 x 720\nCâmera: 32MP\nVídeo: Full HD\nSistema: Android 14\nConexão: USB-C",
+      "fichaProposta": "Tela: 6,88 polegadas, 1640 × 720, até 120 Hz\nProcessador: UNISOC T7250\nMemória RAM: 4 GB LPDDR4X\nRAM virtual: Até 4 GB adicionais com espaço livre no armazenamento\nArmazenamento: 128 GB eMMC 5.1\nExpansão: microSD\nCâmeras traseiras: Principal de 32 MP com lente auxiliar\nCâmera frontal: 8 MP\nVídeo: Full HD a 30 fps\nBateria: 5.200 mAh (típica)\nCarregamento: Até 15 W\nSistema operacional: Android 15 (Go Edition)\nRede: 4G, Dual SIM\nConectividade: Wi-Fi de 2,4 e 5 GHz, Bluetooth 5.2 e USB-C\nPeso: 193 g",
+      "fontes": [
+        "https://www.mi.com/global/product/poco-c71/specs/"
+      ]
+    },
+    {
+      "id": 349,
+      "nome": "Samsung Galaxy S25 FE 5G 128GB 8GB RAM",
+      "fichaAnterior": "Processador: Exynos 2400 deca-core\nCâmera principal: 50MP\nSistema: Android 16\nProteção: IP68 e Gorilla Glass Victus+\nRecursos: Galaxy AI",
+      "fichaProposta": "Tela: Dynamic AMOLED 2X de 6,7 polegadas, Full HD+, até 120 Hz\nProcessador: Exynos 2400 deca-core\nMemória RAM: 8 GB\nArmazenamento: 128 GB\nCâmeras traseiras: Principal de 50 MP com OIS, ultrawide de 12 MP e teleobjetiva de 8 MP com zoom óptico de 3×\nCâmera frontal: 12 MP\nBateria: 4.900 mAh (típica)\nCarregamento: Até 45 W com fio\nSistema operacional: Android 16 com One UI 8 no lançamento\nProteção: IP68 e Gorilla Glass Victus+\nRecursos: Galaxy AI\nRede: 5G e 4G\nConectividade: Wi-Fi 6E e Bluetooth 5.4",
+      "fontes": [
+        "https://www.samsung.com/br/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbjzto/",
+        "https://shop.samsung.com/br/galaxy-s25-fe/p",
+        "https://news.samsung.com/br/samsung-apresenta-galaxy-s25-fe-no-brasil-a-porta-de-entrada-para-o-galaxy-ai-e-recursos-dos-modelos-premium"
+      ]
+    },
+    {
+      "id": 348,
+      "nome": "Apple iPhone 16 256GB 8GB RAM",
+      "fichaAnterior": "Processador: Apple A18\nCâmera: Fusion 48MP\nSistema: iOS\nRecursos: Controle da Câmera e macro\nRede: 5G",
+      "fichaProposta": "Tela: OLED Super Retina XDR de 6,1 polegadas, 2556 × 1179\nProcessador: Apple A18\nArmazenamento: 256 GB\nCâmeras traseiras: Fusion principal de 48 MP e ultra-angular de 12 MP\nCâmera frontal: TrueDepth de 12 MP\nVídeo: 4K Dolby Vision a até 60 fps\nAutonomia: Até 22 horas de reprodução de vídeo segundo a Apple\nCarregamento: USB-C e MagSafe de até 25 W com adaptador compatível\nSistema operacional: iOS\nProteção: IP68\nRecursos: Controle da Câmera e macro\nRede: 5G\nConectividade: Wi-Fi 7 e Bluetooth 5.3\nPeso: 170 g",
+      "fontes": [
+        "https://support.apple.com/pt-br/121029"
+      ]
+    },
+    {
+      "id": 347,
+      "nome": "JOVI V70 5G 512GB 8GB RAM",
+      "fichaAnterior": "Processador: Dimensity octa-core\nCâmera: 200MP\nBateria: 7000mAh\nSistema: Android 16\nRAM física: 8GB\nRAM virtual: até 8GB adicionais",
+      "fichaProposta": "Tela: AMOLED de 6,83 polegadas, 1,5K, até 120 Hz\nProcessador: MediaTek Dimensity 7360-Turbo octa-core\nMemória RAM: 8 GB físicos\nRAM virtual: Até 8 GB adicionais\nArmazenamento: 512 GB\nCâmeras traseiras: Principal de 200 MP com OIS e ultrawide de 8 MP\nCâmera frontal: 32 MP\nVídeo: 4K a 30 fps\nBateria: 7.000 mAh\nCarregamento: 90 W\nSistema operacional: Android 16\nProteção: IP68 e IP69\nRede: 5G\nÁudio: Dois alto-falantes estéreo",
+      "fontes": [
+        "https://www.jovimobile.com/br/products/v70-5g",
+        "https://www.jovimobile.com/br/products/param/v70-5g"
+      ]
+    },
+    {
+      "id": 346,
+      "nome": "Motorola Edge 70 5G 512GB 12GB RAM",
+      "fichaAnterior": "Tela: 6,7 polegadas AMOLED 1.5K 120Hz\nProcessador: Snapdragon 7 Gen 4\nCâmeras: três de 50MP\nBateria: 4800mAh\nCarregamento: 68W com fio e 15W sem fio\nSistema: Android 16\nProteção: IP68 e IP69",
+      "fichaProposta": "Tela: Extreme AMOLED de 6,7 polegadas, 1,5K, 120 Hz\nProcessador: Snapdragon 7 Gen 4\nMemória RAM: 12 GB físicos\nRAM virtual: Até 12 GB de RAM Boost\nArmazenamento: 512 GB\nCâmeras traseiras: Principal de 50 MP com OIS e ultrawide com macro de 50 MP\nCâmera frontal: 50 MP\nVídeo: 4K\nBateria: 4.800 mAh\nCarregamento: 68 W com fio e 15 W sem fio\nSistema operacional: Android 16\nProteção: IP68 e IP69\nRede: 5G",
+      "fontes": [
+        "https://www.motorola.com.br/smartphone-motorola-edge-70-5g-512gb/p"
+      ]
+    },
+    {
+      "id": 345,
+      "nome": "OPPO A5 256GB 6GB RAM",
+      "fichaAnterior": "Tela: 6,67 polegadas\nCâmera: 50MP\nBateria: 6000mAh\nCarregamento: 45W\nProteção: IP65\nSistema: ColorOS 15 Android 15",
+      "fichaProposta": "Tela: LCD de 6,67 polegadas, 1604 × 720, até 90 Hz\nProcessador: Snapdragon 6s 4G Gen 1\nMemória RAM: 6 GB LPDDR4X\nArmazenamento: 256 GB UFS 2.1\nCâmeras traseiras: Principal de 50 MP e monocromática de 2 MP\nCâmera frontal: 5 MP\nVídeo: Full HD a 30 fps\nBateria: 6.000 mAh (típica)\nCarregamento: SUPERVOOC de 45 W\nProteção: IP65\nSistema operacional: ColorOS 15 Android 15\nRede: 4G\nConectividade: Wi-Fi 5, Bluetooth 5.0 e USB-C, sem NFC no CPH2727",
+      "fontes": [
+        "https://www.oppo.com/br/smartphones/series-a/a5/specs/",
+        "https://www.oppo.com/br/smartphones/series-a/a5/"
+      ]
+    },
+    {
+      "id": 342,
+      "nome": "Motorola Moto G67 5G 128GB 4GB RAM",
+      "fichaAnterior": "Tela: 6,8 polegadas AMOLED 1.5K 120Hz\nProcessador: Dimensity 6300\nCâmeras: Sony LYTIA 600 50MP + 8MP\nSelfie: 32MP\nSistema: Android 15\nProteção: IP64",
+      "fichaProposta": "Tela: Extreme AMOLED de 6,8 polegadas, 1,5K, até 120 Hz\nProcessador: MediaTek Dimensity 6300\nMemória RAM: 4 GB físicos\nRAM virtual: Até 8 GB de RAM Boost\nArmazenamento: 128 GB\nCâmeras traseiras: Principal Sony LYTIA 600 de 50 MP e secundária de 8 MP\nCâmera frontal: Sensor de 32 MP com saída de 8 MP em Quad Pixel\nBateria: 5.200 mAh\nSistema operacional: Android 16\nProteção: IP64\nVidro: Gorilla Glass 7i\nRede: 5G",
+      "fontes": [
+        "https://www.motorola.com.br/smartphone-moto-g67-5g-128gb/p",
+        "https://www.motorola.com.br/smartphones/familia-moto-g/moto-g67-128gb",
+        "https://colaborador.motorola.com.br/smartphone-moto-g67-5g-128gb/p"
+      ]
+    },
+    {
+      "id": 340,
+      "nome": "Motorola Moto G86 5G 512GB 12GB RAM",
+      "fichaAnterior": "Tela: pOLED 1.5K\nCâmera: Sony 50MP com OIS\nVídeo: 4K\nSistema: Android 15\nProteção: IP68 e IP69",
+      "fichaProposta": "Tela: pOLED de 6,7 polegadas, 1,5K, 120 Hz\nProcessador: MediaTek Dimensity 7300\nMemória RAM: 12 GB físicos\nRAM virtual: Até 12 GB de RAM Boost\nArmazenamento: 512 GB\nCâmeras traseiras: Principal Sony LYTIA 600 de 50 MP com OIS e secundária de 8 MP\nCâmera frontal: 32 MP\nVídeo: 4K\nBateria: 5.200 mAh (típica)\nSistema operacional: Android 15\nProteção: IP68 e IP69\nVidro: Gorilla Glass 7i\nRede: 5G",
+      "fontes": [
+        "https://www.motorola.com.br/smartphones/familia-moto-g/moto-g86-512-gb-com-12-gb-ram",
+        "https://www.motorola.com.br/smartphone-motorola-moto-g86-5g-512gb-24-gb-ram/p"
+      ]
+    },
+    {
+      "id": 339,
+      "nome": "Xiaomi Redmi Note 15 Pro 5G 512GB 8GB RAM",
+      "fichaAnterior": "Tela: AMOLED 1.5K 120Hz\nProcessador: Dimensity 7400 Ultra\nCâmera: 200MP com OIS\nVídeo: 4K\nBateria: 6580mAh",
+      "fichaProposta": "Tela: AMOLED de 6,83 polegadas, 1,5K (2772 × 1280), até 120 Hz\nProcessador: MediaTek Dimensity 7400-Ultra\nMemória RAM: 8 GB LPDDR4X\nArmazenamento: 512 GB UFS 2.2\nCâmeras traseiras: Principal de 200 MP com OIS e ultrawide de 8 MP\nCâmera frontal: 20 MP\nVídeo: 4K a 30 fps\nBateria: 6.580 mAh (típica)\nCarregamento: 45 W\nSistema operacional: Xiaomi HyperOS 2\nProteção: IP66 e IP68\nRede: 5G e 4G\nConectividade: Wi-Fi 6, Bluetooth 5.4 e NFC conforme mercado\nPeso: 210 g",
+      "fontes": [
+        "https://www.mi.com/br/product/redmi-note-15-pro-5g/specs/"
+      ]
+    },
+    {
+      "id": 338,
+      "nome": "Motorola Edge 60 Pro 5G 256GB 12GB RAM",
+      "fichaAnterior": "Tela: 6,7 polegadas 1.5K Quad Curve\nCâmera: Sony 50MP\nBateria: 6000mAh\nCarregamento: 90W\nSistema: Android 15\nProteção: IP68 e IP69",
+      "fichaProposta": "Tela: pOLED Quad Curve de 6,7 polegadas, 1,5K, 120 Hz\nProcessador: MediaTek Dimensity 8350 Extreme\nMemória RAM: 12 GB físicos\nRAM virtual: Até 12 GB de RAM Boost\nArmazenamento: 256 GB\nCâmeras traseiras: Principal Sony LYTIA 700C de 50 MP, ultrawide com macro de 50 MP e teleobjetiva de 10 MP com zoom óptico de 3×\nCâmera frontal: 50 MP\nVídeo: 4K a 30 fps\nBateria: 6.000 mAh\nCarregamento: 90 W com fio e 15 W sem fio\nSistema operacional: Android 15\nProteção: IP68 e IP69\nRede: 5G\nConectividade: Wi-Fi 6E, Bluetooth 5.3 e NFC",
+      "fontes": [
+        "https://www.motorola.com.br/smartphone-motorola-edge-60-pro-5g-256gb/p"
+      ]
+    },
+    {
+      "id": 337,
+      "nome": "Xiaomi Redmi 15C 4G 256GB 8GB RAM",
+      "fichaAnterior": "Tela: 6,9 polegadas até 120Hz\nCâmera: 50MP\nBateria: 6000mAh\nCarregamento: 33W\nProteção: IP64",
+      "fichaProposta": "Tela: 6,9 polegadas, 1600 × 720, até 120 Hz\nProcessador: MediaTek Helio G81-Ultra\nMemória RAM: 8 GB LPDDR4X\nRAM virtual: Até 8 GB adicionais com espaço livre no armazenamento\nArmazenamento: 256 GB eMMC 5.1\nExpansão: microSD de até 1 TB\nCâmeras traseiras: Principal de 50 MP com lente auxiliar\nCâmera frontal: 8 MP\nVídeo: Full HD a 30 fps\nBateria: 6.000 mAh (típica)\nCarregamento: Até 33 W\nSistema operacional: Xiaomi HyperOS 2\nProteção: IP64\nRede: 4G, Dual SIM\nConectividade: Wi-Fi de 2,4 e 5 GHz, Bluetooth 5.4 e USB-C\nPeso: 205 g",
+      "fontes": [
+        "https://www.mi.com/global/product/redmi-15c/specs/"
+      ]
+    },
+    {
+      "id": 336,
+      "nome": "Xiaomi Poco X8 Pro 512GB 12GB RAM",
+      "fichaAnterior": "Armazenamento: 512GB\nRAM física: 12GB\nCâmeras: 50MP + 8MP\nConectividade: NFC\nVídeo: 4K",
+      "fichaProposta": "Tela: AMOLED de 6,59 polegadas, 1,5K (2756 × 1268), até 120 Hz\nProcessador: MediaTek Dimensity 8500-Ultra\nMemória RAM: 12 GB LPDDR5X\nArmazenamento: 512 GB UFS 4.1\nCâmeras traseiras: Principal Sony IMX882 de 50 MP com OIS e ultrawide de 8 MP\nCâmera frontal: 20 MP\nVídeo: 4K a 30 ou 60 fps\nBateria: 6.500 mAh (típica)\nCarregamento: HyperCharge de 100 W\nSistema operacional: Xiaomi HyperOS 3\nProteção: IP68\nRede: 5G e 4G\nConectividade: Wi-Fi 6, Bluetooth 6.0 e NFC conforme mercado\nPeso: 201,47 g",
+      "fontes": [
+        "https://www.mi.com/br/product/poco-x8-pro/specs/"
+      ]
+    }
+  ]
+}
