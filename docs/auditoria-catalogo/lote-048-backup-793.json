@@ -1,0 +1,18 @@
+{
+  "base": "180b02692c2ec2c444fb780b1be5bf039f9942a3",
+  "origem": "lote-033-backup-fila-webcams-projetores.json",
+  "controle": "14 nomes e fichas anteriores conferem entre backup e propostas 033. 815 retido. Somente 793 conferido no site e pronto na prévia. Sem gravação nesta etapa.",
+  "asin": "B09YRXYDTT",
+  "preco": "R$ 1.231,09",
+  "itens": [
+    {
+      "id": 793,
+      "nome": "Placa de Vídeo ASRock Radeon RX 6400 Challenger ITX, 4GB, GDDR6, 64-Bit",
+      "fichaAnterior": "Coprocessador Gráfico: AMD Radeon RX 6400\nMarca: ASRock\nTamanho da memória RAM da placa gráfica: 4 GB\nInterface de Saída de Vídeo: DisplayPort, HDMI",
+      "fichaProposta": "Coprocessador Gráfico: AMD Radeon RX 6400\nMarca: ASRock\nTamanho da memória RAM da placa gráfica: 4 GB\nInterface de Saída de Vídeo: 1 × DisplayPort 1.4 com DSC e 1 × HDMI 2.1 com VRR\nFabricante do processador gráfico: AMD\nModelo: RX6400 CLI 4G\nTipo de memória: GDDR6\nBarramento de memória: 64 bits\nVelocidade da memória: 16 Gbps\nInterface PCIe: PCI Express 4.0 x4\nMonitores simultâneos: 2\nResolução digital máxima: 7680 × 4320\nFonte recomendada: 350 W\nDimensões: 162 × 112 × 39 mm\nOpenGL: 4.6\nClock boost: Até 2.321 MHz\nClock de jogo: Até 2.039 MHz\nClock base: 1.923 MHz\nProcessadores de fluxo: 768\nDirectX: 12 Ultimate\nHDCP: Sim\nArquitetura: RDNA 2\nEspaço ocupado: 2 slots\nPeso da placa: 275 g\nVentoinhas: 1",
+      "fontes": [
+        "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%206400%20Challenger%20ITX%204GB/"
+      ]
+    }
+  ]
+}
