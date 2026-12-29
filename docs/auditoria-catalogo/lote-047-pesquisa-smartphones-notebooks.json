@@ -1,0 +1,1755 @@
+{
+  "lote": "047",
+  "data": "2026-12-28",
+  "estado": "pesquisa_documental_sem_gravacao",
+  "base_conferida": {
+    "arquivo": "lote-046-pesquisa-smartphones-notebook.json",
+    "commit": "e8148b14dfbe878d76762ae4f5759a0781bbd0b9",
+    "controle": "553 IDs anteriores disjuntos. Branch idêntica à base antes do backup. 11 smartphones e 9 notebooks inéditos por ID. O ASIN B0G22R3QLT do ID 318 coincide com 355 no backup 046. Manter ambos.",
+    "ids_ineditos": [
+      335,
+      334,
+      333,
+      332,
+      331,
+      330,
+      329,
+      328,
+      327,
+      326,
+      325,
+      324,
+      323,
+      322,
+      321,
+      320,
+      319,
+      318,
+      317,
+      316
+    ]
+  },
+  "fila_010_020": {
+    "total": 55,
+    "verificados_antes": 9,
+    "gravados_sem_par": [
+      825
+    ],
+    "rascunhos_anteriores_para_revalidar": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "pendentes_sem_envio": [
+      1041,
+      1035,
+      1034,
+      1033,
+      1042,
+      1040,
+      942,
+      941,
+      827,
+      826,
+      819,
+      818,
+      814,
+      812,
+      811,
+      809,
+      808,
+      806,
+      805,
+      804,
+      803,
+      802,
+      800,
+      799,
+      796,
+      794,
+      792,
+      791,
+      790,
+      789
+    ],
+    "controle": "Posição herdada de 033. Das 55 pesquisas, nove verificadas, 825 sem par e 45 sem gravação. Priorizar as 14 propostas da fila preservadas em 033. O ID 815 continua retido.",
+    "revalidados_sem_envio": [
+      823,
+      822,
+      821,
+      820,
+      817,
+      816,
+      815,
+      813,
+      810,
+      807,
+      797,
+      795,
+      793,
+      798,
+      801
+    ],
+    "sem_gravacao": 45,
+    "retidos_na_revalidacao": [
+      815
+    ]
+  },
+  "publicacao": {
+    "auditoria": {
+      "pr": 8,
+      "commit": "d24f55ad63d5ad288abe40e6bc6504405e4eea2e",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/7MuR555txuL1WuebDpc6LTJ2og8b"
+    },
+    "importacao": {
+      "commit": "c8a9e3cdd2fd8d6f5f37163cf29c9dfd51370edc",
+      "projeto": "Vercel – guia-tech",
+      "status": "success",
+      "url": "https://vercel.com/guia-tech/guia-tech/J5xDxAHvChwymjARJFVCEJGGJkvA"
+    },
+    "alcance": "O GitHub registra o PR 8 integrado e status success no projeto Vercel – guia-tech para a auditoria e a importação. Há falhas em três contextos de outros projetos. O registro 032 contém a confirmação funcional de uso do formulário em produção. A conexão desta etapa não permitiu inspecionar o formulário novamente."
+  },
+  "acesso": {
+    "edge": "A captura de Cristiano de 28/12 mostra o importador publicado com limite de 20. A conexão ao Edge retornou Unknown tool (browser.js). Não foi possível operar o painel nesta execução. Navegador remoto usado apenas nas consultas públicas.",
+    "previa": false,
+    "gravacao": false
+  },
+  "backup": {
+    "arquivo": "lote-047-backup-smartphones-notebooks.json",
+    "commit": "b10b3c356004f42f8e63915b53cb4de0f0b0534f",
+    "registros": 20,
+    "linhas": 148,
+    "controle_lote": [
+      5399,
+      3641348682
+    ],
+    "fonte": "https://guia-tech.vercel.app/api/produtos"
+  },
+  "propostas": {
+    "arquivo": "lote-047-propostas-para-previa.json",
+    "commit": "5c703e24600a1a1a5be9020ebda793a5a90cc2c9",
+    "ids": [
+      335,
+      334,
+      333,
+      332,
+      331,
+      330,
+      329,
+      328,
+      327,
+      326,
+      325,
+      323,
+      322,
+      321,
+      317,
+      316
+    ],
+    "retidos": [
+      324,
+      320,
+      319,
+      318
+    ],
+    "sem_rascunho": [
+      324,
+      320,
+      319,
+      318
+    ],
+    "linhas_anteriores": 120,
+    "linhas_propostas": 267,
+    "linhas_adicionais": 147,
+    "controle_json": [
+      16485,
+      1922109077
+    ],
+    "previa": "Não executada. Revalidar variantes, pendências e ficha anterior no painel. Renovar o backup antes de gravar e excluir itens com divergências da prévia.",
+    "metodo": "Rascunhos parciais. Revalidar configuração, campos legados e trechos oficiais indexados antes de qualquer envio. Rever em conjunto as comparações com piora projetada. Sem alterações comerciais."
+  },
+  "controle_comercial": {
+    "leitura": "Duas leituras da API com os mesmos 1.024 IDs distintos e 20 registros estáveis. Conferidos os títulos, fichas com espaços normalizados, preços e destinos exatos das ofertas Amazon nas 20 páginas sem acionar os links. Nenhum destino Shopee neste grupo.",
+    "paginas": 20,
+    "destinos_amazon": 20,
+    "ids_com_shopee": [],
+    "alteracoes_de_preco_ou_link": 0,
+    "exclusoes": 0,
+    "controle_pos_gravacao": null
+  },
+  "comparacoes_antes": [
+    {
+      "ids": [
+        335,
+        328
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=335,328",
+      "linhas_tecnicas": 12,
+      "lacunas_antes": [
+        {
+          "id": 335,
+          "campos": [
+            "Armazenamento",
+            "Memória RAM",
+            "Rede móvel",
+            "Câmera principal",
+            "Câmera frontal",
+            "Carregamento",
+            "Proteção",
+            "RAM Boost"
+          ]
+        },
+        {
+          "id": 328,
+          "campos": [
+            "Câmera"
+          ]
+        }
+      ],
+      "simulacao_local_sem_envio": {
+        "linhas": 17,
+        "lacunas": []
+      }
+    },
+    {
+      "ids": [
+        330,
+        325,
+        333
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=330,325,333",
+      "linhas_tecnicas": 10,
+      "lacunas_antes": [
+        {
+          "id": 330,
+          "campos": [
+            "Vidro"
+          ]
+        },
+        {
+          "id": 325,
+          "campos": [
+            "Proteção",
+            "RAM Boost",
+            "Vidro"
+          ]
+        }
+      ],
+      "simulacao_local_sem_envio": {
+        "linhas": 17,
+        "lacunas": [
+          {
+            "id": 333,
+            "campos": [
+              "Expansão"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ids": [
+        334,
+        327
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=334,327",
+      "linhas_tecnicas": 12,
+      "lacunas_antes": [
+        {
+          "id": 334,
+          "campos": [
+            "Câmeras traseiras",
+            "RAM Plus"
+          ]
+        },
+        {
+          "id": 327,
+          "campos": [
+            "Câmera principal",
+            "Câmera frontal",
+            "Proteção",
+            "NFC"
+          ]
+        }
+      ],
+      "simulacao_local_sem_envio": {
+        "linhas": 17,
+        "lacunas": [
+          {
+            "id": 334,
+            "campos": [
+              "RAM virtual",
+              "Carregamento",
+              "Vidro",
+              "Expansão"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ids": [
+        332,
+        331
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=332,331",
+      "linhas_tecnicas": 8,
+      "lacunas_antes": [
+        {
+          "id": 332,
+          "campos": [
+            "Processador",
+            "Sistema",
+            "Modelo"
+          ]
+        },
+        {
+          "id": 331,
+          "campos": [
+            "Sistema operacional",
+            "NFC"
+          ]
+        }
+      ],
+      "simulacao_local_sem_envio": {
+        "linhas": 18,
+        "lacunas": [
+          {
+            "id": 332,
+            "campos": [
+              "Modelo"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ids": [
+        329,
+        326
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=329,326",
+      "linhas_tecnicas": 12,
+      "lacunas_antes": [
+        {
+          "id": 329,
+          "campos": [
+            "Resolução da tela",
+            "Wi-Fi",
+            "Bluetooth",
+            "Recursos"
+          ]
+        },
+        {
+          "id": 326,
+          "campos": [
+            "Memória RAM",
+            "Tela",
+            "Câmera principal",
+            "Proteção",
+            "Sistema operacional",
+            "RAM Boost"
+          ]
+        }
+      ],
+      "simulacao_local_sem_envio": {
+        "linhas": 22,
+        "lacunas": [
+          {
+            "id": 329,
+            "campos": [
+              "Vídeo",
+              "Autonomia",
+              "Carregamento",
+              "Recursos",
+              "Peso"
+            ]
+          },
+          {
+            "id": 326,
+            "campos": [
+              "Memória RAM",
+              "RAM virtual",
+              "Bateria",
+              "Carregador",
+              "Vidro"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ids": [
+        324,
+        319
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=324,319",
+      "linhas_tecnicas": 7,
+      "lacunas_antes": [],
+      "simulacao_local_sem_envio": {
+        "linhas": 7,
+        "lacunas": []
+      }
+    },
+    {
+      "ids": [
+        323,
+        321,
+        322
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=323,321,322",
+      "linhas_tecnicas": 7,
+      "lacunas_antes": [],
+      "simulacao_local_sem_envio": {
+        "linhas": 18,
+        "lacunas": []
+      }
+    },
+    {
+      "ids": [
+        320,
+        317
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=320,317",
+      "linhas_tecnicas": 7,
+      "lacunas_antes": [],
+      "simulacao_local_sem_envio": {
+        "linhas": 10,
+        "lacunas": [
+          {
+            "id": 320,
+            "campos": [
+              "Núcleos e threads",
+              "Frequência máxima",
+              "Cache do processador"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ids": [
+        318,
+        316
+      ],
+      "url": "https://guia-tech.vercel.app/comparar?ids=318,316",
+      "linhas_tecnicas": 7,
+      "lacunas_antes": [],
+      "simulacao_local_sem_envio": {
+        "linhas": 20,
+        "lacunas": [
+          {
+            "id": 318,
+            "campos": [
+              "Núcleos e threads",
+              "Frequência máxima",
+              "Cache do processador",
+              "Taxa de atualização",
+              "Brilho",
+              "Bateria",
+              "Webcam",
+              "Wi-Fi",
+              "Bluetooth",
+              "Rede cabeada",
+              "USB",
+              "HDMI",
+              "Áudio"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "comparacoes_producao": [],
+  "analise_comparador": {
+    "tabelas_publicas": 9,
+    "ids_distintos": 20,
+    "ids_do_lote": 20,
+    "celulas_nao_informado": 34,
+    "tabelas_sem_celulas_em_aberto": 4,
+    "metodo": "API e 20 páginas públicas. Conferidos nomes, preços, categorias, marcas e valores técnicos dos 20 produtos nas tabelas. Simulação local com os rótulos de src/lib/comparison-products.ts reproduziu as lacunas iniciais.",
+    "diagnostico": "O comparador trata Câmera, Câmeras traseiras e Câmera principal separadamente. Sistema com HyperOS fica separado de Sistema operacional. A repetição de Rede móvel no ID 326 só aparece uma vez na tabela. Os notebooks têm em comum apenas sete campos e isso não comprova completude.",
+    "simulacao_local": "Com os 16 rascunhos e demais fichas inalteradas, estimativa de 32 células em aberto. Os quatro primeiros grupos passariam de 24 para 6. As tabelas 320/317 e 318/316 passariam de zero para 3 e 13 porque novos campos ainda faltam nos pares. Completar os pares com evidência antes de publicar. Não suprimir linhas nem tratar a simulação como prévia administrativa ou verificação pública."
+  },
+  "total_lote": 20,
+  "produtos_revalidados": 0,
+  "novos_ids": 20,
+  "gravacoes": 0,
+  "novas_verificacoes_producao": 0,
+  "catalogo_total": 1024,
+  "producao_verificada": 87,
+  "ids_producao_verificada": [
+    1032,
+    1031,
+    1030,
+    1029,
+    1027,
+    1026,
+    1025,
+    694,
+    691,
+    690,
+    1024,
+    1022,
+    1021,
+    1020,
+    1019,
+    1018,
+    1017,
+    1016,
+    1015,
+    1014,
+    695,
+    693,
+    692,
+    948,
+    584,
+    583,
+    580,
+    582,
+    581,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    18,
+    128,
+    199,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    210,
+    985,
+    986,
+    987,
+    988,
+    994,
+    997,
+    999,
+    1001,
+    923,
+    928,
+    991,
+    992,
+    993,
+    998,
+    1039,
+    1038,
+    1037,
+    1036,
+    945,
+    944,
+    943,
+    940,
+    824,
+    634,
+    633,
+    632,
+    630,
+    629,
+    628,
+    627,
+    626,
+    625,
+    624,
+    622,
+    621,
+    620,
+    619
+  ],
+  "gravados_sem_comparador": [
+    825
+  ],
+  "pesquisados_sem_gravacao": 485,
+  "ids_pesquisados_sem_gravacao": [
+    1028,
+    1023,
+    947,
+    946,
+    1041,
+    1035,
+    1034,
+    1033,
+    1042,
+    1040,
+    942,
+    941,
+    827,
+    826,
+    823,
+    822,
+    821,
+    820,
+    819,
+    818,
+    817,
+    816,
+    815,
+    814,
+    813,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    806,
+    805,
+    804,
+    803,
+    802,
+    801,
+    800,
+    799,
+    798,
+    797,
+    796,
+    795,
+    794,
+    793,
+    792,
+    791,
+    790,
+    789,
+    788,
+    787,
+    786,
+    785,
+    784,
+    783,
+    782,
+    781,
+    780,
+    779,
+    778,
+    777,
+    776,
+    775,
+    774,
+    773,
+    772,
+    771,
+    770,
+    769,
+    768,
+    767,
+    766,
+    765,
+    764,
+    763,
+    762,
+    761,
+    760,
+    759,
+    758,
+    757,
+    756,
+    755,
+    754,
+    753,
+    752,
+    751,
+    750,
+    749,
+    748,
+    747,
+    746,
+    745,
+    744,
+    743,
+    742,
+    741,
+    740,
+    739,
+    738,
+    737,
+    736,
+    735,
+    734,
+    733,
+    732,
+    731,
+    730,
+    729,
+    728,
+    727,
+    726,
+    725,
+    724,
+    723,
+    722,
+    721,
+    720,
+    719,
+    718,
+    717,
+    716,
+    715,
+    714,
+    713,
+    712,
+    711,
+    710,
+    709,
+    708,
+    707,
+    706,
+    705,
+    704,
+    703,
+    702,
+    701,
+    700,
+    699,
+    698,
+    697,
+    696,
+    689,
+    688,
+    687,
+    686,
+    685,
+    684,
+    683,
+    682,
+    681,
+    680,
+    679,
+    678,
+    677,
+    676,
+    675,
+    674,
+    673,
+    672,
+    671,
+    670,
+    669,
+    668,
+    667,
+    666,
+    665,
+    664,
+    663,
+    662,
+    661,
+    660,
+    659,
+    658,
+    657,
+    656,
+    655,
+    654,
+    653,
+    652,
+    651,
+    650,
+    649,
+    648,
+    647,
+    646,
+    645,
+    644,
+    643,
+    642,
+    641,
+    640,
+    639,
+    638,
+    637,
+    636,
+    635,
+    631,
+    623,
+    618,
+    617,
+    616,
+    615,
+    614,
+    613,
+    612,
+    611,
+    610,
+    609,
+    608,
+    607,
+    606,
+    605,
+    604,
+    603,
+    602,
+    601,
+    600,
+    599,
+    598,
+    597,
+    596,
+    595,
+    594,
+    593,
+    592,
+    591,
+    590,
+    589,
+    588,
+    587,
+    586,
+    585,
+    567,
+    566,
+    565,
+    564,
+    563,
+    562,
+    561,
+    560,
+    559,
+    558,
+    557,
+    556,
+    555,
+    554,
+    553,
+    552,
+    551,
+    550,
+    549,
+    548,
+    547,
+    546,
+    545,
+    544,
+    543,
+    542,
+    541,
+    540,
+    539,
+    538,
+    537,
+    536,
+    535,
+    534,
+    533,
+    532,
+    531,
+    530,
+    529,
+    528,
+    527,
+    526,
+    525,
+    524,
+    523,
+    522,
+    521,
+    520,
+    519,
+    518,
+    517,
+    516,
+    515,
+    514,
+    513,
+    512,
+    511,
+    510,
+    509,
+    508,
+    507,
+    506,
+    505,
+    504,
+    503,
+    502,
+    501,
+    500,
+    499,
+    498,
+    497,
+    496,
+    495,
+    494,
+    493,
+    492,
+    491,
+    490,
+    489,
+    488,
+    487,
+    486,
+    485,
+    484,
+    483,
+    482,
+    481,
+    480,
+    479,
+    478,
+    477,
+    476,
+    475,
+    474,
+    473,
+    472,
+    471,
+    470,
+    469,
+    468,
+    467,
+    466,
+    465,
+    464,
+    463,
+    462,
+    461,
+    460,
+    459,
+    458,
+    457,
+    456,
+    455,
+    454,
+    453,
+    452,
+    451,
+    450,
+    449,
+    448,
+    447,
+    446,
+    445,
+    444,
+    443,
+    442,
+    441,
+    440,
+    439,
+    438,
+    437,
+    436,
+    435,
+    434,
+    433,
+    432,
+    431,
+    430,
+    429,
+    428,
+    427,
+    426,
+    425,
+    424,
+    423,
+    422,
+    421,
+    420,
+    419,
+    418,
+    417,
+    416,
+    415,
+    414,
+    413,
+    412,
+    411,
+    410,
+    409,
+    408,
+    407,
+    406,
+    405,
+    404,
+    403,
+    402,
+    401,
+    400,
+    399,
+    398,
+    397,
+    396,
+    395,
+    394,
+    393,
+    392,
+    391,
+    390,
+    389,
+    388,
+    387,
+    386,
+    385,
+    384,
+    383,
+    382,
+    381,
+    380,
+    379,
+    378,
+    377,
+    376,
+    375,
+    374,
+    373,
+    372,
+    371,
+    370,
+    369,
+    368,
+    367,
+    366,
+    365,
+    364,
+    363,
+    362,
+    361,
+    360,
+    359,
+    358,
+    357,
+    356,
+    355,
+    354,
+    353,
+    352,
+    351,
+    350,
+    349,
+    348,
+    347,
+    346,
+    345,
+    344,
+    343,
+    342,
+    341,
+    340,
+    339,
+    338,
+    337,
+    336,
+    335,
+    334,
+    333,
+    332,
+    331,
+    330,
+    329,
+    328,
+    327,
+    326,
+    325,
+    324,
+    323,
+    322,
+    321,
+    320,
+    319,
+    318,
+    317,
+    316
+  ],
+  "total_ids_documentados_disjuntos": 573,
+  "sem_pesquisa_documentada": 451,
+  "total_restante_producao": 937,
+  "criterio": "87 verificados, ID 825 gravado sem par, 485 pesquisados sem gravação, incluindo retidos. Só contabilizar nova verificação após confirmar gravação, API, página e comparador.",
+  "produtos": [
+    {
+      "id": 335,
+      "nome": "Motorola Moto G17 4G 256GB 4GB RAM",
+      "asinReferencia": "B0GKQH6BZF",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/335",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A Motorola distingue o G17 256 GB com 4 GB físicos e até 8 GB de RAM Boost. A documentação indica Helio G81 Extreme, tela de 60 Hz, traseiras de 50 e 5 MP, frontal de 32 MP, IP64 e Gorilla Glass 3.",
+      "pendencias": "Revalidar os trechos indexados da variante de 256 GB sobre Wi-Fi 5, Bluetooth 5.4, NFC, microSD de até 1 TB e carga de 20 W. Conferir o acessório incluído. Alinhar Câmera com Câmeras traseiras preservando as duas lentes.",
+      "referencias_oficiais": [
+        "https://www.motorola.com.br/smartphone-motorola-moto-g17-256gb/p?workspace=master",
+        "https://www.motorola.com.br/smartphone-motorola-moto-g17-256gb/p",
+        "https://www.motorola.com.br/smartphones/familia-moto-g/moto-g17-256gb"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 4,
+      "linhas_propostas": 17,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=335,328",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=335,328"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Armazenamento",
+          "Memória RAM",
+          "Rede móvel",
+          "Câmera principal",
+          "Câmera frontal",
+          "Carregamento",
+          "Proteção",
+          "RAM Boost"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 334,
+      "nome": "Samsung Galaxy A57 5G 128GB 8GB RAM",
+      "asinReferencia": "B0GVT7QXF7",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/334",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A Samsung Brasil identifica 8 GB e 128 GB. A ficha e as perguntas frequentes indicam 50 MP com OIS, 12 MP e 5 MP. O relatório da Samsung na página 174 indica Exynos 1680 e Android 16.",
+      "pendencias": "O título indexado menciona 64 MP, divergindo do corpo da ficha. Reconfirmar o código local, NFC, 120 Hz, RAM Plus, carregamento, vidro e expansão. Não atribuir cor ao anúncio.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaezto/",
+        "https://news.samsung.com/br/samsung-apresenta-galaxy-a57-5g-e-galaxy-a37-5g-no-brasil-com-recursos-de-nivel-profissional",
+        "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_3Q_Interim_Report.pdf#page=174"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 10,
+      "linhas_propostas": 13,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=334,327",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=334,327"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Câmeras traseiras",
+          "RAM Plus"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 333,
+      "nome": "Motorola Moto G37 5G 64GB 4GB RAM",
+      "asinReferencia": "B0HHNB2PBN",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/333",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A Motorola identifica a versão 5G de 64 GB com Dimensity 6300, tela de 120 Hz e 4 GB de RAM física mais até 8 GB virtuais.",
+      "pendencias": "Reconfirmar NFC e carregador de 20 W nos dados indexados do SKU. Falta comprovar a expansão. A potência do acessório não determina a potência máxima do aparelho.",
+      "referencias_oficiais": [
+        "https://www.motorola.com.br/smartphones/familia-moto-g/moto-g37-64gb",
+        "https://www.motorola.com.br/smartphone-motorola-moto-g37-5g-64gb/p",
+        "https://www.motorola.com.br/smartphone-motorola-moto-g37-5g-64gb/p?idsku=1970",
+        "https://colaborador.motorola.com.br/smartphone-motorola-moto-g37-5g-64gb/p"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 10,
+      "linhas_propostas": 16,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=330,325,333",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=330,325,333"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 332,
+      "nome": "Xiaomi Poco C85 NFC 256GB 8GB RAM",
+      "asinReferencia": "B0FZDVS62S",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/332",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Ficha global do POCO C85 com combinação de 8 e 256 GB, Helio G81-Ultra, bateria típica de 6.000 mAh, carga de até 33 W e HyperOS 2.",
+      "pendencias": "A disponibilidade de NFC varia por mercado. Confirmar o código regional exato da oferta antes de afirmar compatibilidade local.",
+      "referencias_oficiais": [
+        "https://www.mi.com/global/product/poco-c85/specs/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 5,
+      "linhas_propostas": 17,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=332,331",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=332,331"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Processador",
+          "Sistema",
+          "Modelo"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 331,
+      "nome": "Xiaomi Redmi Note 15 4G 256GB 8GB RAM",
+      "asinReferencia": "B0GL9QPQYL",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/331",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "O registro da Xiaomi no Chile associa 2510DRA23L ao Redmi Note 15. A documentação latino-americana e brasileira aponta Helio G100-Ultra para a versão 4G. A ficha regional inclui 8 e 256 GB, 108 e 2 MP, 6.000 mAh e 33 W.",
+      "pendencias": "A ficha atual indica G100 Turbo. Revalidar a identificação regional e o NFC do aparelho anunciado. Evitar misturar dados da versão 5G.",
+      "referencias_oficiais": [
+        "https://www.mi.com/br/product/redmi-note-15/",
+        "https://www.mi.com/latin-es/product/redmi-note-15/specs/",
+        "https://www.mi.com/cl/regulatoryinfo/subtel/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 6,
+      "linhas_propostas": 18,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=332,331",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=332,331"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Sistema operacional",
+          "NFC"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 330,
+      "nome": "Motorola Moto G06 4G 256GB 4GB RAM",
+      "asinReferencia": "B0FR5GGGWD",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/330",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "O G06 de 256 GB tem 4 GB físicos e até 8 GB virtuais, Helio G81 Extreme, 120 Hz, Gorilla Glass 3 e IP64 conforme a Motorola.",
+      "pendencias": "Reconfirmar ausência de NFC e carregador de 10 W no SKU de 256 GB. Potência máxima de carga ainda sem confirmação.",
+      "referencias_oficiais": [
+        "https://www.motorola.com.br/smartphone-moto-g06-256-gb/p?idsku=1736",
+        "https://www.motorola.com.br/smartphone-moto-g06-256-gb/p"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 9,
+      "linhas_propostas": 17,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=330,325,333",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=330,325,333"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Vidro"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 329,
+      "nome": "Motorola Moto G Max 5G 256GB 8GB RAM",
+      "asinReferencia": "B0GZQX7CBJ",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/329",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A Motorola indica 256 GB, 8 GB físicos, até 16 GB virtuais, Dimensity 6400, principal de 200 MP com OIS e frontal de 32 MP.",
+      "pendencias": "O filtro da família menciona 200, 50 e 12 MP e a ficha específica aponta ultrawide de 8 MP. Apenas a principal consta no rascunho traseiro. Revalidar resolução de 2772 × 1272, Bluetooth e carregador de 33 W. Falta confirmar potência máxima.",
+      "referencias_oficiais": [
+        "https://www.motorola.com.br/smartphone-moto-g-max-5g/p?idsku=1911",
+        "https://www.motorola.com.br/smartphones/familia-moto-g/moto-g-max",
+        "https://www.motorola.com.br/smartphone-moto-g-max-5g/p",
+        "https://colaborador.motorola.com.br/smartphone-moto-g-max-5g/p"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 17,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=329,326",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=329,326"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Resolução da tela",
+          "Wi-Fi",
+          "Bluetooth",
+          "Recursos"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 328,
+      "nome": "Motorola Moto G17 4G 128GB 4GB RAM",
+      "asinReferencia": "B0GKD2XXVJ",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/328",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A página própria do G17 de 128 GB indica 4 GB físicos e até 8 GB de RAM Boost, Helio G81 Extreme, tela de 60 Hz, traseiras de 50 e 5 MP e frontal de 32 MP.",
+      "pendencias": "Reconfirmar no SKU de 128 GB IP64, Gorilla Glass 3, NFC, Wi-Fi 5, Bluetooth 5.4, microSD até 1 TB e carga de 20 W. Verificar o carregador incluído. Conferir o rótulo de câmeras em conjunto com 335.",
+      "referencias_oficiais": [
+        "https://www.motorola.com.br/smartphone-moto-g17-128-gb/p",
+        "https://www.motorola.com.br/smartphone-moto-g17-128-gb/p?workspace=master",
+        "https://www.motorola.com.br/smartphone-moto-g17-128-gb/p?idsku=1789"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 11,
+      "linhas_propostas": 17,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=335,328",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=335,328"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Câmera"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 327,
+      "nome": "Samsung Galaxy A17 5G 128GB 4GB RAM",
+      "asinReferencia": "B0FPPCBRML",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/327",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Samsung Brasil identifica o A17 5G com Exynos 1330, 128 GB, 4 GB físicos e 4 GB de RAM Plus, 25 W, traseiras de 50, 5 e 2 MP e frontal de 13 MP.",
+      "pendencias": "Conferir SKU brasileiro 5G da oferta. Reprodução em 4K não comprova gravação em 4K. Separar da variante LTE.",
+      "referencias_oficiais": [
+        "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a17-5g-gray-128gb-sm-a176bzaozto/",
+        "https://news.samsung.com/br/feitos-para-durar-samsung-apresenta-galaxy-a17-e-galaxy-a07-no-brasil-com-armazenamento-robusto-recursos-ai-processador-de-alto-desempenho-e-ate-6-anos-de-atualizacoes",
+        "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a17-5g-gray-128gb-sm-a176bzaozto/?hl=pt-BR"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 8,
+      "linhas_propostas": 17,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=334,327",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=334,327"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Câmera principal",
+          "Câmera frontal",
+          "Proteção",
+          "NFC"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 326,
+      "nome": "Apple iPhone 18 Pro Max 256GB",
+      "asinReferencia": "B0HJB1C68N",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/326",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A ficha brasileira da Apple para o Pro Max inclui 256 GB, OLED de 6,9 polegadas, 2868 × 1320, ProMotion, A20 Pro, iOS 27, três câmeras de 48 MP e frontal de 18 MP. O rascunho preserva 5G uma vez, eliminando somente a repetição literal.",
+      "pendencias": "A ficha consultada não informa RAM em GB ou bateria em mAh. Manter autonomia de até 43 horas de vídeo como medida distinta. Não atribuir RAM Boost. Verificar novamente a coluna Pro Max e os dados regionais.",
+      "referencias_oficiais": [
+        "https://www.apple.com/br/iphone-18-pro/specs/"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 7,
+      "linhas_propostas": 17,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=329,326",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=329,326"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Memória RAM",
+          "Tela",
+          "Câmera principal",
+          "Proteção",
+          "Sistema operacional",
+          "RAM Boost"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 325,
+      "nome": "Motorola Moto G06 4G 64GB 4GB RAM",
+      "asinReferencia": "B0HHT9W4L9",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/325",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "Página própria do G06 de 64 GB indica 4 GB físicos e até 8 GB virtuais, Helio G81 Extreme, 120 Hz, Gorilla Glass 3 e IP64.",
+      "pendencias": "Reconfirmar ausência de NFC e carregador de 10 W na configuração de 64 GB. Falta confirmar potência máxima de carga.",
+      "referencias_oficiais": [
+        "https://www.motorola.com.br/smartphone-motorola-moto-g06-64gb/p",
+        "https://colaborador.motorola.com.br/smartphone-motorola-moto-g06-64gb/p?idsku=1974",
+        "https://www.motorola.com.br/smartphones/familia-moto-g/moto-g06-64gb"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 7,
+      "linhas_propostas": 17,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=330,325,333",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=330,325,333"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": [
+          "Proteção",
+          "RAM Boost",
+          "Vidro"
+        ]
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 324,
+      "nome": "Notebook ASUS Vivobook Go 15 E1504FA-NJ1942W 16GB 512GB Windows 11 Home",
+      "asinReferencia": "B0H2X3RVG6",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/324",
+      "estado": "retido_sem_envio",
+      "evidencia": "A loja ASUS para E1504FA-NJ1942W traz Ryzen 5 40 na especificação e referência indexada ao 7520U, que consta na ficha atual.",
+      "pendencias": "Resolver a divergência do processador e a menção genérica a 8 GB frente à configuração de 16 GB. Confirmar a revisão fornecida no ASIN antes de propor mudanças.",
+      "referencias_oficiais": [
+        "https://br.store.asus.com/notebook-asus-vivobook-go-15-e1504fa-nj1942w-mixed-black.html"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 7,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Conferir para esta revisão 16 GB LPDDR5, SSD de 512 GB, Radeon 610M, tela Full HD 60 Hz, Wi-Fi 5, webcam 720p e Bluetooth 5.0.",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=324,319",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=324,319"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 323,
+      "nome": "Notebook ASUS Vivobook 15 M1502YA-NJ655W 16GB 512GB Windows 11 Home",
+      "asinReferencia": "B0F85P7QB8",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/323",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A ASUS identifica M1502YA-NJ655W com Ryzen 7 5825U, 16 GB DDR4 em 8 GB integrados e 8 GB SO-DIMM, SSD de 512 GB e Windows 11 Home.",
+      "pendencias": "Distinguir da variante 321. Revalidar portas e recursos. Sem inferir taxa efetiva do PCIe ou capacidade da bateria.",
+      "referencias_oficiais": [
+        "https://br.store.asus.com/notebook-asus-vivobook-15-m1502ya-nj655w-cool-silver-fhd-nivel-ips.html"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 7,
+      "linhas_propostas": 18,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=323,321,322",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=323,321,322"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 322,
+      "nome": "Notebook ASUS Vivobook 15 X1504VA-NJ1741 8GB 512GB Linux",
+      "asinReferencia": "B0FS2CVM1T",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/322",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A configuração ASUS X1504VA-NJ1741 reúne KeepOS, Core i5-1334U, DDR4 em 4 GB integrados e 4 GB SO-DIMM e gráficos anunciados como Iris Xe.",
+      "pendencias": "Conferir a configuração de memória da oferta e a identificação dos gráficos. Não presumir fornecimento de energia pela USB-C ou capacidade da bateria.",
+      "referencias_oficiais": [
+        "https://br.store.asus.com/notebook-asus-vivobook-15-x1504va-nj1741-cool-silver-fhd-vips.html"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 7,
+      "linhas_propostas": 18,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=323,321,322",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=323,321,322"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 321,
+      "nome": "Notebook ASUS Vivobook 15 M1502YA-NJ611 8GB 512GB Linux",
+      "asinReferencia": "B0F84PXR9V",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/321",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A ASUS indica M1502YA-NJ611 com 8 GB DDR4 SO-DIMM, Ryzen 7 5825U, KeepOS, HDMI 1.4, webcam 720p e Bluetooth 5.0.",
+      "pendencias": "Confirmar os recursos do SKU Linux. RAM máxima e bateria sem confirmação. Preservar a diferença de sistema e memória em relação a 323.",
+      "referencias_oficiais": [
+        "https://br.store.asus.com/notebook-asus-vivobook-15-m1502ya-nj611-cool-silver-fhd-vips-1.html"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 7,
+      "linhas_propostas": 18,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=323,321,322",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=323,321,322"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 320,
+      "nome": "Notebook Dell 15 DC15-C3100-A20 8GB 512GB Windows 11 Home",
+      "asinReferencia": "B0GYG4P437",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/320",
+      "estado": "retido_sem_envio",
+      "evidencia": "A página configurável do Dell 15 não permitiu identificar DC15-C3100-A20. A Intel usa Intel Graphics para o Core 3 100U e o catálogo informa Intel UHD.",
+      "pendencias": "Confirmar o código comercial, os gráficos, o limite de expansão de RAM e o painel de 120 Hz na configuração exata.",
+      "referencias_oficiais": [
+        "https://www.dell.com/pt-br/shop/notebooks-dell/notebook-dell-15/spd/dell-dc15250-laptop/brpdc15250ubtohwhy_x2",
+        "https://www.intel.com.br/content/www/br/pt/products/sku/236776/intel-core-3-processor-100u-10m-cache-up-to-4-70-ghz/specifications.html"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 7,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "A Intel informa 6 núcleos, 8 threads, até 4,7 GHz e cache de 10 MB para o Core 3 100U. Falta comprovar a configuração Dell.",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=320,317",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=320,317"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 319,
+      "nome": "Notebook ASUS Vivobook Go 15 E1504FA-NJ825W 8GB 256GB Windows 11 Home",
+      "asinReferencia": "B0CQ2XRTNQ",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/319",
+      "estado": "retido_sem_envio",
+      "evidencia": "Para E1504FA-NJ825W, a especificação ASUS menciona Ryzen 5 40 e o texto comercial indexado indica 7520U.",
+      "pendencias": "Confirmar revisão e processador vinculados à oferta de 8 e 256 GB. Não transportar a configuração de 324.",
+      "referencias_oficiais": [
+        "https://br.store.asus.com/notebook-asus-vivobook-go-15-e1504fa-nj825w-mixed-black-2.html"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 7,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Verificar 8 GB LPDDR5, SSD de 256 GB, Radeon 610M e painel Full HD de 60 Hz para a revisão correta.",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=324,319",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=324,319"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 318,
+      "nome": "Notebook Lenovo IdeaPad Slim 3 15ARP10 8GB 256GB Linux",
+      "asinReferencia": "B0G22R3QLT",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/318",
+      "estado": "retido_sem_envio",
+      "evidencia": "O ASIN B0G22R3QLT também está no ID 355 do backup 046. A documentação Lenovo descreve a plataforma 15ARP10, mas o exemplo 83MM0004BO tem SSD de 512 GB.",
+      "pendencias": "Localizar código MTM da versão Linux de 8 e 256 GB. Manter os dois IDs sem mesclar ou excluir. Validar conectividade e peso específicos.",
+      "referencias_oficiais": [
+        "https://psref.lenovo.com/syspool/Sys/PDF/IdeaPad/IdeaPad_Slim_3_15ARP10/IdeaPad_Slim_3_15ARP10_Spec.PDF#page=2",
+        "https://psref.lenovo.com/Detail/IdeaPad/IdeaPad_Slim_3_15ARP10?M=83MM0004BO"
+      ],
+      "incluido_no_rascunho": false,
+      "linhas_anteriores": 7,
+      "linhas_propostas": null,
+      "estudo_retido_fora_da_importacao": "Ryzen 7 7735HS com 8 núcleos e 16 threads e Radeon 680M é uma configuração da plataforma. O peso inicial é de 1,59 kg e existem opções com Wi-Fi 6 ou 7.",
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=318,316",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=318,316"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 317,
+      "nome": "Notebook Acer Aspire Go 15 AG15-71P-5939 8GB 256GB Windows 11 Home",
+      "asinReferencia": "B0B8MCB6KK",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/317",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A listagem indexada da Acer identifica AG15-71P-5939. A Intel confirma Core i5-13420H com 8 núcleos, 12 threads, gráficos UHD e frequência de até 4,6 GHz.",
+      "pendencias": "A página direta da loja só exibiu a estrutura. Revalidar NX.JF6AL.004, SSD NVMe de 256 GB, painel TN, teclas Copilot e AcerSense, bateria e portas. Revisar em conjunto com 320.",
+      "referencias_oficiais": [
+        "https://br-store.acer.com/notebook-acer-ag15-71p-5939-ci513420h-8gb-256gb-ssd-wnhcsl64-gray-fhd-15-6-nx-jf6al-004/p",
+        "https://br-store.acer.com/ssd/8%20GB/256%20gb?map=ft%2Cft%2Cft",
+        "https://www.intel.com.br/content/www/br/pt/products/sku/232173/intel-core-i513420h-processor-12m-cache-up-to-4-60-ghz/specifications.html"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 7,
+      "linhas_propostas": 10,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=320,317",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=320,317"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    },
+    {
+      "id": 316,
+      "nome": "Notebook Lenovo LOQ-e 15IAX9E 83ME0007BR 16GB 512GB Windows 11 Home",
+      "asinReferencia": "B0DSXN1XBL",
+      "loteOrigem": "047",
+      "url_catalogo": "https://guia-tech.vercel.app/produtos/316",
+      "estado": "rascunho_para_revalidacao",
+      "evidencia": "A página indexada da Lenovo Brasil identifica 83ME0007BR, Core i5-12450HX, 16 GB, 512 GB, Windows e RTX 3050. O PSREF da plataforma indica 57 Wh, 144 Hz, um slot DDR5 e RTX 3050 de 6 GB, distinta da 3050A.",
+      "pendencias": "A plataforma oferece opções de teclado. Revalidar a retroiluminação herdada, a configuração completa e o código de peça no PSREF específico. Rever em conjunto com 318.",
+      "referencias_oficiais": [
+        "https://www.lenovo.com/br/pt/p/laptops/loq-laptops/lenovo-loq-essential-gen-9-15-intel/83me0007br",
+        "https://psref.lenovo.com/detail/LOQ_15IAX9E?M=83ME0007BR",
+        "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_15IAX9E/LOQ_15IAX9E_Spec.pdf",
+        "https://www.intel.com.br/content/www/br/pt/products/sku/228794/intel-core-i512450hx-processor-12m-cache-up-to-4-40-ghz/specifications.html"
+      ],
+      "incluido_no_rascunho": true,
+      "linhas_anteriores": 7,
+      "linhas_propostas": 20,
+      "estudo_retido_fora_da_importacao": null,
+      "leitura_publica_anterior": {
+        "api_e_pagina_conferidas": true,
+        "preco_e_destinos_iguais": true,
+        "comparador": "https://guia-tech.vercel.app/comparar?ids=318,316",
+        "comparadores": [
+          "https://guia-tech.vercel.app/comparar?ids=318,316"
+        ],
+        "motivo_sem_tabela": null,
+        "lacunas_observadas": []
+      },
+      "gravado_nesta_etapa": false,
+      "verificado_em_producao_nesta_etapa": false,
+      "confirmacao": null
+    }
+  ],
+  "proximos": [
+    "Reconciliar o histórico e testar o Edge. Priorizar as 14 propostas de 010–020 em 033 mediante revalidação. Manter 815 retido e procurar par para 825.",
+    "Sem acesso, seguir com até 20 inéditos a partir de 315 em ordem decrescente, excluindo todos os IDs já documentados."
+  ]
+}
