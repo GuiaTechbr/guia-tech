@@ -1,0 +1,27 @@
+{
+  "lote": "064",
+  "itens": [
+    {
+      "id": 12,
+      "nome": "Carregador de Parede i2GO PRO USB-C Power Delivery 20W",
+      "fichaAnterior": "Marca: i2GO\nLinha: PRO\nTipo: Carregador de parede\nPotência máxima: 20W\nConexão de saída: USB-C\nTecnologia: Power Delivery\nEntrada: 100–240V, 50–60Hz\nSaída: 5V/3A, 9V/2,22A ou 12V/1,67A\nCertificações informadas pela fabricante: FCC, CE e RoHS\nASIN Amazon: B094YPD98Z\n``` citeturn0search7\n\n**Pontos positivos:**\n```text\nCarregamento rápido de até 20W em dispositivos compatíveis\nUSB-C com Power Delivery\nBivolt\nCompacto e fácil de transportar\nProteções elétricas integradas\nMarca com suporte e garantia no Brasil",
+      "fichaProposta": "Marca: i2GO\nLinha: PRO\nTipo: Carregador de parede\nPotência máxima: 20 W\nConexão de saída: 1 USB-C\nTecnologia: Power Delivery\nEntrada: 100–240 V, 50–60 Hz\nSaída: 5 V / 3 A, 9 V / 2,22 A ou 12 V / 1,67 A\nCertificações informadas pela fabricante: FCC, CE e RoHS\nASIN Amazon: B094YPD98Z",
+      "fontes": [
+        "https://www.i2go.com.br/produto/carregador-de-parede-ultra-rapido-20w-com-1-saida-usb-c-power-delivery-i2go-i2go-pro-90558"
+      ]
+    }
+  ],
+  "asins": {
+    "12": "B094YPD98Z"
+  },
+  "grupos": [
+    [
+      12,
+      97
+    ]
+  ],
+  "notas": "Remover marcação de citação e texto promocional incorporados indevidamente à ficha. Preservar campo comercial separado.",
+  "pendencias": {
+    "12": "ASIN do catálogo. A página oficial confirma a configuração elétrica e a porta única."
+  }
+}
