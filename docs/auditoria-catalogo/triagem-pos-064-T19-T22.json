@@ -1,0 +1,1225 @@
+{
+  "base": "042907dfa5f625866dc567df148ab406e8f73d3c",
+  "escopo": "Triagem preliminar de fontes. A coincidência de um termo não confirma modelo, versão, mercado nem conteúdo da oferta. Não importar no painel. Nenhuma alteração de produção.",
+  "totais": {
+    "confirmados": 225,
+    "gravado_sem_comparador": [
+      825
+    ],
+    "pesquisados_sem_gravacao": 371,
+    "triagem": 427,
+    "sem_confirmacao": 799
+  },
+  "situacoes": {
+    "referencia_candidata_sem_codigo_confirmado": 172,
+    "referencia_candidata_com_termo_do_titulo": 213,
+    "sem_referencia_na_consulta": 4,
+    "sem_fabricante_inequivoco_ou_dominio_identificado": 38
+  },
+  "observacoes": {
+    "20": "Não extrapolar os dados de uma unidade para a potência total do kit de duas lâmpadas. Conferir revisão.",
+    "41": "A página brasileira Tapo L530E indica 8,7 W no título e 8,2 W nas especificações. Há uma citação indevida no campo de certificações. Obter revisão de hardware para resolver a potência."
+  },
+  "lotes": [
+    {
+      "lote": "T19",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 81,
+          "nome": "Notebook Acer Aspire Go 15 AG15-51P-34KT Intel Core i3-1215U 8GB SSD 256GB 15,6\" Windows 11",
+          "asinReferencia": "B0HDFYNCW4",
+          "consulta": "Notebook Acer Aspire Go 15 AG15-51P-34KT Intel Core i3-1215U especificações",
+          "dominios": [
+            "acer.com",
+            "acer.com.br"
+          ],
+          "fontes": [
+            "https://global-download.acer.com/GDFiles/Document/Lifecycle%20Ext.%20Guide/Lifecycle%20Ext.%20Guide_Acer_1.0_A_A.pdf?BC=ACER&LC=en&OS=ALL&SC=PA_4&Step1=&Step2=&Step3=ASPIRE+AG15-51P&acerid=638642345998632457#page=31",
+            "https://global-download.acer.com/GDFiles/Document/User%20Manual/User%20Manual_Acer_1.0_A_A.pdf?BC=ACER&LC=en&OS=ALL&SC=EMEA_8&Step1=&Step2=&Step3=ASPIRE+AG15-51P&acerid=638642344904874219#page=2",
+            "https://global-download.acer.com/GDFiles/Document/User%20Manual/User%20Manual_Acer_1.0_A_A.pdf?BC=ACER&LC=en&OS=ALL&SC=AAP_10&Step3=ASPIRE+AG15-51P&acerid=638642344904874219#page=2"
+          ],
+          "termos_encontrados": [
+            "AG15-51P-34KT",
+            "i3-1215U"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 79,
+          "nome": "Notebook ASUS Vivobook Go 15 E1504FA Ryzen 5 7520U 8GB 512GB SSD 15,6\" Full HD KeepOS",
+          "asinReferencia": "B0CYW2N6TX",
+          "consulta": "Notebook ASUS Vivobook Go 15 E1504FA Ryzen 5 7520U especificações",
+          "dominios": [
+            "asus.com"
+          ],
+          "fontes": [
+            "https://www.asus.com/br/laptops/for-home/vivobook/vivobook-go-15-e1504f/techspec/",
+            "https://www.asus.com/laptops/for-home/vivobook/vivobook-go-15-oled-e1504f/techspec/",
+            "https://www.asus.com/mx/laptops/for-home/vivobook/vivobook-go-15-oled-e1504f/techspec/"
+          ],
+          "termos_encontrados": [
+            "E1504FA",
+            "7520U"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 78,
+          "nome": "Notebook Samsung Galaxy Book4 NP750XGJ-KG3BR Intel Core i5 8GB 512GB SSD 15,6\" Full HD Windows 11",
+          "asinReferencia": "B0D4NRBBMR",
+          "consulta": "Notebook Samsung Galaxy Book4 NP750XGJ-KG3BR Intel Core i5 8GB especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/computers/samsung-book/galaxy-book4-15-6-inch-i5-8gb-512gb-np750xgj-kg3br/?msockid=03eca106a24b68de1d9eb75ca3c66986",
+            "https://www.samsung.com/br/computers/samsung-book/galaxy-book4-15-6-inch-np750xgk-lg3br/",
+            "https://shop.samsung.com/br/galaxy-book4-core-5-8gb-512gb/p"
+          ],
+          "termos_encontrados": [
+            "Book4",
+            "NP750XGJ-KG3BR"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 77,
+          "nome": "Controle Remoto Inteligente NovaDigital RM6 Pro IR e RF 315/433MHz",
+          "asinReferencia": "B0CB73G27G",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 76,
+          "nome": "WAP Spot Cleaner W2 Extratora e Higienizadora Portátil 1600W",
+          "asinReferencia": "B0BT2LQ848",
+          "consulta": "WAP Spot Cleaner W2 Extratora e Higienizadora Portátil 1600W especificações",
+          "dominios": [
+            "wap.ind.br"
+          ],
+          "fontes": [
+            "https://loja.wap.ind.br/extratora-e-higienizadora-portatil-wap-spot-cleaner-w2/p",
+            "https://mais.wap.ind.br/produtos/SPOT-CLEANER-W2/WAP-SPOT-CLEANER-W2-Manual-Rev.01.pdf#page=5",
+            "https://mais.wap.ind.br/produtos/SPOT-CLEANER-W2/APRESENTACAO-SPOT-CLEANER-W2.pdf#page=5"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 74,
+          "nome": "Samsung Galaxy A07 128GB 4GB RAM",
+          "asinReferencia": "B0FPJ52LSR",
+          "consulta": "Samsung Galaxy A07 128GB 4GB RAM especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a07-black-128gb-sm-a075mzkgzto/",
+            "https://shop.samsung.com/br/galaxy-a07/p",
+            "https://shop.samsung.com/br/galaxy-a07/p?skuId=12121"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 72,
+          "nome": "Pen Drive Kingston DataTraveler Exodia 128GB USB 3.2",
+          "asinReferencia": "B08JD4TBM3",
+          "consulta": "Pen Drive Kingston DataTraveler Exodia 128GB USB 3.2 especificações",
+          "dominios": [
+            "kingston.com"
+          ],
+          "fontes": [
+            "https://www.kingston.com/br/usb-flash-drives/datatraveler-exodia-usb-3-2-usb-flash-drive?capacity=128gb&packaging=single",
+            "https://www.kingston.com/datasheets/DTX_br.pdf#page=1",
+            "https://www.kingston.com/datasheets/DTXG2_br.pdf#page=1"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 71,
+          "nome": "Controle 8BitDo Ultimate 2C Wireless para Windows e Android",
+          "asinReferencia": "B0D739FJLG",
+          "consulta": "Controle 8BitDo Ultimate 2C Wireless para Windows e Android especificações",
+          "dominios": [
+            "8bitdo.com"
+          ],
+          "fontes": [
+            "https://www.8bitdo.com/ultimate-2c-wireless-controller/",
+            "https://wwwuat.8bitdo.com/shop/product/ultimate-2c-wireless-controller/",
+            "https://www.8bitdo.com/ultimate-2-wireless-controller/"
+          ],
+          "termos_encontrados": [
+            "8BitDo"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 70,
+          "nome": "Caixa de Som Bluetooth JBL Go Essential 2",
+          "asinReferencia": "B0FPNXM7TF",
+          "consulta": "Caixa de Som Bluetooth JBL Go Essential 2 especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/JBLGOES2BLKAMCSTM.html",
+            "https://www.jbl.com.br/JBLGOES2BLUAMCSTM.html?iscustomizable=true",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw794c31eb/pdfs/PA_JBL_GO_Essential_2_QSG_Global_SOP_V3_online.pdf#page=1"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 69,
+          "nome": "Câmera Externa TP-Link Tapo C320WS 2K QHD 4MP",
+          "asinReferencia": "B098TVZ6TS",
+          "consulta": "Câmera Externa TP-Link Tapo C320WS 2K QHD 4MP especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c320ws/?app=tapo_website",
+            "https://www.tapo.com/br/product/tapo-c320ws-security-camera/v1/1-pack/specs",
+            "https://tapo.com/br/product/tapo-c320ws-security-camera/v1/1-pack/specs"
+          ],
+          "termos_encontrados": [
+            "C320WS"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 68,
+          "nome": "Mouse com fio Logitech M90 USB 1000 DPI",
+          "asinReferencia": "B00VB4CXLI",
+          "consulta": "Mouse com fio Logitech M90 USB 1000 DPI especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/m90-corded-mouse",
+            "https://www.logitech.com/assets/51940/2/m90-quick-start-guide.pdf#page=1",
+            "https://www.logitech.com/pt-br/shop/p/m100-usb-mouse"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 67,
+          "nome": "Huawei Band 10 AMOLED 1,47 polegadas — Caixa de Polímero",
+          "asinReferencia": "B0DWFPS6W6",
+          "consulta": "Huawei Band 10 AMOLED 1,47 polegadas — Caixa de especificações",
+          "dominios": [
+            "huawei.com"
+          ],
+          "fontes": [
+            "https://consumer.huawei.com/br/wearables/band10/specs//",
+            "https://consumer.huawei.com/latin/wearables/band10/specs/",
+            "https://consumer.huawei.com/pt/wearables/band10/specs//"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 66,
+          "nome": "Mousepad Gamer HyperX Pulsefire Mat M 360 × 300 mm",
+          "asinReferencia": "B09TZWYF68",
+          "consulta": "Mousepad Gamer HyperX Pulsefire Mat M 360 × 300 especificações",
+          "dominios": [
+            "hyperx.com"
+          ],
+          "fontes": [
+            "https://row.hyperx.com/pt/products/hyperx-pulsefire-mat-gaming-mouse-pad-m?variant=40694002778317",
+            "https://supportcenter.hyperx.com/gl_ES/articles/pulsefire-mat/hyperx-pulsefire-mat-specifications/68d69b171498c079f6b20134",
+            "https://row.hyperx.com/pt/products/hyperx-pulsefire-mat-gaming-mouse-pad-xl"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 65,
+          "nome": "Câmera de Segurança Wi-Fi Mercusys MC210 2K 3MP 360°",
+          "asinReferencia": "B0FMR8WHWB",
+          "consulta": "Câmera de Segurança Wi-Fi Mercusys MC210 2K 3MP 360° especificações",
+          "dominios": [
+            "mercusys.com"
+          ],
+          "fontes": [
+            "https://www.mercusys.com/pt/product/smart-camera/mc210/",
+            "https://static.mercusys.com/manual/MC210%28EU%291.0_Datasheet20250715124109.pdf#page=3",
+            "https://www.mercusys.com/pt/product/smart-camera/mc210/v1/"
+          ],
+          "termos_encontrados": [
+            "MC210"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 64,
+          "nome": "Headset Gamer HyperX Cloud Stinger 2 Core para PC",
+          "asinReferencia": "B0BCFKG49M",
+          "consulta": "Headset Gamer HyperX Cloud Stinger 2 Core para PC especificações",
+          "dominios": [
+            "hyperx.com"
+          ],
+          "fontes": [
+            "https://row.hyperx.com/products/hyperx-cloud-stinger-2-core-wired-gaming-headset",
+            "https://row.hyperx.com/pt/products/hyperx-cloud-stinger-2-core-wired-gaming-headset?_pos=14&_sid=a9fe941e5&_ss=r",
+            "https://row.hyperx.com/collections/gaming-headsets/products/hyperx-cloud-stinger-2-core-wired-gaming-headset?variant=41226800103629"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 63,
+          "nome": "Câmera Externa Wi-Fi TP-Link Tapo C500 Full HD 360°",
+          "asinReferencia": "B0BQJVKVQR",
+          "consulta": "Câmera Externa Wi-Fi TP-Link Tapo C500 Full HD 360° especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tapo.com/br/product/tapo-c500-security-camera/specs",
+            "https://tapo.com/br/product/tapo-c500-security-camera/v1/specs",
+            "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c500/v1/?app=web"
+          ],
+          "termos_encontrados": [
+            "C500"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 62,
+          "nome": "Mouse Bluetooth Logitech M240 Silent",
+          "asinReferencia": "B0BXNSTGGW",
+          "consulta": "Mouse Bluetooth Logitech M240 Silent especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/m240-silent-bluetooth-mouse",
+            "https://www.logitech.com/pt-br/shop/p/m240-silent-bluetooth-mouse.910-007116",
+            "https://www.logitech.com/pt-br/shop/p/m240-silent-bluetooth-mouse.910-007119"
+          ],
+          "termos_encontrados": [
+            "M240"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 61,
+          "nome": "Fita LED Inteligente TP-Link Tapo L920-5 RGBIC 5 metros",
+          "asinReferencia": "B09FSTVWFF",
+          "consulta": "Fita LED Inteligente TP-Link Tapo L920-5 RGBIC 5 metros especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tapo.com/br/product/tapo-l920-5-light-strip/",
+            "https://www.tapo.com/br/product/smart-light-bulb/tapo-l920-5/",
+            "https://www.tp-link.com/br/support/faq/3476/"
+          ],
+          "termos_encontrados": [
+            "L920-5"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 60,
+          "nome": "Roku Streaming Stick HD Full HD 2025 com controle por voz",
+          "asinReferencia": "B0FH7LY3R4",
+          "consulta": "Roku Streaming Stick HD Full HD 2025 com controle especificações",
+          "dominios": [
+            "roku.com"
+          ],
+          "fontes": [
+            "https://www.roku.com/products/players/roku-streaming-stick?lid=pz4olwkfktkz",
+            "https://www.roku.com/pt-br/products/players",
+            "https://www.roku.com/products/players/roku-streaming-stick?gQT=1"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 59,
+          "nome": "Mouse Gamer sem fio Logitech G305 LIGHTSPEED 12000 DPI",
+          "asinReferencia": "B07GPRWFC5",
+          "consulta": "Mouse Gamer sem fio Logitech G305 LIGHTSPEED 12000 DPI especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g305-lightspeed-wireless-gaming-mouse",
+            "https://www.logitechg.com/pt-br/shop/p/g305-lightspeed-wireless-gaming-mouse.910-005281?searchclick=Logitech+G&sp=1",
+            "https://www.logitechg.com/en-us/shop/p/g305-lightspeed-wireless-gaming-mouse"
+          ],
+          "termos_encontrados": [
+            "G305"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    },
+    {
+      "lote": "T20",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 58,
+          "nome": "Teclado Mecânico Redragon Kumara K552 ABNT2 Switch Blue",
+          "asinReferencia": "B07D3FJW3S",
+          "consulta": "Teclado Mecânico Redragon Kumara K552 ABNT2 Switch Blue especificações",
+          "dominios": [
+            "redragon.com.br"
+          ],
+          "fontes": [
+            "https://www.redragon.com.br/kumaraabnt2blue/1000",
+            "https://www.redragon.com.br/kumaraabnt2black",
+            "https://arquivo.redragon.com.br/www/kumarargbabnt2blue/"
+          ],
+          "termos_encontrados": [
+            "K552",
+            "ABNT2"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 57,
+          "nome": "Headset Gamer Logitech G335 com fio 3,5 mm",
+          "asinReferencia": "B08KKBSDTY",
+          "consulta": "Headset Gamer Logitech G335 com fio 3,5 mm especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g335-gaming-headset",
+            "https://www.logitechg.com/pt-br/shop/p/g335-gaming-headset.981-000977",
+            "https://www.logitech.com/assets/66247/g335-gaming-headset-web-qsg.pdf#page=12"
+          ],
+          "termos_encontrados": [
+            "G335"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 56,
+          "nome": "Samsung Galaxy A16 4G 128GB 4GB RAM",
+          "asinReferencia": "B0DP3JDD6Y",
+          "consulta": "Samsung Galaxy A16 4G 128GB 4GB RAM especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://shop.samsung.com/br/galaxy-a16/p?idsku=8060&skuId=8060",
+            "https://shop.samsung.com/br/galaxy-a16/p?skuId=8059",
+            "https://shop.samsung.com/br/galaxy-a16/p?skuId=8060"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 55,
+          "nome": "Adaptador Wi-Fi USB TP-Link Archer T2U Nano AC600",
+          "asinReferencia": "B07KRCW6LZ",
+          "consulta": "Adaptador Wi-Fi USB TP-Link Archer T2U Nano AC600 especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/adapter/archer-t2u/",
+            "https://www.tp-link.com/br/home-networking/adapter/archer-t2u-nano/",
+            "https://www.tp-link.com/br/home-networking/adapter/archer-t2u-nano/v1/"
+          ],
+          "termos_encontrados": [
+            "AC600"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 54,
+          "nome": "Teclado Bluetooth Logitech Pebble Keys 2 K380s Layout US",
+          "asinReferencia": "B0CJ3P5RX9",
+          "consulta": "Teclado Bluetooth Logitech Pebble Keys 2 K380s Layout US especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/en-us/shop/p/pebble-keys-2.920-011776",
+            "https://www.logitech.com/en-us/shop/p/pebble-keys-2",
+            "https://www.logitech.com/en-us/shop/p/pebble-keys-2.920-011776?intsrc=CATF_20733"
+          ],
+          "termos_encontrados": [
+            "K380s"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 53,
+          "nome": "Fone Bluetooth Xiaomi Redmi Buds 6 Play",
+          "asinReferencia": "B0DB52X2ZW",
+          "consulta": "Fone Bluetooth Xiaomi Redmi Buds 6 Play especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/br/product/redmi-buds-6-play/specs/",
+            "https://www.mi.com/global/product/redmi-buds-6-play/specs/",
+            "https://www.mi.com/mx/product/redmi-buds-6-play/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 51,
+          "nome": "Switch TP-Link TL-SG1005D Gigabit 5 Portas",
+          "asinReferencia": "B005XI75UM",
+          "consulta": "Switch TP-Link TL-SG1005D Gigabit 5 Portas especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/soho-switch/tl-sg1005d/",
+            "https://www.tp-link.com/pt/home-networking/soho-switch/tl-sg1005d/",
+            "https://www.tp-link.com/us/home-networking/5-port-switch/tl-sg1005d/"
+          ],
+          "termos_encontrados": [
+            "TL-SG1005D"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 50,
+          "nome": "Roteador TP-Link Archer C6 AC1200 Gigabit Dual Band",
+          "asinReferencia": "B08GDC3534",
+          "consulta": "Roteador TP-Link Archer C6 AC1200 Gigabit Dual Band especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/wifi-router/archer-c6/v2/",
+            "https://www.tp-link.com/br/home-networking/wifi-router/archer-c6/v2.10/",
+            "https://www.tp-link.com/latam/home-networking/wifi-router/archer-c6/"
+          ],
+          "termos_encontrados": [
+            "AC1200"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 49,
+          "nome": "Power Bank i2GO PRO 10000mAh Power Delivery 20W",
+          "asinReferencia": "B094YV31R9",
+          "consulta": "Power Bank i2GO PRO 10000mAh Power Delivery 20W especificações",
+          "dominios": [
+            "i2go.com.br"
+          ],
+          "fontes": [
+            "https://www.i2go.com.br/produto/carregador-portatil-power-bank-ultra-rapido-10000mah-power-delivery-20w-2-saidas-usb-1-saida-entrada-usb-c-preto-i2go-i2go-pro-90565",
+            "https://catalogo.i2go.com.br/#page=31",
+            "https://catalogo.i2go.com.br/#page=29"
+          ],
+          "termos_encontrados": [
+            "i2GO"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 48,
+          "nome": "SSD Kingston A400 480GB SATA 2,5 polegadas",
+          "asinReferencia": "B08NG86HZD",
+          "consulta": "SSD Kingston A400 480GB SATA 2,5 polegadas especificações",
+          "dominios": [
+            "kingston.com"
+          ],
+          "fontes": [
+            "https://www.kingston.com/br/ssd/a400-solid-state-drive?partnum=sa400m8%2F480g",
+            "https://www.kingston.com/datasheets/sa400_br.pdf#page=2",
+            "https://www.kingston.com/datasheets/SA400_br.pdf?_=v1#page=2"
+          ],
+          "termos_encontrados": [
+            "A400"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 47,
+          "nome": "Controle com fio Logitech F310 USB",
+          "asinReferencia": "B003VAHYQY",
+          "consulta": "Controle com fio Logitech F310 USB especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/f310-gamepad.940-000110",
+            "https://www-gaming.logitech.com/en-us/shop/p/f310-gamepad",
+            "https://www.logitechg.com/en-gb/shop/p/f310-gamepad.940-000138"
+          ],
+          "termos_encontrados": [
+            "F310"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 46,
+          "nome": "Câmera de Segurança Wi-Fi TP-Link Tapo C100 Full HD",
+          "asinReferencia": "B083V41T6M",
+          "consulta": "Câmera de Segurança Wi-Fi TP-Link Tapo C100 Full HD especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c100/",
+            "https://www.tapo.com/br/product/tapo-c100-security-camera/specs",
+            "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c100/v1/"
+          ],
+          "termos_encontrados": [
+            "C100"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 45,
+          "nome": "Suporte para Notebook ELG NTB8520B Dobrável 10 a 17,3 polegadas",
+          "asinReferencia": "B0B91C4WCG",
+          "consulta": "Suporte para Notebook ELG NTB8520B Dobrável 10 a 17,3 especificações",
+          "dominios": [
+            "elg.com.br"
+          ],
+          "fontes": [
+            "https://wew.elg.com.br/storage/catalogo/Catalogo-2023.pdf#page=17",
+            "https://elg.com.br/categoria_produtos/suportes/notebooks/portatil/",
+            "https://elg.com.br/download/suporte-portatil-para-notebooks-ntb8520b/"
+          ],
+          "termos_encontrados": [
+            "NTB8520B"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 43,
+          "nome": "Headset Gamer sem fio Logitech G435 LIGHTSPEED e Bluetooth",
+          "asinReferencia": "B08R8DQDRK",
+          "consulta": "Headset Gamer sem fio Logitech G435 LIGHTSPEED e Bluetooth especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g435-wireless-bluetooth-gaming-headset",
+            "https://www.logitechg.com/en-us/shop/p/g435-wireless-bluetooth-gaming-headset",
+            "https://www.logitechg.com/en-eu/shop/p/g435-wireless-bluetooth-gaming-headset"
+          ],
+          "termos_encontrados": [
+            "G435"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 41,
+          "nome": "Lâmpada Inteligente Wi‑Fi TP-Link Tapo L530E Multicolorida",
+          "asinReferencia": "B08GDC99PX",
+          "consulta": "Lâmpada Inteligente Wi‑Fi TP-Link Tapo L530E Multicolorida especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tapo.com/br/product/tapo-l530e-smart-light-bulb",
+            "https://tapo.com/br/product/tapo-l530e-smart-light-bulb/specs",
+            "https://www.tp-link.com/pt/home-networking/smart-bulb/tapo-l530e/"
+          ],
+          "termos_encontrados": [
+            "L530E"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 40,
+          "nome": "Smart Plug Wi-Fi Positivo Casa Inteligente 10A",
+          "asinReferencia": "B07S14JHF2",
+          "consulta": "Smart Plug Wi-Fi Positivo Casa Inteligente 10A especificações",
+          "dominios": [
+            "meupositivo.com.br"
+          ],
+          "fontes": [
+            "https://loja.meupositivo.com.br/smart-plug-wi-fi-11139711/p",
+            "https://loja.meupositivo.com.br/smart-plug-cfh-wifi-positivo-casa-inteligente-10a-1000w-100-240v-controle-remoto-plug-padrao-brasil-11160363/p",
+            "https://loja.meupositivo.com.br/kit-2-smart-interruptor-wi-fi-positivo-casa-inteligente-3-modulos-touch-2000w-10a-google-assistente-e-alexa-627/p"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 39,
+          "nome": "Filtro de Linha iCLAMPER Energia 5 LCF 5 Tomadas 10A",
+          "asinReferencia": "B0D8V3QLDD",
+          "consulta": "Filtro de Linha iCLAMPER Energia 5 LCF 5 Tomadas especificações",
+          "dominios": [
+            "clamper.com.br"
+          ],
+          "fontes": [
+            "https://clamper.com.br/produtos/energia-5/",
+            "https://clamper.com.br/wp-content/uploads/2024/06/FT-iCLAMPER-Energia-5-LCF.pdf#page=1",
+            "https://teste.clamper.com.br/wp-content/uploads/2022/12/iCLAMPER_Energia_5.pdf#page=1"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 38,
+          "nome": "Xiaomi Redmi Watch 5 Active",
+          "asinReferencia": "B0DFZPR9Z4",
+          "consulta": "Xiaomi Redmi Watch 5 Active especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/br/product/redmi-watch-5-active/specs/",
+            "https://www.mi.com/br/product/redmi-watch-5-active/",
+            "https://www.mi.com/global/product/redmi-watch-5-active/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 37,
+          "nome": "Mouse Gamer Logitech G203 LIGHTSYNC RGB 8000 DPI",
+          "asinReferencia": "B087CT8PWY",
+          "consulta": "Mouse Gamer Logitech G203 LIGHTSYNC RGB 8000 DPI especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g203-lightsync-rgb-gaming-mouse.910-005790",
+            "https://www-gaming.logitech.com/pt-br/shop/p/g203-lightsync-rgb-gaming-mouse.910-005852",
+            "https://www.logitech.com/assets/66171/3/g102--g203-lightsync-web-qsg.pdf#page=5"
+          ],
+          "termos_encontrados": [
+            "G203"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 36,
+          "nome": "Lâmpada Inteligente Intelbras EWS 410 Wi-Fi RGB 10W",
+          "asinReferencia": "B08MT7D1F2",
+          "consulta": "Lâmpada Inteligente Intelbras EWS 410 Wi-Fi RGB 10W especificações",
+          "dominios": [
+            "intelbras.com",
+            "intelbras.com.br"
+          ],
+          "fontes": [
+            "https://backend.intelbras.com/sites/default/files/2026-01/Manual_completo_EWS_410_01-26_site.pdf#page=4",
+            "https://backend.intelbras.com/sites/default/files/2023-11/Manual_completo_EWS_410_01-23_site%20%281%29.pdf#page=4",
+            "https://www.intelbras.com/pt-br/lampada-led-smart-wi-fi-ews-410-elw-1001"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        }
+      ]
+    },
+    {
+      "lote": "T21",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 35,
+          "nome": "Repetidor Wi-Fi TP-Link TL-WA850RE 300 Mbps",
+          "asinReferencia": "B00A0VCJPI",
+          "consulta": "Repetidor Wi-Fi TP-Link TL-WA850RE 300 Mbps especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/range-extender/tl-wa850re/",
+            "https://www.tp-link.com/br/home-networking/range-extender/tl-wa850re/?app=decoFor",
+            "https://static.tp-link.com/resources/document/TL-WA850RE_V1_Datasheet_EU.pdf#page=2"
+          ],
+          "termos_encontrados": [
+            "TL-WA850RE"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 33,
+          "nome": "Fone com fio JBL Tune 110",
+          "asinReferencia": "B06VWPCYFD",
+          "consulta": "Fone com fio JBL Tune 110 especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/JBLT110WHT.html",
+            "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw511ddc07/pdfs/JBL_Tune110_%20Spec_Sheet_English.pdf#page=2",
+            "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw36e5281c/pdfs/JBL_Tune110_%20Spec_Sheet_English.pdf#page=2"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 32,
+          "nome": "Adaptador Bluetooth TP-Link UB500 Nano USB 5.3",
+          "asinReferencia": "B098K3H92Z",
+          "consulta": "Adaptador Bluetooth TP-Link UB500 Nano USB 5.3 especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/adapter/ub500/",
+            "https://static.tp-link.com/upload/product-overview/2025/202509/20250929/UB500%28UN%29_3.0%20Datasheet.pdf#page=3",
+            "https://static.tp-link.com/upload/product-overview/2024/202403/20240328/UB500_2.0%20Datasheet.pdf#page=3"
+          ],
+          "termos_encontrados": [
+            "UB500"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 31,
+          "nome": "Webcam Logitech C270 HD 720p",
+          "asinReferencia": "B003PAOAWG",
+          "consulta": "Webcam Logitech C270 HD 720p especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/c270-hd-webcam.960-001063",
+            "https://www.logitech.com/pt-br/shop/p/c270-hd-webcam",
+            "https://www.logitech.com/en-us/shop/p/c270-hd-webcam"
+          ],
+          "termos_encontrados": [
+            "C270",
+            "720p"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 30,
+          "nome": "Headset com fio Logitech H390 USB-A",
+          "asinReferencia": "B000UXZQ42",
+          "consulta": "Headset com fio Logitech H390 USB-A especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/h390-usb-headset.981-000014",
+            "https://www.logitech.com/pt-br/shop/p/h390-usb-headset.981-001280",
+            "https://www.logitech.com/assets/70305/h390_web_qsg_amr.pdf#page=12"
+          ],
+          "termos_encontrados": [
+            "H390"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 29,
+          "nome": "Câmera de Segurança Wi-Fi TP-Link Tapo C200 Full HD 360°",
+          "asinReferencia": "B07XLML2YS",
+          "consulta": "Câmera de Segurança Wi-Fi TP-Link Tapo C200 Full HD especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c200/v2/",
+            "https://www.tapo.com/br/product/tapo-c200-security-camera/v2/specs",
+            "https://tapo.com/br/product/tapo-c200-security-camera"
+          ],
+          "termos_encontrados": [
+            "C200"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 28,
+          "nome": "Mouse sem fio Logitech M280",
+          "asinReferencia": "B00UC1R80C",
+          "consulta": "Mouse sem fio Logitech M280 especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/m280-wireless-mouse",
+            "https://www.logitech.com/pt-br/shop/p/m280-wireless-mouse.910-004284",
+            "https://www.logitech.com/assets/52347/logitech-wireless-mouse-m280.pdf#page=25"
+          ],
+          "termos_encontrados": [
+            "M280"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 27,
+          "nome": "Combo Teclado e Mouse sem fio Logitech MK270 ABNT2",
+          "asinReferencia": "B074WL3VZF",
+          "consulta": "Combo Teclado e Mouse sem fio Logitech MK270 ABNT2 especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/content/dam/logitech/pt/business/pdf/mk270-wireless-combo-data-sheet.pdf#page=1",
+            "https://www.logitech.com/pt-br/shop/p/mk270-wireless-keyboard-mouse.920-004433",
+            "https://www.logitech.com/pt-br/shop/p/mk270-wireless-keyboard-mouse"
+          ],
+          "termos_encontrados": [
+            "MK270",
+            "ABNT2"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 26,
+          "nome": "Carregador UGREEN Nexode 65W GaN 3 Portas",
+          "asinReferencia": "B091BRJSRN",
+          "consulta": "Carregador UGREEN Nexode 65W GaN 3 Portas especificações",
+          "dominios": [
+            "ugreen.com"
+          ],
+          "fontes": [
+            "https://eu.ugreen.com/pt/products/carregador-de-parede-ugreen-nexode-65w-usb-c-com-3-portas",
+            "https://eu.ugreen.com/en-pt/products/ugreen-nexode-65w-usb-c-gan-charger-3-ports-wall-charger-1m-60w-usb-c-cable",
+            "https://eu.ugreen.com/pt/products/carregador-de-parede-ugreen-nexode-gan-usb-c-de-65-w-com-3-portas-e-cabo-usb-c-de-1-m-e-60-w"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 25,
+          "nome": "Cabo UGREEN USB-C para USB-C 100W",
+          "asinReferencia": "B07V5MKXJ1",
+          "consulta": "Cabo UGREEN USB-C para USB-C 100W especificações",
+          "dominios": [
+            "ugreen.com"
+          ],
+          "fontes": [
+            "https://eu.ugreen.com/pt/products/cabo-usb-c-ugreen-100w",
+            "https://eu.ugreen.com/pt/products/cabo-usb-c-ugreen-uno-100w",
+            "https://eu.ugreen.com/pt/products/cabo-usb-c-ugreen-uno-100w?variant=49597393338716"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 24,
+          "nome": "Pen Drive Kingston DataTraveler Exodia M 64GB USB 3.2",
+          "asinReferencia": "B0B1JNDZ5J",
+          "consulta": "Pen Drive Kingston DataTraveler Exodia M 64GB USB 3.2 especificações",
+          "dominios": [
+            "kingston.com"
+          ],
+          "fontes": [
+            "https://www.kingston.com/br/usb-flash-drives/datatraveler-exodia-m-moving-usb-3-2-usb-flash-drive?capacity=64gb&packaging=single",
+            "https://www.kingston.com/datasheets/DTXM_br.pdf#page=1",
+            "https://www.kingston.com/datasheets/dtxm_en.pdf?_=v1#page=1"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 23,
+          "nome": "Hub USB-C UGREEN 4 Portas USB 3.0",
+          "asinReferencia": "B07PY87TBD",
+          "consulta": "Hub USB-C UGREEN 4 Portas USB 3.0 especificações",
+          "dominios": [
+            "ugreen.com"
+          ],
+          "fontes": [
+            "https://eu.ugreen.com/pt/products/hub-usb-c-4-em-1-ugreen?variant=54084697981276",
+            "https://eu.ugreen.com/en-pt/products/ugreen-4-in-1-usb-c-hub",
+            "https://eu.ugreen.com/en-pt/products/ugreen-4-in-1-usb-c-hub?variant=54084697981276"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 22,
+          "nome": "Teclado com fio Logitech K120 USB ABNT2",
+          "asinReferencia": "B074WL3ZHZ",
+          "consulta": "Teclado com fio Logitech K120 USB ABNT2 especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/k120-usb-standard-computer.920-004423",
+            "https://www.logitech.com/pt-br/shop/p/k120-usb-standard-computer",
+            "https://www.logitech.com/en-us/shop/p/k120-usb-standard-computer"
+          ],
+          "termos_encontrados": [
+            "K120",
+            "ABNT2"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 21,
+          "nome": "Mouse sem fio Logitech M170 — Vermelho",
+          "asinReferencia": "B076JPBFVN",
+          "consulta": "Mouse sem fio Logitech M170 — Vermelho especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/en-us/shop/p/m170-wireless-mouse.910-004941",
+            "https://www.logitech.com/pt-br/shop/p/m170-wireless-mouse.910-006866",
+            "https://www.logitech.com/pt-br/shop/p/m170-wireless-mouse.910-006864"
+          ],
+          "termos_encontrados": [
+            "M170"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 20,
+          "nome": "Kit 2 Lâmpadas Inteligentes Wi-Fi TP-Link Tapo L530E",
+          "asinReferencia": "B0F198Q1HR",
+          "consulta": "Kit 2 Lâmpadas Inteligentes Wi-Fi TP-Link Tapo L530E especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/smart-bulb/tapo-l530e/",
+            "https://www.tp-link.com/pt/home-networking/smart-bulb/tapo-l530e/",
+            "https://static.tp-link.com/upload/product-overview/2023/202305/20230525/Tapo%20L530E%28BR%29_V1.0_Datasheet.pdf#page=5"
+          ],
+          "termos_encontrados": [
+            "L530E"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 19,
+          "nome": "Fone de Ouvido Bluetooth JBL Wave Flex 2",
+          "asinReferencia": "B0DHL6RJ7H",
+          "consulta": "Fone de Ouvido Bluetooth JBL Wave Flex 2 especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/WAVE-FLEX-2.html",
+            "https://www.jbl.com.br/JBLWFLEX2BLK-Z.html",
+            "https://www.jbl.com.br/JBLWFLEX2BLK.html?cgid=undefined"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 17,
+          "nome": "Amazon Echo Dot 5ª Geração com Alexa",
+          "asinReferencia": "B09B8VGCR8",
+          "consulta": "Amazon Echo Dot 5ª Geração com Alexa especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [
+            "https://music.amazon.com.br/podcasts/2bfaa107-c374-43a0-ad8e-d63baef6b551/episodes/6df4a36f-39d2-4d19-a470-a7109ed1837b/eod-tech-dive-wed-oct-28-%E2%80%94-apple-finally-puts-a-touchscreen-on-the-macbook-pro-and-amazon%27s-new-echo-lineup-gets-pricier",
+            "https://sellercentral.amazon.com.br/help/hub/reference/external/GBSC6MHT3WMNFK7U?mons_sel_locale=en_US"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 16,
+          "nome": "Tomada Inteligente Wi-Fi TP-Link Tapo P110",
+          "asinReferencia": "B0CPFT8QQK",
+          "consulta": "Tomada Inteligente Wi-Fi TP-Link Tapo P110 especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tapo.com/br/product/tapo-p110-smart-plug",
+            "https://www.tapo.com/br/product/tapo-p110-smart-plug/v1/1-pack/specs",
+            "https://www.tp-link.com/br/support/faq/3417/"
+          ],
+          "termos_encontrados": [
+            "P110"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 15,
+          "nome": "Fone de Ouvido Bluetooth JBL Tune 530BT",
+          "asinReferencia": "B0GM1LSHQF",
+          "consulta": "Fone de Ouvido Bluetooth JBL Tune 530BT especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/JBLT530BTBLK.html",
+            "https://www.jbl.com.br/T530BTBLUAMCSTM.html?iscstm_redesign=true",
+            "https://www.jbl.com.br/TUNE530BT.html?cgid=seminovos&dwvar_TUNE530BT_color=Black-Z-GLOBAL-Refurbished"
+          ],
+          "termos_encontrados": [
+            "530BT"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 14,
+          "nome": "Caixa de Som Bluetooth Soundcore Select 4 Go",
+          "asinReferencia": "B0DHFZW4CV",
+          "consulta": "Caixa de Som Bluetooth Soundcore Select 4 Go especificações",
+          "dominios": [
+            "soundcore.com"
+          ],
+          "fontes": [
+            "https://service.soundcore.com/article-description/Soundcore-Select-4-Go-FAQ?urlName=Soundcore-Select-4-Go-FAQ",
+            "https://www.soundcore.com/products/a31x1021?variant=45823219073214",
+            "https://www.soundcore.com/products/a31x1021?country=US&currency=USD&stkn=768594562a29&variant=45100042715326"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        }
+      ]
+    },
+    {
+      "lote": "T22",
+      "quantidade": 7,
+      "itens": [
+        {
+          "id": 11,
+          "nome": "Cartão de Memória SanDisk Ultra microSDXC 128 GB",
+          "asinReferencia": "B08HYFLMFJ",
+          "consulta": "Cartão de Memória SanDisk Ultra microSDXC 128 GB especificações",
+          "dominios": [
+            "sandisk.com"
+          ],
+          "fontes": [
+            "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/memory-cards/ultra-uhs-i-microsd/data-sheet-ultra-uhs-i-microsd.pdf#page=2",
+            "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/memory-cards/ultra-uhs-i-microsd/data-sheet-ultra-uhs-i-microsd-120mb.pdf#page=2",
+            "https://www.sandisk.com/pt-br/products/memory-cards/microsd-cards/sandisk-ultra-uhs-i-microsd?sku=SDSQUAB-128G-AN6MA"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 10,
+          "nome": "QCY T13 ANC",
+          "asinReferencia": "B0BWRBKMCK",
+          "consulta": "QCY T13 ANC especificações",
+          "dominios": [
+            "qcy.com"
+          ],
+          "fontes": [
+            "https://www.qcy.com/products/qcy-t13-anc",
+            "https://www.qcy.com/products/qcy-t13-anc?_fid=31d6dd047&_pos=3&_ss=c&variant=42963777257529",
+            "https://pt.qcy.com/products/qcy-t13-anc"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 9,
+          "nome": "Xiaomi Smart Band 9 Active",
+          "asinReferencia": "B0CW3DGP12",
+          "consulta": "Xiaomi Smart Band 9 Active especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/br/product/xiaomi-smart-band-9-active/specs/",
+            "https://www.mi.com/global/product/xiaomi-smart-band-9-active/specs/",
+            "https://www.mi.com/br/product/xiaomi-smart-band-9-active/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 7,
+          "nome": "Apple iPhone 18 Pro Max 1 TB ",
+          "asinReferencia": "B0HJ9ZMJD6",
+          "consulta": "Apple iPhone 18 Pro Max 1 TB  especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://www.apple.com/br/iphone-18-pro/specs/",
+            "https://support.apple.com/es-us/148591",
+            "https://www.apple.com/iphone-18-pro/specs////"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 2,
+          "nome": "Apple iPhone 17 Pro Max 256 GB",
+          "asinReferencia": "B0FQHGM324",
+          "consulta": "Apple iPhone 17 Pro Max 256 GB especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://support.apple.com/pt-br/125091",
+            "https://support.apple.com/en-us/125091",
+            "https://support.apple.com/pt-pt/125091"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 4,
+          "nome": "Lenovo IdeaPad Slim 3 Ryzen 7 7735HS, 8GB RAM, SSD 512GB, 15,3\" FHD, Linux",
+          "asinReferencia": "B0G4FLWCYX",
+          "consulta": "Lenovo IdeaPad Slim 3 Ryzen 7 7735HS, 8GB RAM, especificações",
+          "dominios": [
+            "lenovo.com"
+          ],
+          "fontes": [
+            "https://psref.lenovo.com/Detail/IdeaPad/IdeaPad_Slim_3_15ARP10?M=83MM0004BO",
+            "https://psref.lenovo.com/Detail/IdeaPad_Slim_3_16ARP10?M=83K80024MX",
+            "https://psref.lenovo.com/Detail/IdeaPad_Slim_3_15ARP10?M=83K700H1MB"
+          ],
+          "termos_encontrados": [
+            "7735HS,"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 1,
+          "nome": "Samsung Galaxy S25 Ultra",
+          "asinReferencia": "B0DSYJCY45",
+          "consulta": "Samsung Galaxy S25 Ultra especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/smartphones/galaxy-s/galaxy-s25-ultra-titanium-jetblack-256gb-sm-s938bakjzto/",
+            "https://www.samsung.com/br/business/smartphones/galaxy-s/galaxy-s25-ultra-titanium-jetblack-1tb-sm-s938bakuzto/",
+            "https://www.samsung.com/pt/business/smartphones/galaxy-s/galaxy-s25-ultra-sm-s938bzdheub/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        }
+      ]
+    }
+  ]
+}
