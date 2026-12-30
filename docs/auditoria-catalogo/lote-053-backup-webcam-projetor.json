@@ -1,0 +1,24 @@
+{
+  "itens": [
+    {
+      "id": 616,
+      "nome": "Webcam EMEET C960 Full HD 1080p",
+      "fichaAnterior": "Marca: EMEET\nProduto: Webcam EMEET C960 Full HD 1080p\nTipo: Webcam\nRecursos anunciados: 1080p, USB, Microfone",
+      "fichaProposta": "Marca: EMEET\nProduto: Webcam EMEET C960 Full HD 1080p\nTipo: Webcam\nRecursos anunciados: 1080p, USB, Microfone\nModelo: C960 Full HD\nResolução de vídeo: 1080p a 30 fps\nCampo de visão diagonal: 90°\nFoco: Fixo\nDistância focal: 2,88 mm\nFormatos de vídeo: YUY2 e MJPEG\nMicrofones: 2 omnidirecionais\nConexão: USB 2.0 com conector USB-A",
+      "fontes": [
+        "https://emeet.com/pt-br/products/webcam-c960"
+      ]
+    },
+    {
+      "id": 614,
+      "nome": "Projetor Intelbras PFL5211 Full HD 5200 Lúmens",
+      "fichaAnterior": "Marca: Intelbras\nProduto: Projetor Intelbras PFL5211 Full HD 5200 Lúmens\nTipo: Projetor",
+      "fichaProposta": "Marca: Intelbras\nProduto: Projetor Intelbras PFL5211 Full HD 5200 Lúmens\nTipo: Projetor\nModelo: PFL 5211\nResolução: Full HD\nTamanho da projeção: 60 a 200 polegadas\nEspelhamento sem fio: Miracast em dispositivos Android e Windows compatíveis\nBluetooth: Conexão com caixas de som e fones de ouvido",
+      "fontes": [
+        "https://www.intelbras.com/pt-br/projetor-pfl-5211-pt"
+      ]
+    }
+  ],
+  "origem": "033",
+  "limites": "Sem inferência de ANSI e sem alcance único do microfone."
+}
