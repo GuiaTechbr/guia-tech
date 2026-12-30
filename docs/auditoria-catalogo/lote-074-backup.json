@@ -1,0 +1,50 @@
+{
+  "lote": "074",
+  "itens": [
+    {
+      "id": 43,
+      "nome": "Headset Gamer sem fio Logitech G435 LIGHTSPEED e Bluetooth",
+      "fichaAnterior": "Modelo: G435\nDrivers: 40 mm\nResposta de frequência: 20 Hz a 20 kHz\nImpedância: 45 ohms\nAlcance sem fio: até 10 m\nCarregamento: USB-C\nConexão LIGHTSPEED: receptor USB-A\nCompatibilidade LIGHTSPEED: PC, Mac, PS4 e PS5",
+      "fichaProposta": "Modelo: G435\nDrivers: 40 mm\nResposta de frequência: 20 Hz a 20 kHz\nImpedância: 45 ohms\nAlcance sem fio: até 10 m\nCarregamento: USB-C\nConexão LIGHTSPEED: receptor USB-A\nCompatibilidade LIGHTSPEED: PC, Mac, PS4 e PS5\nConectividade sem fio: LIGHTSPEED e Bluetooth de baixa latência\nMicrofones: Dois integrados com formação de feixe\nAutonomia: Até 18 horas por carga\nPeso: 165 g",
+      "fontes": [
+        "https://www.logitechg.com/pt-br/shop/p/g435-wireless-bluetooth-gaming-headset"
+      ]
+    },
+    {
+      "id": 57,
+      "nome": "Headset Gamer Logitech G335 com fio 3,5 mm",
+      "fichaAnterior": "Modelo: G335\nTipo: headset com fio\nConector: 3,5 mm\nDrivers: neodímio de 40 mm\nPeso: 240 g\nControle de volume: integrado",
+      "fichaProposta": "Modelo: G335\nTipo: headset com fio\nConector: 3,5 mm\nDrivers: neodímio de 40 mm\nPeso: 240 g\nControle de volume: integrado\nMicrofone: Silenciamento ao levantar a haste\nArco: Suspenso com faixa ajustável\nCompatibilidade: Equipamentos com entrada de áudio combinada de 3,5 mm",
+      "fontes": [
+        "https://www.logitechg.com/pt-br/shop/p/g335-gaming-headset"
+      ]
+    },
+    {
+      "id": 30,
+      "nome": "Headset com fio Logitech H390 USB-A",
+      "fichaAnterior": "Modelo: H390 USB-A\nCódigo: 981-000014\nDrivers: 30 mm\nResposta de frequência dos fones: 20 Hz a 20 kHz\nImpedância: 32 ohms\nMicrofone: haste ajustável, redução de ruído\nResposta de frequência do microfone: 100 Hz a 10 kHz\nComprimento do cabo: 1,9 m\nPeso: 197 g\nConexão: USB-A com fio",
+      "fichaProposta": "Modelo: H390 USB-A\nCódigo: 981-000014\nDrivers: 30 mm\nResposta de frequência dos fones: 20 Hz a 20 kHz\nImpedância: 32 ohms\nMicrofone: haste ajustável, redução de ruído\nResposta de frequência do microfone: 100 Hz a 10 kHz\nComprimento do cabo: 1,9 m\nPeso: 197 g\nConexão: USB-A com fio\nDimensões: 171 × 151 × 68 mm\nPadrão do microfone: Bidirecional\nSensibilidade do microfone: −17 dBV/Pa ± 4 dB",
+      "fontes": [
+        "https://support.logi.com/hc/en-ch/articles/360024878073-Specifications-USB-Headset-H390"
+      ]
+    }
+  ],
+  "grupos": [
+    [
+      43,
+      57,
+      30
+    ]
+  ],
+  "notas": "Headsets Logitech. H390 na variante USB-A. Diferenciar conexão sem fio e porta de carregamento no G435.",
+  "asins": {
+    "30": "B000UXZQ42",
+    "43": "B08R8DQDRK",
+    "57": "B08KKBSDTY"
+  },
+  "pendencias": {
+    "30": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos.",
+    "43": "Dados de recursos do modelo brasileiro. Não extrapolar conteúdo do kit nem versão Bluetooth.",
+    "57": "Dados de recursos do modelo brasileiro. Não extrapolar conteúdo do kit nem versão Bluetooth."
+  }
+}
