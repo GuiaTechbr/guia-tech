@@ -1,0 +1,116 @@
+{
+  "lote": "060",
+  "itens": [
+    {
+      "id": 515,
+      "nome": "Interruptor Smart Wi-Fi Touch Compatível com Alexa Com 4 Teclas EWS 1004 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EWS 1004\nCaracterísticas anunciadas: Wi-Fi, Alexa, Touch",
+      "fichaProposta": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EWS 1004\nCaracterísticas anunciadas: Wi-Fi, Alexa, Touch\nTeclas touch: 4\nInstalação: Caixa de passagem 4 × 4 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A no total (FP = 1)\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 4.2",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-01/EWS%201004%20-%20Datasheet.pdf"
+      ]
+    },
+    {
+      "id": 510,
+      "nome": "Interruptor Inteligente Touch WI-FI 2 Teclas EIW 1002 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1002\nCaracterísticas anunciadas: Wi-Fi, Touch",
+      "fichaProposta": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1002\nCaracterísticas anunciadas: Wi-Fi, Touch\nTeclas touch: 2\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-04/EIW%201002%20-%20Datasheet%2008.10.pdf"
+      ]
+    },
+    {
+      "id": 503,
+      "nome": "Interruptor Inteligente Touch WI-FI 1 Tecla EIW 1001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1001\nCaracterísticas anunciadas: Wi-Fi, Touch",
+      "fichaProposta": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1001\nCaracterísticas anunciadas: Wi-Fi, Touch\nTeclas touch: 1\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-03/EIW%201001%20-%20Datasheet%2008.10.pdf"
+      ]
+    },
+    {
+      "id": 498,
+      "nome": "Interruptor Inteligente Touch WI-FI 3 Teclas EIW 1003 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1003\nCaracterísticas anunciadas: Wi-Fi, Touch",
+      "fichaProposta": "Marca: Intelbras\nTipo: Interruptor inteligente\nModelo: EIW 1003\nCaracterísticas anunciadas: Wi-Fi, Touch\nTeclas touch: 3\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-04/EIW%201003%20-%20Datasheet%2008.10.pdf"
+      ]
+    },
+    {
+      "id": 509,
+      "nome": "Tomada Inteligente com 1 Interruptor Wi-Fi ETW 1011 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1011\nCaracterísticas anunciadas: Wi-Fi",
+      "fichaProposta": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1011\nCaracterísticas anunciadas: Wi-Fi\nTeclas touch: 1\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A no conjunto da tomada e do interruptor\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-04/ETW%201011%20-%20Datasheet%2008.10.pdf"
+      ]
+    },
+    {
+      "id": 507,
+      "nome": "Tomada Inteligente com Interruptor Wi-Fi ETW 1021 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1021\nCaracterísticas anunciadas: Wi-Fi",
+      "fichaProposta": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 1021\nCaracterísticas anunciadas: Wi-Fi\nTeclas touch: 2\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A no conjunto da tomada e do interruptor\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-04/ETW%201021%20-%20Datasheet%2008.10.pdf"
+      ]
+    },
+    {
+      "id": 504,
+      "nome": "Tomada Inteligente Wi-Fi 10A ETW 3001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 3001\nCaracterísticas anunciadas: Wi-Fi, 10A",
+      "fichaProposta": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETW 3001\nCaracterísticas anunciadas: Wi-Fi, 10A\nInstalação: Conector para tomada NBR 14136 em ambiente interno seco\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A\nPotência máxima: 1.270 W em 127 V ou 2.200 W em 220 V (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 5.1\nAplicativo: Mibo Smart",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-10/Manual_Site_ETW_3001-01.26.pdf"
+      ]
+    },
+    {
+      "id": 497,
+      "nome": "Tomada com Interruptor Inteligente Wi-Fi ETS 2001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETS 2001\nCaracterísticas anunciadas: Wi-Fi",
+      "fichaProposta": "Marca: Intelbras\nTipo: Tomada inteligente\nModelo: ETS 2001\nCaracterísticas anunciadas: Wi-Fi\nTeclas touch: 1\nInstalação: Caixa de passagem 4 × 2 polegadas, com fio neutro\nAlimentação: 100 a 240 V CA, 50/60 Hz\nCorrente máxima: 10 A no conjunto da tomada e do interruptor (FP = 1)\nPotência máxima: 1.100 W em 110 V ou 2.200 W em 220 V no total (FP = 1)\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nBluetooth: 4.2\nAplicativo: Izy Smart ou Mibo Smart",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-01/Manual_ETS_2001_01-26_site.pdf"
+      ]
+    }
+  ],
+  "asins": {
+    "497": "B0DHZ7CCKD",
+    "498": "B0GPRP4456",
+    "503": "B0GPH99RKN",
+    "504": "B0H6R3GBVW",
+    "507": "B0GPZ88T6S",
+    "509": "B0GQ1B6YJV",
+    "510": "B0GPHGND4Q",
+    "515": "B0BYFZ34MV"
+  },
+  "grupos": [
+    [
+      515,
+      510
+    ],
+    [
+      503,
+      498
+    ],
+    [
+      509,
+      507
+    ],
+    [
+      504,
+      497
+    ]
+  ],
+  "notas": "Especificações elétricas conforme ficha ou manual oficial de cada modelo. FP significa fator de potência. Limites combinados de tomada e interruptor, sem inferir capacidade por saída. Medidas da ETS 2001 omitidas por divergência.",
+  "pendencias": {
+    "497": "Altura em conflito entre manual de 2026 (118 mm) e ficha indexada de 2024 (120 mm). Confirmar revisão física e assistentes antes de aplicar. Não extrapolar potência para 127 V.",
+    "498": "Confirmar cor e código do item no anúncio. A proposta usa somente dados comuns às cores documentadas.",
+    "503": "Confirmar cor e código do item no anúncio. A proposta usa somente dados comuns às cores documentadas.",
+    "504": "Confirmar a versão de encaixe. Sem indicação de medição de consumo na seção técnica.",
+    "507": "Confirmar cor e código do item no anúncio. A proposta usa somente dados comuns às cores documentadas.",
+    "509": "Confirmar cor e código do item no anúncio. A proposta usa somente dados comuns às cores documentadas.",
+    "510": "Confirmar cor e código do item no anúncio. A proposta usa somente dados comuns às cores documentadas.",
+    "515": "Confirmar cor e código do item no anúncio. A proposta usa somente dados comuns às cores documentadas."
+  }
+}
