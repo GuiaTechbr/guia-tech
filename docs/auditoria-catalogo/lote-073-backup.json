@@ -1,0 +1,90 @@
+{
+  "lote": "073",
+  "itens": [
+    {
+      "id": 958,
+      "nome": "Teclado Ergonômico Logitech Wave Keys Sem Fio Layout US",
+      "fichaAnterior": "Subcategoria: Teclados e mouses\nModelo: Wave Keys\nConexão: Bluetooth ou Logi Bolt\nLayout: US\nApoio de mãos: Acolchoado",
+      "fichaProposta": "Subcategoria: Teclados e mouses\nModelo: Wave Keys\nConexão: Bluetooth ou Logi Bolt\nLayout: US\nApoio de mãos: Acolchoado\nAlimentação: 2 pilhas AAA\nAutonomia: Até 36 meses\nCurso das teclas: 2,5 mm\nDimensões: 375,9 × 218,9 × 30,5 mm\nPeso com pilhas: 750 g",
+      "fontes": [
+        "https://support.logi.com/hc/en-za/articles/17176652037783-Specification-Wave-Keys"
+      ]
+    },
+    {
+      "id": 957,
+      "nome": "Teclado Logitech K250 Bluetooth ABNT2",
+      "fichaAnterior": "Subcategoria: Teclados e mouses\nModelo: K250\nConexão: Bluetooth\nLayout: ABNT2\nTeclado numérico: Sim",
+      "fichaProposta": "Subcategoria: Teclados e mouses\nModelo: K250\nConexão: Bluetooth\nLayout: ABNT2\nTeclado numérico: Sim\nAlimentação: 2 pilhas AAA\nAutonomia: Até 12 meses\nAlcance sem fio: Até 10 m\nCurso das teclas: 2,5 mm\nDimensões: 369,9 × 136,9 × 22,8 mm\nPeso com pilhas: 380 g",
+      "fontes": [
+        "https://support.logi.com/hc/en-us/articles/30221100986775-Specification-K250"
+      ]
+    },
+    {
+      "id": 956,
+      "nome": "Teclado Logitech MX Keys S Sem Fio Recarregável",
+      "fichaAnterior": "Subcategoria: Teclados e mouses\nModelo: MX Keys S\nConectividade: Bluetooth e receptor Logi Bolt\nDispositivos simultâneos: Até 3\nIluminação: Retroiluminado",
+      "fichaProposta": "Subcategoria: Teclados e mouses\nModelo: MX Keys S\nConectividade: Bluetooth e receptor Logi Bolt\nDispositivos simultâneos: Até 3\nIluminação: Retroiluminado\nBateria: Recarregável de 1.500 mAh\nAutonomia sem iluminação: Até 5 meses\nAlcance sem fio: Até 10 m\nCurso das teclas: 1,8 mm\nDimensões: 430,2 × 131,63 × 20,5 mm\nPeso: 810 g",
+      "fontes": [
+        "https://support.logi.com/hc/en-za/articles/13750828873623-Specification-MX-Keys-S"
+      ]
+    },
+    {
+      "id": 54,
+      "nome": "Teclado Bluetooth Logitech Pebble Keys 2 K380s Layout US",
+      "fichaAnterior": "Modelo: Pebble Keys 2 K380s\nLayout: US\nConectividade: Bluetooth\nDispositivos pareados: até 3\nCompatibilidade: Windows, macOS, iPadOS, iOS e Android",
+      "fichaProposta": "Modelo: Pebble Keys 2 K380s\nLayout: US\nConectividade: Bluetooth\nDispositivos pareados: até 3\nCompatibilidade: Windows, macOS, iPadOS, iOS e Android\nAlimentação: 2 pilhas AAA\nCurso das teclas: 1,5 ± 0,3 mm\nDimensões: 279,5 × 124,2 × 16,4 mm\nPeso sem pilhas: 395 g",
+      "fontes": [
+        "https://support.logi.com/hc/en-001/articles/16170852473751-Specification-Pebble-Keys-2-K380s"
+      ]
+    },
+    {
+      "id": 955,
+      "nome": "Combo Teclado e Mouse Logitech MK250 Bluetooth ABNT2",
+      "fichaAnterior": "Subcategoria: Teclados e mouses\nModelo: MK250\nConectividade: Bluetooth\nLayout: ABNT2\nTipo de teclado: Membrana",
+      "fichaProposta": "Subcategoria: Teclados e mouses\nModelo: MK250\nConectividade: Bluetooth\nLayout: ABNT2\nTipo de teclado: Membrana\nAlimentação do teclado: 2 pilhas AAA\nAlimentação do mouse: 1 pilha AA\nAutonomia: Até 12 meses em cada dispositivo\nAlcance sem fio: Até 10 m\nCurso das teclas: 2,5 mm\nPeso do teclado com pilhas: 380 g\nPeso do mouse com pilha: 76 g",
+      "fontes": [
+        "https://support.logi.com/hc/en-us/articles/31338652792599-Specification-MK250"
+      ]
+    },
+    {
+      "id": 174,
+      "nome": "Combo Teclado e Mouse Logitech MK235 Sem Fio ABNT2",
+      "fichaAnterior": "Modelo: MK235\nConteúdo: teclado e mouse\nLayout do teclado: ABNT2\nConexão: sem fio por receptor USB\nAlcance informado: até 10 m\nAutonomia do teclado: até 36 meses\nAutonomia do mouse: até 12 meses\nCor da oferta: cinza-escuro",
+      "fichaProposta": "Modelo: MK235\nConteúdo: teclado e mouse\nLayout do teclado: ABNT2\nConexão: sem fio por receptor USB\nAlcance informado: até 10 m\nAutonomia do teclado: até 36 meses\nAutonomia do mouse: até 12 meses\nCor da oferta: cinza-escuro\nFrequência: 2,4 GHz\nAlimentação do teclado: 2 pilhas AAA\nAlimentação do mouse: 1 pilha AA\nDimensões do teclado: 435,5 × 137,5 × 20,5 mm\nDimensões do mouse: 97,7 × 61,5 × 35,2 mm",
+      "fontes": [
+        "https://support.logi.com/hc/en-sg/articles/360023461833-MK235-Technical-Specifications"
+      ]
+    }
+  ],
+  "grupos": [
+    [
+      958,
+      957
+    ],
+    [
+      956,
+      54
+    ],
+    [
+      955,
+      174
+    ]
+  ],
+  "notas": "Teclados e combos Logitech. Layout conforme a oferta, sem extrapolar quantidade de teclas. Evitado valor atípico de alcance do Wave Keys e autonomia divergente do K380s.",
+  "asins": {
+    "54": "B0CJ3P5RX9",
+    "174": "B07643MPGS",
+    "955": "B0FLFWP47Z",
+    "956": "B0C6K19YBH",
+    "957": "B0FJ32RXFV",
+    "958": "B0CHB9PD4M"
+  },
+  "pendencias": {
+    "54": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos.",
+    "174": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos.",
+    "955": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos.",
+    "956": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos.",
+    "957": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos.",
+    "958": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos."
+  }
+}
