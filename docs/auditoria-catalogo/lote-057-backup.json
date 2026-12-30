@@ -1,0 +1,242 @@
+{
+  "lote": "057",
+  "itens": [
+    {
+      "id": 529,
+      "nome": "Câmera Inteligente Full HD Compatível com Alexa IM3C com MicroSD 32GB Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IM3C\nCaracterísticas anunciadas: Full HD, Alexa, MicroSD, 32GB",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM3 C\nCaracterísticas anunciadas: Full HD, Alexa, MicroSD, 32GB\nInstalação: Interna\nResolução: Full HD (1080p), 2 MP\nLente: 2,8 mm\nÂngulo de visão: 112° na horizontal, 58° na vertical e 131° na diagonal\nAlcance infravermelho: Até 10 m\nWi-Fi: 2,4 GHz (802.11 b/g/n)",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-11/Datasheet%20-%20iM3%20e%20iM3%20C%20-%20C%C3%A2mera%20Inteligente%20Interna%20Wi-Fi%20Full%20HD_2.pdf"
+      ]
+    },
+    {
+      "id": 513,
+      "nome": "Câmera Inteligente Interna iM3 C Intelbras, WiFi, Full HD, Compatível com Alexa e OK Google, Visão Noturna",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM3\nCaracterísticas anunciadas: Full HD, Alexa, Google",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM3 C\nCaracterísticas anunciadas: Full HD, Alexa, Google\nInstalação: Interna\nResolução: Full HD (1080p), 2 MP\nLente: 2,8 mm\nÂngulo de visão: 131° na diagonal\nAlcance infravermelho: Até 10 m\nWi-Fi: 2,4 GHz (802.11 b/g/n)",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-11/Datasheet%20-%20iM3%20e%20iM3%20C%20-%20C%C3%A2mera%20Inteligente%20Interna%20Wi-Fi%20Full%20HD_0.pdf"
+      ]
+    },
+    {
+      "id": 495,
+      "nome": "Câmera de Segurança Interna Wi-FI FULL HD IMX C - Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IMX C\nCaracterísticas anunciadas: Wi-Fi, Full HD",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iMX C\nCaracterísticas anunciadas: Wi-Fi, Full HD\nInstalação: Interna\nResolução: Full HD (1920 × 1080), 2 MP\nLente: 2,8 mm\nÂngulo de visão: 131° na diagonal, 112° na horizontal e 58° na vertical\nAlcance infravermelho: Até 10 m\nWi-Fi: 2,4 GHz (802.11 b/g/n)",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-11/Datasheet_iMX_C_-_C%C3%A2mera_Inteligente_Interna_Wi-Fi_Full_HD%5B1%5D_2.pdf"
+      ]
+    },
+    {
+      "id": 528,
+      "nome": "Câmera Inteligente iM5 SC com cartão MicroSD 32GB Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM5\nCaracterísticas anunciadas: MicroSD, 32GB",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM5 SC\nCaracterísticas anunciadas: MicroSD, 32GB\nInstalação: Interna e externa\nResolução: Full HD (1080p), 2 MP\nLente: 2,8 mm\nÂngulo de visão: 106° na horizontal, 56° na vertical e 125° na diagonal\nProteção: IP67\nAlcance infravermelho: Até 30 m\nWi-Fi: 2,4 GHz (802.11 b/g/n)",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-11/Datasheet%20-%20iM5%20S%20e%20iM5%20SC%20-%20C%C3%A2mera%20externa%20inteligente%20Wi-Fi%20Full%20HD.pdf"
+      ]
+    },
+    {
+      "id": 506,
+      "nome": "Câmera Inteligente Full HD iM5 SC Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM5\nCaracterísticas anunciadas: Full HD",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM5 SC\nCaracterísticas anunciadas: Full HD\nInstalação: Interna e externa\nResolução: Full HD (1080p), 2 MP\nLente: 2,8 mm\nÂngulo de visão: 125° na diagonal\nProteção: IP67\nAlcance infravermelho: Até 30 m\nWi-Fi: 2,4 GHz (802.11 b/g/n)",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-11/Datasheet%20-%20iM5%20S%20e%20iM5%20SC%20-%20C%C3%A2mera%20externa%20inteligente%20Wi-Fi%20Full%20HD_0.pdf"
+      ]
+    },
+    {
+      "id": 517,
+      "nome": "Câmera Inteligente Visão 360° Intelbras IME 360 3MP",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IME 360 3\nCaracterísticas anunciadas: 3MP, 360°",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iME 360 3MP\nCaracterísticas anunciadas: 3MP, 360°\nInstalação: Interna\nResolução: 3 MP (1296p)\nLente: 4,1 mm\nÂngulo de visão: 81,8° na horizontal, 43,2° na vertical e 100,4° na diagonal\nAlcance infravermelho: Até 10 m\nWi-Fi: 2,4 GHz (802.11 b/g/n/ax)",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2025-09/Datasheet%20-%20iME%20360%203MP%20-%20C%C3%A2mera%20Interna%20Inteligente%20Wi-Fi%203MP%20360%C2%B0.pdf"
+      ]
+    },
+    {
+      "id": 511,
+      "nome": "Câmera Inteligente 3MP IM4 Dual Full Color Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IM4\nCaracterísticas anunciadas: 3MP",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM4 Dual\nCaracterísticas anunciadas: 3MP\nInstalação: Interna\nResolução: 3 MP em cada uma das duas câmeras\nVisão noturna: Full Color\nRastreamento automático: Sim\nÁudio: Bidirecional\nWi-Fi: Wi-Fi 6",
+      "fontes": [
+        "https://www.intelbras.com/pt-br/camera-interna-inteligente-wi-fi-360deg-im4-dual"
+      ]
+    },
+    {
+      "id": 505,
+      "nome": "Câmera de Segurança Inteligente IM7 + 3MP Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: IM7\nCaracterísticas anunciadas: 3MP",
+      "fichaProposta": "Marca: Intelbras\nTipo: Câmera de segurança\nModelo: iM7+ 3MP\nCaracterísticas anunciadas: 3MP\nInstalação: Interna e externa\nResolução: 3 MP (1296p)\nLente: 3,6 mm\nÂngulo de visão: 121° na diagonal\nProteção: IP66\nAlcance infravermelho: Até 30 m\nWi-Fi: 2,4 GHz (802.11 b/g/n)",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-11/Datasheet%20-%20iM7%2B%203MP%20-%20C%C3%A2mera%20externa%20inteligente%203MP%20Wi-Fi%20Full%20Color.pdf"
+      ]
+    },
+    {
+      "id": 518,
+      "nome": "Fechadura Inteligente de Embutir com Maçaneta MFR 7000V Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 7000V",
+      "fichaProposta": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 7000 V\nInstalação: Embutir com maçaneta\nPortas compatíveis: Pivotantes e de giro\nEspessura da porta: 30 a 60 mm\nAutenticação: Senha, biometria, tag, chave e aplicativo com hub\nBiometrias: Até 100 digitais\nAplicativo: Mibo, requer hub MCA vendido separadamente\nTravamento automático: Sim\nAlimentação: 4 pilhas alcalinas AA (6 V CC)",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-03/Data%20Sheet%20-%20MFR%207000%20V_0.pdf"
+      ]
+    },
+    {
+      "id": 502,
+      "nome": "Fechadura Inteligente de Embutir MFR 3000 V Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 3000",
+      "fichaProposta": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 3000 V\nInstalação: Embutir com maçaneta\nPortas compatíveis: Pivotantes e de giro\nEspessura da porta: 30 a 60 mm\nAutenticação: Senha, biometria e aplicativo com hub\nBiometrias: Até 100 digitais\nAplicativo: Mibo, requer hub MCA vendido separadamente\nTravamento automático: Sim\nAlimentação: 4 pilhas alcalinas AA (6 V CC)",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-02/Data%20Sheet%20-%20MFR%203000%20V.pdf"
+      ]
+    },
+    {
+      "id": 500,
+      "nome": "Fechadura Inteligente de Sobrepor MFR 2020 V Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 2020",
+      "fichaProposta": "Marca: Intelbras\nTipo: Fechadura inteligente\nModelo: MFR 2020 V\nInstalação: Sobrepor\nPortas compatíveis: Pivotantes, de giro e de correr\nEspessura da porta: 25 a 70 mm\nAutenticação: Senha, biometria, tag e aplicativo com hub\nBiometrias: Até 100 digitais\nAplicativo: Mibo, requer hub MCA vendido separadamente\nTravamento automático: Sim\nAlimentação: 4 pilhas alcalinas AA (6 V CC)",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-01/datasheet-mfr-2020-v-pt.pdf"
+      ]
+    },
+    {
+      "id": 514,
+      "nome": "Interruptor Sensor de Presença para Iluminação ESPI 360 A Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: ESPI 360",
+      "fichaProposta": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: ESPi 360 A\nFunção: Detecção de movimento para acionar a iluminação\nInstalação: Interna, de 2,2 a 4 m de altura\nAlimentação: 100 a 240 V CA, 50/60 Hz\nÂngulo de detecção: 360°\nAlcance de detecção: Até 10 m a 24 °C\nTemporização: 10 s, 30 s, 1 min, 5 min ou 10 min (±20%)",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-03/datasheet-espi-360-a-03.24_2.pdf"
+      ]
+    },
+    {
+      "id": 523,
+      "nome": "Interruptor Sensor p/Iluminação Intelbras ESPI 360S",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: ESPI 360S",
+      "fichaProposta": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: ESPi 360 S\nFunção: Acionamento automático da iluminação por movimento\nBase: E27\nPotência da lâmpada: Até 60 W\nTemporização: De 10 segundos a 10 minutos após a detecção",
+      "fontes": [
+        "https://www.intelbras.com/pt-br/sensor-de-presenca-para-iluminacao-espi-360-s"
+      ]
+    },
+    {
+      "id": 512,
+      "nome": "Sensor de Temperatura e Umidade Inteligente Mibo Smart MTU 1001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: MTU 1001",
+      "fichaProposta": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: MTU 1001\nFunção: Medição de temperatura e umidade do ar\nInstalação: Interna\nAlimentação: 2 pilhas AAA de 1,5 V\nComunicação: Zigbee 2,4 GHz (IEEE 802.15.4)\nHub de automação: Necessário, a ficha indica o MCA 1001\nAplicativo: Mibo Smart\nAlcance de comunicação: 100 m sem barreiras",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2023-07/datasheet-mtu-1001-pt.pdf"
+      ]
+    },
+    {
+      "id": 527,
+      "nome": "Sensor de Abertura Magnético Sem Fio Para Porta e Janela MSA 1001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: MSA 1001",
+      "fichaProposta": "Marca: Intelbras\nTipo: Sensor para automação\nModelo: MSA 1001\nFunção: Detecção de abertura de portas e janelas por contato magnético\nAmbiente: Interno\nConectividade: Zigbee IEEE 802.15.4 de 2,4 GHz\nHub: Requer hub da linha Mibo\nAlcance: Até 100 m sem barreiras\nDistância entre sensor e ímã: Até 20 mm\nAlimentação: Bateria CR2032 de 3 V",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2023-07/datasheet-msa-1001-pt.pdf"
+      ]
+    },
+    {
+      "id": 531,
+      "nome": "Minicontrolador Inteligente WI-FI ECW 1001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Controlador inteligente\nModelo: ECW 1001\nCaracterísticas anunciadas: Wi-Fi",
+      "fichaProposta": "Marca: Intelbras\nTipo: Controlador inteligente\nModelo: ECW 1001\nCaracterísticas anunciadas: Wi-Fi\nAlimentação: 100 a 240 V CA, 50/60 Hz\nWi-Fi: 2,4 GHz, IEEE 802.11b/g/n\nAlcance Wi-Fi: 15 a 20 m do roteador sem obstáculos\nHub: Dispensável para conexão Wi-Fi\nBluetooth: 5.1",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2026-04/ECW%201001%20-%20Datasheet%2008.10.pdf"
+      ]
+    },
+    {
+      "id": 499,
+      "nome": "Hub de Automação Residencial até 32 dispositivos MCA 1002",
+      "fichaAnterior": "Marca: intelbras\nTipo: Hub de automação\nModelo: MCA 1002",
+      "fichaProposta": "Marca: Intelbras\nTipo: Hub de automação\nModelo: MCA 1002\nFunção: Central de automação para até 32 dispositivos Zigbee\nComunicação: Zigbee 2,4 GHz (IEEE 802.15.4) e Wi-Fi\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nAplicativo: Mibo Smart",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2024-07/Datasheet-MCA-1002.pdf"
+      ]
+    },
+    {
+      "id": 496,
+      "nome": "Controle Remoto Universal Inteligente IR MCR 1001 Intelbras",
+      "fichaAnterior": "Marca: Intelbras\nTipo: Controlador inteligente\nModelo: MCR 1001",
+      "fichaProposta": "Marca: Intelbras\nTipo: Controlador inteligente\nModelo: MCR 1001\nFunção: Controle de aparelhos por infravermelho\nComunicação: Infravermelho de 38 kHz e Wi-Fi\nWi-Fi: 2,4 GHz (802.11 b/g/n)\nDiretividade infravermelha: 360°\nAlcance infravermelho: Até 15 m sem obstáculos\nAlcance Wi-Fi: Até 50 m sem obstáculos",
+      "fontes": [
+        "https://backend.intelbras.com/sites/default/files/2025-05/Datasheet-MCR1001_0.pdf"
+      ]
+    }
+  ],
+  "asins": {
+    "495": "B0BCJ6RV9G",
+    "496": "B0CN9GLWF3",
+    "499": "B0DB6GM9WT",
+    "500": "B0GJDT6PN2",
+    "502": "B0GXBQW3DP",
+    "505": "B0DVW39PFS",
+    "506": "B0C6B19HQ9",
+    "511": "B0HBCZS5RS",
+    "512": "B0CGVRSV7K",
+    "513": "B09Q3K4YLS",
+    "514": "B095SX55VD",
+    "517": "B0FGKPMV28",
+    "518": "B0H4S4V6XF",
+    "523": "B0CRRVN6NL",
+    "527": "B0CGVQ6R4J",
+    "528": "B09YDNFPFT",
+    "529": "B09Q3J23BY",
+    "531": "B0GQ78WVKF"
+  },
+  "grupos": [
+    [
+      529,
+      513,
+      495
+    ],
+    [
+      528,
+      506
+    ],
+    [
+      517,
+      511,
+      505
+    ],
+    [
+      518,
+      502,
+      500
+    ],
+    [
+      514,
+      523
+    ],
+    [
+      512,
+      527
+    ],
+    [
+      531,
+      499,
+      496
+    ]
+  ],
+  "notas": "Modelos e sufixos confrontados com títulos e fichas oficiais da Intelbras. As características anunciadas permanecem atribuídas à oferta. Não presumir cartão, hub ou acessórios adicionais. O alcance de infravermelho não é o do holofote.",
+  "pendencias": {
+    "495": "Conferir a letra C, acessórios e eventual cartão incluso. Para uso com gravador, o documento exclui firmware Intelbras de 2017 ou anterior. Procurar par de câmera em lote posterior.",
+    "496": "Verificar suporte ao aparelho comandado. Não assumir que dispositivos controlados apenas por rádio ou Bluetooth funcionem com IR.",
+    "499": "Validar a compatibilidade de cada periférico separadamente. Não presumir compatibilidade específica com o MTU 1001.",
+    "500": "Conferir o sufixo V. A tabela distingue as senhas por modo e indica 10 meses com dez acessos diários. O resumo menciona 105 senhas e um ano em média. Evitar um total único e uma autonomia sem condição.",
+    "502": "Conferir o sufixo V. A tabela distingue as senhas por modo e indica 10 meses com dez acessos diários. O resumo menciona 105 senhas e um ano em média. Evitar um total único e uma autonomia sem condição.",
+    "505": "Confirmar a versão + de 3 MP. Não confundir o alcance do holofote com o do infravermelho.",
+    "506": "Conferir SC antes do envio. Não prometer áudio bidirecional nem aplicar a coluna iM5 S.",
+    "511": "Confirmar Dual. Faltam taxa de quadros, codec e alcance IR específicos nas referências consultadas. Não extrapolar da iM4.",
+    "512": "Verificar outros hubs compatíveis em matriz atual. Não usar temperatura operacional como faixa de medição.",
+    "513": "Validar o C e o pacote sem presumir cartão incluso. Não garantir áudio em assistentes externos.",
+    "514": "Verificar sufixo A. As cargas indicadas para lâmpadas incandescentes e econômicas não comprovam limite para LED.",
+    "517": "Confirmar SKU 3MP nas duas ofertas. Não escolher uma taxa fixa entre 25 e 30 fps.",
+    "518": "Confirmar revisão, hub separado e condições de autonomia. Distinguir estimativa de 10 meses com 10 acessos diários da média genérica de um ano. Buscar outra fechadura como par.",
+    "523": "Manual não pôde ser lido integralmente. Confirmar tensão, campo e alcance de detecção, proteção e dimensões.",
+    "527": "Não confundir com distância do ímã de até 20 mm. Conferir se há hub no pacote antes de alegar inclusão.",
+    "528": "Conferir oferta Amazon e Shopee. Não herdar o codec da versão S.",
+    "529": "Confirmar que a oferta continua sendo o kit C. Não usar H.265 e 30 fps da iM3.",
+    "531": "Validar revisão do minicontrolador e tipo de carga. Não atribuir limites específicos para motores."
+  }
+}
