@@ -1,0 +1,2097 @@
+{
+  "base": "042907dfa5f625866dc567df148ab406e8f73d3c",
+  "escopo": "Triagem preliminar de fontes. A coincidência de um termo não confirma modelo, versão, mercado nem conteúdo da oferta. Não importar no painel. Nenhuma alteração de produção.",
+  "totais": {
+    "confirmados": 225,
+    "gravado_sem_comparador": [
+      825
+    ],
+    "pesquisados_sem_gravacao": 371,
+    "triagem": 427,
+    "sem_confirmacao": 799
+  },
+  "situacoes": {
+    "referencia_candidata_sem_codigo_confirmado": 172,
+    "referencia_candidata_com_termo_do_titulo": 213,
+    "sem_referencia_na_consulta": 4,
+    "sem_fabricante_inequivoco_ou_dominio_identificado": 38
+  },
+  "lotes": [
+    {
+      "lote": "T07",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 854,
+          "nome": "Soundbar Kanup para TV com HDMI ARC e Bluetooth",
+          "asinReferencia": "B09FYJ33CQ",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 853,
+          "nome": "Soundbar Tribit S1 2.1 Canais",
+          "asinReferencia": "B0DBZG2794",
+          "consulta": "Soundbar Tribit S1 2.1 Canais especificações",
+          "dominios": [
+            "tribit.com"
+          ],
+          "fontes": [
+            "https://tribit.com/blogs/news/bfcm-2026-bluetooth-speaker-buyers-guide",
+            "https://tribit.com/pages/user-manual",
+            "https://eu.tribit.com/pages/about-tribit"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 852,
+          "nome": "Soundbar Samsung HW-Q990F 11.1.4 Canais",
+          "asinReferencia": "B0FCYPSZ9G",
+          "consulta": "Soundbar Samsung HW-Q990F 11.1.4 Canais especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/audio-devices/soundbar/q990f-q-series-soundbar-11-1-4-ch-subwoofer-rear-speaker-2025-black-hw-q990f-zd/",
+            "https://www.samsung.com/pt/audio-devices/soundbar/q990f-black-hw-q990f-zf/",
+            "https://www.samsung.com/pt/business/audio-devices/soundbar/q990f-black-hw-q990f-zf/"
+          ],
+          "termos_encontrados": [
+            "HW-Q990F"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 851,
+          "nome": "Soundbar ULTIMEA Poseidon M30 2.1 Canais",
+          "asinReferencia": "B0GGY94H5P",
+          "consulta": "Soundbar ULTIMEA Poseidon M30 2.1 Canais especificações",
+          "dominios": [
+            "ultimea.com"
+          ],
+          "fontes": [
+            "https://eu.ultimea.com/en-eu/products/poseidon-m30-2-1-soundbar",
+            "https://www.ultimea.com/en-eu/products/poseidon-m30-2-1-soundbar",
+            "https://www.ultimea.com/products/refurbished-poseidon-m30-2-1-soundbar"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 850,
+          "nome": "Soundbar JBL Bar 1300X 11.1.4 Canais",
+          "asinReferencia": "B0C6FTVNKW",
+          "consulta": "Soundbar JBL Bar 1300X 11.1.4 Canais especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1e96c717/pdfs/JBL_HA_Bar%201300X_OM_US%26BR_V6_PT-BR.pdf#page=26",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2c916f22/pdfs/HA_JBL_Bar1300X_QSG_US%26BR_SOP_V9_Online.pdf#page=22",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2c916f22/pdfs/HA_JBL_Bar1300X_QSG_US%26BR_SOP_V9_Online.pdf#page=20"
+          ],
+          "termos_encontrados": [
+            "1300X"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 849,
+          "nome": "Soundbar JBL Bar 1300X MK2 11.1.4 Canais",
+          "asinReferencia": "B0FZLCK7GR",
+          "consulta": "Soundbar JBL Bar 1300X MK2 11.1.4 Canais especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8f09db57/pdfs/JBL_BAR_1300XMK2_Specsheet_PTBR%20%28BR%29.pdf#page=2",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw6c478676/pdfs/HA_JBL_Bar%201300XMK2_OM_Global_PT-BR_V2.pdf#page=24",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1e96c717/pdfs/JBL_HA_Bar%201300X_OM_US%26BR_V6_PT-BR.pdf#page=26"
+          ],
+          "termos_encontrados": [
+            "1300X"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 848,
+          "nome": "Soundbar Samsung HW-S800D",
+          "asinReferencia": "B0CYTJGQ63",
+          "consulta": "Soundbar Samsung HW-S800D especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/audio-devices/soundbar/s800d-black-hw-s800d-zd/?webPushId=MjUxMzg%3D",
+            "https://www.samsung.com/br/audio-devices/soundbar/s800d-black-hw-s800d-zd/",
+            "https://www.samsung.com/pt/audio-devices/soundbar/s800d-black-hw-s800d-zf/"
+          ],
+          "termos_encontrados": [
+            "HW-S800D"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 847,
+          "nome": "Soundbar Tomate MTS-2053 2.1 Canais",
+          "asinReferencia": "B0GR14FLS2",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 846,
+          "nome": "Soundbar Sony HT-S400 2.1 Canais",
+          "asinReferencia": "B09SQWQ4TC",
+          "consulta": "Soundbar Sony HT-S400 2.1 Canais especificações",
+          "dominios": [
+            "sony.com",
+            "sony.com.br"
+          ],
+          "fontes": [
+            "https://www.sony.com/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-s400/specifications",
+            "https://www.sony.com/pt-ao/electronics/barras-som/ht-s400/specifications",
+            "https://www.sony.com/en-sa/electronics/sound-bars/ht-s400/specifications"
+          ],
+          "termos_encontrados": [
+            "HT-S400"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 845,
+          "nome": "Soundbar LG S70TY 3.1.1 Canais",
+          "asinReferencia": "B0G2T7YX48",
+          "consulta": "Soundbar LG S70TY 3.1.1 Canais especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/br/audio/soundbars/all-in-one-soundbars/s70ty/lgsubscribe/",
+            "https://www.lg.com/br/suporte/suporte-ao-producto/cs-S70TY.ABRALLK/",
+            "https://www.lg.com/br/audio/soundbars/all-in-one-soundbars/s70ty/"
+          ],
+          "termos_encontrados": [
+            "S70TY"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 844,
+          "nome": "Soundbar Tomate MTS-2023 2.1 com Subwoofer",
+          "asinReferencia": "B0D7N6NW8D",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 843,
+          "nome": "Soundbar Samsung HW-S60D 5.0 Canais",
+          "asinReferencia": "B0CTKRFR79",
+          "consulta": "Soundbar Samsung HW-S60D 5.0 Canais especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/pt/business/audio-devices/soundbar/s60d-black-hw-s60d-zf/",
+            "https://www.samsung.com/us/audio-devices/soundbar/s-series-all-in-one-5-0ch-wireless-dolby-atmos-soundbar-w-q-symphony-sku-hw-s60d-za/",
+            "https://www.samsung.com/us/audio-devices/soundbar/s-series-all-in-one-5-0ch-wireless-dolby-atmos-soundbar-w-q-symphony-sku-hw-s60d-za/?msockid=0423aaa587c66c333479bc4986286ded"
+          ],
+          "termos_encontrados": [
+            "HW-S60D"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 842,
+          "nome": "Soundbar Samsung HW-Q930H 9.1.4 Canais",
+          "asinReferencia": "B0H2NK6HYQ",
+          "consulta": "Soundbar Samsung HW-Q930H 9.1.4 Canais especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/audio-devices/soundbar/q930h-black-hw-q930h-zd/",
+            "https://www.samsung.com/br/audio-devices/soundbar/?msockid=054d3e6b63146b0426aa289c62406a4a",
+            "https://www.samsung.com/br/audio-devices/soundbar/?cid=br_ow_social_newsroom_soundbar_ongoing_none_article_none_none"
+          ],
+          "termos_encontrados": [
+            "HW-Q930H"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 841,
+          "nome": "Soundbar JBL Bar 800 MK2 7.1 Canais",
+          "asinReferencia": "B0FPRPMGXG",
+          "consulta": "Soundbar JBL Bar 800 MK2 7.1 Canais especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb6bb824b/pdfs/HA_JBL_Bar%20800MK2_QSG_Global_SOP_V8_online.pdf#page=18",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4864044d/pdfs/HA_JBL_Bar%20800MK2_QSG_BRAZIL_CR_V2_online.pdf#page=12",
+            "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw558a8d36/pdfs/JBL_BAR_800MK2_Specsheet_PTBR%20%28BR%29.pdf#page=2"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 840,
+          "nome": "Soundbar Samsung HW-Q600F 3.1.2 Canais",
+          "asinReferencia": "B0FRHSQYB1",
+          "consulta": "Soundbar Samsung HW-Q600F 3.1.2 Canais especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://shop.samsung.com/br/soundbar-serie-q-hw-q600f-3-1-2-canais-subwoofer/p",
+            "https://www.samsung.com/br/audio-devices/soundbar/q-series-soundbar-subwoofer-black-hw-q600f-zd/",
+            "https://www.samsung.com/pt/business/audio-devices/soundbar/q600f-black-hw-q600f-zf/"
+          ],
+          "termos_encontrados": [
+            "HW-Q600F"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 839,
+          "nome": "Home Theater Yamaha YHT-5960U 5.1 MusicCast",
+          "asinReferencia": "B0973M92QD",
+          "consulta": "Home Theater Yamaha YHT-5960U 5.1 MusicCast especificações",
+          "dominios": [
+            "yamaha.com"
+          ],
+          "fontes": [
+            "https://usa.yamaha.com/audio/home-audio/products/av-receivers-amps/yht-5960u/specs.html",
+            "https://usa.yamaha.com/audio/home-audio/products/av-receivers-amps/yht-5960u/index.html",
+            "https://usa.yamaha.com/audio/home-audio/products/home-theater-systems/"
+          ],
+          "termos_encontrados": [
+            "YHT-5960U"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 838,
+          "nome": "Home Theater Monoprice HT-35 Premium 5.1",
+          "asinReferencia": "B082TVN2LP",
+          "consulta": "Home Theater Monoprice HT-35 Premium 5.1 especificações",
+          "dominios": [
+            "monoprice.com"
+          ],
+          "fontes": [
+            "https://downloads.monoprice.com/files/manuals/39358_Manual_190923.pdf#page=18",
+            "https://www.monoprice.com/Product?p_id=39357",
+            "https://downloads.monoprice.com/files/manuals/39358_Manual_190923.pdf#page=19"
+          ],
+          "termos_encontrados": [
+            "HT-35"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 837,
+          "nome": "Home Theater Naxa ND-864 5.1 com DVD e Karaokê",
+          "asinReferencia": "B09JCNCJJN",
+          "consulta": "Home Theater Naxa ND-864 5.1 com DVD e Karaokê especificações",
+          "dominios": [
+            "naxa.com"
+          ],
+          "fontes": [
+            "https://naxa.com/product/5-1-channel-high-powered-home-theater-dvd-karaoke-speaker-system/?id=ND-864#page=1",
+            "https://naxa.com/product/5-1-channel-high-powered-home-theater-dvd-karaoke-speaker-system/",
+            "https://naxa.com/wp-content/uploads/2021/02/Naxa-Catalog-2.pdf#page=25"
+          ],
+          "termos_encontrados": [
+            "ND-864"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 836,
+          "nome": "Home Theater Elimavi 5.1 com Subwoofer de 14 cm",
+          "asinReferencia": "B0G525C38L",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 835,
+          "nome": "Soundbar JBL Bar 800 Pro 5.1.2 Canais 360W RMS",
+          "asinReferencia": "B0BQZ933KL",
+          "consulta": "Soundbar JBL Bar 800 Pro 5.1.2 Canais 360W RMS especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfc829201/pdfs/JBL_HA_Bar%20800_OM_V8_PT-BR.pdf#page=25",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5f7801b6/pdfs/JBL_HA_Bar%20800_OM_V9_PT-BR.pdf#page=23",
+            "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4b3595cb/pdfs/HA_JBL_Bar800_QSG_Global_PV_V16.pdf#page=27"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        }
+      ]
+    },
+    {
+      "lote": "T08",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 834,
+          "nome": "Soundbar Amvox ASB 0201 200W",
+          "asinReferencia": "B0BXPNWTZ7",
+          "consulta": "Soundbar Amvox ASB 0201 200W especificações",
+          "dominios": [
+            "amvox.com.br"
+          ],
+          "fontes": [
+            "https://www.amvox.com.br/products/soundbar-asb-0201",
+            "https://www.amvox.com.br/products/soundbar-asb-0201?variant=49668873093435",
+            "https://www.amvox.com.br/en/products/soundbar-asb-0201"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 833,
+          "nome": "Home Theater Saiyin 5.0 com Caixas de 3 Polegadas",
+          "asinReferencia": "B0DGFXM9CY",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 832,
+          "nome": "Home Theater Saiyin 5.0 com Tweeters de Corneta",
+          "asinReferencia": "B0F329P4N8",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 831,
+          "nome": "Home Theater Bobtot B79 5.1 Canais 110V",
+          "asinReferencia": "B0GD827N3V",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 830,
+          "nome": "Home Theater Bobtot B38 5.1 Canais 110V",
+          "asinReferencia": "B0GD81TVP2",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 829,
+          "nome": "Home Theater Bobtot 5.1 800W de Pico 110V",
+          "asinReferencia": "B0FCMY94L6",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 828,
+          "nome": "Home Theater Bobtot B48S 5.1 Canais 110V",
+          "asinReferencia": "B0GD7YYJL4",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 315,
+          "nome": "Notebook Acer Aspire 5 A515-45-R1AC 8GB 256GB Linux",
+          "asinReferencia": "B082Y9DXG4",
+          "consulta": "Notebook Acer Aspire 5 A515-45-R1AC 8GB 256GB Linux especificações",
+          "dominios": [
+            "acer.com",
+            "acer.com.br"
+          ],
+          "fontes": [
+            "https://www.acer.com/br-pt/laptops/aspire/aspire-5-intel/pdp/NX.AYDAL.00M",
+            "https://community.acer.com/es-mx/discussion/742195/fazer-upgrade-no-notebook-aspire-a515-45-rizen-5-5000-com-8gb-ram-e-256gb-ssd",
+            "https://global-download.acer.com/GDFiles/Document/User%20Manual/User%20Manual_Acer_1.0_A_A.pdf?BC=ACER&LC=en&OS=ALL&SC=AAP_10&Step3=ASPIRE+A515-45&acerid=637504209616889157#page=14"
+          ],
+          "termos_encontrados": [
+            "A515-45-R1AC"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 314,
+          "nome": "Notebook Samsung Galaxy Book4 Core 3 8GB 256GB Windows 11 Home",
+          "asinReferencia": "B0HF675MG3",
+          "consulta": "Notebook Samsung Galaxy Book4 Core 3 8GB 256GB Windows especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://shop.samsung.com/br/galaxy-book4-intel-core-3-100u-windows-11-home-8gb-256gb/p",
+            "https://www.samsung.com/uk/business/computers/galaxy-book/galaxy-book4-15-6-inch-i3-8gb-256gb-np750xgk-kg4uk/",
+            "https://www.samsung.com/br/computers/samsung-book/galaxy-book4-15-6-inch-np750xgk-lg5br/"
+          ],
+          "termos_encontrados": [
+            "Book4"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 313,
+          "nome": "Notebook Positivo Duo C4128E 2 em 1 4GB 128GB Windows 11 Home",
+          "asinReferencia": "B0FPGHQMRY",
+          "consulta": "Notebook Positivo Duo C4128E 2 em 1 4GB 128GB especificações",
+          "dominios": [
+            "meupositivo.com.br"
+          ],
+          "fontes": [
+            "https://loja.meupositivo.com.br/notebook-2-em-1-positivo-duo-c4128e-intel-celeron-n4500-windows-11-home-4gb-ram-128gb-emmc-11-led-hd-ips-cinza-3601757/p?idsku=49355424",
+            "https://static.meupositivo.com.br/manuais/manual-notebook-positivo-2-em-1.pdf#page=16"
+          ],
+          "termos_encontrados": [
+            "C4128E"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 312,
+          "nome": "Notebook HP 256R G9 BQ9L2AT 16GB 256GB Windows 11 Home",
+          "asinReferencia": "B0F6CX2QK4",
+          "consulta": "Notebook HP 256R G9 BQ9L2AT 16GB 256GB Windows 11 especificações",
+          "dominios": [
+            "hp.com"
+          ],
+          "fontes": [
+            "https://www.hp.com//ec-es/products/laptops/product-details/2103085146",
+            "https://www.hp.com/ve-es/products/laptops/product-details/product-features/2103085146",
+            "https://kaas.hpcloud.hp.com/pdf-public/pdf_10301253_en-US-1.pdf#page=7"
+          ],
+          "termos_encontrados": [
+            "256R",
+            "BQ9L2AT"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 311,
+          "nome": "Notebook ASUS Vivobook Go 15 E1504GA-NJ440W 4GB 128GB Windows 11 Home",
+          "asinReferencia": "B0CYVJHL3N",
+          "consulta": "Notebook ASUS Vivobook Go 15 E1504GA-NJ440W 4GB 128GB Windows especificações",
+          "dominios": [
+            "asus.com"
+          ],
+          "fontes": [
+            "https://br.store.asus.com/notebook-asus-vivobook-go-15-e1504ga-nj440w-cool-silver-fhd-vips.html",
+            "https://br.store.asus.com/rog/notebook-asus-vivobook-go-15-e1504ga-nj440w-cool-silver-fhd-vips.html",
+            "https://www.asus.com/br/laptops/for-home/vivobook/asus-vivobook-go-15-e1504g/techspec/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 310,
+          "nome": "Notebook Samsung Galaxy Book4 Core i3 8GB 256GB Windows 11 Home",
+          "asinReferencia": "B0D4NSS9XV",
+          "consulta": "Notebook Samsung Galaxy Book4 Core i3 8GB 256GB Windows especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://news.samsung.com/br/samsung-lanca-novo-galaxy-book4-no-brasil",
+            "https://www.samsung.com/br/computers/samsung-book/galaxy-book4-15-6-inch-i3-8gb-256gb-np750xgj-kg5br/?msockid=0fdb70c9c3a46c61139b660ec2ff6d8c",
+            "https://shop.samsung.com/br/galaxy-book4-intel-core-3-100u-windows-11-home-8gb-256gb/p"
+          ],
+          "termos_encontrados": [
+            "Book4"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 309,
+          "nome": "Notebook Lenovo ThinkPad E14 G7 21T10016BO 16GB 512GB Windows 11 Pro",
+          "asinReferencia": "B0GTBF66S1",
+          "consulta": "Notebook Lenovo ThinkPad E14 G7 21T10016BO 16GB 512GB Windows especificações",
+          "dominios": [
+            "lenovo.com"
+          ],
+          "fontes": [
+            "https://www.lenovo.com/br/pt/p/laptops/thinkpad/thinkpade/lenovo-thinkpad-e14-gen-7-14-inch-amd-laptop/21t10016bo",
+            "https://psref.lenovo.com/Detail/ThinkPad_E14_Gen_7_AMD?M=21T10016BO",
+            "https://psrefstuff.lenovo.com/Detail/ThinkPad_E14_Gen_7_AMD?M=21T10016BO"
+          ],
+          "termos_encontrados": [
+            "21T10016BO"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 308,
+          "nome": "Notebook ASUS Vivobook Go 15 E1504FA-NJ731 8GB 256GB Linux",
+          "asinReferencia": "B0CYVVRSSZ",
+          "consulta": "Notebook ASUS Vivobook Go 15 E1504FA-NJ731 8GB 256GB Linux especificações",
+          "dominios": [
+            "asus.com"
+          ],
+          "fontes": [
+            "https://br.store.asus.com/notebook-asus-vivobook-go-15-e1504fa-nj731-mixed-black-fhd-nivel-ips.html",
+            "https://www.asus.com/laptops/for-home/vivobook/vivobook-go-15-oled-e1504f/techspec/",
+            "https://www.asus.com/br/laptops/for-home/vivobook/vivobook-go-15-e1504f/techspec/"
+          ],
+          "termos_encontrados": [
+            "E1504FA-NJ731"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 307,
+          "nome": "Notebook Acer Aspire Go 15 AG15-51P-54EE 8GB 512GB Windows 11 Home",
+          "asinReferencia": "B0FXHSFY4C",
+          "consulta": "Notebook Acer Aspire Go 15 AG15-51P-54EE 8GB 512GB Windows especificações",
+          "dominios": [
+            "acer.com",
+            "acer.com.br"
+          ],
+          "fontes": [
+            "https://br-store.acer.com/notebook-acer-aspire-go-15-ag15-51p-52bh-intel-core-5-8gb-ram-512gb-ssd-tela-15-3-windows-11-azul-nx-jgfal-007/p?skuId=1516",
+            "https://br-store.acer.com/notebook-acer-aspire-go-15-ag15-51p-53vz-intel-core-5-120u-8gb-ram-256gb-ssd-windows-11-home-15-3-wuxga/p",
+            "https://global-download.acer.com/GDFiles/Document/User%20Manual/User%20Manual_Acer_1.0_A_A.pdf?BC=ACER&LC=en&OS=ALL&SC=EMEA_8&Step1=&Step2=&Step3=ASPIRE+AG15-51P&acerid=638642344904874219#page=2"
+          ],
+          "termos_encontrados": [
+            "AG15-51P-54EE"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 306,
+          "nome": "Notebook VAIO FE16 VJFE69F11X-B1011H 32GB 512GB Windows 11 Home",
+          "asinReferencia": "B0DVJ5RZ2N",
+          "consulta": "Notebook VAIO FE16 VJFE69F11X-B1011H 32GB 512GB Windows 11 Home especificações",
+          "dominios": [
+            "br.vaio.com",
+            "vaio.com.br"
+          ],
+          "fontes": [
+            "https://www.br.vaio.com/notebook/Windows%2011%20Home/Integrada/Padr%C3%A3o?O=OrderByScoreDESC&PS=12&map=c%2CspecificationFilter_28%2CspecificationFilter_154%2CspecificationFilter_30",
+            "https://www.br.vaio.com/notebook/vaio-fe/Windows%2011%20Home/148/Integrada?map=c%2Cc%2CspecificationFilter_28%2CproductClusterSearchableIds%2CspecificationFilter_154&page=1",
+            "https://www.br.vaio.com/Windows%2011%20Home/notebook/vaio-fe?map=ft%2Cc%2Cc"
+          ],
+          "termos_encontrados": [
+            "FE16",
+            "VJFE69F11X-B1011H"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 305,
+          "nome": "Notebook Samsung Galaxy Book6 14 16GB 512GB Windows 11 Home",
+          "asinReferencia": "B0HF7D9C2J",
+          "consulta": "Notebook Samsung Galaxy Book6 14 16GB 512GB Windows 11 especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/uk/computers/galaxy-book/galaxy-book6-14-inch-u5-core-5-16gb-512gb-np740vjg-kg2uk/",
+            "https://shop.samsung.com/br/samsung-galaxy-book6-14-wuxga-ultra-5-325-16gb-512gb-ssd-intel-graphics-ai/p?idsku=16014",
+            "https://www.samsung.com/br/computers/notebook/galaxy-book6-14-inch-u5-ultra-5-16gb-512gb-np740vjg-la3br/"
+          ],
+          "termos_encontrados": [
+            "Book6"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 304,
+          "nome": "Soundbar LG S60TR 5.1 Canais 440W com Caixas Traseiras",
+          "asinReferencia": "B0D9KL3T8S",
+          "consulta": "Soundbar LG S60TR 5.1 Canais 440W com Caixas Traseiras especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/pt/audio/soundbars/s60tr/",
+            "https://www.lg.com/br/audio/soundbars/s60tr/",
+            "https://www.lg.com/br/audio/soundbars/s60tr/?aw_affid=760131&awc=33061_1754516889_64a694f6ee40211600d725626e26870b&bvstate=pg%3A4%2Fct%3Ar"
+          ],
+          "termos_encontrados": [
+            "S60TR"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 303,
+          "nome": "Soundbar JBL Cinema SB595 5.1 Canais 220W com Subwoofer sem Fio",
+          "asinReferencia": "B0FZXTYQ3V",
+          "consulta": "Soundbar JBL Cinema SB595 5.1 Canais 220W com Subwoofer especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/SB595.html",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe41200df/pdfs/JBL_Cinema_SB595_Specsheet_PTBR.pdf#page=2",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw6993d826/pdfs/JBL_Cinema_SB595_Specsheet_PTBR.pdf#page=1"
+          ],
+          "termos_encontrados": [
+            "SB595"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    },
+    {
+      "lote": "T09",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 302,
+          "nome": "Soundbar LG S70TR 5.1.1 Canais 500W Dolby Atmos com Caixas Traseiras",
+          "asinReferencia": "B0GYPVH737",
+          "consulta": "Soundbar LG S70TR 5.1.1 Canais 500W Dolby Atmos com especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/in/audio/soundbars/s70tr/",
+            "https://www.lg.com/br/audio/soundbars/s70tr/?aw_affid=789473&awc=33061_1755075602_575b97daaf8ad858e87c8f3493920419&bvstate=pg%3A10%2Fct%3Ar",
+            "https://www.lg.com/br/audio/soundbars/s70tr/?aw_affid=789473&awc=33061_1755222597_060afd27e6e84ab49dbe3176cd4857e2&bvstate=pg%3A5%2Fct%3Ar"
+          ],
+          "termos_encontrados": [
+            "S70TR"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 301,
+          "nome": "Soundbar Samsung HW-B650F 3.1 Canais 370W com Subwoofer sem Fio",
+          "asinReferencia": "B0FRJC5D97",
+          "consulta": "Soundbar Samsung HW-B650F 3.1 Canais 370W com Subwoofer sem especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://shop.samsung.com/br/soundbar-samsung-b-series-hw-b650f/p",
+            "https://www.samsung.com/br/audio-devices/soundbar/black-hw-b650f-zd/",
+            "https://www.samsung.com/pt/support/tv-audio-video/compare-the-q-series-s-series-and-b-series-soundbars/"
+          ],
+          "termos_encontrados": [
+            "HW-B650F"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 300,
+          "nome": "Soundbar TCL S55H 2.1 Canais 220W com Subwoofer sem Fio 220V",
+          "asinReferencia": "B0G2T13LT6",
+          "consulta": "Soundbar TCL S55H 2.1 Canais 220W com Subwoofer sem especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://us.tcl.com/products/tcl-s55h-s-class-2-1-channel-sound-bar-with-dolby-atmos-wireless-subwoofer-and-bluetooth-music-streaming?variant=50793937502273",
+            "https://www.tcl.com/content/dam/brandsite/region/australia/AU_Mediacenter/download/S55H_Product_Specifications_Final.pdf#page=1",
+            "https://static-obg.tcl.com/content/dam/brandsite/region/australia/AU_Mediacenter/download/S55H_Product_Specifications_Final.pdf?t=1728017146704#page=1"
+          ],
+          "termos_encontrados": [
+            "S55H"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 299,
+          "nome": "Soundbar Samsung HW-B400F 2.0 Canais com Woofer Integrado e HDMI ARC",
+          "asinReferencia": "B0FJHYW5BK",
+          "consulta": "Soundbar Samsung HW-B400F 2.0 Canais com Woofer Integrado e especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/pt/audio-devices/soundbar/b400f-black-hw-b400f-zf/",
+            "https://www.samsung.com/latin/audio-devices/soundbar/b400f-black-hw-b400f-zp/",
+            "https://www.samsung.com/pt/support/tv-audio-video/compare-the-q-series-s-series-and-b-series-soundbars/"
+          ],
+          "termos_encontrados": [
+            "HW-B400F"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 298,
+          "nome": "Soundbar JBL Cinema SB180 2.1 Canais 110W com Subwoofer sem Fio",
+          "asinReferencia": "B0CT922NH7",
+          "consulta": "Soundbar JBL Cinema SB180 2.1 Canais 110W com Subwoofer especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/SB180.html",
+            "https://www.jbl.com.br/SB180.html?cgid=soundbars-linha-cinema",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf040e25a/pdfs/HA_JBL_Bar_Cinema_SB180_QSG_Global_CR_V1.0_%28BT5.1%29_curves_%28Ver.A_2023818%29.pdf#page=14"
+          ],
+          "termos_encontrados": [
+            "SB180"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 297,
+          "nome": "Soundbar Samsung HW-B450F 2.1 Canais 300W com Subwoofer sem Fio",
+          "asinReferencia": "B0FRHSY74T",
+          "consulta": "Soundbar Samsung HW-B450F 2.1 Canais 300W com Subwoofer sem especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/audio-devices/soundbar/b450f-black-hw-b450f-zd/",
+            "https://www.samsung.com/pt/audio-devices/soundbar/b450f-black-hw-b450f-zf/",
+            "https://www.samsung.com/latin/audio-devices/soundbar/b-series-soundbar-hw-b450f-2-1-ch-subwoofer-black-hw-b450f-zp/"
+          ],
+          "termos_encontrados": [
+            "HW-B450F"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 296,
+          "nome": "Soundbar LG S40T 2.1 Canais com Bluetooth e AI Sound Pro",
+          "asinReferencia": "B0D9KJHRXN",
+          "consulta": "Soundbar LG S40T 2.1 Canais com Bluetooth e AI especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/br/audio/soundbars/s40t/?aw_affid=1642013&awc=33061_1790215754_7f951e923a3838a7e4322d116009f026&bvstate=pg%3A2%2Fct%3Ar&sv1=affiliate&sv_campaign_id=1642013",
+            "https://www.lg.com/pt/audio/soundbars/s40t/",
+            "https://www.lg.com/br/suporte/suporte-ao-producto/cs-S40T/"
+          ],
+          "termos_encontrados": [
+            "S40T"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 295,
+          "nome": "Soundbar Philips TAB4000 60W com Bluetooth HDMI ARC e USB",
+          "asinReferencia": "B07GB8ZKNM",
+          "consulta": "Soundbar Philips TAB4000 60W com Bluetooth HDMI ARC e especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://www.philips.com.br/c-p/TAB4000_78",
+            "https://www.philips.com.br/c-m-so/soundbars-e-som-em-casa/all",
+            "https://www.philips.com.br/c-m-so/soundbars-e-som-em-casa/soundbars-essenciais/all"
+          ],
+          "termos_encontrados": [
+            "TAB4000"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 294,
+          "nome": "Smart TV LG QNED70 50 Polegadas Mini LED AI 4K 2026",
+          "asinReferencia": "B0H4HB55J5",
+          "consulta": "Smart TV LG QNED70 50 Polegadas Mini LED AI especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/br/tvs-e-soundbars/qned/50qned70bsa/",
+            "https://www.lg.com/br/tvs-e-soundbars/qned/50qned70bsa/?aw_affid=2753646&awc=33061_1785156842_03502ad85788984369363cd25b2dc4cf&sv1=affiliate&sv_campaign_id=2753646",
+            "https://www.lg.com/br/tvs-e-soundbars/qned/50qned70asa/?aw_affid=691893&awc=33061_1789676544_fde503d662506290ffcabbba58b2c703&sv1=affiliate&sv_campaign_id=691893"
+          ],
+          "termos_encontrados": [
+            "QNED70"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 293,
+          "nome": "Smart TV Hisense 43Q6QVV 43 Polegadas Hi-QLED 4K VIDAA",
+          "asinReferencia": "B0GVP7Q8TX",
+          "consulta": "Smart TV Hisense 43Q6QVV 43 Polegadas Hi-QLED 4K VIDAA especificações",
+          "dominios": [
+            "hisense.com.br",
+            "hisense.com"
+          ],
+          "fontes": [
+            "https://hisense.com.br/tvs/qled-q6q/",
+            "https://hisense.com.br/wp-content/uploads/2026/03/Q6_manual.pdf#page=16",
+            "https://hisense.com.br/wp-content/uploads/2026/03/Q6_manual.pdf#page=1"
+          ],
+          "termos_encontrados": [
+            "43Q6QVV"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 292,
+          "nome": "Smart TV Philco P50CRB 50 Polegadas 4K LED HDR10 Dolby Audio",
+          "asinReferencia": "B0GL3G4MGN",
+          "consulta": "Smart TV Philco P50CRB 50 Polegadas 4K LED HDR10 especificações",
+          "dominios": [
+            "philco.com.br"
+          ],
+          "fontes": [
+            "https://www.philco.com.br/smart-tv-50-philco-4k-uhd-roku-tv-hdr10-p50crb/p",
+            "https://www.philco.com.br/50/tvs?map=ft%2Ccategory-1",
+            "https://www.philco.com.br/smart-tv-50-polegadas-philco-qled-uhd-roku-p50cra/p?idsku=25472"
+          ],
+          "termos_encontrados": [
+            "P50CRB",
+            "HDR10"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 291,
+          "nome": "Smart TV TCL 55P8K 55 Polegadas QLED 4K 144Hz Google TV",
+          "asinReferencia": "B0FYRDJ4GJ",
+          "consulta": "Smart TV TCL 55P8K 55 Polegadas QLED 4K 144Hz especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/br/pt/tvs/p8k",
+            "https://www.tcl.com/uk/en/tvs/55p8k-uk",
+            "https://www.tcl.com/kz/en/tvs/p8k"
+          ],
+          "termos_encontrados": [
+            "55P8K"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 290,
+          "nome": "Smart TV AOC 43S5155/78G 43 Polegadas Full HD Roku TV",
+          "asinReferencia": "B0FQXRJMK3",
+          "consulta": "Smart TV AOC 43S5155/78G 43 Polegadas Full HD Roku especificações",
+          "dominios": [
+            "roku.com"
+          ],
+          "fontes": [
+            "https://www.roku.com/pt-br/products/finder/roku-tv",
+            "https://www.roku.com/products/roku-tv/picture-quality",
+            "https://support.roku.com/pt-br/article/tv-requirements"
+          ],
+          "termos_encontrados": [
+            "43S5155/78G"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 289,
+          "nome": "Smart TV LG 55UA85 55 Polegadas 4K UHD webOS 25",
+          "asinReferencia": "B0F5X39JQ1",
+          "consulta": "Smart TV LG 55UA85 55 Polegadas 4K UHD webOS especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/55ua8550psa/lgsubscribe-buy/",
+            "https://www.lg.com/africa/tvs/lg-55ua85006la",
+            "https://www.lg.com/br/suporte/suporte-ao-producto/cs-55UA8550PSA.BWZ"
+          ],
+          "termos_encontrados": [
+            "55UA85"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 288,
+          "nome": "Smart TV Samsung H5000F 32 Polegadas HD Tizen LS32H5000FGXZD",
+          "asinReferencia": "B0FF6FZF9Y",
+          "consulta": "Smart TV Samsung H5000F 32 Polegadas HD Tizen LS32H5000FGXZD especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/monitors/flat/h5000-32-inch-ls32h5000fgxzd/?msockid=_removed_",
+            "https://www.samsung.com/br/tvs/hd-tv/h5000-32-inch-un32h5000fgxzd/?msockid=196c296673ef63ef33b93fc872ed6260",
+            "https://www.samsung.com/br/tvs/hd-tv/h5000-32-inch-un32h5000fgxzd/?msockid=241462af840763510892741085a86291"
+          ],
+          "termos_encontrados": [
+            "H5000F",
+            "LS32H5000FGXZD"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 287,
+          "nome": "Smart TV Semp 55S62 55 Polegadas LED HVA 4K Google TV",
+          "asinReferencia": "B0FPRK5P9H",
+          "consulta": "Smart TV Semp 55S62 55 Polegadas LED HVA 4K especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.semptcl.com.br/produto/semp-google-tv-s62",
+            "https://www.tcl.com/br/pt/imprensa/tv-rk8600-da-semp-ganha-novo-tamanho-de-tela",
+            "https://www.semptcl.com.br/tv"
+          ],
+          "termos_encontrados": [
+            "55S62"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 286,
+          "nome": "Smart TV LG 65UA7500PSA 65 Polegadas 4K UHD webOS 25",
+          "asinReferencia": "B0F8KLXZSP",
+          "consulta": "Smart TV LG 65UA7500PSA 65 Polegadas 4K UHD webOS especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65ua7500psa/",
+            "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65ua7500psa/?aw_affid=2753646&awc=33061_1790777795_b208470a0b848cb68e57d77db54a2a63&sv1=affiliate&sv_campaign_id=2753646",
+            "https://www.lg.com/mx/tv-soundbars/4k-uhd-tvs/65ua7500psa/"
+          ],
+          "termos_encontrados": [
+            "65UA7500PSA"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 285,
+          "nome": "Smart TV TCL 55A400M 55 Polegadas QD-Mini LED 4K 144Hz Google TV",
+          "asinReferencia": "B0GYQ2PLW3",
+          "consulta": "Smart TV TCL 55A400M 55 Polegadas QD-Mini LED 4K especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/br/pt/support-tv/model-tv/55a400m",
+            "https://www.tcl.com/br/pt/tvs/a400m",
+            "https://www.tcl.com/br/pt/tvs"
+          ],
+          "termos_encontrados": [
+            "55A400M"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 284,
+          "nome": "Apple iPhone 18 Pro 256 GB",
+          "asinReferencia": "B0HJ9YB5QN",
+          "consulta": "Apple iPhone 18 Pro 256 GB especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://www.apple.com/br/iphone-18-pro/specs/",
+            "https://support.apple.com/en-euro/148590",
+            "https://support.apple.com/es-us/148590"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 283,
+          "nome": "Samsung Galaxy S26 5G 256GB 12GB RAM",
+          "asinReferencia": "B0GKQTCXL8",
+          "consulta": "Samsung Galaxy S26 5G 256GB 12GB RAM especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/business/smartphones/galaxy-s/galaxy-s26-sm-s942bzkkzto/",
+            "https://www.samsung.com/pt/business/smartphones/galaxy-s/galaxy-s26-white-256gb-sm-s942bzwgeub/",
+            "https://news.samsung.com/br/samsung-anuncia-galaxy-s26-o-galaxy-ai-phone-mais-intuitivo"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        }
+      ]
+    },
+    {
+      "lote": "T10",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 282,
+          "nome": "Samsung Galaxy S25 FE 5G 256GB 8GB RAM",
+          "asinReferencia": "B0FS94XK4K",
+          "consulta": "Samsung Galaxy S25 FE 5G 256GB 8GB RAM especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://news.samsung.com/br/samsung-apresenta-galaxy-s25-fe-no-brasil-a-porta-de-entrada-para-o-galaxy-ai-e-recursos-dos-modelos-premium",
+            "https://www.samsung.com/br/smartphones/galaxy-s/galaxy-s25-fe-navy-256gb-sm-s731bdbkzto/",
+            "https://www.samsung.com/br/smartphones/galaxy-s/galaxy-s25-fe-jetblack-256gb-sm-s731bzkkzto/?msockid=1ef32d1428d36466387b3b61296a656d"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 281,
+          "nome": "Motorola Moto G86 5G 256GB 8GB RAM",
+          "asinReferencia": "B0FCYP5FB2",
+          "consulta": "Motorola Moto G86 5G 256GB 8GB RAM especificações",
+          "dominios": [
+            "motorola.com.br"
+          ],
+          "fontes": [
+            "https://www.motorola.com.br/smartphone-moto-g86-5g-256gb/p",
+            "https://colaborador.motorola.com.br/smartphone-moto-g86-5g-256gb/p",
+            "https://www.motorola.com.br/smartphone-moto-g86-5g-256gb/p?idsku=1707&workspace=master"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 280,
+          "nome": "Motorola Moto G35 5G 256GB 4GB RAM",
+          "asinReferencia": "B0DHWF5G76",
+          "consulta": "Motorola Moto G35 5G 256GB 4GB RAM especificações",
+          "dominios": [
+            "motorola.com.br"
+          ],
+          "fontes": [
+            "https://www.motorola.com.br/smartphone-moto-g35-5g-256gb/p/",
+            "https://www.motorola.com.br/smartphone-moto-g35-5g-256gb/p?awc=24534_1751161336_d81ecb4a72c5eb5731359438782a8ddf&idsku=1613&utmi_cp=cupom_edge50",
+            "https://www.motorola.com.br/moto-g34-5g-128-gb/p"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 279,
+          "nome": "Apple iPhone 17 Pro 256 GB",
+          "asinReferencia": "B0FQHFY4RH",
+          "consulta": "Apple iPhone 17 Pro 256 GB especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://support.apple.com/en-us/125090",
+            "https://support.apple.com/en-my/125090",
+            "https://images.apple.com/pt/iphone-17-pro/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 278,
+          "nome": "Apple iPhone 17 256 GB",
+          "asinReferencia": "B0GQW2J4SK",
+          "consulta": "Apple iPhone 17 256 GB especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://support.apple.com/pt-br/125089",
+            "https://www.apple.com/br/iphone-17/specs/",
+            "https://images.apple.com/br/iphone-17/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 277,
+          "nome": "Apple iPhone 15 128 GB",
+          "asinReferencia": "B0CP6CVJSG",
+          "consulta": "Apple iPhone 15 128 GB especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://support.apple.com/pt-br/111831",
+            "https://support.apple.com/en-us/111831",
+            "https://support.apple.com/pt-pt/111831"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 276,
+          "nome": "Apple iPhone 16 128 GB",
+          "asinReferencia": "B0DJFTJ6LX",
+          "consulta": "Apple iPhone 16 128 GB especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://support.apple.com/pt-br/121029",
+            "https://www.apple.com/br/iphone-16/specs/",
+            "https://www.apple.com/iphone-16/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 275,
+          "nome": "Apple iPhone 16e 128 GB",
+          "asinReferencia": "B0DXR7GNWJ",
+          "consulta": "Apple iPhone 16e 128 GB especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://support.apple.com/pt-br/122208",
+            "https://support.apple.com/en-us/122208",
+            "https://support.apple.com/pt-pt/122208"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 274,
+          "nome": "Kit Câmera Solar TP-Link Tapo C410 KIT 2K 3MP com Bateria 6400mAh",
+          "asinReferencia": "B0D5BCN87V",
+          "consulta": "Kit Câmera Solar TP-Link Tapo C410 KIT 2K 3MP especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c410-kit/",
+            "https://tapo.com/br/product/tapo-c410-kit-security-camera/v2/1-pack/specs",
+            "https://www.tapo.com/br/product/tapo-c410-kit-security-camera/v2/1-pack/specs"
+          ],
+          "termos_encontrados": [
+            "C410"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 273,
+          "nome": "Sensor de Movimento TP-Link Tapo T100 PIR com Alcance de Até 7 Metros",
+          "asinReferencia": "B0B7NDJW6J",
+          "consulta": "Sensor de Movimento TP-Link Tapo T100 PIR com Alcance especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/smart-home/smart-sensor/tapo-t100/",
+            "https://www.tapo.com/pt/product/smart-sensor/tapo-t100/",
+            "https://www.tapo.com/br/product/tapo-t100-smart-sensor/v1"
+          ],
+          "termos_encontrados": [
+            "T100"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 272,
+          "nome": "Interruptor Remoto Inteligente TP-Link Tapo S200D com Dimmer sem Fio",
+          "asinReferencia": "B0BJQVQ49Q",
+          "consulta": "Interruptor Remoto Inteligente TP-Link Tapo S200D com Dimmer sem especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/smart-switch/tapo-s200d/",
+            "https://www.tapo.com/br/product/smart-switch/tapo-s200d/",
+            "https://tapo.com/br/product/tapo-s200d-smart-switch/v1/1-pack/"
+          ],
+          "termos_encontrados": [
+            "S200D"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 271,
+          "nome": "Monitor de Temperatura e Umidade TP-Link Tapo T315 com Tela E-Ink 2,7 Polegadas",
+          "asinReferencia": "B0BNYSVV3J",
+          "consulta": "Monitor de Temperatura e Umidade TP-Link Tapo T315 com especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tapo.com/br/product/tapo-t315-smart-sensor",
+            "https://www.tapo.com/br/product/smart-sensor/tapo-t315/",
+            "https://www.tapo.com/pt/product/tapo-t315-smart-sensor/"
+          ],
+          "termos_encontrados": [
+            "T315"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 270,
+          "nome": "Sensor de Abertura TP-Link Tapo T110 para Portas e Janelas",
+          "asinReferencia": "B0BF5MC9QX",
+          "consulta": "Sensor de Abertura TP-Link Tapo T110 para Portas e especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/smart-home/smart-sensor/tapo-t110/",
+            "https://www.tapo.com/br/product/smart-sensor/tapo-t110/",
+            "https://www.tp-link.com/pt/smart-home/smart-sensor/tapo-t110/"
+          ],
+          "termos_encontrados": [
+            "T110"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 269,
+          "nome": "Fechadura Digital Inteligente TP-Link Tapo DL100 Wi-Fi com Até 200 Senhas",
+          "asinReferencia": "B0FQMLKS8D",
+          "consulta": "Fechadura Digital Inteligente TP-Link Tapo DL100 Wi-Fi com Até especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tapo.com/br/product/tapo-dl100-smart-lock/v1/specs/",
+            "https://tapo.com/br/product/tapo-dl100-smart-lock/",
+            "https://www.tp-link.com/us/smart-home/smart-door-lock/tapo-dl100/"
+          ],
+          "termos_encontrados": [
+            "DL100"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 268,
+          "nome": "Controle Remoto Universal e Hub Inteligente TP-Link Tapo H110 Matter",
+          "asinReferencia": "B0F889ZMC5",
+          "consulta": "Controle Remoto Universal e Hub Inteligente TP-Link Tapo H110 especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tapo.com/br/product/tapo-h110-smart-hub/",
+            "https://www.tp-link.com/br/home-networking/smart-hub/tapo-h110/",
+            "https://www.tapo.com/br/product/smart-hub/tapo-h110/"
+          ],
+          "termos_encontrados": [
+            "H110"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 267,
+          "nome": "Câmera de Segurança TP-Link Tapo C216 2K 3MP Wi-Fi 360° IP65",
+          "asinReferencia": "B0GH2DQ2H2",
+          "consulta": "Câmera de Segurança TP-Link Tapo C216 2K 3MP Wi-Fi especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tapo.com/br/product/tapo-c216-security-camera",
+            "https://www.tapo.com/br/product/tapo-c216-security-camera/specs",
+            "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c216/"
+          ],
+          "termos_encontrados": [
+            "C216"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 266,
+          "nome": "Panela de Pressão Elétrica Midea 6L 12 Receitas 127V",
+          "asinReferencia": "B0B4PZL68N",
+          "consulta": "Panela de Pressão Elétrica Midea 6L 12 Receitas 127V especificações",
+          "dominios": [
+            "midea.com"
+          ],
+          "fontes": [
+            "https://www.midea.com/content/dam/midea-aem/br/portateis/panelas-eletricas/panela-eletrica-de-pressao-inox-6l/Manual-do-Usu%D0%B0rio-Panela-El%D0%92trica-de-Pres-Midea.pdf#page=9",
+            "https://www.midea.com/content/dam/midea-aem/br/portateis/panelas-eletricas/panela-eletrica-de-pressao-digital-inox-6l/Manual-do-usu%D0%B0rio-Panela-de-Preso-El%D0%92trica-Midea-Inox-6L.pdf#page=11",
+            "https://www.midea.com/br/wp-content/uploads/2020/01/Manual-do-Usu%D0%B0rio-Panela-El%D0%92trica-de-Press%E2%95%9Eo-Midea.pdf#page=9"
+          ],
+          "termos_encontrados": [
+            "127V"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 265,
+          "nome": "Panela de Pressão Elétrica WAP WPPE3 6L 1000W 220V",
+          "asinReferencia": "B0GVG5Y6MJ",
+          "consulta": "Panela de Pressão Elétrica WAP WPPE3 6L 1000W 220V especificações",
+          "dominios": [
+            "wap.ind.br"
+          ],
+          "fontes": [
+            "https://parceiros.wap.ind.br/wap-prosdocimo-wppe3/p",
+            "https://loja.wap.ind.br/wap-prosdocimo-wppe3/p",
+            "https://mais.conteudo.wap.ind.br/wap/paginas_institucionais/catalogo_wap/catalogo_de_produtos/catalogo_de_produtos_digital_abril2025.pdf#page=12"
+          ],
+          "termos_encontrados": [
+            "WPPE3",
+            "220V"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 264,
+          "nome": "Robô Aspirador Dreame X50 Ultra Complete 20000Pa 127V",
+          "asinReferencia": "B0FXM57JL9",
+          "consulta": "Robô Aspirador Dreame X50 Ultra Complete 20000Pa 127V especificações",
+          "dominios": [
+            "dreametech.com"
+          ],
+          "fontes": [
+            "https://pt.dreametech.com/products/x50-ultra-complete",
+            "https://ge.dreametech.com/en/product/dreame-x50-ultra-complete/",
+            "https://ksa.dreametech.com/en/products/x50-ultra-robot-vacuum"
+          ],
+          "termos_encontrados": [
+            "20000Pa",
+            "127V"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 263,
+          "nome": "Air Fryer WAP Mega Family 9L 1900W 220V",
+          "asinReferencia": "B0FTP4DM9D",
+          "consulta": "Air Fryer WAP Mega Family 9L 1900W 220V especificações",
+          "dominios": [
+            "wap.ind.br"
+          ],
+          "fontes": [
+            "https://mais.conteudo.wap.ind.br/wap/produtos/cozinha/fritadeira_eletrica/air_fryer_9l_wafm9_FW010521_FW010522/arquivos/manual/AIRFRYER9L-Manual-Rev.01.pdf#page=4",
+            "https://mais.conteudo.wap.ind.br/wap/vista_explodida/04_cozinha/01_airfry/air_fryer_mega_family_9l_fw010521_fw010522/veg02.234_vista_explodida_family9l_rev01.pdf#page=1",
+            "https://mais.conteudo.wap.ind.br/wap/vista_explodida/04_cozinha/01_airfry/air_fryer_mega_family_9l_fw010521_fw010522/veg02.234_vista_explodida_mega_family_9l_rev00.pdf#page=1"
+          ],
+          "termos_encontrados": [
+            "220V"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    },
+    {
+      "lote": "T11",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 262,
+          "nome": "Air Fryer Philco PAF65 Visor Glass 6,5L 1700W 127V",
+          "asinReferencia": "B0F99ZSRXH",
+          "consulta": "Air Fryer Philco PAF65 Visor Glass 6,5L 1700W 127V especificações",
+          "dominios": [
+            "philco.com.br"
+          ],
+          "fontes": [
+            "https://www.philco.com.br/air-fryer-visor-glass-6-5l-1700w-paf65a/p",
+            "https://www.philco.com.br/700/cozinha/air-fryer?map=ft%2Ccategory-1%2Ccategory-2",
+            "https://www.philco.com.br/cozinha/150/air-fryer?map=category-1%2Ccategory-1%2Ccategory-2"
+          ],
+          "termos_encontrados": [
+            "PAF65",
+            "6,5L",
+            "127V"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 261,
+          "nome": "Sanduicheira Elétrica Cadence Click 127V 750W",
+          "asinReferencia": "B0CDJ4L7CZ",
+          "consulta": "Sanduicheira Elétrica Cadence Click 127V 750W especificações",
+          "dominios": [
+            "cadence.com.br"
+          ],
+          "fontes": [
+            "https://www.cadence.com.br/sanduicheira-eletrica-cadence-click/p",
+            "https://www.cadence.com.br/sanduicheira-eletrica-cadence-click-inox/p",
+            "https://www.cadence.com.br/sanduicheira-eletrica-cadence-achegue-azul/p"
+          ],
+          "termos_encontrados": [
+            "127V"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 260,
+          "nome": "Samsung Galaxy A07 4G 256GB 8GB RAM Tela 6,7 Polegadas 90Hz",
+          "asinReferencia": "B0FPJ6Q4Y1",
+          "consulta": "Samsung Galaxy A07 4G 256GB 8GB RAM Tela 6,7 especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a07-black-256gb-sm-a075mzkizto/",
+            "https://shop.samsung.com/br/galaxy-a07-256gb/p",
+            "https://shop.samsung.com/br/galaxy-a07-256gb/p?idsku=12124&utmi_cp=hidden_link"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 259,
+          "nome": "Motorola Moto G06 128GB 4GB RAM Tela 6,9 Polegadas Bateria 5200mAh",
+          "asinReferencia": "B0FR5NSCF7",
+          "consulta": "Motorola Moto G06 128GB 4GB RAM Tela 6,9 Polegadas especificações",
+          "dominios": [
+            "motorola.com.br"
+          ],
+          "fontes": [
+            "https://www.motorola.com.br/smartphone-moto-g06-128-gb/p?idsku=1757",
+            "https://www.motorola.com.br/smartphone-moto-g06-128-gb/p?idsku=1739",
+            "https://www.motorola.com.br/smartphone-moto-g06-128-gb/p?idsku=1738"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 258,
+          "nome": "Samsung Galaxy A17 4G 128GB 4GB RAM Super AMOLED 6,7 Polegadas",
+          "asinReferencia": "B0FPYV6K68",
+          "consulta": "Samsung Galaxy A17 4G 128GB 4GB RAM Super AMOLED especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/latin/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkfgto/",
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a17-gray-128gb-sm-a175fzafzto/",
+            "https://www.samsung.com/pt/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkbeub/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 257,
+          "nome": "Smart TV Philips The One Ambilight 75PUG8929/78 75 Polegadas 4K 144Hz VRR Titan OS",
+          "asinReferencia": "B0FPBSH2ZJ",
+          "consulta": "Smart TV Philips The One Ambilight 75PUG8929/78 75 Polegadas especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://acc.philips.com.br/c-p/75PUG8929_78/theone-75pug8929-4k-ambilight-tv",
+            "https://www.philips.com.br/c-p/75PUG8929_78/the-one-tv-4k-ambilight",
+            "https://www.philips.com.br/c-m-so/tv/the-one"
+          ],
+          "termos_encontrados": [
+            "75PUG8929/78"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 256,
+          "nome": "Smart TV Philips The One Ambilight 75PUG8808/78 75 Polegadas 4K 120Hz Google TV",
+          "asinReferencia": "B0C6FPW25N",
+          "consulta": "Smart TV Philips The One Ambilight 75PUG8808/78 75 Polegadas especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://www.philips.com.br/c-p/75PUG8808_78/8800-series-tv-4k-ambilight?reviews-page=2",
+            "https://www.philips.com.br/c-p/75PUG8808_78/8800-series-tv-4k-ambilight/suporte",
+            "https://www.philips.com.br/c-p/75PUG8808_78/the-one-tv-4k-ambilight/suporte"
+          ],
+          "termos_encontrados": [
+            "75PUG8808/78"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 255,
+          "nome": "Smart TV Philips Ambilight 65PUG7908 65 Polegadas 4K Google TV",
+          "asinReferencia": "B0CCJYJLPP",
+          "consulta": "Smart TV Philips Ambilight 65PUG7908 65 Polegadas 4K Google especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://acc.philips.com.br/c-p/65PUG7908_78/7900-series-google-tv-4k-uhd-led",
+            "https://www.philips.com.br/c-p/65PUG7908_78/led-google-tv-4k-uhd-led",
+            "https://www.philips.com.br/c-p/65PUG7908_78/7900-series-google-tv-4k-uhd-led/suporte"
+          ],
+          "termos_encontrados": [
+            "65PUG7908"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 254,
+          "nome": "Smart TV Philips The Xtra 65PML9118/78 65 Polegadas QD-Mini LED 4K 120Hz Ambilight Google TV",
+          "asinReferencia": "B0CNY3S53V",
+          "consulta": "Smart TV Philips The Xtra 65PML9118/78 65 Polegadas QD-Mini especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://acc.philips.com.br/c-p/65PML9118_78/the-xtra-the-xtra-65pml9118-4k-ambilight-tv",
+            "https://www.philips.com.br/c-p/65PML9118_78/the-xtra-tv-4k-ambilight",
+            "https://www.philips.com.br/c-p/65PML9118_78"
+          ],
+          "termos_encontrados": [
+            "65PML9118/78"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 253,
+          "nome": "Smart TV Philips 43PFG6910/78 43 Polegadas Full HD HDR10 Titan OS",
+          "asinReferencia": "B0FPBPCBC1",
+          "consulta": "Smart TV Philips 43PFG6910/78 43 Polegadas Full HD HDR10 especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://www.philips.com.br/c-p/43PFG6910_78",
+            "https://www.philips.com.br/c-p/43PFG6910_78/6900-series-tv-full-hd",
+            "https://www.philips.com.br/c-m-so/tv/tv-qled/latest"
+          ],
+          "termos_encontrados": [
+            "43PFG6910/78",
+            "HDR10"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 252,
+          "nome": "Smart TV Philips The One Ambilight 65PUG8929/78 65 Polegadas 4K 144Hz VRR Titan OS",
+          "asinReferencia": "B0FPBP6G49",
+          "consulta": "Smart TV Philips The One Ambilight 65PUG8929/78 65 Polegadas especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://acc.philips.com.br/c-p/65PUG8929_78/theone-65pug8929-4k-ambilight-tv",
+            "https://www.philips.com.br/c-p/65PUG8929_78",
+            "https://www.philips.com.br/c-p/65PUG8929_78/the-one-tv-4k-ambilight"
+          ],
+          "termos_encontrados": [
+            "65PUG8929/78"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 251,
+          "nome": "Smart TV Philips Ambilight 50PUG8100/78 50 Polegadas 4K Titan OS",
+          "asinReferencia": "B0FPBR8V26",
+          "consulta": "Smart TV Philips Ambilight 50PUG8100/78 50 Polegadas 4K Titan especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://acc.philips.com.br/c-p/50PUG8100_78/tv-led-4k-ambilight",
+            "https://www.philips.com.br/c-p/50PUG8100_78",
+            "https://www.philips.com.br/c-p/50PUG8100_78/led-tv-4k-ambilight"
+          ],
+          "termos_encontrados": [
+            "50PUG8100/78"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 250,
+          "nome": "Smart TV Philips Ambilight 65PUG8100/78 65 Polegadas 4K Titan OS",
+          "asinReferencia": "B0FPBPDWZQ",
+          "consulta": "Smart TV Philips Ambilight 65PUG8100/78 65 Polegadas 4K Titan especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://acc.philips.com.br/c-p/65PUG8100_78/tv-led-4k-ambilight",
+            "https://www.philips.com.br/c-p/65PUG8100_78/-",
+            "https://www.philips.com.br/c-m-so/tv/ambilight/latest"
+          ],
+          "termos_encontrados": [
+            "65PUG8100/78"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 249,
+          "nome": "Smart TV Philips 43PQG6921/78 43 Polegadas QLED Full HD Titan OS",
+          "asinReferencia": "B0H6VBFKNS",
+          "consulta": "Smart TV Philips 43PQG6921/78 43 Polegadas QLED Full HD especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://www.philips.com.br/c-p/43PQG6921_78/6900-series-tv-qled",
+            "https://www.philips.com.br/c-p/43PQG6921_78/6900-series-tv-qled/suporte",
+            "https://www.philips.com.br/c-p/43PFG6918_78/6900-series-google-tv-full-hd"
+          ],
+          "termos_encontrados": [
+            "43PQG6921/78"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 248,
+          "nome": "Smart TV Philips 32PQG6921/78 32 Polegadas QLED HD Titan OS",
+          "asinReferencia": "B0HFX48JH4",
+          "consulta": "Smart TV Philips 32PQG6921/78 32 Polegadas QLED HD Titan especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://www.philips.com.br/c-p/43PQG6921_78/6900-series-tv-qled",
+            "https://www.philips.com.br/c-p/32PHG6910_78/smart-tv-hd",
+            "https://www.philips.com.br/c-m-so/tv/smart-tv/latest"
+          ],
+          "termos_encontrados": [
+            "32PQG6921/78"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 247,
+          "nome": "Smart TV TCL 55C6K 55 Polegadas QD-Mini LED 4K 144Hz VRR Google TV",
+          "asinReferencia": "B0F7JZMVKF",
+          "consulta": "Smart TV TCL 55C6K 55 Polegadas QD-Mini LED 4K especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/pt/pt/tvs/55c6k",
+            "https://www.tcl.com/content/dam/brandsite/region/australia/products/tv/c-series/c6k/downloads/55C6K_Specs.pdf#page=2",
+            "https://static-obg.tcl.com/content/dam/brandsite/region/australia/products/tv/c-series/c6k/downloads/55C6K_Specs.pdf?t=1743778604253#page=2"
+          ],
+          "termos_encontrados": [
+            "55C6K"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 246,
+          "nome": "Smart TV TCL 85P8L 85 Polegadas QLED 4K 144Hz VRR Google TV",
+          "asinReferencia": "B0H3QCCJ8M",
+          "consulta": "Smart TV TCL 85P8L 85 Polegadas QLED 4K 144Hz especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/br/pt/tvs/p8l",
+            "https://www.tcl.com/global/en/tvs/p8l",
+            "https://www.tcl.com/br/pt/tvs/85-inch-tv"
+          ],
+          "termos_encontrados": [
+            "85P8L"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 245,
+          "nome": "Smart TV TCL 43S5K 43 Polegadas QLED Full HD Google TV HDR10 Dolby Audio",
+          "asinReferencia": "B0FTGK5XK2",
+          "consulta": "Smart TV TCL 43S5K 43 Polegadas QLED Full HD especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/br/pt/tvs/s5k",
+            "https://www.tcl.com/in/en/tvs/s5k",
+            "https://www.tcl.com/asia/en/tvs/s5k"
+          ],
+          "termos_encontrados": [
+            "43S5K"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 244,
+          "nome": "Smart TV LG QNED70 65 Polegadas Mini LED AI 4K 2026 65QNED70BSA",
+          "asinReferencia": "B0H4HHB3HY",
+          "consulta": "Smart TV LG QNED70 65 Polegadas Mini LED AI especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/br/tvs-e-soundbars/qned/65qned70bsa/?aw_affid=2753646&awc=33061_1790839193_93f79022a4b4c2a8192143a53e8b5f4a&sv1=affiliate&sv_campaign_id=2753646",
+            "https://www.lg.com/br/tvs-e-soundbars/qned/65qned70bsa/?aw_affid=2753646&awc=33061_1793194177_dd7255cec278aa7e39a74124db50ef98&sv1=affiliate&sv_campaign_id=2753646",
+            "https://www.lg.com/br/tvs-e-soundbars/qned/65qned70asa/?aw_affid=2020289&awc=33061_1785862836_66857c6e9948b6e1a72de10dcadecdad&sv1=affiliate&sv_campaign_id=2020289"
+          ],
+          "termos_encontrados": [
+            "QNED70",
+            "65QNED70BSA"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 243,
+          "nome": "Smart TV TCL 65A400M 65 Polegadas QD-Mini LED 4K 144Hz VRR Google TV",
+          "asinReferencia": "B0GYQ3L2FT",
+          "consulta": "Smart TV TCL 65A400M 65 Polegadas QD-Mini LED 4K especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/br/pt/support-tv/model-tv/65a400m",
+            "https://www.tcl.com/br/pt/tvs/a400m",
+            "https://www.tcl.com/br/pt/tvs"
+          ],
+          "termos_encontrados": [
+            "65A400M"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    },
+    {
+      "lote": "T12",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 242,
+          "nome": "Smart TV TCL 65C7L 65 Polegadas SQD-Mini LED 4K 144Hz Google TV",
+          "asinReferencia": "B0HC8MK4NK",
+          "consulta": "Smart TV TCL 65C7L 65 Polegadas SQD-Mini LED 4K especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/pt/pt/tvs/65c7l",
+            "https://www.tcl.com/br/pt/support-tv/model-tv/65c7l",
+            "https://www.tcl.com/eu/en/tvs/65c7l"
+          ],
+          "termos_encontrados": [
+            "65C7L"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 241,
+          "nome": "Samsung Galaxy Watch8 44mm LTE 4G Grafite Galaxy AI Super AMOLED 32GB",
+          "asinReferencia": "B0FDX5W5T9",
+          "consulta": "Samsung Galaxy Watch8 44mm LTE 4G Grafite Galaxy AI especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/pt/watches/galaxy-watch/galaxy-watch8-44mm-graphite-lte-sm-l335fdaaeub/",
+            "https://www.samsung.com/br/watches/galaxy-watch/galaxy-watch8-44mm-graphite-lte-sm-l335fdapzto/",
+            "https://www.samsung.com/uk/watches/galaxy-watch/galaxy-watch8-44mm-graphite-lte-sm-l335fdaaeua/"
+          ],
+          "termos_encontrados": [
+            "Watch8",
+            "44mm"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 240,
+          "nome": "Notebook Lenovo IdeaPad Slim 3i 15IRH10 i5-13420H 8GB 256GB SSD Windows 11 15,3\"",
+          "asinReferencia": "B0FCVNLSGV",
+          "consulta": "Notebook Lenovo IdeaPad Slim 3i 15IRH10 i5-13420H 8GB 256GB especificações",
+          "dominios": [
+            "lenovo.com"
+          ],
+          "fontes": [
+            "https://psref.lenovo.com/Detail/IdeaPad_Slim_3_15IRH10?M=83K100Q1FU",
+            "https://psref.lenovo.com/Detail/IdeaPad_Slim_3_15IRH10?M=83K101L1IV",
+            "https://psref.lenovo.com/syspool/Sys/PDF/IdeaPad/IdeaPad_Slim_3_15IRH10/IdeaPad_Slim_3_15IRH10_Spec.PDF?v=ed6ebb26-a62d-4075-bd3c-713970f86fa3#page=2"
+          ],
+          "termos_encontrados": [
+            "15IRH10",
+            "i5-13420H"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 238,
+          "nome": "Smart TV Hisense Hi-QLED Q6Q 50 Polegadas 4K VIDAA 50Q6QVV",
+          "asinReferencia": "B0GVP5N2JX",
+          "consulta": "Smart TV Hisense Hi-QLED Q6Q 50 Polegadas 4K VIDAA especificações",
+          "dominios": [
+            "hisense.com.br",
+            "hisense.com"
+          ],
+          "fontes": [
+            "https://www.hisense.com.br/modelo/q6q/",
+            "https://dtc-aus-api.hisense.com/medias/50Q6QAU-Spec.pdf?context=bWFzdGVyfG1hbnVhbHwxMDY5NTF8YXBwbGljYXRpb24vcGRmfGFHWXpMMmd5T0M4NE9EQTNNRGMzTVRVd056VXdMelV3VVRaUlFWVXRVM0JsWXk1d1pHWXxkMzY4M2IwYzQ2NmNmZmRkOWZiYjZiMjExNmM5NmU0NTM0ZDRjOGRmNmUzYmY3NzhjZjg2MDhlOWI4MWY5ODMy#page=1",
+            "https://hisense.com.br/wp-content/uploads/2026/03/Q6_manual.pdf#page=16"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 236,
+          "nome": "Smart TV RIG Vizzion BR50G3UA 50 Polegadas 4K UHD Google TV HDR10",
+          "asinReferencia": "B0HK5MNSFP",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 233,
+          "nome": "Smart TV Toshiba MiniLED QLED 50M450RS 50 Polegadas 4K UHD",
+          "asinReferencia": "B0HD1F237X",
+          "consulta": "Smart TV Toshiba MiniLED QLED 50M450RS 50 Polegadas 4K especificações",
+          "dominios": [
+            "toshiba.com.br",
+            "toshiba-storage.com"
+          ],
+          "fontes": [
+            "https://www.toshiba-storage.com/pt-pt/product-disclaimer/",
+            "https://www.toshiba-storage.com/wp-content/uploads/2017/08/STOR.E-ALU-TV-KIT_UM.pdf#page=151",
+            "https://www.toshiba-storage.com/wp-content/uploads/2023/02/Canvio-Partner_UM_221024.pdf#page=121"
+          ],
+          "termos_encontrados": [
+            "50M450RS"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 231,
+          "nome": "Smart TV Samsung Vision AI QLED Q7F 50 Polegadas 4K 2025",
+          "asinReferencia": "B0F5X5CP4G",
+          "consulta": "Smart TV Samsung Vision AI QLED Q7F 50 Polegadas especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/tvs/qled-tv/q7f-50-inch-qled-4k-smart-tv-qn50q7faagxzd/",
+            "https://www.samsung.com/us/business/tvs/qled-tv/50-class-qled-tv-q7f-sku-qn50q7faafxza/",
+            "https://shop.samsung.com/br/samsung-vision-ai-tv-50-qled-4k-q7f/p?idsku=8937"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 230,
+          "nome": "Robô Aspirador Xiaomi Robot Vacuum X20 Max 8000Pa com Estação Multifuncional",
+          "asinReferencia": "B0DFHW2JTT",
+          "consulta": "Robô Aspirador Xiaomi Robot Vacuum X20 Max 8000Pa com especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/uk/product/xiaomi-robot-vacuum-x20-max/",
+            "https://www.mi.com/tr/product/xiaomi-robot-vacuum-x20-max/specs/",
+            "https://www.mi.com/uk/product/xiaomi-robot-vacuum-x20-max/%3Fsrsltid%3DAfmBOooQ04XyyiUR10C-hGb_EVRcXgL92G2xj2iGHsYwuxNf_PdFM4dB"
+          ],
+          "termos_encontrados": [
+            "8000Pa"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 229,
+          "nome": "Robô Aspirador Electrolux ERB62 Wi-Fi Experience 4 em 1 com Mapeamento a Laser",
+          "asinReferencia": "B0F1DMKSH8",
+          "consulta": "Robô Aspirador Electrolux ERB62 Wi-Fi Experience 4 em 1 especificações",
+          "dominios": [
+            "electrolux.com.br"
+          ],
+          "fontes": [
+            "https://loja.electrolux.com.br/robo-aspirador-electrolux-4-em-1-wi-fi-experience-ate-1h40-mapeamento-branco--erb62-/p?idsku=310128221",
+            "https://loja.electrolux.com.br/robo-aspirador-electrolux-4-em-1-wi-fi-experience-ate-1h40-mapeamento-branco--erb62-/p",
+            "https://content.electrolux.com.br/brasil/electrolux/cybertron/v1/erb62/index.html"
+          ],
+          "termos_encontrados": [
+            "ERB62"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 228,
+          "nome": "Robô Aspirador WAP Robot W4000 220V com Base de Autoesvaziamento e Mop Giratório",
+          "asinReferencia": "B0DJWCPRMR",
+          "consulta": "Robô Aspirador WAP Robot W4000 220V com Base de especificações",
+          "dominios": [
+            "wap.ind.br"
+          ],
+          "fontes": [
+            "https://mais.wap.ind.br/produtos/Robo-W4000-FW009560-FW009590/WAP-ROBOT-W4000-Manual-Rev.01-2309.pdf#page=5",
+            "https://mais.conteudo.wap.ind.br/wap/produtos/aspirador/robo/aspirador_robo_w4000_fw009560_fw009590/arquivos/manual/manual_aspirador_robo_w4000.pdf#page=5",
+            "https://parceiros.wap.ind.br/robo-aspirador-w4000/p"
+          ],
+          "termos_encontrados": [
+            "W4000",
+            "220V"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 227,
+          "nome": "Robô Aspirador Xiaomi Robot Vacuum S40C Branco XM865BRA 5000Pa com Mapeamento a Laser",
+          "asinReferencia": "B0F4K1H6X5",
+          "consulta": "Robô Aspirador Xiaomi Robot Vacuum S40C Branco XM865BRA 5000Pa especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/br/product/xiaomi-robot-vacuum-s40c/specs/",
+            "https://www.mi.com/br/product/xiaomi-robot-vacuum-s40c/",
+            "https://www.mi.com/global/product/xiaomi-robot-vacuum-s40c/specs/"
+          ],
+          "termos_encontrados": [
+            "S40C",
+            "XM865BRA",
+            "5000Pa"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 226,
+          "nome": "Robô Aspirador Xiaomi Robot Vacuum H50 Pro 15000Pa com Base Multifuncional",
+          "asinReferencia": "B0GDGFH2L8",
+          "consulta": "Robô Aspirador Xiaomi Robot Vacuum H50 Pro 15000Pa com especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/br/product/xiaomi-robot-vacuum-h50-pro/specs/",
+            "https://www.mi.com/latin-es/product/xiaomi-robot-vacuum-h50-pro/specs/",
+            "https://www.mi.com/sg/product/xiaomi-robot-vacuum-h50-pro/specs/"
+          ],
+          "termos_encontrados": [
+            "15000Pa"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 225,
+          "nome": "Notebook Dell Inspiron 15 I15-I1300-A30P Core i5 13ª Geração 8GB 512GB SSD Windows 11",
+          "asinReferencia": "B0FHCHBRGF",
+          "consulta": "Notebook Dell Inspiron 15 I15-I1300-A30P Core i5 13ª Geração especificações",
+          "dominios": [
+            "dell.com"
+          ],
+          "fontes": [
+            "https://www.dell.com/pt-br/shop/laptop-computers/spd/dell15laptopdc15250/dc15250_reg_01?view=configurations",
+            "https://www.dell.com/community/pt/conversations/inspiron-laptops/upgrade-mem%C3%B3ria-ram/661e5c447d5d451ff36f1d7e?lang=undefined",
+            "https://www.dell.com/community/pt/conversations/inspiron-laptops/tela-n%C3%A3o-acende/69b83eb9062a4123b1615525?lang=undefined"
+          ],
+          "termos_encontrados": [
+            "I15-I1300-A30P"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 224,
+          "nome": "Samsung Galaxy Fit3 SM-R390 Prata Tela AMOLED 1,6 Polegadas",
+          "asinReferencia": "B0CVCG6S9C",
+          "consulta": "Samsung Galaxy Fit3 SM-R390 Prata Tela AMOLED 1,6 Polegadas especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/watches/galaxy-fit/galaxy-fit3-silver-bluetooth-sm-r390nzsazto/",
+            "https://www.samsung.com/br/watches/galaxy-fit/galaxy-fit3-silver-bluetooth-sm-r390nzsazto/?msockid=0119c2dbb8fa633d1731d4a2b971625e",
+            "https://news.samsung.com/br/mantenha-se-motivado-para-dar-o-seu-melhor-com-o-novo-samsung-galaxy-fit3"
+          ],
+          "termos_encontrados": [
+            "Fit3",
+            "SM-R390"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 223,
+          "nome": "Notebook ASUS Vivobook Go 15 E1504FA-NJ836W Ryzen 5 8GB 512GB SSD Windows 11",
+          "asinReferencia": "B0CLS8XXGF",
+          "consulta": "Notebook ASUS Vivobook Go 15 E1504FA-NJ836W Ryzen 5 8GB especificações",
+          "dominios": [
+            "asus.com"
+          ],
+          "fontes": [
+            "https://br.store.asus.com/notebook-asus-vivobook-go-15-e1504fa-nj836w-mixed-black-2.html",
+            "https://www.asus.com/laptops/for-home/vivobook/vivobook-go-15-oled-e1504f/techspec/",
+            "https://www.asus.com/br/laptops/for-home/vivobook/vivobook-go-15-e1504f/techspec/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 220,
+          "nome": "Robô Aspirador Xiaomi Robot Vacuum H40 GB com Base de Autoesvaziamento 10000Pa",
+          "asinReferencia": "B0F4X6QFSD",
+          "consulta": "Robô Aspirador Xiaomi Robot Vacuum H40 GB com Base especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/br/product/xiaomi-robot-vacuum-h40/specs/",
+            "https://www.mi.com/global/product/xiaomi-robot-vacuum-h40/specs/",
+            "https://www.mi.com/ae-en/product/xiaomi-robot-vacuum-h40/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 219,
+          "nome": "HD Externo Western Digital WD Elements 2TB USB 3.0 WDBU6Y0020BBK",
+          "asinReferencia": "B06W55K9N6",
+          "consulta": "HD Externo Western Digital WD Elements 2TB USB 3.0 especificações",
+          "dominios": [
+            "westerndigital.com",
+            "sandisk.com"
+          ],
+          "fontes": [
+            "https://www.westerndigital.com/products/portable-drives/wd-elements-portable-usb-3-0-hdd",
+            "https://www.westerndigital.com/en-se/products/portable-drives/wd-elements-portable-usb-3-0-hdd?sku=WDBU6Y0020BBK-WESN",
+            "https://www.westerndigital.com/en-ca/products/portable-drives/wd-elements-portable-usb-3-0-hdd"
+          ],
+          "termos_encontrados": [
+            "WDBU6Y0020BBK"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 218,
+          "nome": "HD Externo Seagate Expansion 2TB USB 3.0 STKM2000400",
+          "asinReferencia": "B08ZJG6TVT",
+          "consulta": "HD Externo Seagate Expansion 2TB USB 3.0 STKM2000400 especificações",
+          "dominios": [
+            "seagate.com"
+          ],
+          "fontes": [
+            "https://www.seagate.com/br/pt/support/external-hard-drives/portable-hard-drives/expansion-portable/",
+            "https://www.seagate.com/br/pt/support/external-hard-drives/portable-hard-drives/expansion-portable/?sku=STEA2000400",
+            "https://www.seagate.com/www-content/datasheets/pdfs/expansion-portable-DS2060-1-2102-WW-pl_PL.pdf#page=2"
+          ],
+          "termos_encontrados": [
+            "STKM2000400"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 217,
+          "nome": "HD Externo Toshiba Canvio Basics 2TB USB 3.0 HDTB520XK3AA",
+          "asinReferencia": "B0BQX6NNVC",
+          "consulta": "HD Externo Toshiba Canvio Basics 2TB USB 3.0 HDTB520XK3AA especificações",
+          "dominios": [
+            "toshiba.com.br",
+            "toshiba-storage.com"
+          ],
+          "fontes": [
+            "https://www.toshiba-storage.com/products/toshiba-portable-hard-drives-canvio-basics-2/",
+            "https://www.toshiba-storage.com/products/toshiba-portable-hard-drives-canvio-basics/?pdf=#page=2",
+            "https://www.toshiba-storage.com/wp/wp-content/uploads/2022/03/Canvio-Basics_UM.pdf#page=115"
+          ],
+          "termos_encontrados": [
+            "HDTB520XK3AA"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 216,
+          "nome": "Impressora Multifuncional Canon MegaTank G3110 Tanque de Tinta Wi-Fi",
+          "asinReferencia": "B07G5TZSYJ",
+          "consulta": "Impressora Multifuncional Canon MegaTank G3110 Tanque de Tinta Wi-Fi especificações",
+          "dominios": [
+            "canon.com.br"
+          ],
+          "fontes": [
+            "https://www.canon.com.br/para-voce/impressoras-e-multifuncionais/serie-mega-tank/megatank-g3110",
+            "https://www.loja.canon.com.br/ProductDisplay?catalogId=12251&langId=-6&productId=1843502&storeId=11801&urlLangId=-6&urlRequestType=Base",
+            "https://www.canon.com.br/para-voce/impressoras-e-multifuncionais/serie-mega-tank/megatank-g4110"
+          ],
+          "termos_encontrados": [
+            "G3110"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    }
+  ]
+}
