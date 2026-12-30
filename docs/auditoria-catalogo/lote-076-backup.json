@@ -1,0 +1,38 @@
+{
+  "lote": "076",
+  "itens": [
+    {
+      "id": 919,
+      "nome": "Kit Mesh TP-Link Deco X50 AX3000 Wi-Fi 6 com 2 Unidades",
+      "fichaAnterior": "Tipo: Kit de roteadores mesh\nUnidades: 2\nWi-Fi: 6 (802.11ax)\nClasse: AX3000 Dual Band\nPortas: 3 Gigabit por unidade\nModelo: Deco X50",
+      "fichaProposta": "Tipo: Kit de roteadores mesh\nUnidades: 2\nWi-Fi: 6 (802.11ax)\nClasse: AX3000 Dual Band\nPortas: 3 Gigabit por unidade\nModelo: Deco X50\nVelocidade nominal em 5 GHz: Até 2.402 Mbps\nVelocidade nominal em 2,4 GHz: Até 574 Mbps\nAntenas: 2 internas por unidade\nModos de operação: Roteador e ponto de acesso\nDetecção WAN/LAN: Automática\nTecnologias: MU-MIMO 2×2 e OFDMA\nSegurança Wi-Fi: Compatível com WPA3-Personal",
+      "fontes": [
+        "https://www.tp-link.com/br/home-networking/deco/deco-x50/"
+      ]
+    },
+    {
+      "id": 209,
+      "nome": "Kit Roteador Mesh TP-Link Deco X10 Wi-Fi 6 AX1500 com 2 Unidades",
+      "fichaAnterior": "Modelo: Deco X10 (2-pack)\nQuantidade: 2 unidades\nClasse wireless: AX1500 dual band\nBandas: 2,4 GHz e 5 GHz\nVelocidade nominal em 5 GHz: até 1.201 Mbps\nVelocidade nominal em 2,4 GHz: até 300 Mbps\nEthernet: 2 portas Gigabit por unidade\nCobertura anunciada do kit: até 360 m², conforme o ambiente\nDispositivos: até 120, conforme condições de uso\nGerenciamento: aplicativo Deco\nCor: branco\nASIN: B0CL577P1S",
+      "fichaProposta": "Modelo: Deco X10 (2-pack)\nQuantidade: 2 unidades\nClasse wireless: AX1500 dual band\nBandas: 2,4 GHz e 5 GHz\nVelocidade nominal em 5 GHz: até 1.201 Mbps\nVelocidade nominal em 2,4 GHz: até 300 Mbps\nEthernet: 2 portas Gigabit por unidade\nCobertura anunciada do kit: até 360 m², conforme o ambiente\nDispositivos: até 120, conforme condições de uso\nGerenciamento: aplicativo Deco\nCor: branco\nASIN: B0CL577P1S\nAntenas: 2 internas por unidade\nModos de operação: Roteador e ponto de acesso\nDetecção WAN/LAN: Automática\nTecnologias: MU-MIMO 2×2 e OFDMA\nSegurança Wi-Fi: Compatível com WPA3-Personal",
+      "fontes": [
+        "https://www.tp-link.com/br/home-networking/deco/deco-x10/v1%20%282-pack%29/"
+      ]
+    }
+  ],
+  "grupos": [
+    [
+      919,
+      209
+    ]
+  ],
+  "notas": "Deco X50 e Deco X10 com duas unidades. Taxas nominais por banda e portas por unidade. Dados de alcance variam com o ambiente.",
+  "asins": {
+    "209": "B0CL577P1S",
+    "919": "B0D4ZLWZBW"
+  },
+  "pendencias": {
+    "209": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos.",
+    "919": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos."
+  }
+}
