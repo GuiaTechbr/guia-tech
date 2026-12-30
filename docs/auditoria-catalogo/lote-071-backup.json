@@ -1,0 +1,119 @@
+{
+  "lote": "071",
+  "itens": [
+    {
+      "id": 1012,
+      "nome": "Mouse Gamer Logitech G309 LIGHTSPEED Sem Fio 25.600 DPI",
+      "fichaAnterior": "Modelo: G309 LIGHTSPEED\nConexão: LIGHTSPEED e Bluetooth\nSensor: HERO 25K\nBotões programáveis: 6\nAlimentação: pilha AA",
+      "fichaProposta": "Modelo: G309 LIGHTSPEED\nConexão: LIGHTSPEED e Bluetooth\nSensor: HERO 25K\nBotões programáveis: 6\nAlimentação: pilha AA\nInterruptores: LIGHTFORCE híbridos\nPeso com uma pilha AA: 86 g\nPeso com POWERPLAY sem pilha: 68 g\nDimensões (C × L × A): 120 × 64 × 39 mm",
+      "fontes": [
+        "https://www.logitechg.com/en-us/shop/p/g309-lightspeed-gaming-mouse.910-007197",
+        "https://support.logi.com/hc/en-us/articles/23447365767575-Specification-G309-LIGHTSPEED-Gaming-Mouse"
+      ]
+    },
+    {
+      "id": 59,
+      "nome": "Mouse Gamer sem fio Logitech G305 LIGHTSPEED 12000 DPI",
+      "fichaAnterior": "Modelo: G305 LIGHTSPEED\nSensor: óptico HERO\nResolução: 200 a 12.000 DPI\nTaxa de resposta: 1 ms\nBotões: 6 programáveis\nConexão: sem fio LIGHTSPEED via receptor USB\nAlimentação: 1 pilha AA\nAutonomia: até 250 horas\nPeso: 99 g",
+      "fichaProposta": "Modelo: G305 LIGHTSPEED\nSensor: óptico HERO\nResolução: 200 a 12.000 DPI\nTaxa de resposta: 1 ms\nBotões: 6 programáveis\nConexão: sem fio LIGHTSPEED via receptor USB\nAlimentação: 1 pilha AA\nAutonomia: até 250 horas\nPeso com uma pilha AA: 99 g\nPeso sem pilha: 75 g\nDimensões (C × L × A): 116,6 × 62,15 × 38,2 mm",
+      "fontes": [
+        "https://www.logitechg.com/pt-br/shop/p/g305-lightspeed-wireless-gaming-mouse.910-006021",
+        "https://support.logi.com/hc/en-ca/articles/360023303254-G305-LIGHTSPEED-Wireless-Gaming-Mouse-Technical-Specifications"
+      ]
+    },
+    {
+      "id": 37,
+      "nome": "Mouse Gamer Logitech G203 LIGHTSYNC RGB 8000 DPI",
+      "fichaAnterior": "Modelo: G203 LIGHTSYNC\nConexão: USB com fio\nSensor: óptico\nSensibilidade máxima: 8.000 DPI\nBotões: 6 programáveis\nIluminação: RGB LIGHTSYNC\nSoftware: Logitech G HUB",
+      "fichaProposta": "Modelo: G203 LIGHTSYNC\nConexão: USB com fio\nSensor: óptico\nSensibilidade: 200 a 8.000 DPI\nBotões: 6 programáveis\nIluminação: RGB LIGHTSYNC\nSoftware: Logitech G HUB\nPersonalização da iluminação: Até três cores simultâneas pelo G HUB",
+      "fontes": [
+        "https://www.logitechg.com/en-us/shop/p/g203-lightsync-rgb-gaming-mouse.910-005851"
+      ]
+    },
+    {
+      "id": 1008,
+      "nome": "Mouse Gamer Logitech G PRO X SUPERLIGHT 2 Sem Fio 44.000 DPI",
+      "fichaAnterior": "Sensor: HERO 2, até 44.000 DPI\nBotões programáveis: 5\nConexão: LIGHTSPEED sem fio",
+      "fichaProposta": "Sensor: HERO 2, até 44.000 DPI\nBotões programáveis: 5\nConexão: LIGHTSPEED sem fio\nModelo: PRO X SUPERLIGHT 2\nPeso: 60 g\nDimensões (C × L × A): 125 × 63,5 × 40 mm\nInterruptores: LIGHTFORCE híbridos\nTaxa de comunicação máxima: 8.000 Hz\nAutonomia: Até 95 horas em movimento contínuo",
+      "fontes": [
+        "https://www.logitechg.com/en-us/shop/p/pro-x2-superlight-wireless-mouse.910-006799",
+        "https://support.logi.com/hc/en-us/articles/15235304069783-Specification-G-PRO-X-Superlight-2-Lightspeed-Gaming-Mouse"
+      ]
+    },
+    {
+      "id": 1009,
+      "nome": "Mouse Gamer Logitech G PRO X SUPERLIGHT 2 DEX Sem Fio 44.000 DPI",
+      "fichaAnterior": "Sensor: HERO 2, até 44.000 DPI\nConexão: LIGHTSPEED sem fio\nBotões programáveis: 5",
+      "fichaProposta": "Sensor: HERO 2, até 44.000 DPI\nConexão: LIGHTSPEED sem fio\nBotões programáveis: 5\nModelo: PRO X SUPERLIGHT 2 DEX\nFormato: Assimétrico para destros\nPeso: 60 g\nInterruptores: LIGHTFORCE\nAutonomia: Até 95 horas, conforme uso",
+      "fontes": [
+        "https://www.logitechg.com/en-us/shop/p/pro-x-superlight-2-dex.910-007328"
+      ]
+    },
+    {
+      "id": 1010,
+      "nome": "Mouse Gamer Logitech G403 HERO com Fio 25.600 DPI",
+      "fichaAnterior": "Sensor: HERO 25K, até 25.600 DPI\nConexão: USB com fio\nBotões programáveis: 6",
+      "fichaProposta": "Sensor: HERO 25K, até 25.600 DPI\nConexão: USB com fio\nBotões programáveis: 6\nModelo: G403 HERO\nSensibilidade: 100 a 25.600 DPI\nIluminação: LIGHTSYNC RGB\nAjuste de peso: Peso removível de 10 g\nSoftware: Logitech G HUB",
+      "fontes": [
+        "https://www.logitechg.com/en-us/shop/p/g403-hero-gaming-mouse.910-005630"
+      ]
+    },
+    {
+      "id": 1006,
+      "nome": "Mouse Gamer Logitech G502 X PLUS Sem Fio 25.600 DPI",
+      "fichaAnterior": "Modelo: G502 X PLUS\nConexão: LIGHTSPEED sem fio\nSensor: HERO 25K\nBotões programáveis: 13",
+      "fichaProposta": "Modelo: G502 X PLUS\nConexão: LIGHTSPEED sem fio\nSensor: HERO 25K\nControles programáveis: 13\nBotões físicos: 11\nInterruptores: LIGHTFORCE híbridos\nIluminação: LIGHTSYNC RGB\nPeso: 106 g\nDimensões (C × L × A): 131,4 × 79,2 × 41,1 mm",
+      "fontes": [
+        "https://www.logitechg.com/en-us/shop/p/g502-x-plus-wireless-lightforce.910-006169",
+        "https://support.logi.com/hc/en-ph/articles/7639125500183-Specification-G502-X-PLUS-Wireless-RGB-Gaming-Mouse"
+      ]
+    },
+    {
+      "id": 1004,
+      "nome": "Mouse Gamer Logitech G502 HERO com Fio 25.600 DPI",
+      "fichaAnterior": "Modelo: G502 HERO\nConexão: USB com fio\nSensor: HERO 25K, até 25.600 DPI\nBotões programáveis: 11",
+      "fichaProposta": "Modelo: G502 HERO\nConexão: USB com fio\nSensor: HERO 25K, até 25.600 DPI\nBotões programáveis: 11\nSensibilidade: 100 a 25.600 DPI\nTaxa de comunicação: 1.000 Hz (1 ms)\nPeso do mouse: 121 g\nPesos adicionais: 5 de 3,6 g cada\nIluminação: LIGHTSYNC RGB\nSoftware: Logitech G HUB",
+      "fontes": [
+        "https://www.logitechg.com/en-us/shop/p/g502-hero-gaming-mouse.910-005469",
+        "https://support.logi.com/hc/en-nz/articles/360023303534-Specification-G502-HERO-Gaming-Mouse"
+      ]
+    }
+  ],
+  "grupos": [
+    [
+      1012,
+      59,
+      37
+    ],
+    [
+      1008,
+      1009
+    ],
+    [
+      1010,
+      1006,
+      1004
+    ]
+  ],
+  "notas": "Logitech G. Modelos identificados pelo nome completo e sensor. G502 X LIGHTSPEED ID 1005 excluído por divergência de geração do sensor. G703 ID 1007 excluído por conflito de peso entre gerações.",
+  "asins": {
+    "37": "B087CT8PWY",
+    "59": "B07GPRWFC5",
+    "1004": "B07JM7DR7K",
+    "1006": "B0B8JP1HLR",
+    "1008": "B0CJ9RGJ18",
+    "1009": "B0DNRRZNCM",
+    "1010": "B07W6PD7QJ",
+    "1012": "B0DDZ4QF35"
+  },
+  "pendencias": {
+    "37": "Sem atribuição de código de cor ou de SKU regional.",
+    "59": "Sem atribuição de código de cor ou de SKU regional.",
+    "1004": "Sem atribuição de código de cor ou de SKU regional.",
+    "1006": "Sem atribuição de código de cor ou de SKU regional.",
+    "1008": "Contagem de botões programáveis preservada do cadastro, não revalidada de forma independente. Não equivale necessariamente à quantidade de botões físicos.",
+    "1009": "Contagem de botões programáveis preservada do cadastro, não revalidada de forma independente. Não equivale necessariamente à quantidade de botões físicos.",
+    "1010": "Sem atribuição de código de cor ou de SKU regional.",
+    "1012": "Contagem de botões programáveis preservada do cadastro, não revalidada de forma independente. Não equivale necessariamente à quantidade de botões físicos."
+  }
+}
