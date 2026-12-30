@@ -1,0 +1,64 @@
+{
+  "lote": "075",
+  "itens": [
+    {
+      "id": 72,
+      "nome": "Pen Drive Kingston DataTraveler Exodia 128GB USB 3.2",
+      "fichaAnterior": "Marca: Kingston\nLinha: DataTraveler Exodia\nModelo: DTX/128GB\nCapacidade nominal: 128 GB\nInterface: USB 3.2 Gen 1\nConector: USB-A\nDimensões: 67,3 × 21,04 × 10,14 mm\nPeso: 11 g\nCompatibilidade: Windows, macOS, Linux e Chrome OS",
+      "fichaProposta": "Marca: Kingston\nLinha: DataTraveler Exodia\nModelo: DTX/128GB\nCapacidade nominal: 128 GB\nInterface: USB 3.2 Gen 1\nConector: USB-A\nDimensões: 67,3 × 21,04 × 10,14 mm\nPeso: 11 g\nCompatibilidade: Windows, macOS, Linux e Chrome OS\nTemperatura de operação: 0 °C a 60 °C\nTemperatura de armazenamento: −20 °C a 85 °C",
+      "fontes": [
+        "https://www.kingston.com/datasheets/dtx_latam.pdf#page=1"
+      ]
+    },
+    {
+      "id": 24,
+      "nome": "Pen Drive Kingston DataTraveler Exodia M 64GB USB 3.2",
+      "fichaAnterior": "Linha: DataTraveler Exodia M\nPart number: DTXM/64GB\nCapacidade: 64GB\nInterface: USB Type-A\nPadrão: USB 3.2 Gen 1\nCor da versão 64GB: Preto + Azul\nDimensões: 67,4 × 21,8 × 11,6 mm\nPeso: 10 g\nTemperatura de operação: 0 °C a 60 °C\nTemperatura de armazenamento: -20 °C a 85 °C\nGarantia: 5 anos\nCompatibilidade: Windows 11, macOS, Linux e Chrome OS",
+      "fichaProposta": "Linha: DataTraveler Exodia M\nPart number: DTXM/64GB\nCapacidade: 64GB\nInterface: USB Type-A\nPadrão: USB 3.2 Gen 1\nCor da versão 64GB: Preto + Azul\nDimensões: 67,4 × 21,8 × 11,6 mm\nPeso: 10 g\nTemperatura de operação: 0 °C a 60 °C\nTemperatura de armazenamento: -20 °C a 85 °C\nGarantia: 5 anos\nCompatibilidade: Windows 11, macOS, Linux e Chrome OS\nProteção do conector: Tampa móvel",
+      "fontes": [
+        "https://www.kingston.com/es/usb-flash-drives/datatraveler-exodia-m-moving-usb-3-2-usb-flash-drive"
+      ]
+    },
+    {
+      "id": 208,
+      "nome": "SSD Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 SNV3S/1000G",
+      "fichaAnterior": "Modelo: Kingston NV3\nCódigo: SNV3S/1000G\nCapacidade: 1 TB\nFormato: M.2 2280\nInterface: PCIe 4.0 x4 NVMe\nLeitura sequencial máxima: 6.000 MB/s\nGravação sequencial máxima: 4.000 MB/s\nInstalação: interna, em slot M.2 NVMe compatível\nASIN: B0DBR3DZWG",
+      "fichaProposta": "Modelo: Kingston NV3\nCódigo: SNV3S/1000G\nCapacidade: 1 TB\nFormato: M.2 2280\nInterface: PCIe 4.0 x4 NVMe\nLeitura sequencial máxima: 6.000 MB/s\nGravação sequencial máxima: 4.000 MB/s\nInstalação: interna, em slot M.2 NVMe compatível\nASIN: B0DBR3DZWG\nMemória flash: NAND 3D\nResistência de gravação: 320 TBW\nDimensões: 22 × 80 × 2,3 mm\nPeso: 7 g\nTemperatura de operação: 0 °C a 70 °C\nTemperatura de armazenamento: −40 °C a 85 °C",
+      "fontes": [
+        "https://www.kingston.com/datasheets/snv3s_latam.pdf#page=1"
+      ]
+    },
+    {
+      "id": 48,
+      "nome": "SSD Kingston A400 480GB SATA 2,5 polegadas",
+      "fichaAnterior": "Modelo: SA400S37/480G\nCapacidade: 480 GB\nInterface: SATA III 6 Gb/s\nFormato: 2,5 polegadas\nEspessura: 7 mm\nResistência de gravação: 160 TBW",
+      "fichaProposta": "Modelo: SA400S37/480G\nCapacidade: 480 GB\nInterface: SATA III 6 Gb/s\nFormato: 2,5 polegadas\nEspessura: 7 mm\nResistência de gravação: 160 TBW\nLinha: Kingston A400\nLeitura sequencial: Até 500 MB/s\nGravação sequencial: Até 450 MB/s\nDimensões: 100 × 69,9 × 7 mm\nPeso: 41 g\nTemperatura de operação: 0 °C a 70 °C",
+      "fontes": [
+        "https://www.kingston.com/datasheets/SA400_es.pdf#page=2"
+      ]
+    }
+  ],
+  "grupos": [
+    [
+      72,
+      24
+    ],
+    [
+      208,
+      48
+    ]
+  ],
+  "notas": "Kingston. Códigos de peça e capacidades discriminados no cadastro. NV3 na seção 2280, não 2230. A400 restrito a 480 GB. DTX e DTXM sem extrapolar taxas de transferência.",
+  "asins": {
+    "24": "B0B1JNDZ5J",
+    "48": "B08NG86HZD",
+    "72": "B08JD4TBM3",
+    "208": "B0DBR3DZWG"
+  },
+  "pendencias": {
+    "24": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos.",
+    "48": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos.",
+    "72": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos.",
+    "208": "Mantida a identificação da oferta. Não extrapolar código regional nem acessórios de outros conjuntos."
+  }
+}
