@@ -1,0 +1,1925 @@
+{
+  "base": "042907dfa5f625866dc567df148ab406e8f73d3c",
+  "escopo": "Triagem preliminar de fontes. A coincidência de um termo não confirma modelo, versão, mercado nem conteúdo da oferta. Não importar no painel. Nenhuma alteração de produção.",
+  "totais": {
+    "confirmados": 225,
+    "gravado_sem_comparador": [
+      825
+    ],
+    "pesquisados_sem_gravacao": 371,
+    "triagem": 427,
+    "sem_confirmacao": 799
+  },
+  "situacoes": {
+    "referencia_candidata_sem_codigo_confirmado": 172,
+    "referencia_candidata_com_termo_do_titulo": 213,
+    "sem_referencia_na_consulta": 4,
+    "sem_fabricante_inequivoco_ou_dominio_identificado": 38
+  },
+  "lotes": [
+    {
+      "lote": "T01",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 1049,
+          "nome": "WAP Spot Cleaner W3 — Extratora Portátil 3 em 1, 1.450 W (127 V)",
+          "asinReferencia": "B0CH3WBKN6",
+          "consulta": "WAP Spot Cleaner W3 — Extratora Portátil 3 em especificações",
+          "dominios": [
+            "wap.ind.br"
+          ],
+          "fontes": [
+            "https://mais.conteudo.wap.ind.br/wap/produtos/extratora/portatil/extratora_spot_cleaner_w3_fw009468_fw009469/arquivos/manual/manual_extratora_spot_cleaner_w3.pdf#page=5",
+            "https://mais.conteudo.wap.ind.br/wap/produtos/extratora/portatil/extratora_spot_cleaner_w3_fw009468_fw009469/arquivos/apresentacao/apresentacao_extratora_spot_cleaner_w3.pdf#page=11",
+            "https://mais.conteudo.wap.ind.br/wap/paginas_institucionais/apresentacoes/catalogo_de_produtos/catalogo_wap_waaw_2024_22x28cm_v3_2.pdf#page=61"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 1013,
+          "nome": "Mouse Logitech M196 Bluetooth Compacto Ambidestro",
+          "asinReferencia": "B0DN4RM6X7",
+          "consulta": "Mouse Logitech M196 Bluetooth Compacto Ambidestro especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/m196-bluetooth-mouse.910-007456",
+            "https://www.logitech.com/en-us/shop/p/m196-bluetooth-mouse",
+            "https://www.logitech.com/en-us/shop/p/m196-bluetooth-mouse.910-007456"
+          ],
+          "termos_encontrados": [
+            "M196"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 1012,
+          "nome": "Mouse Gamer Logitech G309 LIGHTSPEED Sem Fio 25.600 DPI",
+          "asinReferencia": "B0DDZ4QF35",
+          "consulta": "Mouse Gamer Logitech G309 LIGHTSPEED Sem Fio 25.600 DPI especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g309-lightspeed-gaming-mouse.910-007206",
+            "https://www.logitechg.com/en-eu/shop/p/g309-lightspeed-gaming-mouse.910-007199",
+            "https://www.logitechg.com/en-us/shop/p/g309-lightspeed-gaming-mouse"
+          ],
+          "termos_encontrados": [
+            "G309"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 1011,
+          "nome": "Mouse Logitech B100 USB com Fio 800 DPI",
+          "asinReferencia": "B003L62T7W",
+          "consulta": "Mouse Logitech B100 USB com Fio 800 DPI especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/products/mice/b100-usb-business-mouse.html",
+            "https://www.logitech.com/content/dam/logitech/en/support/qsg/education-center/logitech-b100-for-education-one-pager.pdf#page=1",
+            "https://www.logitech.com/en-us/business/shop/p/b100-usb-business-mouse.910-001439"
+          ],
+          "termos_encontrados": [
+            "B100"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 1010,
+          "nome": "Mouse Gamer Logitech G403 HERO com Fio 25.600 DPI",
+          "asinReferencia": "B07W6PD7QJ",
+          "consulta": "Mouse Gamer Logitech G403 HERO com Fio 25.600 DPI especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g403-hero-gaming-mouse",
+            "https://www.logitechg.com/en-us/shop/p/g403-hero-gaming-mouse.910-005631",
+            "https://www.logitechg.com/en-us/shop/p/g403-hero-gaming-mouse"
+          ],
+          "termos_encontrados": [
+            "G403"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 1009,
+          "nome": "Mouse Gamer Logitech G PRO X SUPERLIGHT 2 DEX Sem Fio 44.000 DPI",
+          "asinReferencia": "B0DNRRZNCM",
+          "consulta": "Mouse Gamer Logitech G PRO X SUPERLIGHT 2 DEX especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/pro-x-superlight-2-dex.910-007356",
+            "https://www-gaming.logitech.com/pt-br/shop/p/pro-x-superlight-2-dex.910-007356",
+            "https://www.logitechg.com/en-us/shop/p/pro-x-superlight-2-dex.910-007207"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 1008,
+          "nome": "Mouse Gamer Logitech G PRO X SUPERLIGHT 2 Sem Fio 44.000 DPI",
+          "asinReferencia": "B0CJ9RGJ18",
+          "consulta": "Mouse Gamer Logitech G PRO X SUPERLIGHT 2 Sem especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/pro-x2-superlight-wireless-mouse",
+            "https://www.logitechg.com/pt-br/shop/p/pro-x-superlight-2-dex-se",
+            "https://www.logitechg.com/en-eu/shop/p/pro-x2-superlight-wireless-mouse.910-006638"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 1007,
+          "nome": "Mouse Gamer Logitech G703 LIGHTSPEED Sem Fio 25.600 DPI",
+          "asinReferencia": "B07W8X4F48",
+          "consulta": "Mouse Gamer Logitech G703 LIGHTSPEED Sem Fio 25.600 DPI especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g703-hero-wireless-gaming-mouse",
+            "https://www.logitechg.com/en-gb/shop/p/g703-hero-wireless-gaming-mouse.910-005640",
+            "https://secure.logitech.com/assets/65259/g703-lightspeed-wireless-gaming-mouse.pdf#page=24"
+          ],
+          "termos_encontrados": [
+            "G703"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 1006,
+          "nome": "Mouse Gamer Logitech G502 X PLUS Sem Fio 25.600 DPI",
+          "asinReferencia": "B0B8JP1HLR",
+          "consulta": "Mouse Gamer Logitech G502 X PLUS Sem Fio 25.600 especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g502-x-plus-wireless-lightforce.910-007809",
+            "https://www.logitechg.com/pt-br/shop/p/g502-x-plus-wireless-lightforce",
+            "https://www-gaming.logitech.com/pt-br/shop/p/g502-x-plus-wireless-lightforce.910-007809"
+          ],
+          "termos_encontrados": [
+            "G502"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 1005,
+          "nome": "Mouse Gamer Logitech G502 X LIGHTSPEED Sem Fio 25.600 DPI",
+          "asinReferencia": "B0B8JLJYNP",
+          "consulta": "Mouse Gamer Logitech G502 X LIGHTSPEED Sem Fio 25.600 especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g502-x-wireless-lightforce.910-006179",
+            "https://www.logitechg.com/pt-br/shop/p/g502-x-wireless-lightforce",
+            "https://www-gaming.logitech.com/pt-br/shop/p/g502-x-wireless-lightforce.910-006188"
+          ],
+          "termos_encontrados": [
+            "G502"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 1004,
+          "nome": "Mouse Gamer Logitech G502 HERO com Fio 25.600 DPI",
+          "asinReferencia": "B07JM7DR7K",
+          "consulta": "Mouse Gamer Logitech G502 HERO com Fio 25.600 DPI especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g502-hero-gaming-mouse",
+            "https://www-gaming.logitech.com/pt-br/shop/p/g502-hero-gaming-mouse.910-005550",
+            "https://www.logitechg.com/en-us/shop/p/g502-hero-gaming-mouse"
+          ],
+          "termos_encontrados": [
+            "G502"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 1003,
+          "nome": "Câmera de Segurança TP-Link Tapo C210 Wi-Fi 360°, 2K 3MP, Visão Noturna e Áudio Bidirecional",
+          "asinReferencia": "B095CLQ1PT",
+          "consulta": "Câmera de Segurança TP-Link Tapo C210 Wi-Fi 360°, 2K especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://tapo.com/br/product/tapo-c210-security-camera/specs",
+            "https://www.tapo.com/br/product/tapo-c210-security-camera/v5.80/1-pack/specs",
+            "https://www.tapo.com/br/product/tapo-c210-security-camera"
+          ],
+          "termos_encontrados": [
+            "C210"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 1002,
+          "nome": "Monitor Dell P2725H 27 Polegadas Full HD 100Hz",
+          "asinReferencia": "B0CZ7L2QN1",
+          "consulta": "Monitor Dell P2725H 27 Polegadas Full HD 100Hz especificações",
+          "dominios": [
+            "dell.com"
+          ],
+          "fontes": [
+            "https://www.dell.com/pt-br/shop/monitor-dell-pro-27-plus-p2725h/apd/210-bmfl/monitores-para-computador",
+            "https://www.dell.com/en-us/shop/p/APD/210-BMGW/",
+            "https://www.dell.com/pt-br/shop/monitor-dell-pro-27-plus-p2725h/apd/210-bmfl/monitores-e-acess%25C3%25B3rios"
+          ],
+          "termos_encontrados": [
+            "P2725H"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 1000,
+          "nome": "Monitor Samsung ViewFinity S5 34 Polegadas Ultrawide WQHD 100Hz",
+          "asinReferencia": "B0FT95Z9LX",
+          "consulta": "Monitor Samsung ViewFinity S5 34 Polegadas Ultrawide WQHD 100Hz especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/monitors/high-resolution/viewfinity-s5-s50gc-34-inch-ultra-wqhd-high-resolution-ls34c500galmzd/?msockid=39897ce9bf4d6a701ca06a2bbe986b7a",
+            "https://www.samsung.com/br/monitors/high-resolution/viewfinity-s5-s50gc-34-inch-ultra-wqhd-high-resolution-ls34c500galmzd/?msockid=19748c5e1780663302759ab0169467ee",
+            "https://www.samsung.com/br/monitors/high-resolution/viewfinity-s5-s50gc-34-inch-ultra-wqhd-high-resolution-ls34c500galmzd/?msockid=327126700aa7604828c530dd0b56615e"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 996,
+          "nome": "Monitor Samsung Odyssey G5 32 Polegadas QHD Curvo 165Hz",
+          "asinReferencia": "B0DWQNS8TN",
+          "consulta": "Monitor Samsung Odyssey G5 32 Polegadas QHD Curvo 165Hz especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/monitors/gaming/odyssey-g5-g55c-32-inch-165hz-curved-qhd-ls32cg552elmzd/?cid=br_ow_affiliate_newsroom_odyssey-g5_sustain_none_article_none_none",
+            "https://www.samsung.com/pt/monitors/gaming/odyssey-g5-g55c-32-inch-165hz-curved-qhd-ls32cg552euxen/",
+            "https://www.samsung.com/br/monitors/gaming/odyssey-g5-g55c-32-inch-165hz-curved-qhd-ls32cg552elmzd/?msockid=2dad8a622d6e66860d699cf32c6a6758"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 995,
+          "nome": "Monitor Samsung Odyssey G5 34 Polegadas Ultrawide WQHD 165Hz",
+          "asinReferencia": "B0D3J76C63",
+          "consulta": "Monitor Samsung Odyssey G5 34 Polegadas Ultrawide WQHD 165Hz especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/monitors/gaming/odyssey-g5-34-inch-165hz-curved-ultra-wqhd-lc34g55twwlmzd/?msockid=3071390103256c463ea82fd602ed6d15",
+            "https://www.samsung.com/br/business/monitors/gaming/odyssey-g5-34-inch-165hz-curved-ultra-wqhd-lc34g55twwlmzd/",
+            "https://www.samsung.com/pt/monitors/gaming/odyssey-g5-g55h-34-inch-180hz-ultra-wqhd-ls34hg552euxen/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 990,
+          "nome": "Monitor Samsung S3 27 Polegadas IPS Full HD 120Hz",
+          "asinReferencia": "B0FLS3QPZ8",
+          "consulta": "Monitor Samsung S3 27 Polegadas IPS Full HD 120Hz especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/business/monitors/flat/essential-monitor-s3-s32gf-27-inch-fhd-ips-120hz-ls27f320galmzd/",
+            "https://www.samsung.com/br/monitors/full-hd-1080p/essential-monitor-s3-s30gd-27-inch-fhd-ips-100hz-ls27d300galmzd/",
+            "https://www.samsung.com/br/monitors/full-hd-1080p/essential-monitor-s3-s30gd-27-inch-fhd-ips-100hz-ls27d300galmzd/?msockid=02debb3b32666637357dad77331f67f5"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 989,
+          "nome": "Monitor Samsung S3 24 Polegadas IPS Full HD 120Hz",
+          "asinReferencia": "B0FBRZ1ZPB",
+          "consulta": "Monitor Samsung S3 24 Polegadas IPS Full HD 120Hz especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/monitors/full-hd-1080p/essential-monitor-s3-s32gf-24-inch-fhd-ips-120hz-ls24f320galmzd/",
+            "https://www.samsung.com/br/business/monitors/flat/essential-monitor-s3-s32gf-24-inch-fhd-ips-120hz-ls24f320galmzd/",
+            "https://www.samsung.com/ae/monitors/full-hd-1080p/essential-monitor-s3-s32gf-24-inch-fhd-ips-120hz-ls24f320gamxue/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 984,
+          "nome": "Impressora Multifuncional Canon MAXIFY GX2010",
+          "asinReferencia": "B0GQMN2R5D",
+          "consulta": "Impressora Multifuncional Canon MAXIFY GX2010 especificações",
+          "dominios": [
+            "canon.com.br"
+          ],
+          "fontes": [
+            "https://www.canon.com.br/para-voce/impressoras-e-multifuncionais/serie-maxify/maxify-gx2010",
+            "https://www.loja.canon.com.br/pt/canonbr/cartuchos/cartuchos-de-impressora-/garrafa-de-tinta-gi-25-bk-preto",
+            "https://www.loja.canon.com.br/pt/canonbr/cartuchos/cartuchos-de-impressora-/garrafa-de-tinta-gi-25-ciano"
+          ],
+          "termos_encontrados": [
+            "GX2010"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 983,
+          "nome": "Impressora Xerox Phaser 3020 Laser Monocromática Wi-Fi",
+          "asinReferencia": "B0748J629Z",
+          "consulta": "Impressora Xerox Phaser 3020 Laser Monocromática Wi-Fi especificações",
+          "dominios": [
+            "xerox.com"
+          ],
+          "fontes": [
+            "https://download.support.xerox.com/pub/docs/3020/userdocs/any-os/pt_BR/Phaser_3020_UG_PB.pdf#page=120",
+            "https://www.office.xerox.com/latest/302BR-017.pdf#page=4",
+            "https://download.support.xerox.com/pub/docs/3020/userdocs/any-os/pt_BR/Phaser_3020_UG_PB.pdf#page=22"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        }
+      ]
+    },
+    {
+      "lote": "T02",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 982,
+          "nome": "Impressora Multifuncional Epson EcoTank L5590 Wi-Fi Ethernet Fax",
+          "asinReferencia": "B0CH8Q4WNV",
+          "consulta": "Impressora Multifuncional Epson EcoTank L5590 Wi-Fi Ethernet Fax especificações",
+          "dominios": [
+            "epson.com.br"
+          ],
+          "fontes": [
+            "https://epson.com.br/Para-empresas/Impressoras/Impressoras-a-Jato-de-Tinta/Impressora-Multifuncional-EcoTank%C2%AE-L5590/p/C11CK57302",
+            "https://epson.com.br/faq/SPT_C11CK57301~faq-00007e1-l5590",
+            "https://epson.com.br/Suporte/Impressoras/Impressoras-multifuncionais/Epson-L/Epson-L5590/s/SPT_C11CK57301"
+          ],
+          "termos_encontrados": [
+            "L5590"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 981,
+          "nome": "Impressora Multifuncional Brother DCP-T230 Tanque de Tinta USB",
+          "asinReferencia": "B0DM6BKQGD",
+          "consulta": "Impressora Multifuncional Brother DCP-T230 Tanque de Tinta USB especificações",
+          "dominios": [
+            "brother.com.br"
+          ],
+          "fontes": [
+            "https://www.brother.com.br/p/impressoras-e-multifuncionais-jato-de-tinta/DCPT230",
+            "https://www.brother.com.br/-/media/brother/product-catalog-media/documents/2024/11/29/20/26/catalogo-dcpt230-151024.pdf#page=2",
+            "https://centraldeatendimento.brother.com.br/hc/pt-br/sections/34609581113364-DCP-T230-DCP-T430W-DCP-T436W"
+          ],
+          "termos_encontrados": [
+            "DCP-T230"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 980,
+          "nome": "Impressora Multifuncional HP Smart Tank 724 Wi-Fi Duplex",
+          "asinReferencia": "B0BCR4P3HH",
+          "consulta": "Impressora Multifuncional HP Smart Tank 724 Wi-Fi Duplex especificações",
+          "dominios": [
+            "hp.com"
+          ],
+          "fontes": [
+            "https://support.hp.com/br-pt/product/product-specs/model/2100178889",
+            "https://www.hp.com/br-pt/tech-takes/impressoras/os-melhores/melhores-impressoras-hp-smart-tank-por-caso-de-uso.html",
+            "https://support.hp.com/pt-pt/product/product-specs/model/2100178889"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 979,
+          "nome": "Impressora Multifuncional Epson EcoTank L4360 Wi-Fi Duplex",
+          "asinReferencia": "B0GJ7H8WLW",
+          "consulta": "Impressora Multifuncional Epson EcoTank L4360 Wi-Fi Duplex especificações",
+          "dominios": [
+            "epson.com.br"
+          ],
+          "fontes": [
+            "https://epson.com.br/Para-casa/Impressoras/Impressoras-jato-de-tinta/Impressora-Multifuncional-Colorida-EcoTank-L4360-com-Wi-Fi-e-Impress%C3%A3o-Duplex/p/C11CL41302",
+            "https://epson.com.br/Suporte/Impressoras/Impressoras-multifuncionais/Epson-L/Epson-L4360/s/SPT_C11CL41301",
+            "https://epson.com.br/i/C11CL41302"
+          ],
+          "termos_encontrados": [
+            "L4360"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 978,
+          "nome": "Impressora Multifuncional HP DeskJet Ink Advantage 2975",
+          "asinReferencia": "B0G491Z8QR",
+          "consulta": "Impressora Multifuncional HP DeskJet Ink Advantage 2975 especificações",
+          "dominios": [
+            "hp.com"
+          ],
+          "fontes": [
+            "https://support.hp.com/br-pt/product/product-specs/hp/2102771898",
+            "https://h20195.www2.hp.com/v2/GetPDF.aspx/c09220724#page=2",
+            "https://support.hp.com/us-en/product/product-specs/model/2102657222"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 977,
+          "nome": "Impressora Epson EcoTank L1250 Wi-Fi",
+          "asinReferencia": "B0DTTM47F9",
+          "consulta": "Impressora Epson EcoTank L1250 Wi-Fi especificações",
+          "dominios": [
+            "epson.com.br"
+          ],
+          "fontes": [
+            "https://epson.com.br/Para-casa/Impressoras/Impressoras-jato-de-tinta/Impressora-Wi-Fi-Epson-EcoTank%C2%AE-L1250/p/C11CJ71302BR",
+            "https://epson.com.br/Para-casa/Impressoras/Impressoras-jato-de-tinta/Impressora-Epson-EcoTank%C2%AE-L120/p/C11CD76201?bvrrp=Main_Site-es_CO%2Freviews%2Fproduct%2F2%2FC11CD76201.htm",
+            "https://epson.com.br/ecotank-para-hogar"
+          ],
+          "termos_encontrados": [
+            "L1250"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 976,
+          "nome": "Impressora Multifuncional Brother DCP-T530DW Tanque de Tinta Wi-Fi",
+          "asinReferencia": "B0DM6KYRX9",
+          "consulta": "Impressora Multifuncional Brother DCP-T530DW Tanque de Tinta Wi-Fi especificações",
+          "dominios": [
+            "brother.com.br"
+          ],
+          "fontes": [
+            "https://www.brother.com.br/p/impressoras-e-multifuncionais-jato-de-tinta/DCPT530DW",
+            "https://www.brother.com.br/-/media/brother/product-catalog-media/documents/2024/11/29/20/33/catalogo-dcpt530dw-211024.pdf#page=2",
+            "https://solucoes.brother.com.br/multifuncionais-tanque-de-tinta-para-estudantes"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 975,
+          "nome": "Impressora Multifuncional HP Smart Tank 584 Wi-Fi",
+          "asinReferencia": "B0D21JPCF9",
+          "consulta": "Impressora Multifuncional HP Smart Tank 584 Wi-Fi especificações",
+          "dominios": [
+            "hp.com"
+          ],
+          "fontes": [
+            "https://support.hp.com/br-pt/product/product-specs/model/2102152863",
+            "https://support.hp.com/br-pt/product/product-specs/hp/2102152864",
+            "https://h20195.www2.hp.com/v2/getpdf.aspx/c09067731.pdf#page=2"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 974,
+          "nome": "Leitor Digital PocketBook Verse Pro Color Tela Colorida 6 Polegadas",
+          "asinReferencia": "B0D9QTSVXC",
+          "consulta": "Leitor Digital PocketBook Verse Pro Color Tela Colorida 6 especificações",
+          "dominios": [
+            "pocketbook.ch"
+          ],
+          "fontes": [
+            "https://pocketbook.ch/en-ch/catalog/color-e-readers/pocketbook-verse-pro-color-ch",
+            "https://pocketbook.ch/en-ch/news/pocketbook-verse-pro-color-news-ch",
+            "https://pocketbook.ch/en-ch/news/verse-pro-color-summer-edition-2026-ch"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 973,
+          "nome": "Leitor Digital PocketBook Verse Tela E-Ink 6 Polegadas",
+          "asinReferencia": "B0CGVTJ47Z",
+          "consulta": "Leitor Digital PocketBook Verse Tela E-Ink 6 Polegadas especificações",
+          "dominios": [
+            "pocketbook.ch"
+          ],
+          "fontes": [
+            "https://pocketbook.ch/en-ch/catalog/e-readers/pocketbook-verse-mist-grey-ch",
+            "https://pocketbook.ch/en-ch/news/pocketbook-verse-news-ch",
+            "https://products.pocketbook.ch/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 972,
+          "nome": "Kindle Colorsoft Signature Edition 32GB Novo Design em Alumínio",
+          "asinReferencia": "B0GV5TKK75",
+          "consulta": "Kindle Colorsoft Signature Edition 32GB Novo Design em Alumínio especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [
+            "https://music.amazon.com.br/podcasts/5dbeb2c2-ca9c-433d-95a3-776380816fc0/episodes/99c2288e-69b2-432f-be2c-a6ac4eee5d38/goyou-flash-briefing-en-kindle-colorsoft-2026-edge-to-edge-display-and-7-inch-at-300-ppi-but-is-it-worth-the-investment",
+            "https://music.amazon.com.br/podcasts/eb26427c-3b63-47da-8b69-dcd2453eb91e/episodes/b8ea349c-db17-4b86-bf99-f247803c17ee/fractured-ink-writing-in-life%27s-chaos-audio-the-2026-kindle-refresh"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 971,
+          "nome": "Kindle Paperwhite Signature Edition 32GB Novo Design em Alumínio",
+          "asinReferencia": "B0GV61RZK8",
+          "consulta": "Kindle Paperwhite Signature Edition 32GB Novo Design em Alumínio especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [
+            "https://music.amazon.com.br/podcasts/eb26427c-3b63-47da-8b69-dcd2453eb91e/episodes/b8ea349c-db17-4b86-bf99-f247803c17ee/fractured-ink-writing-in-life%27s-chaos-audio-the-2026-kindle-refresh",
+            "https://music.amazon.com.br/podcasts/ae4bffc4-fb12-497d-8d62-015ce2d417ad/episodes/3af38278-822f-41e0-bbb7-4e64f96fb627/lorenzo-angeles-kindle-paperwhite-2024-signature-edition-review-still-worth-it-in-2026"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 970,
+          "nome": "Amazon Kindle Paperwhite 16GB Novo Design Tela 7 Polegadas",
+          "asinReferencia": "B0GV5VHTL6",
+          "consulta": "Amazon Kindle Paperwhite 16GB Novo Design Tela 7 Polegadas especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [],
+          "termos_encontrados": [],
+          "estado": "sem_referencia_na_consulta"
+        },
+        {
+          "id": 969,
+          "nome": "Amazon Kindle Scribe Colorsoft 64GB Tela Colorida 11 Polegadas",
+          "asinReferencia": "B0FC1XTK8P",
+          "consulta": "Amazon Kindle Scribe Colorsoft 64GB Tela Colorida 11 Polegadas especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [
+            "https://music.amazon.com.br/podcasts/65660b6e-b778-4e0f-8251-b423369c229d/episodes/e0da7fcd-89f4-4ba8-b2ec-11abaea750ab/resumo-de-not%C3%ADcias-not%C3%ADcias-de-24-07-25-3-edi%C3%A7%C3%A3o",
+            "https://music.amazon.com.br/podcasts/7f6e6335-37ab-4875-9555-b133ff55d24b/episodes/76199e5a-3da7-4d40-b2ce-716a2e66742d/the-brief-em-%C3%A1udio-juntas-e-misturadas---17-10-2024"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 968,
+          "nome": "Kindle Colorsoft Signature Edition 32GB Modelo 2024",
+          "asinReferencia": "B0CX8Y3CMG",
+          "consulta": "Kindle Colorsoft Signature Edition 32GB Modelo 2024 especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [
+            "https://music.amazon.com.br/podcasts/5dbeb2c2-ca9c-433d-95a3-776380816fc0/episodes/99c2288e-69b2-432f-be2c-a6ac4eee5d38/goyou-flash-briefing-en-kindle-colorsoft-2026-edge-to-edge-display-and-7-inch-at-300-ppi-but-is-it-worth-the-investment",
+            "https://music.amazon.com.br/podcasts/eb26427c-3b63-47da-8b69-dcd2453eb91e/episodes/b8ea349c-db17-4b86-bf99-f247803c17ee/fractured-ink-writing-in-life%27s-chaos-audio-the-2026-kindle-refresh"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 967,
+          "nome": "Kindle Paperwhite Signature Edition 32GB Modelo 2024",
+          "asinReferencia": "B0CFPHTMDX",
+          "consulta": "Kindle Paperwhite Signature Edition 32GB Modelo 2024 especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [
+            "https://music.amazon.com.br/podcasts/ae4bffc4-fb12-497d-8d62-015ce2d417ad/episodes/3af38278-822f-41e0-bbb7-4e64f96fb627/lorenzo-angeles-kindle-paperwhite-2024-signature-edition-review-still-worth-it-in-2026",
+            "https://music.amazon.com.br/podcasts/66dc03b1-be89-4b53-9580-d3f0fdb9c73d/episodes/b0cd3f72-3539-4f32-8f92-bf70bd757e99/%E3%81%98%E3%82%85%E3%82%8A%E3%82%93hack%EF%BD%9C%E3%83%A9%E3%82%B8%E3%82%AA%E9%A4%A8-119-%E4%BB%8A%E5%B9%B4%E3%81%AEkindle%E7%AB%AF%E6%9C%AB%E3%81%AE%E5%80%A4%E4%B8%8A%E3%81%92%E3%81%8C%E9%85%B7%E3%81%99%E3%81%8E%E3%81%AA%E3%81%84%EF%BC%9F%E5%BF%96%E5%BA%A6%E3%81%AA%E3%81%97%E3%81%A7%E8%BE%9B%E5%8F%A3%E3%81%AB%E8%A9%B1%E3%81%97%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 966,
+          "nome": "Amazon Kindle 16GB Novo Design Tela 6 Polegadas",
+          "asinReferencia": "B0G4SL3W21",
+          "consulta": "Amazon Kindle 16GB Novo Design Tela 6 Polegadas especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [],
+          "termos_encontrados": [],
+          "estado": "sem_referencia_na_consulta"
+        },
+        {
+          "id": 965,
+          "nome": "Amazon Kindle 16GB Modelo 2024 Tela 6 Polegadas",
+          "asinReferencia": "B0CP31L73X",
+          "consulta": "Amazon Kindle 16GB Modelo 2024 Tela 6 Polegadas especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [],
+          "termos_encontrados": [],
+          "estado": "sem_referencia_na_consulta"
+        },
+        {
+          "id": 964,
+          "nome": "Mouse Logitech Signature M650 Sem Fio",
+          "asinReferencia": "B09KWZ8MD8",
+          "consulta": "Mouse Logitech Signature M650 Sem Fio especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://hub.sync.logitech.com/m650/post/specifications---signature-m650-dotbTrB1mkoalg3",
+            "https://www.logitech.com/pt-br/products/mice/m650-signature-for-business.html",
+            "https://www.logitech.com/pt-br/shop/p/m650-signature-wireless-mouse"
+          ],
+          "termos_encontrados": [
+            "M650"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 963,
+          "nome": "Mouse Trackball Logitech ERGO M575S Sem Fio",
+          "asinReferencia": "B0DJ1QD7SL",
+          "consulta": "Mouse Trackball Logitech ERGO M575S Sem Fio especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/ergo-m575s-wireless-trackball.910-007031",
+            "https://www.logitech.com/pt-br/shop/p/ergo-m575s-wireless-trackball.910-007026",
+            "https://www.logitech.com/pt-br/shop/p/ergo-m575s-wireless-trackball"
+          ],
+          "termos_encontrados": [
+            "M575S"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    },
+    {
+      "lote": "T03",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 962,
+          "nome": "Mouse Logitech MX Anywhere 3S Bluetooth Recarregável",
+          "asinReferencia": "B0C6K2DH73",
+          "consulta": "Mouse Logitech MX Anywhere 3S Bluetooth Recarregável especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://pt.hub.sync.logitech.com/mx-anywhere-3s/post/specifications---mx-anywhere-3s-for-business-6UifveD93GA3NB8",
+            "https://www.logitech.com/pt-br/shop/p/mx-anywhere-3s.910-006934",
+            "https://www.logitech.com/pt-br/shop/p/mx-anywhere-3s"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 961,
+          "nome": "Mouse Vertical Logitech Lift Sem Fio",
+          "asinReferencia": "B09J1TB35S",
+          "consulta": "Mouse Vertical Logitech Lift Sem Fio especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/lift-vertical-ergonomic-mouse.910-006474",
+            "https://www.logitech.com/pt-br/shop/p/lift-vertical-ergonomic-mouse.910-006472",
+            "https://pt.hub.sync.logitech.com/lift/post/specifications---lift-vertical-my3k1FjQMnVAtf0"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 960,
+          "nome": "Mouse Logitech MX Master 4 Sem Fio com Haptic Feedback",
+          "asinReferencia": "B0FPM2VC6Q",
+          "consulta": "Mouse Logitech MX Master 4 Sem Fio com Haptic especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/mx-master-4.910-007919",
+            "https://www.logitech.com/pt-br/shop/p/mx-master-4.910-007558",
+            "https://www.logitech.com/content/dam/logitech/en/business/pdf/mx-master-4-business-datasheet.pdf#page=2"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 959,
+          "nome": "Combo Teclado e Mouse Dell KM3322W Sem Fio",
+          "asinReferencia": "B0BPTK4P38",
+          "consulta": "Combo Teclado e Mouse Dell KM3322W Sem Fio especificações",
+          "dominios": [
+            "dell.com"
+          ],
+          "fontes": [
+            "https://www.dell.com/en-us/shop/keyboards-mice/apd/dell-keyboard-and-mouse-km3322w-us-english/01j1c/01j1c",
+            "https://www.dell.com/pt-br/shop/keyboards-mice/apd/teclado-e-mouse-dell-km3322w-portugus-brasil/hyfvf/-",
+            "https://www.dell.com/pt-br/shop/teclado-e-mouse-dell-km3322w-portugu%C3%AAs-brasil/apd/580-bbbb/acess%C3%B3rios-para-computador?msockid=19941a21b51c6e3102080c54b45f6fee"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 958,
+          "nome": "Teclado Ergonômico Logitech Wave Keys Sem Fio Layout US",
+          "asinReferencia": "B0CHB9PD4M",
+          "consulta": "Teclado Ergonômico Logitech Wave Keys Sem Fio Layout US especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/en-us/shop/p/wave-keys-ergonomic-wireless.920-012276",
+            "https://www.logitech.com/en-us/shop/p/wave-keys-ergonomic-wireless",
+            "https://www.logitech.com/en-us/shop/p/wave-keys-ergonomic-wireless.920-012282"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 957,
+          "nome": "Teclado Logitech K250 Bluetooth ABNT2",
+          "asinReferencia": "B0FJ32RXFV",
+          "consulta": "Teclado Logitech K250 Bluetooth ABNT2 especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/k250",
+            "https://www.logitech.com/en-us/shop/p/k250",
+            "https://www.logitech.com/en-eu/shop/p/k250.920-013481"
+          ],
+          "termos_encontrados": [
+            "K250",
+            "ABNT2"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 956,
+          "nome": "Teclado Logitech MX Keys S Sem Fio Recarregável",
+          "asinReferencia": "B0C6K19YBH",
+          "consulta": "Teclado Logitech MX Keys S Sem Fio Recarregável especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/mx-keys-s.920-011716",
+            "https://www.logitech.com/pt-br/shop/p/mx-keys-s",
+            "https://www.logitech.com/pt-br/shop/p/mx-keys-s.920-011563"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 955,
+          "nome": "Combo Teclado e Mouse Logitech MK250 Bluetooth ABNT2",
+          "asinReferencia": "B0FLFWP47Z",
+          "consulta": "Combo Teclado e Mouse Logitech MK250 Bluetooth ABNT2 especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/mk250.920-013518",
+            "https://www.logitech.com/pt-br/shop/p/mk250",
+            "https://www.logitech.com/en-eu/shop/p/mk250"
+          ],
+          "termos_encontrados": [
+            "MK250",
+            "ABNT2"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 954,
+          "nome": "TV Stick Proeletronic Pro 4K Android 10 com Controle por Voz",
+          "asinReferencia": "B0DY935WZ6",
+          "consulta": "TV Stick Proeletronic Pro 4K Android 10 com Controle especificações",
+          "dominios": [
+            "proeletronic.com.br"
+          ],
+          "fontes": [
+            "https://proeletronic.com.br/wp-content/uploads/2025/01/Especificacoes-PROSK-1000-_Stick-PRO_REV00.pdf#page=1",
+            "https://proeletronic.com.br/stickpro-prosk-1000/",
+            "https://loja.proeletronic.com.br/produtos/prosk-1000/?entry_path=category"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 953,
+          "nome": "Apple TV 4K Wi-Fi 64GB 3ª geração",
+          "asinReferencia": "B0BJN57F96",
+          "consulta": "Apple TV 4K Wi-Fi 64GB 3ª geração especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://support.apple.com/pt-br/111839",
+            "https://www.apple.com/shop/product/fn873ll/a/refurbished-apple-tv-4k-64gb-3rd-generation-wi-fi?fnode=fdada2c3637316023b8d92f98140d438180a8e15549a3bc32555e6200990bf92b5ef5b34f369cba7803820a5abcb7de57d3c02f4c9ebacd3100acb786ee03c778fe9f8c4a585b64f9935adb80e420978813b852eeb5d97216bcf44f6caea3941",
+            "https://support.apple.com/es-es/111839"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 952,
+          "nome": "Roku Express 4K HDR com Roku OS",
+          "asinReferencia": "B0D1ZR9MH4",
+          "consulta": "Roku Express 4K HDR com Roku OS especificações",
+          "dominios": [
+            "roku.com"
+          ],
+          "fontes": [
+            "https://support.roku.com/pt-br/article/set-up-your-express",
+            "https://support.roku.com/pt-br/article/learn-about-express",
+            "https://support.roku.com/pt-br/article/learn-about-express-4k4kplus"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 951,
+          "nome": "Projetor Intelbras PFL 6410 Full HD Wi-Fi Bluetooth",
+          "asinReferencia": "B0CNH4PVBV",
+          "consulta": "Projetor Intelbras PFL 6410 Full HD Wi-Fi Bluetooth especificações",
+          "dominios": [
+            "intelbras.com",
+            "intelbras.com.br"
+          ],
+          "fontes": [
+            "https://www.intelbras.com/pt-br/projetor-full-hd-pfl-6410",
+            "https://backend.intelbras.com/sites/default/files/2025-09/Datasheet%20PFL6410%20PT%20%282%29%20%281%29.pdf#page=1",
+            "https://backend.intelbras.com/sites/default/files/2023-11/Datasheet%20PFL6410%20PT%201.pdf#page=1"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 950,
+          "nome": "Projetor Epson Lifestudio Pop EF-61W Full HD com Google TV",
+          "asinReferencia": "B0GHG84TJ8",
+          "consulta": "Projetor Epson Lifestudio Pop EF-61W Full HD com Google especificações",
+          "dominios": [
+            "epson.com.br"
+          ],
+          "fontes": [
+            "https://epson.com.br/Para-casa/Projetores/Streaming-Entertainment/Projetor-Smart-Port%C3%A1til-Lifestudio-Pop-EF-61---Branco-P%C3%A9rola---Full-HD/p/V11HB72021",
+            "https://epson.com.br/projetores-lifestudio",
+            "https://epson.com.br/Suporte/Projetores/Epson-Lifestudio/Epson-Lifestudio-Pop-EF61/s/SPT_V11HB72020"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 949,
+          "nome": "Projetor Epson EpiqVision FH02 Full HD 3000 Lúmens",
+          "asinReferencia": "B0B9CG7QZK",
+          "consulta": "Projetor Epson EpiqVision FH02 Full HD 3000 Lúmens especificações",
+          "dominios": [
+            "epson.com.br"
+          ],
+          "fontes": [
+            "https://epson.com.br/Para-casa/Projetores/Streaming-Entertainment/Projetor-Port%C3%A1til-FH-02-com-Android-TV/p/V11HA85020",
+            "https://epson.com.br/proyectores-lifestudio",
+            "https://epson.com.br/projetores-lifestudio"
+          ],
+          "termos_encontrados": [
+            "FH02"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 939,
+          "nome": "Câmera Externa TP-Link Tapo C510W 2K 3MP com Rotação 360 Graus",
+          "asinReferencia": "B0BZMLKXL4",
+          "consulta": "Câmera Externa TP-Link Tapo C510W 2K 3MP com Rotação especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tapo.com/br/product/tapo-c510w-security-camera/v1/specs",
+            "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c510w/",
+            "https://www.tapo.com/br/product/tapo-c510w-security-camera/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 938,
+          "nome": "Câmera TP-Link Tapo C246D com Lente Dupla 2K 3MP e Proteção IP65",
+          "asinReferencia": "B0FMR6CSTD",
+          "consulta": "Câmera TP-Link Tapo C246D com Lente Dupla 2K 3MP especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c246d/",
+            "https://www.tapo.com/br/product/tapo-c246d-security-camera",
+            "https://tapo.com/pt/product/tapo-c246d-security-camera/specs"
+          ],
+          "termos_encontrados": [
+            "C246D",
+            "IP65"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 937,
+          "nome": "Câmera Externa TP-Link Tapo C530WS 3K 5MP 360 Graus",
+          "asinReferencia": "B0F4RNSJL3",
+          "consulta": "Câmera Externa TP-Link Tapo C530WS 3K 5MP 360 Graus especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://tapo.com/br/product/tapo-c530ws-security-camera/v1/1-pack/specs",
+            "https://www.tapo.com/br/product/tapo-c530ws-security-camera/v1/1-pack/specs",
+            "https://tapo.com/br/product/tapo-c530ws-security-camera/v1/1-pack"
+          ],
+          "termos_encontrados": [
+            "C530WS"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 936,
+          "nome": "Fechadura Intelbras MFR 7001 de Embutir sem Maçaneta com Biometria",
+          "asinReferencia": "B0CTTMRDY9",
+          "consulta": "Fechadura Intelbras MFR 7001 de Embutir sem Maçaneta com especificações",
+          "dominios": [
+            "intelbras.com",
+            "intelbras.com.br"
+          ],
+          "fontes": [
+            "https://www.intelbras.com/pt-br/fechadura-inteligente-de-embutir-sem-macaneta-mfr-7001-preta",
+            "https://www.intelbras.com/pt-br/fechadura-inteligente-de-embutir-sem-macaneta-mfr-7001-prata",
+            "https://backend.intelbras.com/sites/default/files/2024-01/Datasheet%20MFR%207001%20BRANCA.pdf#page=1"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 935,
+          "nome": "Fechadura Digital Biométrica Kuanttum Delta Pro Wi-Fi",
+          "asinReferencia": "B0CHZGG25V",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 934,
+          "nome": "Fechadura Digital Elsys ESF-DE2000B de Embutir com Biometria",
+          "asinReferencia": "B0CDD7V7MZ",
+          "consulta": "Fechadura Digital Elsys ESF-DE2000B de Embutir com Biometria especificações",
+          "dominios": [
+            "elsys.com.br"
+          ],
+          "fontes": [
+            "https://suporte.elsys.com.br/suporte/balun-compatibilidade.pdf#page=5",
+            "https://garantia.elsys.com.br/",
+            "https://suporte.elsys.com.br/suporte/balun-compatibilidade.pdf#page=3"
+          ],
+          "termos_encontrados": [
+            "ESF-DE2000B"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    },
+    {
+      "lote": "T04",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 933,
+          "nome": "Teclado Mecânico Redragon Valheim ABNT2 Switch Brown",
+          "asinReferencia": "B0DG6HGF93",
+          "consulta": "Teclado Mecânico Redragon Valheim ABNT2 Switch Brown especificações",
+          "dominios": [
+            "redragon.com.br"
+          ],
+          "fontes": [
+            "https://www.redragon.com.br/produtos/teclados-mecanicos/valheim-rainbow/",
+            "https://www.redragon.com.br/produtos/teclados-mecanicos/mitra-lunar-white/",
+            "https://www.redragon.com.br/produtos/teclados-mecanicos/mitra/"
+          ],
+          "termos_encontrados": [
+            "ABNT2"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 932,
+          "nome": "Teclado Mecânico PCYES Arkeum Cammo 75% ABNT2 Switch Red",
+          "asinReferencia": "B0GWN77Y1L",
+          "consulta": "Teclado Mecânico PCYES Arkeum Cammo 75% ABNT2 Switch Red especificações",
+          "dominios": [
+            "pcyes.com.br"
+          ],
+          "fontes": [
+            "https://www.pcyes.com.br/teclado-mecanico-arkeum-cammo-75-abnt2-switch-red",
+            "https://www.pcyes.com.br/teclado-mecanico-arkeum-pcyes-black-vulcan-red-switch-akbv75rbr",
+            "https://www.pcyes.com.br/teclado-mecanico-arkeum-summit-75-abnt2-switch-red"
+          ],
+          "termos_encontrados": [
+            "ABNT2"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 931,
+          "nome": "Teclado Mecânico Logitech G413 SE ABNT2 Tactile",
+          "asinReferencia": "B0BXM3QFLV",
+          "consulta": "Teclado Mecânico Logitech G413 SE ABNT2 Tactile especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g413-se-gaming-keyboard.920-010554",
+            "https://www.logitechg.com/en-us/shop/p/g413-se-gaming-keyboard",
+            "https://www.logitechg.com/en-eu/shop/p/g413-se-gaming-keyboard.920-010436"
+          ],
+          "termos_encontrados": [
+            "G413",
+            "ABNT2"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 930,
+          "nome": "Monitor Gamer Alienware AW2725DM 27 Polegadas QHD Fast IPS 180Hz",
+          "asinReferencia": "B0F2KBZ7WQ",
+          "consulta": "Monitor Gamer Alienware AW2725DM 27 Polegadas QHD Fast IPS especificações",
+          "dominios": [
+            "dell.com"
+          ],
+          "fontes": [
+            "https://www.dell.com/pt-br/shop/monitor-alienware-27-para-jogos-aw2725dm/apd/210-brct/",
+            "https://www.dell.com/en-us/shop/alienware-27-gaming-monitor-aw2725dm/apd/210-bpky/",
+            "https://www.dell.com/pt-br/shop/monitor-gamer-alienware-27-qhd-aw2725dm/apd/210-brct/"
+          ],
+          "termos_encontrados": [
+            "AW2725DM"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 929,
+          "nome": "Monitor Gamer Samsung Odyssey G5 27 Polegadas QHD Curvo 165Hz",
+          "asinReferencia": "B0DWQK1Q8S",
+          "consulta": "Monitor Gamer Samsung Odyssey G5 27 Polegadas QHD Curvo especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/monitors/gaming/odyssey-g5-g55c-27-inch-165hz-curved-qhd-ls27cg552elmzd/?msockid=03f448bb80e962b108885e2b8113632e",
+            "https://www.samsung.com/br/monitors/gaming/odyssey-g5-g55c-27-inch-165hz-curved-qhd-ls27cg552elmzd/?msockid=105237de31ca616023da21a530dc60f7",
+            "https://shop.samsung.com/br/monitor-gamer-samsung-odyssey-g5-27-polegadas/p"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 927,
+          "nome": "SSD SanDisk Plus 1TB NVMe M.2 2280",
+          "asinReferencia": "B0CN3N3591",
+          "consulta": "SSD SanDisk Plus 1TB NVMe M.2 2280 especificações",
+          "dominios": [
+            "sandisk.com"
+          ],
+          "fontes": [
+            "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/ssd-plus-nvme/data-sheet-sandisk-ssd-plus-m2-nvme.pdf#page=2",
+            "https://www.sandisk.com/pt-br/products/ssd/internal-ssd/sandisk-ssd-plus-m2-nvme",
+            "https://www.sandisk.com/en-se/products/ssd/internal-ssd/sandisk-ssd-plus-m2-nvme"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 926,
+          "nome": "SSD WD Green SN3000 1TB NVMe M.2 2280 PCIe 4.0",
+          "asinReferencia": "B0DMHKPC6J",
+          "consulta": "SSD WD Green SN3000 1TB NVMe M.2 2280 PCIe especificações",
+          "dominios": [
+            "westerndigital.com",
+            "sandisk.com"
+          ],
+          "fontes": [
+            "https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-green-ssd/data-sheet-wd-green-sn3000-nvme-ssd.pdf#page=2",
+            "https://www.sandisk.com/pt-br/products/ssd/internal-ssd/wd-green-sn3000-nvme-ssd?sku=WDS500G5G0E-00VNF0",
+            "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/wd-green-ssd/data-sheet-wd-green-sn3000-nvme-ssd.pdf#page=2"
+          ],
+          "termos_encontrados": [
+            "SN3000"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 925,
+          "nome": "SSD ADATA Legend 860 1TB NVMe M.2 2280 PCIe 4.0",
+          "asinReferencia": "B0DLDH93BH",
+          "consulta": "SSD ADATA Legend 860 1TB NVMe M.2 2280 PCIe especificações",
+          "dominios": [
+            "adata.com"
+          ],
+          "fontes": [
+            "https://webapi3.adata.com/storage/downloadfile/datasheet_legend_860_pcie_gen4_x4_m2_2280_ssd_20241029.pdf#page=2",
+            "https://webapi3.adata.com/storage/downloadfile/datasheet_legend_860_pcie_gen4_x4_m2_2280_ssd_20250630.pdf#page=2",
+            "https://us-shop.adata.com/products/legend-860-pcie-gen4-x4-m-2-2280-solid-state-drive"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 924,
+          "nome": "Monitor Samsung S3 24 Polegadas IPS Full HD 100Hz HDMI e VGA",
+          "asinReferencia": "B0F1C49115",
+          "consulta": "Monitor Samsung S3 24 Polegadas IPS Full HD 100Hz especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/monitors/full-hd-1080p/essential-monitor-s3-s30gd-24-inch-fhd-ips-100hz-ls24d300galmzd/?msockid=1fb2faa78e7363da2fb4ec268fab628d",
+            "https://www.samsung.com/br/monitors/full-hd-1080p/essential-monitor-s3-s30gd-24-inch-fhd-ips-100hz-ls24d300galmzd/?msockid=127f2729f2196b731f223143f3fc6ae8",
+            "https://www.samsung.com/br/monitors/full-hd-1080p/essential-monitor-s3-s32gf-24-inch-fhd-ips-120hz-ls24f320galmzd/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 922,
+          "nome": "Monitor Acer MK241Y 23,8 Polegadas IPS Full HD 100Hz",
+          "asinReferencia": "B0G75Y176D",
+          "consulta": "Monitor Acer MK241Y 23,8 Polegadas IPS Full HD 100Hz especificações",
+          "dominios": [
+            "acer.com",
+            "acer.com.br"
+          ],
+          "fontes": [
+            "https://www.acer.com/br-pt/monitors/essential/ek1/pdp/UM.QE1AA.E02",
+            "https://www.acer.com/br-pt/monitors/gaming/nitro-kg1/pdp/UM.QX1AA.E02",
+            "https://www.acer.com/pt-pt/monitors/gaming/nitro-kg1/pdp/UM.QX1EE.101"
+          ],
+          "termos_encontrados": [
+            "MK241Y"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 921,
+          "nome": "Kit Huawei WiFi Mesh 3 AX3000 Wi-Fi 6 com 2 Unidades",
+          "asinReferencia": "B08L9BRXP2",
+          "consulta": "Kit Huawei WiFi Mesh 3 AX3000 Wi-Fi 6 com especificações",
+          "dominios": [
+            "huawei.com"
+          ],
+          "fontes": [
+            "https://consumer.huawei.com/br/routers/wifi-mesh3/specs//",
+            "https://consumer.huawei.com/br/routers/wifi-mesh3/specs/",
+            "https://consumer.huawei.com/br/routers/wifi-mesh3/"
+          ],
+          "termos_encontrados": [
+            "AX3000"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 920,
+          "nome": "Kit Mesh Mercusys Halo H80X AX3000 Wi-Fi 6 com 2 Unidades",
+          "asinReferencia": "B0B94L571G",
+          "consulta": "Kit Mesh Mercusys Halo H80X AX3000 Wi-Fi 6 com especificações",
+          "dominios": [
+            "mercusys.com"
+          ],
+          "fontes": [
+            "https://www.mercusys.com/pt/product/mesh/halo-h80x/",
+            "https://static.mercusys.com/manual/Halo_H80X%283-pack%29%28EU%29_V1_Datasheet20220525062654.pdf#page=4",
+            "https://www.mercusys.com/en/product/range-extender/halo-h80x/"
+          ],
+          "termos_encontrados": [
+            "H80X",
+            "AX3000"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 919,
+          "nome": "Kit Mesh TP-Link Deco X50 AX3000 Wi-Fi 6 com 2 Unidades",
+          "asinReferencia": "B0D4ZLWZBW",
+          "consulta": "Kit Mesh TP-Link Deco X50 AX3000 Wi-Fi 6 com especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/br/home-networking/deco/deco-x50/?app=t",
+            "https://www.tp-link.com/br/home-networking/deco/deco-x50/v1%20%283-pack%29/",
+            "https://www.tp-link.com/br/home-networking/deco/deco-x50/v1%20%281-pack%29/?app=t"
+          ],
+          "termos_encontrados": [
+            "AX3000"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 918,
+          "nome": "Estojo Rígido WAUT para Headphones com Zíper Duplo",
+          "asinReferencia": "B0DP2513MQ",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 917,
+          "nome": "Case em EVA para QCY H3/H4 e Sony WH-CH520/720N",
+          "asinReferencia": "B0DXDNLCWC",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 916,
+          "nome": "Bolsa Geekria Elite para Headphones Sony e Audio-Technica",
+          "asinReferencia": "B076J9KV8G",
+          "consulta": "Bolsa Geekria Elite para Headphones Sony e Audio-Technica especificações",
+          "dominios": [
+            "geekria.com"
+          ],
+          "fontes": [
+            "https://shop.geekria.com/products/geekria-elite-headphones-pouch-soft-shell-replacement-protective-travel-carrying-bag-with-cable-storage-compatible-with-sony-wh-1000xm6-1000xm5-1000xm4-xb910n-ult-wear-and-more-black?variant=42210345222238",
+            "https://shop.geekria.com/products/geekria-elite-leather-headphones-pouch-carrying-case-travel-bag-for-bose-sony-ath-akg-sennheiser-skullcandy-bang-olufsen-play-cowin-e-7-black-pebble-leather-gold-zipper",
+            "https://shop.geekria.com/products/geekria-elite-headphones-pouch-soft-shell-replacement-protective-travel-carrying-bag-with-cable-storage-compatible-with-sony-wh-1000xm6-jbl-tour-one-m3-skullcandy-crusher-anc-2-black"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 915,
+          "nome": "Bolsa Geekria NOVA Puffy para Headphones",
+          "asinReferencia": "B0DJX31L5V",
+          "consulta": "Bolsa Geekria NOVA Puffy para Headphones especificações",
+          "dominios": [
+            "geekria.com"
+          ],
+          "fontes": [
+            "https://shop.geekria.com/products/geekria-nova-headphones-puffy-pouch-compatible-with-airpods-max-headphone-and-more-headset-carrying-bag-soft-travel-pouch-case-for-over-ear-headphones-white",
+            "https://shop.geekria.com/products/geekria-nova-headphones-puffy-pouch-compatible-with-bose-qc-ultra-jbl-tour-one-m3-skullcandy-hesh-anc-soft-shell-replacement-protective-travel-carrying-bag-with-cable-storage-white",
+            "https://shop.geekria.com/collections/carrying-case/products/geekria-nova-headphones-puffy-pouch-compatible-with-bose-qcultra-qc45-jbl-tune-520bt-sony-wh-ch720n-and-more-headset-carrying-bag-soft-travel-pouch-case-for-over-ear-headphones-black"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 914,
+          "nome": "Bolsa Geekria de Nylon para Headphones Sony e JBL",
+          "asinReferencia": "B0HB4KWH2D",
+          "consulta": "Bolsa Geekria de Nylon para Headphones Sony e JBL especificações",
+          "dominios": [
+            "geekria.com"
+          ],
+          "fontes": [
+            "https://shop.geekria.com/products/geekria-shield-nylon-headphone-pouch-with-soft-lining-and-internal-mesh-pocket-compatible-with-sony-wh-1000xm6-bose-quietcomfort-ultra-ii-jbl-tour-one-m3-headphones-black",
+            "https://shop.geekria.com/products/geekria-elite-leather-headphones-pouch-carrying-case-travel-bag-for-bose-sony-ath-akg-sennheiser-skullcandy-bang-olufsen-play-cowin-e-7-black-pebble-leather-gold-zipper",
+            "https://shop.geekria.com/products/geekria-headphone-carrying-bag-compatible-with-sony-wh1000xm3-wh1000xm2-mdr1000x-sr50bt-sr30bt-msr7-headphone-and-more-universal-headphone-protection-pouch-portable-travel-bag-black"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 913,
+          "nome": "Case Geekria Hard Shell para Earbuds Sony, JBL e Bose",
+          "asinReferencia": "B0CZ8X42FD",
+          "consulta": "Case Geekria Hard Shell para Earbuds Sony, JBL e especificações",
+          "dominios": [
+            "geekria.com"
+          ],
+          "fontes": [
+            "https://shop.geekria.com/products/sports-wireless-bluetooth-headset-carrying-case-fit-jabra-sport-plus-pulse-step-rox-and-many-other-sweat-proof-wireless-workout-earbuds-carrying-case-gray",
+            "https://shop.geekria.com/products/geekria-shield-earbuds-case-compatible-with-sony-wf-1000xm3-bose-soundsport-free-true-wireless-earbud-replacement-hard-shell-travel-carrying-bag-with-carabiner-clip-black",
+            "https://shop.geekria.com/products/geekria-ultrashell-headset-carrying-case-compatible-with-lg-tone-infinim-tone-tone-pro-tone-ultra-bluetooth-wireless-stereo-headset-and-more-protective-hard-shell-headset-travel-bag"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 912,
+          "nome": "Case Geekria Shield para Sony WH-1000XM5 e JBL Tour One",
+          "asinReferencia": "B01E30J48Q",
+          "consulta": "Case Geekria Shield para Sony WH-1000XM5 e JBL Tour especificações",
+          "dominios": [
+            "geekria.com"
+          ],
+          "fontes": [
+            "https://shop.geekria.com/products/geekria-shield-headphones-case-compatible-with-sony-wh-ch720n-wh-ch520-wh-1000xm4-wh-1000xm3-case-replacement-hard-shell-travel-carrying-bag-with-cable-storage-dark-grey?variant=41031293665374",
+            "https://shop.geekria.com/products/geekria-ultrashell-case-for-sony-whch710n-whch700n-whxb900n-wh1000xm3-wh1000xm2-mdr-m1st-mdr1am2-headphones-replacement-protective-hard-shell-travel-carrying-bag-with-room-for-accessories",
+            "https://shop.geekria.com/collections/carrying-case/products/geekria-ultrashell-headphones-carrying-case-compatible-with-mdr-950bt-950b1-950n1-950ap-650bt-750bt-1r-1rbt-1rnc-10rnc-1a-1am2-headphone-and-more-protective-hard-shell-headset-travel-bag"
+          ],
+          "termos_encontrados": [
+            "WH-1000XM5"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    },
+    {
+      "lote": "T05",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 911,
+          "nome": "Capa para AirPods Pro 3 com Trava e Mosquetão",
+          "asinReferencia": "B0H3DPDHPL",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 910,
+          "nome": "Case Ginsco em EVA para Headphones JBL, Sony e Soundcore",
+          "asinReferencia": "B019Z81V3M",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 909,
+          "nome": "Capa Coronitas de Silicone para AirPods Pro",
+          "asinReferencia": "B083F3ZBBY",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 908,
+          "nome": "Capa NERDCASE para Galaxy Buds Core, FE, 2, 2 Pro e Live",
+          "asinReferencia": "B0HGRP4FGS",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 907,
+          "nome": "Capa de Silicone para Galaxy Buds 3 e Buds 3 Pro",
+          "asinReferencia": "B0G4JXM48V",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 906,
+          "nome": "Capa de Silicone para AirPods 4 com Mosquetão",
+          "asinReferencia": "B0FFVXS4TD",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 905,
+          "nome": "Capa para AirPods Pro 2 com Gancho e Interior Aveludado",
+          "asinReferencia": "B0HBVF73WN",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 904,
+          "nome": "Case LTGEM para JBL Tune e Live",
+          "asinReferencia": "B0BDRLXD89",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 903,
+          "nome": "Case Metálico Retrô Fita de Rolo para Fones In-Ear",
+          "asinReferencia": "B0FYRF89CL",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 902,
+          "nome": "Case re.place para JBL Tune 500BT, 510, 520BT e 530BT",
+          "asinReferencia": "B0GZ54G4BL",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 901,
+          "nome": "Case WAUT Rígido para Headphone com Zíper Duplo",
+          "asinReferencia": "B0DP2513MQ",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 900,
+          "nome": "Case Geekria UltraShell para Headphones Grandes",
+          "asinReferencia": "B082NJWZ4Z",
+          "consulta": "Case Geekria UltraShell para Headphones Grandes especificações",
+          "dominios": [
+            "geekria.com"
+          ],
+          "fontes": [
+            "https://shop.geekria.com/collections/mp3-player/products/geekria-headphone-amplifier-player-ultrashell-case-compatible-with-fiio-m6-m7-m3k-e10k-protective-carrying-bag-with-room-for-parts-red",
+            "https://shop.geekria.com/products/geekria-ultrashell-headphones-case-compatible-with-jabra-evolve-65-65uc-40-40-uc-20-uc-case-replacement-hard-shell-travel-carrying-bag-black",
+            "https://shop.geekria.com/products/geekria-ultrashell-headphone-case-for-sennheiser-hd820-hd800-s-hd700-beyerdynamic-dt-1990-pro-dt-1770-pro-dt-790-dt-770-amiron-headphones-and-more-large-hard-shell-travel-carrying-bag"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 899,
+          "nome": "Case KZ em EVA para Fones In-Ear",
+          "asinReferencia": "B08FMF8LL9",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 898,
+          "nome": "Case UGREEN para Fones, Cabos e Carregadores",
+          "asinReferencia": "B07B471MVV",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 897,
+          "nome": "Headphone Audio-Technica ATH-M30x",
+          "asinReferencia": "B00HVLUQW8",
+          "consulta": "Headphone Audio-Technica ATH-M30x especificações",
+          "dominios": [
+            "audio-technica.com"
+          ],
+          "fontes": [
+            "https://docs.audio-technica.com/all/Vol1.Fones-de-ouvido-Pro_2025-janeiro.pdf#page=11",
+            "https://docs.audio-technica.com/all/Vol1.Fones-de-ouvido-Pro_2024_Outubro.pdf#page=11",
+            "https://docs.audio-technica.com/us/Vol1.Fones-de-ouvido-Pro_2024_Maio.pdf#page=11"
+          ],
+          "termos_encontrados": [
+            "ATH-M30x"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 896,
+          "nome": "Headphone Sennheiser HD 600",
+          "asinReferencia": "B00004SY4H",
+          "consulta": "Headphone Sennheiser HD 600 especificações",
+          "dominios": [
+            "sennheiser-hearing.com"
+          ],
+          "fontes": [
+            "https://cdn.sennheiser-hearing.com/product-documents/product-downloads/hd-600/instruction_manual/Instruction_manual_HD_600.pdf#page=3",
+            "https://eu.sennheiser-hearing.com/pt/products/hd-600",
+            "https://eu.sennheiser-hearing.com/pt-de/products/hd-600"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 895,
+          "nome": "Headphone Sennheiser HD 599 SE",
+          "asinReferencia": "B07RFNZYJZ",
+          "consulta": "Headphone Sennheiser HD 599 SE especificações",
+          "dominios": [
+            "sennheiser-hearing.com"
+          ],
+          "fontes": [
+            "https://eu.sennheiser-hearing.com/products/hd-599-se",
+            "https://global.sennheiser-hearing.com/collections/category-headphones/products/hd-599-se",
+            "https://eu.sennheiser-hearing.com/pt-se/products/hd-599-se?_pos=1&_sid=c1184798d&_ss=r&bvstate=pg%3A2%2Fct%3Ar"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 894,
+          "nome": "Headphone Sennheiser ACCENTUM Wireless",
+          "asinReferencia": "B0CGR586KV",
+          "consulta": "Headphone Sennheiser ACCENTUM Wireless especificações",
+          "dominios": [
+            "sennheiser-hearing.com"
+          ],
+          "fontes": [
+            "https://cdn.sennheiser-hearing.com/product-documents/product-downloads/accentum-wireless/Instruction%20Manual%20ACCENTUM%20Wireless/Instruction_Manual_ACCENTUM_Wireless.pdf#page=32",
+            "https://eu.sennheiser-hearing.com/pt/products/accentum-wireless",
+            "https://eu.sennheiser-hearing.com/en-pt/collections/headphones-for-gaming/products/accentum-wireless"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 893,
+          "nome": "Headphone Audio-Technica ATH-M50x",
+          "asinReferencia": "B00HVLUR86",
+          "consulta": "Headphone Audio-Technica ATH-M50x especificações",
+          "dominios": [
+            "audio-technica.com"
+          ],
+          "fontes": [
+            "https://docs.audio-technica.com/all/Vol1.Fones-de-ouvido-Pro_2025-janeiro.pdf#page=8",
+            "https://docs.audio-technica.com/us/Vol1.Fones-de-ouvido-Pro_2024_Maio.pdf#page=8",
+            "https://docs.audio-technica.com/all/Vol1.Fones-de-ouvido-Pro_2025-janeiro_a.pdf#page=8"
+          ],
+          "termos_encontrados": [
+            "ATH-M50x"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 892,
+          "nome": "Headphone Audio-Technica ATH-M40x",
+          "asinReferencia": "B00HVLUR54",
+          "consulta": "Headphone Audio-Technica ATH-M40x especificações",
+          "dominios": [
+            "audio-technica.com"
+          ],
+          "fontes": [
+            "https://docs.audio-technica.com/all/Vol1.Fones-de-ouvido-Pro_2025-janeiro.pdf#page=10",
+            "https://docs.audio-technica.com/all/Vol1.Fones-de-ouvido-Pro_2025-janeiro_a.pdf#page=10",
+            "https://docs.audio-technica.com/us/Vol1.Fones-de-ouvido-Pro_2024_Abril.pdf#page=10"
+          ],
+          "termos_encontrados": [
+            "ATH-M40x"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    },
+    {
+      "lote": "T06",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 891,
+          "nome": "Headphone Soundcore Q20i da Anker com ANC",
+          "asinReferencia": "B0CQXMXJC5",
+          "consulta": "Headphone Soundcore Q20i da Anker com ANC especificações",
+          "dominios": [
+            "anker.com"
+          ],
+          "fontes": [
+            "https://www.anker.com/br/products/q20i-a3004z11?variant=50065641177325",
+            "https://app.anker.com/uk/products/q20i-a3004g11",
+            "https://www.anker.com/uk/products/q20i-a3004g11?currency=GBP"
+          ],
+          "termos_encontrados": [
+            "Q20i"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 890,
+          "nome": "Headphone Sennheiser HD 560S",
+          "asinReferencia": "B08J9MVB6W",
+          "consulta": "Headphone Sennheiser HD 560S especificações",
+          "dominios": [
+            "sennheiser-hearing.com"
+          ],
+          "fontes": [
+            "https://global.sennheiser-hearing.com/products/hd-560s",
+            "https://us.sennheiser-hearing.com/products/hd-560s",
+            "https://global.sennheiser-hearing.com/en-br/products/hd-560s"
+          ],
+          "termos_encontrados": [
+            "560S"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 889,
+          "nome": "Headphone Philips Fidelio X2HR Hi-Fi",
+          "asinReferencia": "B01N5VHLUG",
+          "consulta": "Headphone Philips Fidelio X2HR Hi-Fi especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://www.philips.com.br/c-p/X2HR_00/fidelio-fones-de-ouvido",
+            "https://www.philips.com.br/c-p/X2HR_97/fidelio-fones-de-ouvido-over-ear-com-fio",
+            "https://www.philips.com.br/c-p/X2HR_00/fidelio-fones-de-ouvido-circum-auriculares"
+          ],
+          "termos_encontrados": [
+            "X2HR"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 888,
+          "nome": "Headphone Philips TAH6509 com ANC",
+          "asinReferencia": "B0D4Z66TJ5",
+          "consulta": "Headphone Philips TAH6509 com ANC especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://www.philips.com.br/c-p/TAH6509BK_00/6000-series-fones-de-ouvido-over-ear-wireless",
+            "https://www.philips.com.br/c-m-so/fones-de-ouvido/cancelamento-de-ruido/all",
+            "https://www.philips.com.br/c-m-so/fones-de-ouvido/cancelamento-de-ruido/latest"
+          ],
+          "termos_encontrados": [
+            "TAH6509"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 887,
+          "nome": "Headphone Philips SHP9500 Hi-Fi",
+          "asinReferencia": "B00ENMK1DW",
+          "consulta": "Headphone Philips SHP9500 Hi-Fi especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://www.philips.com.br/c-p/SHP9500_00/fones-de-ouvido-estereo-hi-fi",
+            "https://www.philips.com.br/c-p/SHP9500_00/fones-de-ouvido-estereo-hifi",
+            "https://acc.philips.com.br/c-p/SHP9500_00/fones-de-ouvido-estereo-hifi"
+          ],
+          "termos_encontrados": [
+            "SHP9500"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 886,
+          "nome": "Fone Edifier W600BT Bluetooth",
+          "asinReferencia": "B099J9T6CY",
+          "consulta": "Fone Edifier W600BT Bluetooth especificações",
+          "dominios": [
+            "edifier.com"
+          ],
+          "fontes": [
+            "https://www.edifier.com/global/p/over-ear-on-ear-headphones/w600bt",
+            "https://admin-usweb.edifier.com/global/p/over-ear-on-ear-headphones/w600bt",
+            "https://www.edifier.com/int/us/p/over-ear-on-ear-headphones/w600bt"
+          ],
+          "termos_encontrados": [
+            "W600BT"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 885,
+          "nome": "Fone Edifier W800BT Plus Bluetooth",
+          "asinReferencia": "B08P2K1J73",
+          "consulta": "Fone Edifier W800BT Plus Bluetooth especificações",
+          "dominios": [
+            "edifier.com"
+          ],
+          "fontes": [
+            "https://admin-usweb.edifier.com/us/p/over-ear-on-ear-headphones/w800bt-plus",
+            "https://www.edifier.com/int/us/p/over-ear-on-ear-headphones/w800bt-plus",
+            "https://www.edifier.com/uk/p/over-ear-on-ear-headphones/w800bt-plus"
+          ],
+          "termos_encontrados": [
+            "W800BT"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 884,
+          "nome": "Headphone Sony WH-1000XM4 Bluetooth",
+          "asinReferencia": "B0863TXGM3",
+          "consulta": "Headphone Sony WH-1000XM4 Bluetooth especificações",
+          "dominios": [
+            "sony.com",
+            "sony.com.br"
+          ],
+          "fontes": [
+            "https://www.sony.com.br/electronics/support/wireless-headphones-bluetooth-headphones/wh-1000xm4/specifications",
+            "https://www.sony.com.br/electronics/headphones-sobre-as-orelhas/wh-1000xm4/specifications",
+            "https://www.sony.com/electronics/support/wireless-headphones-bluetooth-headphones/wh-1000xm4/specifications"
+          ],
+          "termos_encontrados": [
+            "WH-1000XM4"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 883,
+          "nome": "Fone Soundcore Space A40 da Anker com ANC",
+          "asinReferencia": "B0B1LJFBPY",
+          "consulta": "Fone Soundcore Space A40 da Anker com ANC especificações",
+          "dominios": [
+            "anker.com"
+          ],
+          "fontes": [
+            "https://help.anker.com/support/article-description/How-to-Get-a-Better-Noise-Cancellation-Performance-on-soundcore-Space-A40-Earbuds?brand=soundcore",
+            "https://help.anker.com/support/article-description/Four-Steps-to-Make-Your-soundcore-Space-A40-Earbuds-Sound-Better?brand=soundcore",
+            "https://help.anker.com/support/article-description/How-to-Enable-LDAC-on-soundcore-Space-A40-Earbuds?brand=soundcore"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 882,
+          "nome": "Fone Soundcore Liberty 5 da Anker com ANC",
+          "asinReferencia": "B0DT4F2NM9",
+          "consulta": "Fone Soundcore Liberty 5 da Anker com ANC especificações",
+          "dominios": [
+            "anker.com"
+          ],
+          "fontes": [
+            "https://www.anker.com/br/products/a3957-liberty-5-tws-earbuds?variant=50501397217517",
+            "https://www.anker.com/br/soundcore",
+            "https://www.anker.com/br/products/a3957z"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 881,
+          "nome": "Fone Sony WH-CH520 Bluetooth",
+          "asinReferencia": "B0BSGQL41X",
+          "consulta": "Fone Sony WH-CH520 Bluetooth especificações",
+          "dominios": [
+            "sony.com",
+            "sony.com.br"
+          ],
+          "fontes": [
+            "https://www.sony.com.br/electronics/support/wireless-headphones-bluetooth-headphones/wh-ch520/specifications",
+            "https://www.sony.com/electronics/support/wireless-headphones-bluetooth-headphones/wh-ch520/specifications",
+            "https://www.sony.com/electronics/support/wireless-headphones-bluetooth-headphones/wh-ch520/articles/00030563"
+          ],
+          "termos_encontrados": [
+            "WH-CH520"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 880,
+          "nome": "Fone Sony MDR-ZX110 Dobrável",
+          "asinReferencia": "B00NBR70DO",
+          "consulta": "Fone Sony MDR-ZX110 Dobrável especificações",
+          "dominios": [
+            "sony.com",
+            "sony.com.br"
+          ],
+          "fontes": [
+            "https://www.sony.com.br/electronics/headphones-sobre-as-orelhas/mdr-zx110-zx110a-zx110ap/specifications",
+            "https://www.sony.com.br/electronics/support/wired-headphones-headband/mdr-zx110/specifications",
+            "https://www.sony.com.br/electronics/headphones-sobre-as-orelhas/mdr-zx110-zx110a-zx110ap?sku=mdr-zx110-pcuc"
+          ],
+          "termos_encontrados": [
+            "MDR-ZX110"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 879,
+          "nome": "Fone Soundcore P20i da Anker TWS",
+          "asinReferencia": "B0BTYCRJSS",
+          "consulta": "Fone Soundcore P20i da Anker TWS especificações",
+          "dominios": [
+            "anker.com"
+          ],
+          "fontes": [
+            "https://www.anker.com/uk/products/a3949",
+            "https://app.anker.com/uk/products/a3949",
+            "https://www.anker.com/uk/products/a3949?variant=55227338752387"
+          ],
+          "termos_encontrados": [
+            "P20i"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 878,
+          "nome": "Fone Samsung Galaxy Buds Core com ANC",
+          "asinReferencia": "B0FP8T2RDC",
+          "consulta": "Fone Samsung Galaxy Buds Core com ANC especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/audio-sound/galaxy-buds/galaxy-buds-core-black-sm-r410nzkazto/",
+            "https://www.samsung.com/br/audio-sound/galaxy-buds/galaxy-buds-core-white-sm-r410nzwazto/",
+            "https://shop.samsung.com/br/galaxy-buds-core/p"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 877,
+          "nome": "Fone JBL Tune 770 Bluetooth com ANC",
+          "asinReferencia": "B0C6Y5FSQ2",
+          "consulta": "Fone JBL Tune 770 Bluetooth com ANC especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/JBLT770NCBLK-Z.html",
+            "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw58558487/pdfs/JBL%20Tune%20770NC_Specsheet_EN.pdf#page=2",
+            "https://www.jbl.com.br/TUNE770NC.html?bvstate=pg%3A2%2Fct%3Ar&cgid=lancamentos-jbl&dwvar_TUNE770NC_color=Blue-GLOBAL-Current"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 863,
+          "nome": "Headset JBL Quantum 360 Wireless",
+          "asinReferencia": "B0D8QJRBV3",
+          "consulta": "Headset JBL Quantum 360 Wireless especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/QUANTUM360.html?cgid=headphones&dwvar_QUANTUM360_color=Black-GLOBAL-Current",
+            "https://global.jbl.com/gaming-headsets/QUANTUM360.html?dwvar_QUANTUM360_color=Teal-AM-Current",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw98eb8d81/pdfs/JBL_QUANTUM_360_WIRELESS_Specsheet_EN.pdf#page=2"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 860,
+          "nome": "Fone JBL Tune 780NC Bluetooth com ANC",
+          "asinReferencia": "B0GVP9G4SJ",
+          "consulta": "Fone JBL Tune 780NC Bluetooth com ANC especificações",
+          "dominios": [
+            "jbl.com.br",
+            "jbl.com"
+          ],
+          "fontes": [
+            "https://www.jbl.com.br/JBLT780NCBLKBR.html",
+            "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf80e3f5a/pdfs/JBL_Tune_780NC_Specsheet_PTBR.pdf#page=2",
+            "https://www.jbl.com.br/JBLT780NCWHTBR-Z.html"
+          ],
+          "termos_encontrados": [
+            "780NC"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 857,
+          "nome": "Soundbar MZEIBO 120W com Subwoofer",
+          "asinReferencia": "B0FKBHJPJ9",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 856,
+          "nome": "Soundbar KOMSIRUG 2.1 com Subwoofer e Design Desmontável",
+          "asinReferencia": "B0GGBJ9NSS",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 855,
+          "nome": "Soundbar BS-41 para TV com Bluetooth 5.0",
+          "asinReferencia": "B0FX2S5GWP",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        }
+      ]
+    }
+  ]
+}
