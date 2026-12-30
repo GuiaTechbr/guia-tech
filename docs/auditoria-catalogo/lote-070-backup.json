@@ -1,0 +1,88 @@
+{
+  "lote": "070",
+  "itens": [
+    {
+      "id": 1003,
+      "nome": "Câmera de Segurança TP-Link Tapo C210 Wi-Fi 360°, 2K 3MP, Visão Noturna e Áudio Bidirecional",
+      "fichaAnterior": "Marca: TP-Link\nModelo: Tapo C210\nTipo: Câmera IP Wi-Fi para ambientes internos\nResolução: 2304 x 1296 pixels (3MP)\nMovimentação horizontal: 360°\nMovimentação vertical: 114°\nVisão noturna: Infravermelho de até 9 metros\nConectividade: Wi-Fi 2,4GHz\nÁudio: Bidirecional\nCompressão de vídeo: H.264\nArmazenamento: Cartão microSD compatível, capacidade conforme versão de hardware\nAlimentação: Fonte de energia elétrica\nInstalação: Mesa ou teto\nCor: Branco",
+      "fontes": [
+        "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c210/"
+      ],
+      "fichaProposta": "Marca: TP-Link\nModelo: Tapo C210\nTipo: Câmera IP Wi-Fi para ambientes internos\nResolução: 2304 x 1296 pixels (3MP)\nCobertura horizontal: 360°\nCobertura vertical: 114°\nVisão noturna: Infravermelho de até 9 metros\nConectividade: Wi-Fi 2,4 GHz (802.11b/g/n)\nÁudio: Bidirecional\nCompressão de vídeo: H.264\nArmazenamento: Cartão microSD compatível, capacidade conforme versão de hardware\nAlimentação: Fonte de energia elétrica\nInstalação: Mesa ou teto\nCor: Branco\nGiro mecânico horizontal: 340°\nDimensões (L × P × A): 86,6 × 85 × 117,7 mm"
+    },
+    {
+      "id": 46,
+      "nome": "Câmera de Segurança Wi-Fi TP-Link Tapo C100 Full HD",
+      "fichaAnterior": "Modelo: Tapo C100\nUso: interno\nResolução: 1920 x 1080 pixels\nVisão noturna: infravermelho, até 9 m\nÁudio: microfone e alto-falante integrados\nArmazenamento: microSD até 512 GB, conforme firmware\nAplicativo: Tapo\nRecursos: zonas de atividade, alarme sonoro e luminoso, modo privacidade",
+      "fontes": [
+        "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c100/"
+      ],
+      "fichaProposta": "Modelo: Tapo C100\nUso: interno\nResolução: 1920 x 1080 pixels\nVisão noturna: infravermelho, até 9 m\nÁudio: microfone e alto-falante integrados\nArmazenamento: microSD até 512 GB, conforme firmware\nAplicativo: Tapo\nRecursos: zonas de atividade, alarme sonoro e luminoso, modo privacidade\nConectividade: Wi-Fi 2,4 GHz (802.11b/g/n)\nDistância focal: 3,3 mm\nAbertura: f/2,0\nDimensões (L × P × A): 67,6 × 54,8 × 98,9 mm\nCompressão de vídeo: H.264"
+    },
+    {
+      "id": 29,
+      "nome": "Câmera de Segurança Wi-Fi TP-Link Tapo C200 Full HD 360°",
+      "fichaAnterior": "Modelo: Tapo C200\nUso: ambientes internos\nResolução: 1920 x 1080 pixels\nVídeo: até 15 fps; H.264\nCobertura: 360° horizontal e 114° vertical\nConexão: Wi-Fi de 2,4 GHz, 802.11b/g/n\nÁudio: microfone e alto-falante integrados\nArmazenamento: microSD até 512 GB, conforme versão e firmware\nNuvem: Tapo Care, com assinatura\nAlimentação: adaptador 100–240 V; saída 9 V/0,6 A\nDimensões: 86,6 x 85 x 117,7 mm\nIntegrações: Amazon Alexa e Google Assistente",
+      "fontes": [
+        "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c200/"
+      ],
+      "fichaProposta": "Modelo: Tapo C200\nUso: ambientes internos\nResolução: 1920 x 1080 pixels\nVídeo: até 15 fps; H.264\nCobertura: 360° horizontal e 114° vertical\nConexão: Wi-Fi de 2,4 GHz, 802.11b/g/n\nÁudio: microfone e alto-falante integrados\nArmazenamento: microSD até 512 GB, conforme versão e firmware\nNuvem: Tapo Care, com assinatura\nAlimentação: adaptador 100–240 V; saída 9 V/0,6 A\nDimensões: 86,6 x 85 x 117,7 mm\nIntegrações: Amazon Alexa e Google Assistente\nDistância focal: 4 mm\nVisão noturna: Infravermelho de até 9 m\nGiro mecânico horizontal: 340°"
+    },
+    {
+      "id": 939,
+      "nome": "Câmera Externa TP-Link Tapo C510W 2K 3MP com Rotação 360 Graus",
+      "fichaAnterior": "Tipo: Câmera de segurança externa\nModelo: Tapo C510W\nResolução: 2K 3 MP\nRotação: 360 graus horizontal e 130 graus vertical\nConectividade: Wi-Fi\nVisão noturna: Colorida com holofotes\nArmazenamento: Cartão microSD",
+      "fontes": [
+        "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c510w/"
+      ],
+      "fichaProposta": "Tipo: Câmera de segurança externa\nModelo: Tapo C510W\nResolução: 2K 3 MP (2304 × 1296 pixels)\nCobertura visual: 360 graus horizontal e 130 graus vertical\nConectividade: Wi-Fi 2,4 GHz (802.11b/g/n)\nVisão noturna: Colorida com holofotes\nArmazenamento: Cartão microSD de até 512 GB\nProteção: IP65\nGiro mecânico horizontal: 340°\nDistância focal: 3,9 mm\nTaxa de quadros: 15 fps\nÁudio: Bidirecional com cancelamento de ruído\nCompressão de vídeo: H.264"
+    },
+    {
+      "id": 937,
+      "nome": "Câmera Externa TP-Link Tapo C530WS 3K 5MP 360 Graus",
+      "fichaAnterior": "Tipo: Câmera de segurança externa\nModelo: Tapo C530WS\nResolução: 2880 x 1620 (3K, 5 MP)\nMovimento: 360 graus horizontal e 130 graus vertical\nConectividade: Wi-Fi 2,4 GHz e Ethernet\nProteção: IP66\nArmazenamento: microSD até 512 GB ou Tapo Care",
+      "fontes": [
+        "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c530ws/"
+      ],
+      "fichaProposta": "Tipo: Câmera de segurança externa\nModelo: Tapo C530WS\nResolução: 2880 x 1620 (3K, 5 MP)\nCobertura visual: 360 graus horizontal e 130 graus vertical\nConectividade: Wi-Fi 2,4 GHz e Ethernet\nProteção: IP66\nArmazenamento: microSD até 512 GB ou Tapo Care\nGiro mecânico horizontal: 340°\nInclinação mecânica: 60°\nDistância focal: 3,2 mm\nTaxa de quadros: 15 fps por padrão, até 30 fps\nVisão infravermelha: Até 30 m\nÁudio: Bidirecional com cancelamento de ruído\nCompressão de vídeo: H.264"
+    },
+    {
+      "id": 267,
+      "nome": "Câmera de Segurança TP-Link Tapo C216 2K 3MP Wi-Fi 360° IP65",
+      "fichaAnterior": "Modelo: Tapo C216\nResolução: 2304 × 1296 pixels, 3 MP\nConectividade: Wi-Fi 2,4 GHz\nRotação horizontal: 360°\nProteção: IP65\nVisão noturna: Infravermelho de até 12 m e colorida com holofotes\nArmazenamento: microSD até 512 GB ou Tapo Care\nÁudio: Bidirecional\nAlimentação: Elétrica contínua\nASIN: B0GH2DQ2H2",
+      "fontes": [
+        "https://www.tp-link.com/br/home-networking/cloud-camera/tapo-c216/"
+      ],
+      "fichaProposta": "Modelo: Tapo C216\nResolução: 2304 × 1296 pixels, 3 MP\nConectividade: Wi-Fi 2,4 GHz\nRotação horizontal: 360°\nProteção: IP65\nVisão noturna: Infravermelho de até 12 m e colorida com holofotes\nArmazenamento: microSD até 512 GB ou Tapo Care\nÁudio: Bidirecional\nAlimentação: Elétrica contínua\nASIN: B0GH2DQ2H2\nTaxa de quadros: 30 fps\nDistância focal: 4 mm ± 5%\nCabo de alimentação: 2 m\nCompressão de vídeo: H.264"
+    }
+  ],
+  "grupos": [
+    [
+      1003,
+      46,
+      29
+    ],
+    [
+      939,
+      937,
+      267
+    ]
+  ],
+  "notas": "Câmeras TP-Link Tapo. Separar cobertura visual do giro mecânico. Preservar ressalvas existentes. C210 sem atribuir taxa máxima diante de tabelas divergentes.",
+  "asins": {
+    "29": "B07XLML2YS",
+    "46": "B083V41T6M",
+    "267": "B0GH2DQ2H2",
+    "937": "B0F4RNSJL3",
+    "939": "B0BZMLKXL4",
+    "1003": "B095CLQ1PT"
+  },
+  "pendencias": {
+    "29": "Referência brasileira. Sem extrapolar funções que dependem de revisão ou firmware.",
+    "46": "Referência brasileira. Sem extrapolar funções que dependem de revisão ou firmware.",
+    "267": "Referência brasileira. Sem extrapolar funções que dependem de revisão ou firmware.",
+    "937": "Referência brasileira. Sem extrapolar funções que dependem de revisão ou firmware.",
+    "939": "Referência brasileira. Sem extrapolar funções que dependem de revisão ou firmware.",
+    "1003": "Referência brasileira. Sem extrapolar funções que dependem de revisão ou firmware."
+  }
+}
