@@ -1,0 +1,126 @@
+{
+  "lote": "072",
+  "itens": [
+    {
+      "id": 1013,
+      "nome": "Mouse Logitech M196 Bluetooth Compacto Ambidestro",
+      "fichaAnterior": "Modelo: M196\nConexão: Bluetooth\nAlimentação: 1 pilha AA\nAutonomia informada: até 12 meses",
+      "fichaProposta": "Modelo: M196\nConexão: Bluetooth\nAlimentação: 1 pilha AA\nAutonomia informada: até 12 meses\nBotões: 3\nResolução: 1.000 DPI ± 150 DPI\nDimensões (C × L × A): 100 × 60 × 38 mm\nPeso: 75,4 g com pilha e 52,3 g sem pilha",
+      "fontes": [
+        "https://support.logi.com/hc/en-001/articles/21966295454231-Specification-M196"
+      ]
+    },
+    {
+      "id": 175,
+      "nome": "Mouse Logitech M330 Silent Sem Fio com Receptor USB",
+      "fichaAnterior": "Modelo: M330 Silent\nSensor: óptico\nConexão: sem fio via receptor USB-A\nAlcance informado: até 10 m\nAlimentação: 1 pilha AA\nAutonomia informada: até 18 meses\nCompatibilidade informada: Windows, macOS, ChromeOS e Linux\nCor da oferta: preto",
+      "fichaProposta": "Modelo: M330 Silent\nSensor: óptico\nConexão: sem fio via receptor USB-A\nAlcance informado: até 10 m\nAlimentação: 1 pilha AA\nAutonomia informada: até 18 meses\nCompatibilidade informada: Windows, macOS, ChromeOS e Linux\nCor da oferta: preto\nBotões: 3\nFrequência: 2,4 GHz\nDimensões (C × L × A): 105,4 × 67,9 × 38,4 mm\nPeso: 78 g",
+      "fontes": [
+        "https://support.logi.com/hc/en-hk/articles/360023302834-Wireless-Mouse-M330-Technical-Specifications"
+      ]
+    },
+    {
+      "id": 62,
+      "nome": "Mouse Bluetooth Logitech M240 Silent",
+      "fichaAnterior": "Modelo: M240 Silent\nMarca: Logitech\nConexão: Bluetooth\nSensor: óptico\nAlcance sem fio: até 10 metros\nAutonomia: até 18 meses\nCompatibilidade anunciada: Windows, macOS e ChromeOS\nFormato: ambidestro compacto",
+      "fichaProposta": "Modelo: M240 Silent\nMarca: Logitech\nConexão: Bluetooth\nSensor: óptico\nAlcance sem fio: até 10 metros\nAutonomia: até 18 meses\nCompatibilidade anunciada: Windows, macOS e ChromeOS\nFormato: ambidestro compacto\nAlimentação: 1 pilha AA\nBotões: 3 e seletor de conexão\nResolução: 400 a 4.000 DPI em passos de 100 DPI\nReceptor compatível: Logi Bolt, não incluído\nDimensões (C × L × A): 99 × 60 × 39 mm\nPeso: 50,7 g sem pilha",
+      "fontes": [
+        "https://support.logi.com/hc/en-ca/articles/11654238591767-Specification-M240"
+      ]
+    },
+    {
+      "id": 964,
+      "nome": "Mouse Logitech Signature M650 Sem Fio",
+      "fichaAnterior": "Subcategoria: Teclados e mouses\nModelo: Signature M650\nConexão: Bluetooth ou Logi Bolt\nRolagem: SmartWheel\nAlimentação: Pilha AA",
+      "fichaProposta": "Subcategoria: Teclados e mouses\nModelo: Signature M650\nConexão: Bluetooth ou Logi Bolt\nRolagem: SmartWheel\nAlimentação: Pilha AA\nBotões: 5 e seletor de conexão\nResolução: 400 a 4.000 DPI via software\nAutonomia com receptor Logi Bolt: Até 24 meses\nAutonomia com Bluetooth: Até 20 meses\nDimensões (C × L × A): 108,2 × 61 × 38,8 mm\nPeso: 101,4 g",
+      "fontes": [
+        "https://support.logi.com/hc/tr/articles/4414480412567-Specification-Signature-M650"
+      ]
+    },
+    {
+      "id": 167,
+      "nome": "Mouse Sem Fio Logitech Pebble Mouse 2 M350s Bluetooth Silencioso Grafite",
+      "fichaAnterior": "Modelo: Pebble Mouse 2 M350s\nCódigo do fabricante: 910-007049\nCor: Grafite\nConectividade: Bluetooth Low Energy\nReceptor compatível: Logi Bolt (vendido separadamente)\nSensor: Óptico de alta precisão\nResolução: 400 a 4.000 DPI\nBotões: 3\nAlimentação: 1 pilha AA\nAutonomia: até 24 meses\nDimensões: 106,7 × 58,7 × 26,62 mm\nPeso: 76 g com pilha\nCompatibilidade: Windows, macOS, Linux, ChromeOS, Android e iPadOS",
+      "fichaProposta": "Modelo: Pebble Mouse 2 M350s\nCódigo do fabricante: 910-007049\nCor: Grafite\nConectividade: Bluetooth Low Energy\nReceptor compatível: Logi Bolt (vendido separadamente)\nSensor: Óptico de alta precisão\nResolução: 400 a 4.000 DPI\nBotões: 3\nAlimentação: 1 pilha AA\nAutonomia: até 24 meses\nDimensões: 106,7 × 58,7 × 26,62 mm\nPeso: 76 g com pilha\nCompatibilidade: Windows, macOS, Linux, ChromeOS, Android e iPadOS\nPeso sem pilha e sem receptor: 53 g\nPersonalização: Clique central configurável no Logi Options+",
+      "fontes": [
+        "https://support.logi.com/hc/en-150/articles/16171133096087-Specification-Pebble-Mouse-2-M350s"
+      ]
+    },
+    {
+      "id": 961,
+      "nome": "Mouse Vertical Logitech Lift Sem Fio",
+      "fichaAnterior": "Subcategoria: Teclados e mouses\nModelo: Lift\nFormato: Vertical 57 graus para destros\nConexão: Bluetooth ou Logi Bolt",
+      "fichaProposta": "Subcategoria: Teclados e mouses\nModelo: Lift\nFormato: Vertical 57 graus para destros\nConexão: Bluetooth ou Logi Bolt\nResolução: 400 a 4.000 DPI via software\nAlimentação: 1 pilha AA\nAutonomia: Até 24 meses\nDimensões (C × L × A): 108 × 70 × 71 mm\nPeso: 124 g",
+      "fontes": [
+        "https://support.logi.com/hc/en-in/articles/5127068017303-Specification-LIFT-Vertical-Ergonomic-Mouse"
+      ]
+    },
+    {
+      "id": 960,
+      "nome": "Mouse Logitech MX Master 4 Sem Fio com Haptic Feedback",
+      "fichaAnterior": "Subcategoria: Teclados e mouses\nModelo: MX Master 4\nConexão: Bluetooth ou receptor USB-C\nRolagem: MagSpeed\nFeedback: Tátil Haptic Sense",
+      "fichaProposta": "Subcategoria: Teclados e mouses\nModelo: MX Master 4\nConexão: Bluetooth ou receptor USB-C\nRolagem: MagSpeed\nFeedback: Tátil Haptic Sense\nResolução: 200 a 8.000 DPI\nBateria: Recarregável de 650 mAh\nAutonomia: Até 70 dias\nDimensões (C × L × A): 128,15 × 88,35 × 50,8 mm\nPeso: 150 g",
+      "fontes": [
+        "https://support.logi.com/hc/en-150/articles/28321406604439-Specification-MX-Master-4"
+      ]
+    },
+    {
+      "id": 962,
+      "nome": "Mouse Logitech MX Anywhere 3S Bluetooth Recarregável",
+      "fichaAnterior": "Subcategoria: Teclados e mouses\nModelo: MX Anywhere 3S\nSensor: Até 8000 DPI\nConexão: Bluetooth\nPareamento: Até 3 dispositivos",
+      "fichaProposta": "Subcategoria: Teclados e mouses\nModelo: MX Anywhere 3S\nSensor: 400 a 8.000 DPI\nConexão: Bluetooth\nPareamento: Até 3 dispositivos\nBotões: 6\nBateria: Li-Po recarregável de 500 mAh\nAutonomia: Até 70 dias\nReceptor compatível: Logi Bolt\nDimensões (C × L × A): 100,5 × 65 × 34,4 mm\nPeso: 95 g com bateria",
+      "fontes": [
+        "https://support.logi.com/hc/en-gb/articles/12895017855127-Specification-MX-Anywhere-3S"
+      ]
+    },
+    {
+      "id": 963,
+      "nome": "Mouse Trackball Logitech ERGO M575S Sem Fio",
+      "fichaAnterior": "Subcategoria: Teclados e mouses\nModelo: ERGO M575S\nTecnologia: Trackball\nConexão: Bluetooth e Logi Bolt\nControle: Polegar",
+      "fichaProposta": "Subcategoria: Teclados e mouses\nModelo: ERGO M575S\nTecnologia: Trackball\nConexão: Bluetooth e Logi Bolt\nControle: Polegar\nBotões: 5\nResolução: 100 a 2.000 DPI via Logi Options+\nAlimentação: 1 pilha AA\nDimensões (C × L × A): 134 × 100 × 48 mm\nPeso: 145 g",
+      "fontes": [
+        "https://support.logi.com/hc/en-001/articles/23439591575319-Specification-ERGO-M575S"
+      ]
+    }
+  ],
+  "grupos": [
+    [
+      1013,
+      175,
+      62
+    ],
+    [
+      964,
+      167,
+      961
+    ],
+    [
+      960,
+      962,
+      963
+    ]
+  ],
+  "notas": "Fichas do suporte Logitech. Signature M650 padrão, sem as medidas da versão L. M575S separado do M575. Sem alterar os dados de oferta.",
+  "asins": {
+    "62": "B0BXNSTGGW",
+    "167": "B0CJ3BDN7T",
+    "175": "B01JPOLKDW",
+    "960": "B0FPM2VC6Q",
+    "961": "B09J1TB35S",
+    "962": "B0C6K2DH73",
+    "963": "B0DJ1QD7SL",
+    "964": "B09KWZ8MD8",
+    "1013": "B0DN4RM6X7"
+  },
+  "pendencias": {
+    "62": "Não inferir acessórios inclusos pela compatibilidade.",
+    "167": "Não inferir acessórios inclusos pela compatibilidade.",
+    "175": "Não inferir acessórios inclusos pela compatibilidade.",
+    "960": "Não inferir acessórios inclusos pela compatibilidade.",
+    "961": "Não inferir acessórios inclusos pela compatibilidade.",
+    "962": "Não inferir acessórios inclusos pela compatibilidade.",
+    "963": "Tabela do M575S indica Logi Bolt. Lista de embalagem menciona modelo anterior. Não inferir receptor incluso.",
+    "964": "Não inferir acessórios inclusos pela compatibilidade.",
+    "1013": "Não inferir acessórios inclusos pela compatibilidade."
+  }
+}
