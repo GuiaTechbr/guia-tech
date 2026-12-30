@@ -1,0 +1,2031 @@
+{
+  "base": "042907dfa5f625866dc567df148ab406e8f73d3c",
+  "escopo": "Triagem preliminar de fontes. A coincidência de um termo não confirma modelo, versão, mercado nem conteúdo da oferta. Não importar no painel. Nenhuma alteração de produção.",
+  "totais": {
+    "confirmados": 225,
+    "gravado_sem_comparador": [
+      825
+    ],
+    "pesquisados_sem_gravacao": 371,
+    "triagem": 427,
+    "sem_confirmacao": 799
+  },
+  "situacoes": {
+    "referencia_candidata_sem_codigo_confirmado": 172,
+    "referencia_candidata_com_termo_do_titulo": 213,
+    "sem_referencia_na_consulta": 4,
+    "sem_fabricante_inequivoco_ou_dominio_identificado": 38
+  },
+  "lotes": [
+    {
+      "lote": "T13",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 215,
+          "nome": "Impressora Multifuncional HP Smart Tank 581 Tanque de Tinta Wi-Fi 4A8D5A",
+          "asinReferencia": "B0C1L2R4HH",
+          "consulta": "Impressora Multifuncional HP Smart Tank 581 Tanque de Tinta especificações",
+          "dominios": [
+            "hp.com"
+          ],
+          "fontes": [
+            "https://support.hp.com/br-pt/product/product-specs/hp/2101280822",
+            "https://support.hp.com/br-pt/product/product-specs/hp-smart-tank-580-all-in-one-printer/model/2101277335",
+            "https://h20195.www2.hp.com/v2/getpdf.aspx/c08409882.pdf#page=2"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 214,
+          "nome": "Impressora Multifuncional Epson EcoTank L3250 Tanque de Tinta Wi-Fi Bivolt",
+          "asinReferencia": "B098YHFT9S",
+          "consulta": "Impressora Multifuncional Epson EcoTank L3250 Tanque de Tinta Wi-Fi especificações",
+          "dominios": [
+            "epson.com.br"
+          ],
+          "fontes": [
+            "https://epson.com.br/Para-casa/Impressoras/Impressoras-jato-de-tinta/Impressora-Multifuncional-3-em-1-Epson-EcoTank%C2%AE-L3250/p/C11CJ67303?bvrrp=Main_Site-pt_BR%2Freviews%2Fproduct%2F5%2FC11CJ67303.htm",
+            "https://epson.com.br/Para-casa/Impressoras/Impressoras-jato-de-tinta/Impressora-Multifuncional-3-em-1-Epson-EcoTank%C2%AE-L3250/p/C11CJ67303?bvrrp=Main_Site-pt_BR%2Freviews%2Fproduct%2F8%2FC11CJ67303.htm",
+            "https://epson.com.br/Para-casa/Impressoras/Impressoras-jato-de-tinta/Impressora-Multifuncional-3-em-1-Epson-EcoTank%C2%AE-L3250/p/C11CJ67303"
+          ],
+          "termos_encontrados": [
+            "L3250"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 213,
+          "nome": "Amazon Kindle Scribe 32GB Tela 11 Polegadas com Luz Frontal e Caneta Premium",
+          "asinReferencia": "B0FC1PBJRB",
+          "consulta": "Amazon Kindle Scribe 32GB Tela 11 Polegadas com Luz especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [
+            "https://ler.amazon.com.br/landing",
+            "https://ler.amazon.com.br/landing?qs=P3NlYXJjaD00LjYlRUQlOEMlOTA%3D"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 212,
+          "nome": "Amazon Kindle Colorsoft 16GB Tela Colorida de 7 Polegadas com Luz Ajustável",
+          "asinReferencia": "B0CX8MT2M2",
+          "consulta": "Amazon Kindle Colorsoft 16GB Tela Colorida de 7 Polegadas especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [
+            "https://music.amazon.com.br/podcasts/5dbeb2c2-ca9c-433d-95a3-776380816fc0/episodes/99c2288e-69b2-432f-be2c-a6ac4eee5d38/goyou-flash-briefing-en-kindle-colorsoft-2026-edge-to-edge-display-and-7-inch-at-300-ppi-but-is-it-worth-the-investment",
+            "https://music.amazon.com.br/podcasts/65660b6e-b778-4e0f-8251-b423369c229d/episodes/e0da7fcd-89f4-4ba8-b2ec-11abaea750ab/resumo-de-not%C3%ADcias-not%C3%ADcias-de-24-07-25-3-edi%C3%A7%C3%A3o"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 211,
+          "nome": "Amazon Kindle Paperwhite 16GB (2024) Tela 7 Polegadas com Luz Ajustável",
+          "asinReferencia": "B0CFPL6CFY",
+          "consulta": "Amazon Kindle Paperwhite 16GB (2024) Tela 7 Polegadas com especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [],
+          "termos_encontrados": [],
+          "estado": "sem_referencia_na_consulta"
+        },
+        {
+          "id": 209,
+          "nome": "Kit Roteador Mesh TP-Link Deco X10 Wi-Fi 6 AX1500 com 2 Unidades",
+          "asinReferencia": "B0CL577P1S",
+          "consulta": "Kit Roteador Mesh TP-Link Deco X10 Wi-Fi 6 AX1500 especificações",
+          "dominios": [
+            "tp-link.com",
+            "tapo.com"
+          ],
+          "fontes": [
+            "https://www.tp-link.com/pt/home-networking/deco/deco-x10/",
+            "https://www.tp-link.com/br/home-networking/deco/deco-x10/v1%20%283-pack%29/",
+            "https://www.tp-link.com/br/home-networking/deco/deco-x10/?app=t"
+          ],
+          "termos_encontrados": [
+            "AX1500"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 208,
+          "nome": "SSD Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 SNV3S/1000G",
+          "asinReferencia": "B0DBR3DZWG",
+          "consulta": "SSD Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 especificações",
+          "dominios": [
+            "kingston.com"
+          ],
+          "fontes": [
+            "https://www.kingston.com/datasheets/SNV3S_en.pdf#page=1",
+            "https://www.kingston.com/datasheets/SNV3S_us.pdf#page=1",
+            "https://www.kingston.com/br/ssd/nv3-nvme-pcie-ssd?capacity=1tb4000mb%2Fsm.26000mb%2Fs"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 207,
+          "nome": "Robô Aspirador Xiaomi Robot Vacuum S40 com Mapeamento a Laser LDS",
+          "asinReferencia": "B0FKC1QB1J",
+          "consulta": "Robô Aspirador Xiaomi Robot Vacuum S40 com Mapeamento a especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/br/product/xiaomi-robot-vacuum-s40/specs/",
+            "https://www.mi.com/br/product/xiaomi-robot-vacuum-s40/",
+            "https://www.mi.com/uk/product/xiaomi-robot-vacuum-s40/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 206,
+          "nome": "Apple Watch SE 3 GPS 40 mm com Pulseira Esportiva P/M",
+          "asinReferencia": "B0FQFJNSLK",
+          "consulta": "Apple Watch SE 3 GPS 40 mm com Pulseira especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://support.apple.com/pt-br/125094",
+            "https://www.apple.com/br/apple-watch-se-3/specs/",
+            "https://www.apple.com/apple-watch-se-3/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 205,
+          "nome": "Amazon Echo Show 5 3ª geração Smart Display 5,5 polegadas com Alexa",
+          "asinReferencia": "B09B2TSNNN",
+          "consulta": "Amazon Echo Show 5 3ª geração Smart Display 5,5 especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [
+            "https://music.amazon.com.br/podcasts/839f5e9a-6d08-40b3-876c-85c44abf03a1/episodes/c24499fb-3d9c-4f0e-8351-316ee6768f0b/voice-in-canada-podcast-amazon-echo-show-5-review",
+            "https://music.amazon.com.br/podcasts/71f3abc0-0a88-47a1-8cc7-14294c603772/episodes/a23ac3aa-c742-41c8-85a3-96c4bbec6532/bom-dia-tech-14-10-2026-%E2%80%93-apple-lan%C3%A7a-homeview-nova-apple-tv-4k-homepod-mini-2-e"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 204,
+          "nome": "Samsung Galaxy A05s Preto, 128GB, 6GB RAM, Tela 6,7 Polegadas FHD+, Câmera 50MP",
+          "asinReferencia": "B0D47QT9TJ",
+          "consulta": "Samsung Galaxy A05s Preto, 128GB, 6GB RAM, Tela 6,7 especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/lb/smartphones/galaxy-a/galaxy-a05s-black-128gb-sm-a057fzkhmea/",
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a05s-black-128gb-sm-a057mzkhzto/?msockid=1bf5614971b068a0346677da705e699e",
+            "https://www.samsung.com/es/smartphones/galaxy-a/galaxy-a05s-black-128gb-sm-a057gzkveub/"
+          ],
+          "termos_encontrados": [
+            "A05s",
+            "128GB,"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 203,
+          "nome": "Motorola Edge 60 Fusion 5G 256GB Rosa, 8GB RAM, Tela pOLED 6,7 Polegadas, Câmera Sony 50MP",
+          "asinReferencia": "B0F1HP5JJM",
+          "consulta": "Motorola Edge 60 Fusion 5G 256GB Rosa, 8GB RAM, especificações",
+          "dominios": [
+            "motorola.com.br"
+          ],
+          "fontes": [
+            "https://www.motorola.com.br/smartphone-motorola-edge-60-fusion-5g/p?idsku=1653",
+            "https://www.motorola.com.br/smartphone-motorola-edge-60-fusion-5g/p",
+            "https://colaborador.motorola.com.br/smartphone-motorola-edge-60-fusion-5g/p?idsku=1654"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 202,
+          "nome": "Controle Remoto Roku Voice oficial com comandos de voz e controles de TV",
+          "asinReferencia": "B07WVFCKSS",
+          "consulta": "Controle Remoto Roku Voice oficial com comandos de voz especificações",
+          "dominios": [
+            "roku.com"
+          ],
+          "fontes": [
+            "https://support.roku.com/pt-br/article/roku-voice-requirements",
+            "https://support.roku.com/pt-br/article/identify-your-remote",
+            "https://support.roku.com/pt-br/article/voice-search-control-instructions-for-streaming-devices"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 201,
+          "nome": "Notebook Acer Aspire Go 15 AG15-42P-R917 Ryzen 7 7730U 16GB 512GB SSD 15,6\" Full HD Windows 11",
+          "asinReferencia": "B0GY58FGSS",
+          "consulta": "Notebook Acer Aspire Go 15 AG15-42P-R917 Ryzen 7 7730U especificações",
+          "dominios": [
+            "acer.com",
+            "acer.com.br"
+          ],
+          "fontes": [
+            "https://www.acer.com/pt-pt/laptops/aspire/aspire-go-amd/pdp/NX.J7WEB.05R",
+            "https://www.acer.com/us-en/laptops/aspire/aspire-go-amd/pdp/NX.JJHAA.003",
+            "https://www.acer.com/us-en/laptops/aspire/aspire-go-amd/pdp/NX.JQJAA.004"
+          ],
+          "termos_encontrados": [
+            "AG15-42P-R917",
+            "7730U"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 200,
+          "nome": "Amazfit Active 2 Premium Square AMOLED 1,75\" com GPS",
+          "asinReferencia": "B0FMF7LQG5",
+          "consulta": "Amazfit Active 2 Premium Square AMOLED 1,75 com GPS especificações",
+          "dominios": [
+            "amazfit.com"
+          ],
+          "fontes": [
+            "https://us.amazfit.com/products/active-2-square",
+            "https://us.amazfit.com/collections/active-smartwatches/products/active-2-square",
+            "https://us.amazfit.com/products/active-2-square?_pos=7&_sid=8a0c3bd43&_ss=r&variant=47249723261180"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 198,
+          "nome": "Notebook ASUS Vivobook 15 X1504VA-NJ1738W Intel Core i5-1334U 8GB 256GB SSD 15,6\" Full HD Windows 11",
+          "asinReferencia": "B0F4LWGJ6H",
+          "consulta": "Notebook ASUS Vivobook 15 X1504VA-NJ1738W Intel Core i5-1334U 8GB especificações",
+          "dominios": [
+            "asus.com"
+          ],
+          "fontes": [
+            "https://www.asus.com/br/laptops/for-home/vivobook/asus-vivobook-15-x1504/techspec/",
+            "https://br.store.asus.com/notebook-asus-vivobook-15-x1504va-nj1740w-cool-silver-fhd-vips.html",
+            "https://br.store.asus.com/notebook-asus-vivobook-15-x1504va-nj1743w-quiet-blue-nivel-ips-1.html"
+          ],
+          "termos_encontrados": [
+            "i5-1334U"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 196,
+          "nome": "Fone Bluetooth Xiaomi Redmi Buds 6 Lite Preto, Cancelamento Ativo de Ruído, Até 38 Horas com Estojo",
+          "asinReferencia": "B0DNKJKNMQ",
+          "consulta": "Fone Bluetooth Xiaomi Redmi Buds 6 Lite Preto, Cancelamento especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/br/product/redmi-buds-6-lite/specs/",
+            "https://www.mi.com/global/product/redmi-buds-6-lite/specs/",
+            "https://www.mi.com/latin-es/product/redmi-buds-6-lite/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 193,
+          "nome": "Monitor Samsung UJ59 32 Polegadas UHD 4K, Painel VA, 60Hz, FreeSync, HDMI e DisplayPort",
+          "asinReferencia": "B0BQ7KJ9NV",
+          "consulta": "Monitor Samsung UJ59 32 Polegadas UHD 4K, Painel VA, especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/business/monitors/high-resolution/uj59-32-inch-uhd-4k-lu32j590uqlmzd/",
+            "https://www.samsung.com/br/monitors/high-resolution/uj59-32-inch-uhd-4k-lu32j590uqlmzd/?msockid=1240c0e9e9cd6e380383d69be8db6ff3",
+            "https://shop.samsung.com/br/monitor-uhd-samsung--32--4k-hdmi-display-port-freesync-preto-serie-uj59-2320/p"
+          ],
+          "termos_encontrados": [
+            "UJ59",
+            "60Hz,"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 192,
+          "nome": "Motorola Moto G05 128GB Violeta, 4GB RAM + 8GB RAM Boost, Câmera 50MP, Tela 6,7 Polegadas",
+          "asinReferencia": "B0DQQYH1P5",
+          "consulta": "Motorola Moto G05 128GB Violeta, 4GB RAM + 8GB especificações",
+          "dominios": [
+            "motorola.com.br"
+          ],
+          "fontes": [
+            "https://www.motorola.com.br/smartphone-moto-g05/p?idsku=1631",
+            "https://empresas.motorola.com.br/smartphone-corporativo-moto-g05/p?workspace=master",
+            "https://www.motorola.com.br/smartphone-moto-g05/p"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 191,
+          "nome": "Apple MacBook Air M3 13,6 Polegadas, 16GB Memória Unificada, SSD 256GB, Meia-noite",
+          "asinReferencia": "B0DLHG8XR8",
+          "consulta": "Apple MacBook Air M3 13,6 Polegadas, 16GB Memória Unificada, especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://support.apple.com/pt-br/118551",
+            "https://support.apple.com/pt-pt/118551",
+            "https://support.apple.com/en-gb/118551"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        }
+      ]
+    },
+    {
+      "lote": "T14",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 190,
+          "nome": "Notebook VAIO FE15 B0611H Intel Core i5 11ª Geração, 16GB RAM, SSD 512GB, Linux, Cinza Grafite",
+          "asinReferencia": "B0BNPLMZJS",
+          "consulta": "Notebook VAIO FE15 B0611H Intel Core i5 11ª Geração, especificações",
+          "dominios": [
+            "br.vaio.com",
+            "vaio.com.br"
+          ],
+          "fontes": [
+            "https://www.br.vaio.com/notebook/vaio-fe/vaio-fe15",
+            "https://www.br.vaio.com/windows-update-list/",
+            "https://www.br.vaio.com/notebook/vaio-fe/vaio-fe15?map=c%2Cc%2Cc%2CspecificationFilter_30%2CspecificationFilter_28%2CspecificationFilter_31%2CspecificationFilter_22"
+          ],
+          "termos_encontrados": [
+            "FE15",
+            "B0611H"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 188,
+          "nome": "Amazon Echo Spot 2024 Preto, Despertador Inteligente com Alexa e Tela Colorida",
+          "asinReferencia": "B0C2RS4ZG6",
+          "consulta": "Amazon Echo Spot 2024 Preto, Despertador Inteligente com Alexa especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [
+            "https://sellercentral.amazon.com.br/help/hub/reference/external/GYYH9SLHSTHKT3CZ?mons_sel_locale=pt_BR",
+            "https://sellercentral.amazon.com.br/help/hub/reference/external/GBSC6MHT3WMNFK7U?mons_sel_locale=pt_BR"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 186,
+          "nome": "Roku Streaming Stick Plus 4K 2025, HDR, Wi-Fi e Controle Remoto por Voz",
+          "asinReferencia": "B0FH7CY2WK",
+          "consulta": "Roku Streaming Stick Plus 4K 2025, HDR, Wi-Fi e especificações",
+          "dominios": [
+            "roku.com"
+          ],
+          "fontes": [
+            "https://www.roku.com/products/players/roku-streaming-stick-plus",
+            "https://www.roku.com/pt-br/products/players/roku-streaming-stick-plus",
+            "https://www.roku.com/en-us/products/players/roku-streaming-stick-plus"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 184,
+          "nome": "Notebook ASUS Vivobook 15 X1504VA-NJ1740W Intel Core i5-1334U, 8GB RAM, SSD 512GB, Windows 11, 15,6 polegadas Full HD",
+          "asinReferencia": "B0F4ZTT2MM",
+          "consulta": "Notebook ASUS Vivobook 15 X1504VA-NJ1740W Intel Core i5-1334U, 8GB especificações",
+          "dominios": [
+            "asus.com"
+          ],
+          "fontes": [
+            "https://br.store.asus.com/notebook-asus-vivobook-15-x1504va-nj1740w-cool-silver-fhd-vips.html",
+            "https://www.asus.com/br/laptops/for-home/vivobook/asus-vivobook-15-x1504/techspec/",
+            "https://br.store.asus.com/notebook-asus-vivobook-15-x1504va-nj1743w-quiet-blue-nivel-ips-1.html"
+          ],
+          "termos_encontrados": [
+            "i5-1334U,"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 183,
+          "nome": "Pilhas Duracell Recarregáveis AA 2500mAh com 4 Unidades",
+          "asinReferencia": "B00007ISWA",
+          "consulta": "Pilhas Duracell Recarregáveis AA 2500mAh com 4 Unidades especificações",
+          "dominios": [
+            "duracell.com.br"
+          ],
+          "fontes": [
+            "https://www.duracell.com.br/product/duracell-recarregavel-aa/",
+            "https://www.duracell.com.br/products/pilhas-recarregaveis/",
+            "https://www.duracell.com.br/product/carregador-de-pilhas-recarregaveis-duracell/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 182,
+          "nome": "Carregador Duracell AA e AAA Bivolt com 4 Pilhas AA",
+          "asinReferencia": "B07X4JG2G4",
+          "consulta": "Carregador Duracell AA e AAA Bivolt com 4 Pilhas especificações",
+          "dominios": [
+            "duracell.com.br"
+          ],
+          "fontes": [
+            "https://www.duracell.com.br/product/carregador-de-pilhas-recarregaveis-duracell/",
+            "https://www.duracell.com.br/products/pilhas-recarregaveis/",
+            "https://www.duracell.com.br/product/duracell-recarregavel-aa/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 181,
+          "nome": "Console Sony PlayStation 5 Pro 2TB",
+          "asinReferencia": "B0DH8J5YGH",
+          "consulta": "Console Sony PlayStation 5 Pro 2TB especificações",
+          "dominios": [
+            "playstation.com"
+          ],
+          "fontes": [
+            "https://www.playstation.com/content/dam/global_pdc/pt-br/corporate/support/manuals/ps5-docs/7000/CFI-70XX_PS5_Safety_Guide_Web%24pt-br.pdf#page=16",
+            "https://www.playstation.com/content/dam/global_pdc/en-gb/corporate/support/manuals/ps5-docs/7000/CFI-7021_PS5_Safety_Guide_Web%24en-gb.pdf#page=15",
+            "https://www.playstation.com/content/dam/global_pdc/pt-br/corporate/support/manuals/ps5-docs/7100/CFI-71XX_PS5_Safety_Guide_Web%24pt-br.pdf#page=16"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 180,
+          "nome": "Base de Carregamento Sony DualSense para PS5",
+          "asinReferencia": "B09JH4PD8Q",
+          "consulta": "Base de Carregamento Sony DualSense para PS5 especificações",
+          "dominios": [
+            "playstation.com"
+          ],
+          "fontes": [
+            "https://www.playstation.com/pt-br/local/base-carregamento-dualsense/",
+            "https://blog.br.playstation.com/2021/10/22/base-de-carregamento-do-dualsense-hoje/",
+            "https://blog.br.playstation.com/?p=86797"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 179,
+          "nome": "Controle Sony DualSense Edge para PS5",
+          "asinReferencia": "B0BMB8R1K6",
+          "consulta": "Controle Sony DualSense Edge para PS5 especificações",
+          "dominios": [
+            "playstation.com"
+          ],
+          "fontes": [
+            "https://www.playstation.com/content/dam/global_pdc/pt-br/corporate/support/manuals/accessories/ps5-accessories/dualsense-wireless-controller-edge/CFI-ZCP1_PS5_Wireless_Controller_Instruction_Manual%24pt-br.pdf#page=42",
+            "https://www.playstation.com/pt-br/accessories/dualsense-edge-wireless-controller/?smcid=pdc%3Apt-br%3Aps-vr2-ps-vr2-tech-specs%3Aprimary+nav%3Amsg-accessories%3Acontrole-dualsense-edge",
+            "https://www.playstation.com/pt-br/accessories/dualsense-edge-wireless-controller/?smcid=pdc%3Apt-br%3Aeditorial-the-playstation-guide-to-esports%3Aprimary+nav%3Amsg-accessories%3Acontrole-dualsense-edge"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 177,
+          "nome": "Microfone HyperX SoloCast 2 USB Condensador 24 bits/96 kHz",
+          "asinReferencia": "B0FLKJ7FH7",
+          "consulta": "Microfone HyperX SoloCast 2 USB Condensador 24 bits/96 kHz especificações",
+          "dominios": [
+            "hyperx.com"
+          ],
+          "fontes": [
+            "https://hyperx.com/products/hyperx-solocast-2-gaming-usb-condenser-microphone",
+            "https://row.hyperx.com/pt/products/hyperx-solocast-2-gaming-usb-condenser-microphone",
+            "https://hyperx.com/products/hyperx-solocast-2-gaming-usb-condenser-microphone?_pos=1&_psq=solocast+2&_ss=e&_v=1.0&jumpid=em_gb_el_mk_ot_cm018146_aw_x"
+          ],
+          "termos_encontrados": [
+            "bits/96"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 176,
+          "nome": "Headphone Philips TAH2300BK/00 Bluetooth Over-Ear",
+          "asinReferencia": "B0FJMHMCBZ",
+          "consulta": "Headphone Philips TAH2300BK/00 Bluetooth Over-Ear especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://www.philips.com.br/c-p/TAH2300BK_00/2000-series-fone-de-ouvido-sem-fio-over-ear",
+            "https://www.philips.com.br/c-p/TAH2300BK_00/2000-series-fones-de-ouvido-over-ear-wireless",
+            "https://www.philips.com.br/c-m-so/fones-de-ouvido/alca/all"
+          ],
+          "termos_encontrados": [
+            "TAH2300BK/00"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 175,
+          "nome": "Mouse Logitech M330 Silent Sem Fio com Receptor USB",
+          "asinReferencia": "B01JPOLKDW",
+          "consulta": "Mouse Logitech M330 Silent Sem Fio com Receptor USB especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/assets/64693/2/kaluga-b330-m280m330m320m331.pdf?srsltid=AfmBOooEoSTf8pGOo2lwp5bTYNnXTg9H37WL-HhD9zyfhSyJOT0w_oJ4#page=12",
+            "https://www.logitech.com/pt-br/shop/p/m330-silent-plus-mouse.910-004905",
+            "https://www.logitech.com/assets/64693/2/kaluga-b330-m280m330m320m331.pdf?srsltid=AfmBOooEoSTf8pGOo2lwp5bTYNnXTg9H37WL-HhD9zyfhSyJOT0w_oJ4#page=6"
+          ],
+          "termos_encontrados": [
+            "M330"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 174,
+          "nome": "Combo Teclado e Mouse Logitech MK235 Sem Fio ABNT2",
+          "asinReferencia": "B07643MPGS",
+          "consulta": "Combo Teclado e Mouse Logitech MK235 Sem Fio ABNT2 especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/mk235-durable-keyboard-mouse.920-007903",
+            "https://www.logitech.com/en-us/shop/p/mk235-durable-keyboard-mouse",
+            "https://www.logitech.com/en-gb/shop/p/mk235-durable-keyboard-mouse.920-007933"
+          ],
+          "termos_encontrados": [
+            "MK235",
+            "ABNT2"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 173,
+          "nome": "Webcam Logitech C920s Full HD 1080p com Tampa de Privacidade",
+          "asinReferencia": "B07K986YLL",
+          "consulta": "Webcam Logitech C920s Full HD 1080p com Tampa de especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/en-us/shop/p/c920s-pro-hd-webcam.960-001258",
+            "https://www.logitech.com/pt-br/shop/p/c920s-pro-hd-webcam.960-001257",
+            "https://www.logitech.com/en-us/shop/p/c920s-pro-hd-webcam.960-001252"
+          ],
+          "termos_encontrados": [
+            "C920s",
+            "1080p"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 172,
+          "nome": "Controle GameSir G7 Pro Tri-Mode para Xbox, PC e Android",
+          "asinReferencia": "B0FHHFBDNQ",
+          "consulta": "Controle GameSir G7 Pro Tri-Mode para Xbox, PC e especificações",
+          "dominios": [
+            "gamesir.com"
+          ],
+          "fontes": [
+            "https://gamesir.com/pt-BR/products/gamesir-g7-pro/buy?variant=45081456836842",
+            "https://gamesir.com/pt-BR/products/gamesir-g7-pro/buy?variant=46079349850346",
+            "https://gamesir.com/pt-BR/products/gamesir-g7-pro/buy?variant=46079352766698"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 171,
+          "nome": "Controle GameSir G7 SE com fio para Xbox e PC",
+          "asinReferencia": "B0C7GW9F88",
+          "consulta": "Controle GameSir G7 SE com fio para Xbox e especificações",
+          "dominios": [
+            "gamesir.com"
+          ],
+          "fontes": [
+            "https://gamesir.com/pt-BR/support/manuals/gamesir-g7-se",
+            "https://gamesir.com/pt-BR/products/gamesir-g7-se/buy?_pos=7&_sid=2a44e971a&_ss=r&variant=46167773872362",
+            "https://gamesir.com/products/gamesir-g7-se/buy?_pos=12&_sid=ad1983a8c&_ss=r&variant=46167773905130"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 170,
+          "nome": "Headset Razer BlackShark V2 X para Xbox e PC 3,5 mm",
+          "asinReferencia": "B0CXGTGPZQ",
+          "consulta": "Headset Razer BlackShark V2 X para Xbox e PC especificações",
+          "dominios": [
+            "xbox.com",
+            "microsoft.com"
+          ],
+          "fontes": [
+            "https://www.xbox.com/pt-br/accessories/headsets/xbox-wireless-headset",
+            "https://www.xbox.com/en-US/accessories?msockid=1131862e1d4a6423308f90591c47657c",
+            "https://www.xbox.com/en-US/accessories?msockid=24ec0cb25e7467372ae31acc5faa66f8"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 169,
+          "nome": "Multiplicador ELG PowerCube Switch PWC-R4SW 4 Tomadas 10A",
+          "asinReferencia": "B095Z3Z173",
+          "consulta": "Multiplicador ELG PowerCube Switch PWC-R4SW 4 Tomadas 10A especificações",
+          "dominios": [
+            "elg.com.br"
+          ],
+          "fontes": [
+            "https://elg.com.br/produto/powercube-switch-pwc-r4sw/",
+            "https://elg.com.br/en/produto/powercube-switch/",
+            "https://elg.com.br/cores/branco-cinza-e-verde/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 168,
+          "nome": "Controle GameSir G7 HE com fio para Xbox e PC",
+          "asinReferencia": "B0D8KQZPZ2",
+          "consulta": "Controle GameSir G7 HE com fio para Xbox e especificações",
+          "dominios": [
+            "gamesir.com"
+          ],
+          "fontes": [
+            "https://gamesir.com/support/manuals/gamesir-g7-he-xbox-controller",
+            "https://gamesir.com/pt-BR/support/manuals/gamesir-g7-he-xbox-controller",
+            "https://gamesir.com/pt-BR/products/gamesir-g7-he-xbox-controller/buy?variant=44704071221482"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 167,
+          "nome": "Mouse Sem Fio Logitech Pebble Mouse 2 M350s Bluetooth Silencioso Grafite",
+          "asinReferencia": "B0CJ3BDN7T",
+          "consulta": "Mouse Sem Fio Logitech Pebble Mouse 2 M350s Bluetooth especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitech.com/pt-br/shop/p/pebble-2-m350s-wireless-mouse",
+            "https://www.logitech.com/pt-br/shop/p/pebble-2-m350s-wireless-mouse.910-007047",
+            "https://www.logitech.com/en-us/shop/p/pebble-2-m350s-wireless-mouse.910-007014"
+          ],
+          "termos_encontrados": [
+            "M350s"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    },
+    {
+      "lote": "T15",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 164,
+          "nome": "Amazon Echo Dot Max (2025) com Alexa",
+          "asinReferencia": "B0DKLQT9XR",
+          "consulta": "Amazon Echo Dot Max (2025) com Alexa especificações",
+          "dominios": [
+            "amazon.com.br"
+          ],
+          "fontes": [
+            "https://music.amazon.com.br/podcasts/62fabf8f-f824-407f-9dc6-5c15a554e6ba/episodes/89be2a51-8aec-43c5-8525-481350c82de5/access-tech-live-amazon%E2%80%99s-fall-lineup-for-accessible-homes-and-aptn-on-truth-language-and-storytelling",
+            "https://music.amazon.com.br/podcasts/77118e1d-e0be-4a1b-a418-810e71bf8c03/episodes/88e2169a-6605-4a79-a6ef-026efb6a3ae3/double-tap-uber%E2%80%99s-ada-lawsuit-amazon%E2%80%99s-new-smart-home-tech"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 161,
+          "nome": "Notebook Gamer Acer Nitro V 15 ANV15-52-51E4 Core i5 16GB 512GB RTX 4050 Windows 11",
+          "asinReferencia": "B083LJQ37W",
+          "consulta": "Notebook Gamer Acer Nitro V 15 ANV15-52-51E4 Core i5 especificações",
+          "dominios": [
+            "acer.com",
+            "acer.com.br"
+          ],
+          "fontes": [
+            "https://community.acer.com/pt-br/discussion/736376/nitro-v15-anv15-52-51e4-rtx4050-32gb-i5-13420h-165hz-travando-em-jogos",
+            "https://www.acer.com/mediacenter/20250106/2025-CES-H2H-Digital.pdf#page=20",
+            "https://community.acer.com/pt-br/discussion/735158/peso-do-notebook-anv15-52"
+          ],
+          "termos_encontrados": [
+            "ANV15-52-51E4"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 162,
+          "nome": "Amazfit Bip 5 46mm GPS Tela 1,91 polegadas Chamadas Bluetooth Preto",
+          "asinReferencia": "B0DHTWWHKP",
+          "consulta": "Amazfit Bip 5 46mm GPS Tela 1,91 polegadas Chamadas especificações",
+          "dominios": [
+            "amazfit.com"
+          ],
+          "fontes": [
+            "https://us.amazfit.com/blogs/news/new-amazfit-bip-5-goes-bigger-and-smarter-with-an-extra-large-screen-70-downloadable-apps-and-games-and-more?_pos=10&_sid=a88391509&_ss=r",
+            "https://in.amazfit.com/collections/smart-watches-for-men/products/amazfit-bip-5",
+            "https://in.amazfit.com/collections/basic/products/amazfit-bip-5"
+          ],
+          "termos_encontrados": [
+            "46mm"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 160,
+          "nome": "Xiaomi Redmi Note 14 4G 256GB 8GB RAM Preto",
+          "asinReferencia": "B0DT5LHPMX",
+          "consulta": "Xiaomi Redmi Note 14 4G 256GB 8GB RAM Preto especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/br/product/redmi-note-14/specs/",
+            "https://www.mi.com/uk/product/redmi-note-14/specs/",
+            "https://www.mi.com/ph/product/redmi-note-14/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 159,
+          "nome": "Meta Quest 3S 128GB Óculos de Realidade Mista",
+          "asinReferencia": "B0F2GYMC8H",
+          "consulta": "Meta Quest 3S 128GB Óculos de Realidade Mista especificações",
+          "dominios": [
+            "meta.com"
+          ],
+          "fontes": [
+            "https://www.meta.com/br/quest/quest-3s/buy-128gb/",
+            "https://www.meta.com/quest/quest-3s/",
+            "https://developers.meta.com/vr/essentials/compare-devices/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 158,
+          "nome": "Volante Logitech G923 TRUEFORCE com Pedais para PS5, PS4 e PC",
+          "asinReferencia": "B08F7DBTRX",
+          "consulta": "Volante Logitech G923 TRUEFORCE com Pedais para PS5, PS4 especificações",
+          "dominios": [
+            "logitech.com",
+            "logitechg.com"
+          ],
+          "fontes": [
+            "https://www.logitechg.com/pt-br/shop/p/g923-trueforce-sim-racing-wheel",
+            "https://www-gaming.logitech.com/pt-br/shop/p/g923-trueforce-sim-racing-wheel",
+            "https://www.logitech.com/assets/66156/g923-trueforce-racing-wheel-ps5-qsg.pdf#page=40"
+          ],
+          "termos_encontrados": [
+            "G923",
+            "PS5,"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 157,
+          "nome": "Controle sem fio Xbox Astral Purple",
+          "asinReferencia": "B0CCSTWB9R",
+          "consulta": "Controle sem fio Xbox Astral Purple especificações",
+          "dominios": [
+            "xbox.com",
+            "microsoft.com"
+          ],
+          "fontes": [
+            "https://news.xbox.com/pt-br/2023/09/12/mostre-seu-prestigio-com-o-novo-controle-sem-fio-xbox-astral-purple/",
+            "https://www.microsoft.com/en-us/d/Xbox-Wireless-Controller-Astral-Purple/8xh29kv7c235/NZT2",
+            "https://www.microsoft.com/en-us/d/Xbox-Wireless-Controller-Astral-Purple/8xh29kv7c235/5F0D"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 156,
+          "nome": "Notebook Gamer Lenovo LOQ 15IRX9 i5-13450HX 8GB 512GB RTX 3050 6GB Linux 15,6\" 144Hz",
+          "asinReferencia": "B0GQJM9NJK",
+          "consulta": "Notebook Gamer Lenovo LOQ 15IRX9 i5-13450HX 8GB 512GB RTX especificações",
+          "dominios": [
+            "lenovo.com"
+          ],
+          "fontes": [
+            "https://psref.lenovo.com/Detail/LOQ_15IRX9?M=83KH001HBR",
+            "https://psref.lenovo.com/Detail/LOQ/LOQ_15IRX9?M=83DV002FTA",
+            "https://psref.lenovo.com/Detail/LOQ_15IRX9?M=83DV014GMX"
+          ],
+          "termos_encontrados": [
+            "15IRX9",
+            "i5-13450HX"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 155,
+          "nome": "Motorola Edge 70 Fusion 5G 256GB 8GB RAM + RAM Boost",
+          "asinReferencia": "B0GLSPQQPF",
+          "consulta": "Motorola Edge 70 Fusion 5G 256GB 8GB RAM + especificações",
+          "dominios": [
+            "motorola.com.br"
+          ],
+          "fontes": [
+            "https://www.motorola.com.br/smartphone-motorola-edge-70-fusion-256gb/p",
+            "https://www.motorola.com.br/smartphone-motorola-edge-70-fusion-256gb/p?idsku=1803",
+            "https://www.motorola.com.br/smartphone-motorola-edge-70-fusion-256gb/p?idsku=1806"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 154,
+          "nome": "PlayStation Portal Remote Player para PS5",
+          "asinReferencia": "B0D2DPR628",
+          "consulta": "PlayStation Portal Remote Player para PS5 especificações",
+          "dominios": [
+            "playstation.com"
+          ],
+          "fontes": [
+            "https://www.playstation.com/pt-br/accessories/playstation-portal-remote-player/?smcid=pdc%3Apt-br%3Agames-elden-ring-elden-ring-shadow-of-the-erdtree%3Aprimary+nav%3Amsg-accessories%3Areprodutor-remoto-playstation-portal",
+            "https://www.playstation.com/pt-br/accessories/playstation-portal-remote-player/?smcid=pdc%3Apt-br%3Asupport-error-codes-ps4-su-30696-4%3Aprimary+nav%3Amsg-accessories%3Areprodutor-remoto-playstation-portal",
+            "https://www.playstation.com/content/dam/global_pdc/cs/corporate/support/manuals/accessories/ps5-accessories/playstation-portal-remote-player/CFI-Y10XX_PS_Portal_Remote_Player_Instruction_Manual_Web%24cs.pdf#page=9"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 153,
+          "nome": "Microsoft Xbox Series S 512GB All-Digital Robot White",
+          "asinReferencia": "B0FGV4DPDD",
+          "consulta": "Microsoft Xbox Series S 512GB All-Digital Robot White especificações",
+          "dominios": [
+            "xbox.com",
+            "microsoft.com"
+          ],
+          "fontes": [
+            "https://www.xbox.com/pt-BR/consoles/xbox-series-s",
+            "https://www.microsoft.com/en-us/d/xbox-series-s/942j774tp9jn?msockid=1b42c919d77f6b401bffdfe1d6c66a86",
+            "https://www.microsoft.com/en-us/d/xbox-series-s/942j774tp9jn?msockid=18e10fc0c8526a373958198cc92c6b08"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 152,
+          "nome": "Console PlayStation 5 Slim Edição Digital 1TB",
+          "asinReferencia": "B0CQKJN2C6",
+          "consulta": "Console PlayStation 5 Slim Edição Digital 1TB especificações",
+          "dominios": [
+            "playstation.com"
+          ],
+          "fontes": [
+            "https://blog.br.playstation.com/2023/10/10/o-novo-visual-do-console-ps5-que-chega-em-breve/",
+            "https://www.playstation.com/content/dam/global_pdc/pt-br/corporate/support/manuals/ps5-docs/2100ab/CFI-21XX_PS5_Instruction_Manual_Web%24pt-br.pdf#page=14",
+            "https://store.playstation.com/pt-pt/product/PSD001-PSDE01834_87-PS5DIGITAL3PVB7E"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 151,
+          "nome": "Nintendo Switch 2 256GB com Joy-Con 2",
+          "asinReferencia": "B0F6D7MQQB",
+          "consulta": "Nintendo Switch 2 256GB com Joy-Con 2 especificações",
+          "dominios": [
+            "nintendo.com"
+          ],
+          "fontes": [
+            "https://www.nintendo.com/pt-pt/Consolas-e-acessorios/Nintendo-Switch-2/Nintendo-Switch-2-Especificacoes-2785627.html",
+            "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/",
+            "https://www.nintendo.com/pt-br/gaming-systems/switch-2/features/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 150,
+          "nome": "Aquário Smart TV Box STV-3000Plus 4K 2GB RAM 16GB Android",
+          "asinReferencia": "B0D2J2VVPT",
+          "consulta": "Aquário Smart TV Box STV-3000Plus 4K 2GB RAM 16GB especificações",
+          "dominios": [
+            "aquario.com.br"
+          ],
+          "fontes": [
+            "https://www.aquario.com.br/smart-tv-box-stv-3000plus-4k-16gb-android-11/p",
+            "https://institucional.aquario.com.br/blog/o-que-e-conversor-smart-tv/",
+            "https://www.aquario.com.br/audio-video/smart-tv-box"
+          ],
+          "termos_encontrados": [
+            "STV-3000Plus"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 149,
+          "nome": "Nintendo Switch OLED com Super Mario Bros. Wonder e 3 meses de Nintendo Switch Online",
+          "asinReferencia": "B0FR6PC1FB",
+          "consulta": "Nintendo Switch OLED com Super Mario Bros. Wonder e especificações",
+          "dominios": [
+            "nintendo.com"
+          ],
+          "fontes": [
+            "https://www.nintendo.com/pt-br/gaming-systems/switch/tech-specs/%3Fsrsltid%3DAfmBOoo85jDq6OerOMsOCdSfDbNKFFqADFsznstBhIgwytK9yiVNc0Ly",
+            "https://www.nintendo.com/pt-br/store/products/super-mario-bros-wonder-switch/",
+            "https://www.nintendo.com/pt-pt/Consolas-e-acessorios/Familia-Nintendo-Switch/Nintendo-Switch-Modelo-OLED/Nintendo-Switch-Modelo-OLED-2000984.html"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 148,
+          "nome": "Controle sem fio PlayStation DualSense para PS5 CFI-ZCT2W",
+          "asinReferencia": "B0FY6X2XXY",
+          "consulta": "Controle sem fio PlayStation DualSense para PS5 CFI-ZCT2W especificações",
+          "dominios": [
+            "playstation.com"
+          ],
+          "fontes": [
+            "https://www.playstation.com/pt-br/legal/compliance/",
+            "https://www.playstation.com/content/dam/global_pdc/sv/corporate/support/manuals/accessories/ps5-accessories/dualsense-wireless-controller-cfi-zct1w/bond-6a/CFI-ZCT2_PS5_Wireless%20Controller_Instruction_Manual%24sv.pdf#page=81",
+            "https://store.playstation.com/pt-pt/product/PSD001-PSDE02019_19-PS5DSBASEVKJF24E"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 147,
+          "nome": "Garmin Forerunner 165 43mm AMOLED com GPS",
+          "asinReferencia": "B0CT3SGHXL",
+          "consulta": "Garmin Forerunner 165 43mm AMOLED com GPS especificações",
+          "dominios": [
+            "garmin.com"
+          ],
+          "fontes": [
+            "https://www.garmin.com/pt-BR/compare/?compareProduct=1055469",
+            "https://www.garmin.com/en-CA/compare/?compareProduct=1055469&compareProduct=780165",
+            "https://www.garmin.com/en-US/compare/?compareProduct=1055469&compareProduct=775421"
+          ],
+          "termos_encontrados": [
+            "43mm"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 146,
+          "nome": "Samsung Galaxy Watch8 40mm Bluetooth Galaxy AI",
+          "asinReferencia": "B0FDX5NC1G",
+          "consulta": "Samsung Galaxy Watch8 40mm Bluetooth Galaxy AI especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/watches/galaxy-watch/galaxy-watch8-40mm-graphite-bluetooth-sm-l320ndapzto/",
+            "https://www.samsung.com/pt/watches/galaxy-watch/galaxy-watch8-40mm-graphite-bluetooth-sm-l320ndaaeub/",
+            "https://www.samsung.com/br/watches/galaxy-watch/galaxy-watch8-40mm-silver-bluetooth-sm-l320nzspzto/?cid=br_pd_search_goads-9gos_watch7_on_mx-9lo-9ac-9stads-9ssclick-9inst-9aon_text_w-9con-9cpa-9cple-9na-9na-9na-9na-9na-9gc-9e-9relogio+inteligente-9180747131728_na-9na-9001-9na-9na-9wat8&keeplink=true"
+          ],
+          "termos_encontrados": [
+            "Watch8",
+            "40mm"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 145,
+          "nome": "Apple TV 4K Wi-Fi + Ethernet 128GB 3ª geração",
+          "asinReferencia": "B0BJMTSCD3",
+          "consulta": "Apple TV 4K Wi-Fi + Ethernet 128GB 3ª geração especificações",
+          "dominios": [
+            "apple.com"
+          ],
+          "fontes": [
+            "https://support.apple.com/pt-br/111839",
+            "https://support.apple.com/pt-br/101605",
+            "https://www.apple.com/shop/product/fn893ll/a/refurbished-apple-tv-4k-128gb-3rd-generation-wi-fi-ethernet"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 144,
+          "nome": "Smart TV TCL 32\" QLED Full HD S5K Google TV 32S5K",
+          "asinReferencia": "B0FTGL2XBC",
+          "consulta": "Smart TV TCL 32 QLED Full HD S5K Google especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/br/pt/tvs/s5k",
+            "https://aws-obg-image-lb-4.tcl.com/content/dam/brandsite/region/australia/AU_Mediacenter/download/32S5K_Specs.pdf#page=2",
+            "https://www.tcl.com/eu/en/tvs/s5k"
+          ],
+          "termos_encontrados": [
+            "32S5K"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    },
+    {
+      "lote": "T16",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 143,
+          "nome": "Smart TV LG 32\" HD LB650 AI 2026 webOS 26",
+          "asinReferencia": "B0H5F85BZC",
+          "consulta": "Smart TV LG 32 HD LB650 AI 2026 webOS especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/br/tvs-e-soundbars/hd-tv/32lb650bpsa/?trk=article-ssr-frontend-pulse_little-text-block",
+            "https://www.lg.com/us/tvs/lg-32lb650bpua-hd-tv",
+            "https://www.lg.com/in/tv-soundbars/smart-tvs/32lb650bpla/"
+          ],
+          "termos_encontrados": [
+            "LB650"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 142,
+          "nome": "Smart TV LG OLED evo AI 4K C6 55\" 2026 webOS 26",
+          "asinReferencia": "B0H4HKXMFH",
+          "consulta": "Smart TV LG OLED evo AI 4K C6 55 especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/pt/tv-soundbars/oled-evo/oled55c6elb/",
+            "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c6psa/?aw_affid=691153&awc=33061_1792451326_d308672285f9e3f86b5738d1878fa049&sv1=affiliate&sv_campaign_id=691153",
+            "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c6psa/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 141,
+          "nome": "Smart TV TCL 65\" QLED 4K T6C Google TV HVA HDR10+ 65T6C",
+          "asinReferencia": "B0H3Q1RHD7",
+          "consulta": "Smart TV TCL 65 QLED 4K T6C Google TV especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/br/pt/tvs/t6c",
+            "https://www.tcl.com/br/pt/support-tv/model-tv/65t6c",
+            "https://www.tcl.com/br/pt//tvs/65-inch-tv"
+          ],
+          "termos_encontrados": [
+            "65T6C"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 140,
+          "nome": "Smart TV TCL 65\" SQD-Mini LED 4K Q7D Pro 144Hz Google TV 65Q7DPRO",
+          "asinReferencia": "B0H5N4THTB",
+          "consulta": "Smart TV TCL 65 SQD-Mini LED 4K Q7D Pro especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/pt/pt/tvs/65q7d-pro",
+            "https://www.tcl.com/br/pt/imprensa/tv-q7d-pro-tcl",
+            "https://www.tcl.com/eu/en/tvs/65q7d-pro?customerModel=65+Q7D+Pro"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 139,
+          "nome": "Notebook Lenovo IdeaPad Slim 3 15IRU10 Core 3 100U 8GB 256GB SSD 15,3\" IPS Windows 11",
+          "asinReferencia": "B0G3CY35DN",
+          "consulta": "Notebook Lenovo IdeaPad Slim 3 15IRU10 Core 3 100U especificações",
+          "dominios": [
+            "lenovo.com"
+          ],
+          "fontes": [
+            "https://psref.lenovo.com/syspool/Sys/PDF/IdeaPad/IdeaPad_Slim_3_15IRU10/IdeaPad_Slim_3_15IRU10_Spec.html",
+            "https://psref.lenovo.com/syspool/Sys/PDF/IdeaPad/IdeaPad_Slim_3_15IRU10/IdeaPad_Slim_3_15IRU10_Spec.PDF?v=35e66d24-1095-4a50-8c50-88434b5ff525#page=2",
+            "https://psref.lenovo.com/Product/IdeaPad/IdeaPad_Slim_3_15IRU10?MT=83NU"
+          ],
+          "termos_encontrados": [
+            "15IRU10",
+            "100U"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 138,
+          "nome": "Notebook Gamer Dell Alienware 15 DA15-C5210H-A10 Core 5 210H 8GB 512GB RTX 3050 6GB 165Hz",
+          "asinReferencia": "B0HF9VH4GV",
+          "consulta": "Notebook Gamer Dell Alienware 15 DA15-C5210H-A10 Core 5 210H especificações",
+          "dominios": [
+            "dell.com"
+          ],
+          "fontes": [
+            "https://www.dell.com/pt-br/shop/laptop-computers/spd/alienware15da15260?gclsrc=aw.ds",
+            "https://www.dell.com/pt-br/shop/cty/spd/alienware15da15260/da15260_reg_01",
+            "https://www.dell.com/pt-br/shop/dell-laptops/spd/alienware15da15260/da15260_ltd_04"
+          ],
+          "termos_encontrados": [
+            "DA15-C5210H-A10",
+            "210H"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 137,
+          "nome": "Notebook ASUS Vivobook 15 X1504VA-NJ1745W Core i5 16GB 512GB SSD 15,6\" Full HD Windows 11",
+          "asinReferencia": "B0F4M66XWL",
+          "consulta": "Notebook ASUS Vivobook 15 X1504VA-NJ1745W Core i5 16GB 512GB especificações",
+          "dominios": [
+            "asus.com"
+          ],
+          "fontes": [
+            "https://br.store.asus.com/notebook-asus-vivobook-15-x1504va-nj1746-quiet-blue-fhd-vips.html",
+            "https://br.store.asus.com/notebook-asus-vivobook-15-x1504va-nj1740w-cool-silver-fhd-vips.html",
+            "https://www.asus.com/bt/laptops/for-home/vivobook/asus-vivobook-15-x1504/techspec/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 136,
+          "nome": "Smart TV Philips 50\" 4K 50PUG7300/78 Titan OS HDR10+",
+          "asinReferencia": "B0FPBPX7WF",
+          "consulta": "Smart TV Philips 50 4K 50PUG7300/78 Titan OS HDR10+ especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://acc.philips.com.br/c-p/50PUG7300_78/tv-smart-led-4k-serie-7300",
+            "https://www.philips.com.br/c-p/50PUG7300_78",
+            "https://stg.philips.com.br/c-p/50PUG7300_78/tv-smart-led-4k-serie-7300"
+          ],
+          "termos_encontrados": [
+            "50PUG7300/78",
+            "HDR10+"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 135,
+          "nome": "Smart TV LG 43\" Full HD 43LR6700PSA webOS 23",
+          "asinReferencia": "B0D3J6CQNB",
+          "consulta": "Smart TV LG 43 Full HD 43LR6700PSA webOS 23 especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/43lr6700psa/",
+            "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/43lr6700psa/?aw_affid=689417&awc=33061_1754072360_e7f65cc9a2a5346b72af0691330c4b9d&bvstate=pg%3A2%2Fct%3Ar",
+            "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/43lr6700psa/?aw_affid=689417&awc=33061_1755426945_8e43b716cde4b1529b832c4225c69de0&bvstate=pg%3A2%2Fct%3Ar"
+          ],
+          "termos_encontrados": [
+            "43LR6700PSA"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 134,
+          "nome": "Smart TV Philco 32\" HD P32CRB Roku TV HDR10",
+          "asinReferencia": "B0GH34KFLR",
+          "consulta": "Smart TV Philco 32 HD P32CRB Roku TV HDR10 especificações",
+          "dominios": [
+            "roku.com"
+          ],
+          "fontes": [
+            "https://support.roku.com/en-gb/article/improve-image-quality-with-picture-modes",
+            "https://support.roku.com/pt-br/article/adjustments-for-4k-hdr-at-60fps",
+            "https://www.roku.com/products/roku-tv/picture-quality"
+          ],
+          "termos_encontrados": [
+            "P32CRB",
+            "HDR10"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 133,
+          "nome": "Smart TV Philco 43\" Full HD P43CRA Roku TV HDR10",
+          "asinReferencia": "B0G71HDJSM",
+          "consulta": "Smart TV Philco 43 Full HD P43CRA Roku TV especificações",
+          "dominios": [
+            "roku.com"
+          ],
+          "fontes": [
+            "https://newsroom.roku.com/news/2023/11/roku-apresenta-nova-linha-de-roku-tvs-em-modelos-da/6cxraupd-1700093445",
+            "https://www.roku.com/pt-br/products/finder/roku-tv",
+            "https://www.roku.com/pt-br/products/roku-tv"
+          ],
+          "termos_encontrados": [
+            "P43CRA"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 132,
+          "nome": "Proeletronic SmartPro 4K PROSB-3000/16GB Android 10",
+          "asinReferencia": "B0BKR1J4GQ",
+          "consulta": "Proeletronic SmartPro 4K PROSB-3000/16GB Android 10 especificações",
+          "dominios": [
+            "proeletronic.com.br"
+          ],
+          "fontes": [
+            "https://loja.proeletronic.com.br/produtos/prosb-3000-16gb/?entry_category_id=37527955&entry_path=category",
+            "https://proeletronic.com.br/wp-content/uploads/2023/02/Especificacoes-PROSB-3000_16GB-_SMARTPRO-4K_REV00.pdf#page=1",
+            "https://proeletronic.com.br/wp-content/uploads/2023/07/Especificacoes-PROSB-3000_16GB-_SMARTPRO-4K_REV00.pdf#page=1"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 131,
+          "nome": "Amazfit Active 2 Premium Round 44mm AMOLED 1,32\" com GPS",
+          "asinReferencia": "B0F9YN9GB2",
+          "consulta": "Amazfit Active 2 Premium Round 44mm AMOLED 1,32 com especificações",
+          "dominios": [
+            "amazfit.com"
+          ],
+          "fontes": [
+            "https://br.amazfit.com/products/amazfit-active-2",
+            "https://us.amazfit.com/products/active-2-round?variant=451588",
+            "https://us.amazfit.com/products/active-2-round?_pos=5&_sid=c4c608221&_ss=r&variant=46799536488700"
+          ],
+          "termos_encontrados": [
+            "44mm"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 130,
+          "nome": "Notebook Acer Aspire Go 15 AG15-71P-53R6 Core i5-13420H 16GB 512GB SSD 15,6\" Full HD Windows 11",
+          "asinReferencia": "B0FY3TV864",
+          "consulta": "Notebook Acer Aspire Go 15 AG15-71P-53R6 Core i5-13420H 16GB especificações",
+          "dominios": [
+            "acer.com",
+            "acer.com.br"
+          ],
+          "fontes": [
+            "https://br-store.acer.com/notebook-acer-aspire-go-15-ag15-71p-5405-intel-core-i5-13420h-16gb-ram-512gb-ssd-linux-15-6-fhd/p",
+            "https://br-store.acer.com/notebook-acer-ag15-71p-59fh-ci513420h-16gb-512gb-ssd-wnhpsl64bvca-gray-fhd-15-6-nx-jf6al-00c/p?skuId=1538",
+            "https://br-store.acer.com/notebook-acer-aspire-go-15-ag15-71p-5405-intel-core-i5-13420h-16gb-ram-512gb-ssd-linux-15-6-fhd/p?skuId=1584"
+          ],
+          "termos_encontrados": [
+            "AG15-71P-53R6",
+            "i5-13420H"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 129,
+          "nome": "Samsung Smart TV 55\" QLED 4K Q7F 2025 Vision AI",
+          "asinReferencia": "B0F5X5PSNT",
+          "consulta": "Samsung Smart TV 55 QLED 4K Q7F 2025 Vision especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/pt/tvs/qled-tv/q7f-55-inch-qled-4k-smart-tv-tq55q7f5auxxc/",
+            "https://www.samsung.com/us/business/tvs/qled-tv/55-class-qled-tv-q7f-sku-qn55q7faafxza/",
+            "https://www.samsung.com/uk/business/tvs/qled-tv/q7f-55-inch-qled-4k-smart-tv-qe55q7faauxxu/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 127,
+          "nome": "Intelbras Izy Play Stick Full HD Android TV 11",
+          "asinReferencia": "B0CH3QJBSB",
+          "consulta": "Intelbras Izy Play Stick Full HD Android TV 11 especificações",
+          "dominios": [
+            "intelbras.com",
+            "intelbras.com.br"
+          ],
+          "fontes": [
+            "https://manuais.intelbras.com.br/manual-izy-play-smart-tv/pt-BR/manualStick.html",
+            "https://backend.intelbras.com/sites/default/files/2025-04/Manual_Izy_Play_Stick_02-24_site_0.pdf#page=6",
+            "https://apploja.intelbras.com.br/smartbox-android-izy-play-stick/p"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 126,
+          "nome": "Xiaomi Smart Band 10 AMOLED 1,72 polegadas",
+          "asinReferencia": "B0FCSGCL62",
+          "consulta": "Xiaomi Smart Band 10 AMOLED 1,72 polegadas especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/br/product/xiaomi-smart-band-10/specs/",
+            "https://www.mi.com/global/product/xiaomi-smart-band-10/specs/",
+            "https://www.mi.com/br/product/xiaomi-smart-band-10/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 125,
+          "nome": "Samsung Galaxy A36 5G 128GB 6GB RAM",
+          "asinReferencia": "B0DYVQTG2F",
+          "consulta": "Samsung Galaxy A36 5G 128GB 6GB RAM especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a36-5g-awesome-white-128gb-sm-a366ezabzto/",
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a36-5g-awesome-lavender-128gb-sm-a366elvbzto/",
+            "https://www.samsung.com/pt/business/smartphones/galaxy-a/a36-sm-a366blgbeub/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 124,
+          "nome": "Cabo USB-C para Lightning 1m Trançado de Nylon Branco para iPhone",
+          "asinReferencia": "B0GMXN4H9M",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 123,
+          "nome": "HUAWEI Watch Fit 4 Smartwatch AMOLED 1,82\" com GPS e Até 10 Dias de Bateria",
+          "asinReferencia": "B0F32PTQD3",
+          "consulta": "HUAWEI Watch Fit 4 Smartwatch AMOLED 1,82 com GPS especificações",
+          "dominios": [
+            "huawei.com"
+          ],
+          "fontes": [
+            "https://consumer.huawei.com/br/wearables/watch-fit4/specs/",
+            "https://consumer.huawei.com/uk/wearables/watch-fit4/specs/",
+            "https://consumer.huawei.com/en/wearables/watch-fit4/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        }
+      ]
+    },
+    {
+      "lote": "T17",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 122,
+          "nome": "Samsung Galaxy A17 5G 256GB 8GB RAM",
+          "asinReferencia": "B0FPQ1C614",
+          "consulta": "Samsung Galaxy A17 5G 256GB 8GB RAM especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/latin/smartphones/galaxy-a/galaxy-a17-5g-black-256gb-sm-a176bzkqgto/",
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a17-5g-blue-256gb-sm-a176bzbqzto/",
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a17-5g-blue-256gb-sm-a176bzbqzto/?msockid=0872c9d752516cee2af7dfbc53b76dc9"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 121,
+          "nome": "Smart TV Semp 43\" 4K HVA 43S62 Google TV",
+          "asinReferencia": "B0FPRGKBL3",
+          "consulta": "Smart TV Semp 43 4K HVA 43S62 Google TV especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.semptcl.com.br/produto/semp-google-tv-s62",
+            "https://www.semptcl.com.br/tv",
+            "https://www.semptcl.com.br/produto/semp-google-tv-s42"
+          ],
+          "termos_encontrados": [
+            "43S62"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 120,
+          "nome": "Intelbras Izy Play Full HD Smart TV Box",
+          "asinReferencia": "B0CHXVM67R",
+          "consulta": "Intelbras Izy Play Full HD Smart TV Box especificações",
+          "dominios": [
+            "intelbras.com",
+            "intelbras.com.br"
+          ],
+          "fontes": [
+            "https://loja.intelbras.com.br/smartbox-android-izy-play-full-hd/p",
+            "https://backend.intelbras.com/sites/default/files/2026-12/Datasheet_IZY%20PLAY%20Full%20HD_0.pdf#page=1",
+            "https://backend.intelbras.com/sites/default/files/2023-08/Datasheet_IZY%20PLAY%20Full%20HD_0.pdf#page=1"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 119,
+          "nome": "Amazfit Bip 6 GPS AMOLED 1,97 polegadas",
+          "asinReferencia": "B0DYJKTHYF",
+          "consulta": "Amazfit Bip 6 GPS AMOLED 1,97 polegadas especificações",
+          "dominios": [
+            "amazfit.com"
+          ],
+          "fontes": [
+            "https://br.amazfit.com/products/amazfit-bip-6",
+            "https://br.amazfit.com/products/amazfit-bip-6?variant=45347620192414",
+            "https://br.amazfit.com/products/amazfit-bip-6?variant=45869410582686"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 118,
+          "nome": "Samsung Galaxy A37 5G 128GB 6GB RAM",
+          "asinReferencia": "B0GVT89H5W",
+          "consulta": "Samsung Galaxy A37 5G 128GB 6GB RAM especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/latin/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzajgto/",
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a37-5g-awesome-graygreen-128gb-sm-a376bdgjzto/",
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a37-5g-awesome-lavender-128gb-sm-a376blvjzto/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 117,
+          "nome": "Motorola Moto G77 5G 256GB 8GB RAM",
+          "asinReferencia": "B0GLSLLGZL",
+          "consulta": "Motorola Moto G77 5G 256GB 8GB RAM especificações",
+          "dominios": [
+            "motorola.com.br"
+          ],
+          "fontes": [
+            "https://www.motorola.com.br/smartphone-moto-g77-5g-256gb/p?idsku=1813",
+            "https://empresas.motorola.com.br/smartphone-corporativo-moto-g77-256gb/p",
+            "https://www.motorola.com.br/smartphones/familia-moto-g/moto-g77"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 116,
+          "nome": "Power Bank por Indução 10.000mAh 20W PD com Cabos USB-C e Lightning Integrados",
+          "asinReferencia": "B0FZM94X85",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 115,
+          "nome": "Power Bank Magnético MagSafe 10.000mAh por Indução com Carregamento Rápido",
+          "asinReferencia": "B0FV14H8Z7",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 114,
+          "nome": "Power Bank Magnético 10.000mAh por Indução com Carregamento Rápido",
+          "asinReferencia": "B0CCS1KZZT",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 113,
+          "nome": "Power Bank Basike por Indução 10.000mAh Magnético",
+          "asinReferencia": "B0FFTHTTKQ",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 112,
+          "nome": "Power Bank Xiaomi 10.000mAh 165W com cabo USB-C integrado",
+          "asinReferencia": "B0DMWSXRV1",
+          "consulta": "Power Bank Xiaomi 10.000mAh 165W com cabo USB-C integrado especificações",
+          "dominios": [
+            "mi.com"
+          ],
+          "fontes": [
+            "https://www.mi.com/global/product/xiaomi-165w-power-bank-10000-integrated-cable/specs/",
+            "https://www.mi.com/mx/product/xiaomi-165w-power-bank-10000-integrated-cable/specs/",
+            "https://www.mi.com/latin-es/product/xiaomi-165w-power-bank-10000-integrated-cable/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 111,
+          "nome": "Power Bank Geonav 20.000mAh PD 20W com display PB20K20WSG",
+          "asinReferencia": "B0CNHBV6W5",
+          "consulta": "Power Bank Geonav 20.000mAh PD 20W com display PB20K20WSG especificações",
+          "dominios": [
+            "geonav.com.br"
+          ],
+          "fontes": [
+            "https://www.geonav.com.br/produtos/power-bank-20-000-mah-cinza-espacial/",
+            "https://www.geonav.com.br/wp-content/uploads/2023/12/MANUAL-PB20K20W.pdf#page=4",
+            "https://www.geonav.com.br/wp-content/uploads/2023/12/MANUAL-PB20K20W.pdf#page=5"
+          ],
+          "termos_encontrados": [
+            "PB20K20WSG"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 110,
+          "nome": "Power Bank Anker Nano 10.000mAh 45W com cabo USB-C retrátil de 70cm",
+          "asinReferencia": "B0DGKWTQQC",
+          "consulta": "Power Bank Anker Nano 10.000mAh 45W com cabo USB-C especificações",
+          "dominios": [
+            "anker.com"
+          ],
+          "fontes": [
+            "https://www.anker.com/products/a1638-10k-45w-power-bank",
+            "https://www.anker.com/products/a1638-10k-45w-power-bank?Sort_by=Recommended&collections_portable-power-bank=&variant=45218249998486",
+            "https://www.anker.com/products/a1638-10k-45w-power-bank?Sort_by=Recommended&collections_portable-power-bank=&variant=45218250031254"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 109,
+          "nome": "Power Bank Anker Nano 5.000mAh 22,5W com conector USB-C dobrável",
+          "asinReferencia": "B0C6XK77HJ",
+          "consulta": "Power Bank Anker Nano 5.000mAh 22,5W com conector USB-C especificações",
+          "dominios": [
+            "anker.com"
+          ],
+          "fontes": [
+            "https://www.anker.com/eu-en/usb-c-charging-specs",
+            "https://www.anker.com/br/products/a1653",
+            "https://www.anker.com/products/a1653-usb-c-portable-charger-5000mah"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 108,
+          "nome": "Power Bank Samsung 20.000mAh 45W com 3 portas USB-C",
+          "asinReferencia": "B0D8RJ99Z1",
+          "consulta": "Power Bank Samsung 20.000mAh 45W com 3 portas USB-C especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/pt/mobile-accessories/battery-pack-20-000mah-beige-eb-p4520xuegeu/",
+            "https://shop.samsung.com/br/bateria-carregador-portatil-3x-usb-c-20000mah-super-rapida-45w/p?skuId=6379",
+            "https://shop.samsung.com/br/bateria-carregador-portatil-3x-usb-c-20000mah-super-rapida-45w/p?cid=br_pd_ppc_prfmx_moacc-multi_ecommerce_cad3-a9009-mx_pla_none_paid-cdm-pfm-IDnone-%7Bproduct-id%7D&idsku=6379&keeplink=true"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 107,
+          "nome": "Power Bank Geonav 5.000mAh Magnético por Indução Compatível com MagSafe",
+          "asinReferencia": "B0F4VNYMDP",
+          "consulta": "Power Bank Geonav 5.000mAh Magnético por Indução Compatível com especificações",
+          "dominios": [
+            "geonav.com.br"
+          ],
+          "fontes": [
+            "https://www.geonav.com.br/wp-content/uploads/2024/05/Digital_V6_MANUAL_PB10MAGOW_PB10MAGSG.pdf#page=14",
+            "https://www.geonav.com.br/produtos/carregador-portatil-preto-5-000-mah-essential/",
+            "https://www.geonav.com.br/produtos/carregador-portatil-5-000-mah-branco/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 106,
+          "nome": "Anker MagGo Power Bank 10.000mAh Qi2 15W com Suporte e Display Inteligente",
+          "asinReferencia": "B0CFDQ7CL5",
+          "consulta": "Anker MagGo Power Bank 10.000mAh Qi2 15W com Suporte especificações",
+          "dominios": [
+            "anker.com"
+          ],
+          "fontes": [
+            "https://www.anker.com/br/products/a1654",
+            "https://www.anker.com/mx/products/a1654-maggo-10000mah-qi2-power-bank-magsafe-compatible",
+            "https://www.anker.com/uk/products/a1654-maggo-10000mah-qi2-power-bank-magsafe-compatible?Sort_by=Recommended&collections_power-banks=&variant=45096591949988"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 105,
+          "nome": "Power Bank Basike 10.000mAh 22,5W com Cabos USB-C e Lightning Integrados",
+          "asinReferencia": "B0DHVLRFGD",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        },
+        {
+          "id": 104,
+          "nome": "Power Bank Geonav 20.000mAh 65W para Smartphones, Tablets e Notebooks com Display",
+          "asinReferencia": "B0G3BVD4XR",
+          "consulta": "Power Bank Geonav 20.000mAh 65W para Smartphones, Tablets e especificações",
+          "dominios": [
+            "geonav.com.br"
+          ],
+          "fontes": [
+            "https://www.geonav.com.br/wp-content/uploads/2023/12/MANUAL-PB20K20W.pdf#page=4",
+            "https://www.geonav.com.br/produtos/carregador-portatil-preto-20-000-mah/",
+            "https://www.geonav.com.br/produtos/power-bank-20-000-mah-rose-gold/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 103,
+          "nome": "Power Bank Basike 20.000mAh 65W PD com Cabo USB-C Integrado e Display LED",
+          "asinReferencia": "B0G8ZQ9WSJ",
+          "estado": "sem_fabricante_inequivoco_ou_dominio_identificado",
+          "fontes": []
+        }
+      ]
+    },
+    {
+      "lote": "T18",
+      "quantidade": 20,
+      "itens": [
+        {
+          "id": 102,
+          "nome": "Anker Power Bank 10.000mAh 30W com Cabo USB-C Integrado",
+          "asinReferencia": "B0CZ9LV3H2",
+          "consulta": "Anker Power Bank 10.000mAh 30W com Cabo USB-C Integrado especificações",
+          "dominios": [
+            "anker.com"
+          ],
+          "fontes": [
+            "https://www.anker.com/br/products/a1688",
+            "https://www.anker.com/br/products/a1259",
+            "https://www.anker.com/products/a1259-built-in-cable-power-bank-10000mah"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 101,
+          "nome": "Power Bank Geonav 10.000mAh por Indução 15W com Suporte Dobrável PD 20W Space Gray",
+          "asinReferencia": "B0C9QSV82F",
+          "consulta": "Power Bank Geonav 10.000mAh por Indução 15W com Suporte especificações",
+          "dominios": [
+            "geonav.com.br"
+          ],
+          "fontes": [
+            "https://www.geonav.com.br/produtos/power-bank-por-inducao-10-000-mah-com-suporte-dobravel/",
+            "https://www.geonav.com.br/wp-content/uploads/2024/05/Digital_V6_MANUAL_PB10MAGOW_PB10MAGSG.pdf#page=5",
+            "https://www.geonav.com.br/wp-content/uploads/2022/01/PB10KIND_Manual.pdf#page=2"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 100,
+          "nome": "Fone Huawei FreeBuds SE 4 ANC Bluetooth 5.4",
+          "asinReferencia": "B0FK9YWMWJ",
+          "consulta": "Fone Huawei FreeBuds SE 4 ANC Bluetooth 5.4 especificações",
+          "dominios": [
+            "huawei.com"
+          ],
+          "fontes": [
+            "https://consumer.huawei.com/br/headphones/freebuds-se-4-anc/specs/",
+            "https://consumer.huawei.com/pt/headphones/freebuds-se-4-anc/specs/",
+            "https://consumer.huawei.com/en/headphones/freebuds-se-4-anc/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 98,
+          "nome": "Cabo Geonav Essential USB-A para USB-C 1,2m ESC05WT",
+          "asinReferencia": "B0CLTBPP4X",
+          "consulta": "Cabo Geonav Essential USB-A para USB-C 1,2m ESC05WT especificações",
+          "dominios": [
+            "geonav.com.br"
+          ],
+          "fontes": [
+            "https://www.geonav.com.br/produtos/cabo-usb-c-em-nylon-trancado-branco/",
+            "https://www.geonav.com.br/produtos/cabo-em-silicone-usb-a-para-usb-c-na-cor-branca/",
+            "https://www.geonav.com.br/produtos/cabo-usb-c-em-nylon-trancado-branco-2/"
+          ],
+          "termos_encontrados": [
+            "1,2m",
+            "ESC05WT"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 97,
+          "nome": "Carregador Geonav SuperPower Duo USB-C 20W e USB-A 18W CH20PDQC",
+          "asinReferencia": "B08ZBK7Q8N",
+          "consulta": "Carregador Geonav SuperPower Duo USB-C 20W e USB-A 18W especificações",
+          "dominios": [
+            "geonav.com.br"
+          ],
+          "fontes": [
+            "https://www.geonav.com.br/produtos/superpower-duo-carregador-ultrarrapido-powerdelivery-20w-quickcharge-18w/",
+            "https://www.geonav.com.br/wp-content/uploads/2023/02/CH20PDQCBK_Manual.pdf#page=1",
+            "https://www.geonav.com.br/wp-content/uploads/2021/11/CH38PDQC-manual.pdf#page=1"
+          ],
+          "termos_encontrados": [
+            "CH20PDQC"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 96,
+          "nome": "Antena interna Intelbras AI 2025 UHF HDTV com cabo de 2,5m",
+          "asinReferencia": "B0999NKXF9",
+          "consulta": "Antena interna Intelbras AI 2025 UHF HDTV com cabo especificações",
+          "dominios": [
+            "intelbras.com",
+            "intelbras.com.br"
+          ],
+          "fontes": [
+            "https://loja.intelbras.com.br/antena-tv-interna-ai-2025/p",
+            "https://backend.intelbras.com/sites/default/files/2020-10/Datasheet-AI-2025-01.20.pdf#page=1",
+            "https://www.intelbras.com/pt-br/antena-de-tv-interna-uhfhdtv-ai-2025"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 95,
+          "nome": "Suporte fixo ELG GENIUS para TVs de 14 a 100 polegadas",
+          "asinReferencia": "B0765P3DB8",
+          "consulta": "Suporte fixo ELG GENIUS para TVs de 14 a especificações",
+          "dominios": [
+            "elg.com.br"
+          ],
+          "fontes": [
+            "https://elg.com.br/polegadas/14-a-120/",
+            "https://wew.elg.com.br/storage/catalogo/Catalogo-2023.pdf#page=11",
+            "https://portal.elg.com.br/produtos/GENIUS/V3/GENIUS_MANUAL_ELG_V06.pdf#page=2"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 94,
+          "nome": "Smart TV Philips Ambilight 55\" 4K 55PUG8100/78",
+          "asinReferencia": "B0FPBQQ4TN",
+          "consulta": "Smart TV Philips Ambilight 55 4K 55PUG8100/78 especificações",
+          "dominios": [
+            "philips.com.br"
+          ],
+          "fontes": [
+            "https://acc.philips.com.br/c-p/55PUG8100_78/tv-led-4k-ambilight",
+            "https://www.philips.com.br/c-p/55PUG8100_78/tv-led-4k-ambilight",
+            "https://stg.philips.com.br/c-p/55PUG8100_78/tv-led-4k-ambilight"
+          ],
+          "termos_encontrados": [
+            "55PUG8100/78"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 93,
+          "nome": "Motorola Moto g56 5G 256GB 8GB RAM",
+          "asinReferencia": "B0F9MNPVKG",
+          "consulta": "Motorola Moto g56 5G 256GB 8GB RAM especificações",
+          "dominios": [
+            "motorola.com.br"
+          ],
+          "fontes": [
+            "https://www.motorola.com.br/smartphone-moto-g56-5g-256gb/p",
+            "https://empresas.motorola.com.br/smartphone-moto-g56-5g/p/",
+            "https://www.motorola.com.br/smartphone-moto-g53-5g/p"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 92,
+          "nome": "Cabo Geonav MagCable USB-C para USB-C 100W 1,2m UCC09MAG",
+          "asinReferencia": "B0DH6VMPQ5",
+          "consulta": "Cabo Geonav MagCable USB-C para USB-C 100W 1,2m UCC09MAG especificações",
+          "dominios": [
+            "geonav.com.br"
+          ],
+          "fontes": [
+            "https://www.geonav.com.br/produtos/cabo-usb-c-em-nylon-trancado-preto-2/",
+            "https://www.geonav.com.br/produtos/cabo-usb-c-para-usb-c/",
+            "https://www.geonav.com.br/contato-3/"
+          ],
+          "termos_encontrados": [
+            "1,2m",
+            "UCC09MAG"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 91,
+          "nome": "Carregador Intelbras EC 31 Power 100W GaN 4 portas",
+          "asinReferencia": "B0FYK2J2VX",
+          "consulta": "Carregador Intelbras EC 31 Power 100W GaN 4 portas especificações",
+          "dominios": [
+            "intelbras.com",
+            "intelbras.com.br"
+          ],
+          "fontes": [
+            "https://backend.intelbras.com/sites/default/files/2025-09/EC%2031%20Power%20100W%20-%20Datasheet%201.pdf#page=1",
+            "https://backend.intelbras.com/sites/default/files/2026-02/Manual_EC31_Power_100W_GaN_01-26_site.pdf#page=5"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 90,
+          "nome": "Huawei Band 11 AMOLED 1,62 polegadas — Caixa de Polímero",
+          "asinReferencia": "B0GKRGHNQ1",
+          "consulta": "Huawei Band 11 AMOLED 1,62 polegadas — Caixa de especificações",
+          "dominios": [
+            "huawei.com"
+          ],
+          "fontes": [
+            "https://consumer.huawei.com/pt/wearables/band11/specs/",
+            "https://consumer.huawei.com/br/wearables/band11/specs/",
+            "https://consumer.huawei.com/mx/wearables/band11/specs/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 89,
+          "nome": "Smart TV TCL 55\" QLED 4K P7L Google TV Dolby Vision",
+          "asinReferencia": "B0H4NP2GQY",
+          "consulta": "Smart TV TCL 55 QLED 4K P7L Google TV especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/br/pt/tvs/p7l",
+            "https://www.tcl.com/br/pt/imprensa/tv-p7l-qled-com-1-bilhao-de-cores",
+            "https://www.tcl.com/br/pt/support-tv/model-tv/55p7l"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 88,
+          "nome": "Samsung Galaxy Buds Core com cancelamento ativo de ruído",
+          "asinReferencia": "B0FP8T2RDC",
+          "consulta": "Samsung Galaxy Buds Core com cancelamento ativo de ruído especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/audio-sound/galaxy-buds/galaxy-buds-core-black-sm-r410nzkazto/?msockid=28d92b958ed16d1a264b3d488f176c18",
+            "https://www.samsung.com/br/audio-sound/galaxy-buds/galaxy-buds-core-black-sm-r410nzkazto/?msockid=111b76c7d85263c6059560bbd93e6298",
+            "https://shop.samsung.com/br/galaxy-buds-core/p"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 87,
+          "nome": "Samsung Galaxy A57 5G 256GB 8GB RAM",
+          "asinReferencia": "B0GVTB7BGQ",
+          "consulta": "Samsung Galaxy A57 5G 256GB 8GB RAM especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzafzto/?hl=pt-BR",
+            "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzafzto/?webPushId=MjUxMzg%3D",
+            "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-256gb-sm-a576bdbdeub/"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 86,
+          "nome": "Smart TV TCL 50\" QLED 4K P7L Google TV Dolby Vision",
+          "asinReferencia": "B0GYQ8Q5QR",
+          "consulta": "Smart TV TCL 50 QLED 4K P7L Google TV especificações",
+          "dominios": [
+            "tcl.com",
+            "semptcl.com.br"
+          ],
+          "fontes": [
+            "https://www.tcl.com/br/pt/tvs/p7l",
+            "https://www.tcl.com/br/pt/tvs/50-inch-tv",
+            "https://www.tcl.com/br/pt/support-tv/model-tv/50p7l"
+          ],
+          "termos_encontrados": [],
+          "estado": "referencia_candidata_sem_codigo_confirmado"
+        },
+        {
+          "id": 85,
+          "nome": "Smart TV LG 50\" UHD AI 4K UA85 50UA8550PSA webOS AI",
+          "asinReferencia": "B0F5X1GYX8",
+          "consulta": "Smart TV LG 50 UHD AI 4K UA85 50UA8550PSA especificações",
+          "dominios": [
+            "lg.com"
+          ],
+          "fontes": [
+            "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/50ua8550psa/",
+            "https://www.lg.com/eastafrica/business/download/airsolution/LG-Catalogue-2025%5B20251128_184707283%5D.pdf#page=51",
+            "https://www.lg.com/br/suporte/suporte-ao-producto/cs-50UA8550PSA.BWZ"
+          ],
+          "termos_encontrados": [
+            "UA85",
+            "50UA8550PSA"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 84,
+          "nome": "Samsung Smart TV 50\" Crystal UHD 4K U8000H Vision AI Xbox Cloud Gaming",
+          "asinReferencia": "B0HBYYN84S",
+          "consulta": "Samsung Smart TV 50 Crystal UHD 4K U8000H Vision especificações",
+          "dominios": [
+            "samsung.com"
+          ],
+          "fontes": [
+            "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000h-50-inch-crystal-uhd-4k-smart-tv-un50u8000hgxzd/?aw_affid=117607&awc=8330_1787777554_6435d88f664eed48959c2e2bc6f7740c&cid=nl_pd_affiliate_awin_none_pre-launch_f2h26_multi_none_conversion&sv1=affiliate&sv_campaign_id=117607",
+            "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000h-50-inch-crystal-uhd-4k-smart-tv-un50u8000hgxzd/?awc=25539_1796997287_f3ba1dedfed8079a3eb931072cf93202&cid=br_pd_affiliate_awin_multi_ecommerce_cad1-u0001_paid-banner_cdm-691739_&deeplink=true&keeplink=true&sv1=affiliate&sv_campaign_id=691739",
+            "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000h-50-inch-crystal-uhd-4k-smart-tv-un50u8000hgxzd/"
+          ],
+          "termos_encontrados": [
+            "U8000H"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 83,
+          "nome": "Cabo i2GO Lightning USB-A 1,2m MFi 2,4A Branco",
+          "asinReferencia": "B07CJQQRR8",
+          "consulta": "Cabo i2GO Lightning USB-A 1,2m MFi 2,4A Branco especificações",
+          "dominios": [
+            "i2go.com.br"
+          ],
+          "fontes": [
+            "https://www.i2go.com.br/produto/cabo-iphone-cabo-lightning-i2go-certificado-mfi-1-2m-2-4a-pvc-flexivel-flat-branco-i2go-basic-90379",
+            "https://catalogo.i2go.com.br/#page=23",
+            "https://www.i2go.com.br/cabos/cabo-lightning"
+          ],
+          "termos_encontrados": [
+            "i2GO",
+            "1,2m",
+            "2,4A"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        },
+        {
+          "id": 82,
+          "nome": "Notebook Lenovo IdeaPad Slim 3 15AMN8 Ryzen 5 7520U 8GB 512GB SSD 15,6\" Full HD Windows 11",
+          "asinReferencia": "B0H9BR4QDP",
+          "consulta": "Notebook Lenovo IdeaPad Slim 3 15AMN8 Ryzen 5 7520U especificações",
+          "dominios": [
+            "lenovo.com"
+          ],
+          "fontes": [
+            "https://psref.lenovo.com/Detail/IdeaPad/IdeaPad_Slim_3_15AMN8?M=83V80004BO",
+            "https://psref.lenovo.com/Detail/2183?M=82XQ0241PH",
+            "https://psref.lenovo.com/Detail/IdeaPad_Slim_3_15AMN8?M=82XQ00U8RM"
+          ],
+          "termos_encontrados": [
+            "15AMN8",
+            "7520U"
+          ],
+          "estado": "referencia_candidata_com_termo_do_titulo"
+        }
+      ]
+    }
+  ]
+}
