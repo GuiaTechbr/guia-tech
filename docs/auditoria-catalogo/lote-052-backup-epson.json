@@ -1,0 +1,33 @@
+{
+  "itens": [
+    {
+      "id": 603,
+      "nome": "Projetor Epson PowerLite W49 WXGA 3800 Lúmens",
+      "fichaAnterior": "Marca: Epson\nProduto: Projetor Epson PowerLite W49 WXGA 3800 Lúmens\nTipo: Projetor\nRecursos anunciados: HDMI",
+      "fichaProposta": "Marca: Epson\nProduto: Projetor Epson PowerLite W49 WXGA 3800 Lúmens\nTipo: Projetor\nRecursos anunciados: HDMI\nModelo: PowerLite W49\nResolução nativa: WXGA (1280 × 800)\nBrilho em cores: 3.800 lúmens\nBrilho em branco: 3.800 lúmens\nTecnologia de projeção: 3LCD de 3 chips\nProporção: 16:10\nLâmpada: UHE de 210 W\nVida útil estimada da lâmpada: Até 8.000 horas no modo normal e 17.000 horas no modo Eco",
+      "fontes": [
+        "https://epson.com.br/Para-empresas/Projetores/Projetores-de-Salas-de-Aula/Projetor-Epson-PowerLite-W49/p/V11H983020"
+      ]
+    },
+    {
+      "id": 602,
+      "nome": "Projetor Epson EF-30 Full HD com Google TV",
+      "fichaAnterior": "Marca: Epson\nProduto: Projetor Epson EF-30 Full HD com Google TV\nTipo: Projetor\nRecursos anunciados: Google TV",
+      "fichaProposta": "Marca: Epson\nProduto: Projetor Epson EF-30 Full HD com Google TV\nTipo: Projetor\nRecursos anunciados: Google TV\nModelo: EF30\nResolução: Full HD\nBrilho em cores: 350 lúmens\nBrilho em branco: 350 lúmens\nSistema integrado: Google TV\nÁudio: Dolby Audio\nAjuste automático: Foco, cor e alinhamento com EpiqSense 2.0",
+      "fontes": [
+        "https://epson.com.br/Para-casa/Projetores/Projetores-para-Home-Theater/Projetor-Smart-Port%C3%A1til-EF30/p/V11HC43921"
+      ]
+    },
+    {
+      "id": 601,
+      "nome": "Projetor Epson PowerLite E24 XGA 3600 Lúmens",
+      "fichaAnterior": "Marca: Epson\nProduto: Projetor Epson PowerLite E24 XGA 3600 Lúmens\nTipo: Projetor",
+      "fichaProposta": "Marca: Epson\nProduto: Projetor Epson PowerLite E24 XGA 3600 Lúmens\nTipo: Projetor\nModelo: PowerLite E24\nResolução nativa: XGA\nBrilho em cores: 3.600 lúmens\nBrilho em branco: 3.600 lúmens\nTecnologia de projeção: 3LCD de 3 chips\nConexão de vídeo: HDMI\nAlto-falante integrado: 5 W\nVida útil estimada da lâmpada: Até 12.000 horas no modo Eco",
+      "fontes": [
+        "https://epson.com.br/Para-empresas/Projetores/Projetores-de-Salas-de-Aula/Projetor-Port%C3%A1til-PowerLite-E24/p/V11HB51021"
+      ]
+    }
+  ],
+  "origem": "034",
+  "limites": "Sem atribuição de códigos regionais, garantia, acessórios ou quantidade de portas. Não usar polegadas divergentes do EF30 nem norma de brilho invertida do W49."
+}
