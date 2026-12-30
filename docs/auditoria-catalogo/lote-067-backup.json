@@ -1,0 +1,38 @@
+{
+  "lote": "067",
+  "itens": [
+    {
+      "id": 384,
+      "nome": "Notebook ASUS TUF Gaming A15 FA506NCG-HN217W Ryzen 7 RTX 3050 16GB 512GB SSD Windows 11 Home",
+      "fichaAnterior": "Modelo: ASUS TUF Gaming A15 FA506NCG-HN217W Ryzen 7 RTX 3050\nMemória RAM: 16GB\nArmazenamento: 512GB SSD\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas IPS 144Hz",
+      "fichaProposta": "Modelo: ASUS TUF Gaming A15 FA506NCG-HN217W Ryzen 7 RTX 3050\nMemória RAM: 16 GB DDR5 (2 × 8 GB)\nArmazenamento: 512 GB SSD M.2 NVMe PCIe 4.0\nSistema operacional: Windows 11 Home\nTela: 15,6 polegadas Full HD, nível IPS, 144 Hz\nProcessador: AMD Ryzen 7 7445HS\nNúcleos e threads: 6 núcleos e 12 threads\nFrequência máxima do processador: 4,7 GHz\nPlaca de vídeo: NVIDIA GeForce RTX 3050\nPotência da GPU: 60 W, até 75 W com Dynamic Boost\nResolução em pixels: 1920 × 1080\nTaxa de atualização: 144 Hz\nSincronização: Adaptive-Sync\nMemória máxima: 64 GB\nSlots de memória: 2 SO-DIMM DDR5\nSlots para SSD: 2 M.2 PCIe, incluindo o ocupado\nCâmera: HD 720p\nWi-Fi: Wi-Fi 6 dual band 2 × 2\nBluetooth: 5.2\nEthernet: RJ-45\nTeclado: Chiclet RGB de uma zona\nHDMI: 1 porta HDMI 2.1 TMDS\nUSB: 3 USB-A 3.2 Gen 1 e 1 USB-C 3.2 Gen 2 com DisplayPort\nBateria: 48 Wh, 3 células\nAdaptador especificado: 180 W\nPeso: 2,30 kg\nDimensões (L × P × A): 35,9 × 25,6 × 2,28 a 2,45 cm",
+      "fontes": [
+        "https://br.store.asus.com/notebook-asus-tuf-gaming-a15-fa506ncg-hn217w-graphite-black.html"
+      ]
+    },
+    {
+      "id": 383,
+      "nome": "Notebook ASUS TUF Gaming F16 FX607VU-RL054 Core 5 RTX 4050 8GB 512GB SSD Linux KeepOS",
+      "fichaAnterior": "Modelo: ASUS TUF Gaming F16 FX607VU-RL054 Core 5 RTX 4050\nMemória RAM: 8GB\nArmazenamento: 512GB SSD\nSistema operacional: Linux KeepOS\nTela: 16 polegadas IPS Full HD 144Hz",
+      "fichaProposta": "Modelo: ASUS TUF Gaming F16 FX607VU-RL054 Core 5 RTX 4050\nMemória RAM: 8 GB DDR5\nArmazenamento: 512 GB SSD M.2 NVMe PCIe 4.0\nSistema operacional: Linux KeepOS\nTela: 16 polegadas WUXGA (Full HD+), nível IPS, 144 Hz\nProcessador: Intel Core 5 210H\nNúcleos e threads: 8 núcleos e 12 threads\nFrequência máxima do processador: 4,8 GHz\nPlaca de vídeo: NVIDIA GeForce RTX 4050\nMemória de vídeo: 6 GB GDDR6\nPotência da GPU: 115 W, até 140 W com Dynamic Boost\nResolução em pixels: 1920 × 1200\nTaxa de atualização: 144 Hz\nSincronização: G-SYNC\nMemória máxima: 64 GB\nSlots de memória: 2 SO-DIMM DDR5\nSlots para SSD: 2 M.2 PCIe, incluindo o ocupado\nCâmera: HD 720p\nWi-Fi: Wi-Fi 6 dual band 2 × 2\nBluetooth: 5.2\nEthernet: RJ-45\nTeclado: Chiclet RGB de uma zona\nHDMI: 1 porta HDMI 2.1 FRL\nUSB: 2 USB-A 3.2 Gen 1 e 1 USB-C 3.2 Gen 2 com DisplayPort e alimentação\nThunderbolt: 1 porta Thunderbolt 4 com DisplayPort\nBateria: 56 Wh, 4 células\nAdaptador especificado: 240 W\nPeso: 2,20 kg\nDimensões (L × P × A): 35,4 × 25,1 × 2,21 a 2,67 cm",
+      "fontes": [
+        "https://br.store.asus.com/rog/notebook-asus-tuf-gaming-f16-fx607vu-rl054-mecha-gray.html"
+      ]
+    }
+  ],
+  "grupos": [
+    [
+      384,
+      383
+    ]
+  ],
+  "notas": "Modelos ASUS FA506NCG-HN217W e FX607VU-RL054. Tela segundo a tabela técnica específica. Não modificar título nem descrição. Fonte de alimentação é especificação do adaptador, sem promessa de inclusão.",
+  "asins": {
+    "383": "B0F6GGBRYR",
+    "384": "B0G4DV2ZPJ"
+  },
+  "pendencias": {
+    "383": "O resumo abrevia para Full HD. Validar tela e revisar separadamente o texto descritivo legado antes da publicação. A tabela registra 7 ms e o texto diz 3 ms, portanto o tempo foi omitido da proposta.",
+    "384": "Conferir diagonal na etiqueta e a VRAM, não quantificada na tabela. A ASUS alerta para restrição de banda no segundo slot SSD com esse processador. Não prometer carregador incluso."
+  }
+}
