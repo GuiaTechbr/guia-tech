@@ -1,0 +1,42 @@
+{
+  "base": "069",
+  "estado": "Retidos sem gravação. Não somar aos totais, já incluídos nos pesquisados sem gravação.",
+  "ids": [
+    {
+      "id": 617,
+      "nome": "Webcam UGREEN 4K UHD PDAF",
+      "asin": "B0DT9MMZTL",
+      "pendencia": "Obter código do produto ou etiqueta. Continuam sem confirmação para a oferta a resolução por taxa de quadros, tipo de foco, ângulo, microfone, conexão, privacidade e demais atributos. Não transferir especificações da 65381 ou de outras webcams UGREEN."
+    },
+    {
+      "id": 615,
+      "nome": "Webcam Logitech C922 Pro Stream Full HD com Tripé",
+      "asin": "B01MTTMPKT",
+      "pendencia": "Falta vincular o código do conjunto vendido à relação de acessórios. Um conjunto comercial pode ter tripé à parte. Não alterar o título, não afirmar que o acessório vem ou que falta no kit. Confirmar dimensões com ou sem base antes de transcrever."
+    },
+    {
+      "id": 613,
+      "nome": "Projetor BYINTEK U4 400 ANSI Wi-Fi Bluetooth",
+      "asin": "B0DDKL8JXP",
+      "pendencia": "Sem vínculo entre a oferta e uma edição inequívoca do U4. Faltam confirmação dos 400 ANSI anunciados, resolução nativa, sistema, interfaces da variante, alimentação, áudio, dimensões, foco, contraste e demais parâmetros de projeção. Não atribuir Android ou firmware de outra edição."
+    },
+    {
+      "id": 605,
+      "nome": "Projetor Bettdow AC1066 Full HD Android 13",
+      "asin": "B0GSW114MJ",
+      "pendencia": "Reconfirmar o código no material vigente e na unidade antes do envio. Não atribuir 4K nativo, certificações ou garantia à oferta."
+    },
+    {
+      "id": 608,
+      "nome": "Projetor Bettdow AC1082 Full HD 500 ANSI",
+      "asin": "B0FT371MFB",
+      "pendencia": "Conferir se é a edição AC1082 com Netflix e Android 13. Não confundir decodificação de 4K com resolução nativa. Confirmar tensão, peso e revisão antes de ampliar."
+    }
+  ],
+  "observacoes": {
+    "605": "A página de produto consultada não identifica AC1066 inequivocamente.",
+    "608": "A ficha oficial da edição com Netflix e Android 13 não basta para confirmar a revisão da oferta.",
+    "615": "960-001087 surge como candidato em busca por ASIN. Falta confirmar o conteúdo do conjunto da oferta. Acesso direto à Amazon indisponível na pesquisa."
+  },
+  "retido_por_instrucao": 815
+}
