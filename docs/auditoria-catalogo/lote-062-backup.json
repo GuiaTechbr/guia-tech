@@ -1,0 +1,210 @@
+{
+  "lote": "062",
+  "itens": [
+    {
+      "id": 876,
+      "nome": "Fone JBL Tour Pro 2 TWS",
+      "fichaAnterior": "Modelo: Tour Pro 2\nTipo: true wireless intra-auricular\nDrivers: 10 mm\nMicrofones: seis\nImpedância: 16 ohms\nAutonomia total anunciada: até 40 horas",
+      "fontes": [
+        "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2c465c29/pdfs/JBL%20Tour%20Pro%202_Specsheet_PT-BR.pdf#page=2"
+      ],
+      "fichaProposta": "Modelo: Tour Pro 2\nTipo: true wireless intra-auricular\nDrivers: 10 mm\nMicrofones: seis\nImpedância: 16 ohms\nAutonomia total anunciada: até 40 horas\nBluetooth: 5.3\nResposta de frequência: 20 Hz a 20 kHz\nSensibilidade a 1 kHz: 100 dB"
+    },
+    {
+      "id": 871,
+      "nome": "Fone JBL Tour Pro 3 TWS",
+      "fichaAnterior": "Modelo: Tour Pro 3\nTipo: true wireless\nDrivers: híbridos duplos\nEstojo: tela de 1,57 polegada\nAutonomia total anunciada: até 44 horas",
+      "fontes": [
+        "https://www.jbl.com.br/TOUR-PRO-3.html"
+      ],
+      "fichaProposta": "Modelo: Tour Pro 3\nTipo: true wireless\nDrivers: híbridos duplos\nEstojo: tela de 1,57 polegada\nAutonomia total anunciada: até 44 horas\nImpedância: 32 ohms\nBluetooth: 5.3\nResposta de frequência: 20 Hz a 40 kHz\nSensibilidade a 1 kHz: 104 dB"
+    },
+    {
+      "id": 865,
+      "nome": "Fone JBL Live Buds 3 TWS com ANC",
+      "fichaAnterior": "Modelo: Live Buds 3\nFormato: true wireless intra-auricular\nEstojo: tela de 1,45 polegada\nMicrofones: seis\nProteção anunciada: IP55\nAutonomia total anunciada: até 40 horas",
+      "fontes": [
+        "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3d96ed31/pdfs/JBL_Live%20Buds%203_QSG.pdf#page=19"
+      ],
+      "fichaProposta": "Modelo: Live Buds 3\nFormato: true wireless intra-auricular\nEstojo: tela de 1,45 polegada\nMicrofones: seis\nProteção anunciada: IP55\nAutonomia total anunciada: até 40 horas\nDrivers: 10 mm\nImpedância: 16 ohms\nBluetooth: 5.3 nos fones e 5.1 no estojo\nResposta de frequência: 20 Hz a 40 kHz\nSensibilidade a 1 kHz: 106 dB"
+    },
+    {
+      "id": 872,
+      "nome": "Fone JBL Endurance Peak 4 TWS",
+      "fichaAnterior": "Modelo: Endurance Peak 4\nDrivers: 10 mm\nProteção: IP68\nAutonomia anunciada nos fones: até 12 horas\nImpedância: 16 ohms",
+      "fontes": [
+        "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5f9cbd84/pdfs/JBL_Endurance-Peak-4_Specsheet_EN.pdf#page=2"
+      ],
+      "fichaProposta": "Modelo: Endurance Peak 4\nDrivers: 10 mm\nProteção: IP68\nAutonomia anunciada nos fones: até 12 horas\nImpedância: 16 ohms\nBluetooth: 5.4\nResposta de frequência: 20 Hz a 20 kHz\nSensibilidade a 1 kHz: 108 dB"
+    },
+    {
+      "id": 867,
+      "nome": "Fone JBL Soundgear Clips Open-Ear",
+      "fichaAnterior": "Modelo: Soundgear Clips\nFormato: open-ear\nMicrofones: quatro\nAutonomia anunciada: até oito horas nos fones e 24 horas no estojo\nRecarga: USB-C",
+      "fontes": [
+        "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa23753c6/pdfs/JBL_Soundgear_Clips_Specsheet_EN.pdf#page=2"
+      ],
+      "fichaProposta": "Modelo: Soundgear Clips\nFormato: open-ear\nMicrofones: quatro\nAutonomia anunciada: até oito horas nos fones e 24 horas no estojo\nRecarga: USB-C\nDrivers: 11 mm\nImpedância: 32 ohms\nBluetooth: 5.4\nResposta de frequência: 20 Hz a 20 kHz\nSensibilidade a 1 kHz: 85 dB"
+    },
+    {
+      "id": 861,
+      "nome": "Fone JBL Endurance Race TWS",
+      "fichaAnterior": "Modelo: Endurance Race TWS\nDrivers: 6 mm\nProteção: IP67\nAutonomia anunciada: até 10 horas nos fones e 20 horas no estojo\nImpedância: 16 ohms",
+      "fontes": [
+        "https://www.jbl.com.br/ENDURANCE-RACE-.html"
+      ],
+      "fichaProposta": "Modelo: Endurance Race TWS\nDrivers: 6 mm\nProteção: IP67\nAutonomia anunciada: até 10 horas nos fones e 20 horas no estojo\nImpedância: 16 ohms\nBluetooth: 5.2\nResposta de frequência: 20 Hz a 20 kHz\nSensibilidade a 1 kHz: 99 dB"
+    },
+    {
+      "id": 875,
+      "nome": "Fone JBL Live 660NC Bluetooth",
+      "fichaAnterior": "Modelo: Live 660NC\nConectividade: Bluetooth\nAutonomia anunciada: até 50 horas sem ANC e 40 horas com ANC\nImpedância: 32 ohms",
+      "fontes": [
+        "https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw695fa3fa/pdfs/JBL_Live_660NC_SpecSheet_Portuguess.pdf#page=2"
+      ],
+      "fichaProposta": "Modelo: Live 660NC\nAutonomia anunciada: até 50 horas sem ANC e 40 horas com ANC\nImpedância: 32 ohms\nDrivers: 40 mm\nBluetooth: 5.0\nResposta de frequência: 16 Hz a 20 kHz\nSensibilidade a 1 kHz: 97 dB"
+    },
+    {
+      "id": 870,
+      "nome": "Fone JBL Live 770NC Bluetooth",
+      "fichaAnterior": "Modelo: Live 770NC\nTipo: over-ear\nDrivers: 40 mm\nConectividade: Bluetooth\nImpedância: 32 ohms",
+      "fontes": [
+        "https://www.jbl.com.br/LIVE770NC.html"
+      ],
+      "fichaProposta": "Modelo: Live 770NC\nTipo: over-ear\nDrivers: 40 mm\nImpedância: 32 ohms\nBluetooth: 5.3\nResposta de frequência: 20 Hz a 20 kHz\nSensibilidade a 1 kHz: 100 dB"
+    },
+    {
+      "id": 874,
+      "nome": "Fone JBL Tour One M3 Bluetooth",
+      "fichaAnterior": "Modelo: Tour One M3\nTipo: over-ear\nDrivers: 40 mm\nImpedância: 18 ohms\nConexões: Bluetooth, USB-C e cabo de 3,5 mm\nAutonomia anunciada: até 70 horas",
+      "fontes": [
+        "https://www.jbl.com.br/TOUR-ONE-M3.html"
+      ],
+      "fichaProposta": "Modelo: Tour One M3\nTipo: over-ear\nDrivers: 40 mm\nImpedância: 18 ohms\nConexões: Bluetooth, USB-C e cabo de 3,5 mm\nAutonomia anunciada: até 70 horas\nBluetooth: 5.3\nResposta de frequência: 10 Hz a 40 kHz\nSensibilidade a 1 kHz: 122 dB"
+    },
+    {
+      "id": 873,
+      "nome": "Fone JBL Live 680NC Bluetooth",
+      "fichaAnterior": "Modelo: Live 680NC\nConectividade: Bluetooth\nAutonomia anunciada: até 80 horas sem ANC e 50 horas com ANC\nCarga rápida anunciada: cinco minutos para quatro horas",
+      "fontes": [
+        "https://www.jbl.com.br/LIVE680NC.html"
+      ],
+      "fichaProposta": "Modelo: Live 680NC\nAutonomia anunciada: até 80 horas sem ANC e 50 horas com ANC\nCarga rápida anunciada: cinco minutos para quatro horas\nDrivers: 40 mm\nImpedância: 32 ohms\nBluetooth: 6.0\nResposta de frequência: 10 Hz a 40 kHz\nSensibilidade a 1 kHz: 98 dB"
+    },
+    {
+      "id": 869,
+      "nome": "Fone JBL Live 780NC Bluetooth",
+      "fichaAnterior": "Modelo: Live 780NC\nTipo: over-ear\nCancelamento: adaptativo 2.0\nAutonomia anunciada: até 80 horas sem ANC e 50 horas com ANC\nImpedância: 32 ohms",
+      "fontes": [
+        "https://www.jbl.com.br/LIVE780NC.html"
+      ],
+      "fichaProposta": "Modelo: Live 780NC\nTipo: over-ear\nCancelamento: adaptativo 2.0\nAutonomia anunciada: até 80 horas sem ANC e 50 horas com ANC\nImpedância: 32 ohms\nDrivers: 40 mm\nBluetooth: 6.0\nResposta de frequência: 10 Hz a 40 kHz\nSensibilidade a 1 kHz: 98 dB"
+    },
+    {
+      "id": 868,
+      "nome": "Fone JBL Live Beam 4 TWS com ANC",
+      "fichaAnterior": "Modelo: Live Beam 4\nDrivers: 10 mm\nMicrofones: seis\nProteção: IP55\nAutonomia anunciada: até 12 horas nos fones e 36 horas no estojo",
+      "fontes": [
+        "https://www.jbl.com.br/JBLLIVEBEAM4SIL-Z.html"
+      ],
+      "fichaProposta": "Modelo: Live Beam 4\nDrivers: 10 mm\nMicrofones: seis\nProteção: IP55\nAutonomia anunciada: até 12 horas nos fones e 36 horas no estojo\nImpedância: 16 ohms\nBluetooth: 6.0\nResposta de frequência: 20 Hz a 40 kHz\nSensibilidade a 1 kHz: 98 dB"
+    },
+    {
+      "id": 866,
+      "nome": "Fone JBL Live Beam 3 TWS com ANC",
+      "fichaAnterior": "Modelo: Live Beam 3\nDrivers: 10 mm\nMicrofones: seis\nEstojo: tela de 1,45 polegada\nAutonomia anunciada: até 12 horas nos fones e 36 horas no estojo\nRecarga do estojo: sem fio compatível",
+      "fontes": [
+        "https://www.jbl.com.br/LIVEBEAM3.html"
+      ],
+      "fichaProposta": "Modelo: Live Beam 3\nDrivers: 10 mm\nMicrofones: seis\nEstojo: tela de 1,45 polegada\nAutonomia anunciada: até 12 horas nos fones e 36 horas no estojo\nRecarga do estojo: sem fio compatível\nBluetooth: 5.3\nResposta de frequência: 20 Hz a 40 kHz\nProteção: IP55"
+    },
+    {
+      "id": 859,
+      "nome": "Fone JBL Tune Flex 2 TWS com ANC",
+      "fichaAnterior": "Modelo: Tune Flex 2\nFormato: true wireless intra-auricular\nDrivers: 12 mm\nMicrofones: seis\nProteção: IP54\nAutonomia anunciada: até 12 horas nos fones e 36 horas no estojo",
+      "fontes": [
+        "https://www.jbl.com.br/JBLTFLEX2BLK.html"
+      ],
+      "fichaProposta": "Modelo: Tune Flex 2\nFormato: true wireless intra-auricular\nDrivers: 12 mm\nMicrofones: seis\nProteção: IP54\nAutonomia anunciada: até 12 horas nos fones e 36 horas no estojo\nImpedância: 13 ohms\nBluetooth: 5.3\nResposta de frequência: 20 Hz a 20 kHz\nSensibilidade a 1 kHz: 98 dB"
+    },
+    {
+      "id": 864,
+      "nome": "Fone JBL Tune 125BT Bluetooth",
+      "fichaAnterior": "Modelo: Tune 125BT\nConectividade: Bluetooth 5.0\nAutonomia anunciada: até 16 horas\nRecarga: USB-C, cerca de duas horas\nImpedância: 16 ohms",
+      "fontes": [
+        "https://www.jbl.com.br/TUNE125BT-.html"
+      ],
+      "fichaProposta": "Modelo: Tune 125BT\nAutonomia anunciada: até 16 horas\nRecarga: USB-C, cerca de duas horas\nImpedância: 16 ohms\nDrivers: 8,6 mm\nBluetooth: 5.0\nResposta de frequência: 20 Hz a 20 kHz\nSensibilidade a 1 kHz: 96 dB"
+    },
+    {
+      "id": 862,
+      "nome": "Fone JBL Tune 720BT Bluetooth",
+      "fichaAnterior": "Modelo: Tune 720BT\nConectividade: Bluetooth\nAutonomia anunciada: até 76 horas\nRecarga: USB-C, cerca de duas horas\nImpedância: 32 ohms",
+      "fontes": [
+        "https://www.jbl.com.br/TUNE720BT.html"
+      ],
+      "fichaProposta": "Modelo: Tune 720BT\nAutonomia anunciada: até 76 horas\nRecarga: USB-C, cerca de duas horas\nImpedância: 32 ohms\nDrivers: 40 mm\nBluetooth: 5.3\nResposta de frequência: 20 Hz a 20 kHz\nSensibilidade a 1 kHz: 101 dB"
+    },
+    {
+      "id": 858,
+      "nome": "Fone JBL Tune 730BT Bluetooth",
+      "fichaAnterior": "Modelo: Tune 730BT\nTipo: over-ear\nConectividade: Bluetooth\nAutonomia anunciada: até 76 horas\nImpedância: 32 ohms",
+      "fontes": [
+        "https://www.jbl.com.br/JBLT730BTBLKBR.html"
+      ],
+      "fichaProposta": "Modelo: Tune 730BT\nTipo: over-ear\nAutonomia anunciada: até 76 horas\nImpedância: 32 ohms\nDrivers: 40 mm\nBluetooth: 6.0\nResposta de frequência: 20 Hz a 20 kHz\nSensibilidade a 1 kHz: 97 dB"
+    }
+  ],
+  "asins": {
+    "858": "B0GR11L1VP",
+    "859": "B0DK3TBCRD",
+    "861": "B0DHL7WWMQ",
+    "862": "B0BWVQKSSY",
+    "864": "B08L62FZ5D",
+    "865": "B0D44HRWQ4",
+    "866": "B0D44L7TFD",
+    "867": "B0GPS6MWT6",
+    "868": "B0H46CTVQB",
+    "869": "B0H46S7TG8",
+    "870": "B09H7FXN62",
+    "871": "B0DDTVL8V2",
+    "872": "B0GJ18S12T",
+    "873": "B0GLLWC768",
+    "874": "B0DZJ1KXR7",
+    "875": "B08VDMK1V2",
+    "876": "B0C3NV42GJ"
+  },
+  "grupos": [
+    [
+      876,
+      871,
+      865
+    ],
+    [
+      872,
+      867,
+      861
+    ],
+    [
+      875,
+      870,
+      874
+    ],
+    [
+      873,
+      869
+    ],
+    [
+      868,
+      866,
+      859
+    ],
+    [
+      864,
+      862,
+      858
+    ]
+  ],
+  "notas": "17 novos IDs. Especificações acústicas e Bluetooth por modelo em ficha técnica, guia ou página da JBL. Mantidos os atributos anunciados, sem presumir cor ou conteúdo extra. Não aplicar a ficha Tune 770NC a 877 sem comprovar o sufixo. O ID 860 tem contagens de microfones divergentes.",
+  "pendencias": {}
+}
