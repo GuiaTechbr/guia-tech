@@ -1,0 +1,34 @@
+{
+  "itens": [
+    {
+      "id": 600,
+      "nome": "Soundbar Sony HT-S100F 2.0 Canais",
+      "fichaAnterior": "Marca: Sony\nProduto: Soundbar Sony HT-S100F 2.0 Canais\nTipo: Soundbar\nConfiguração: 2.0 Canais\nRecursos anunciados: Bluetooth",
+      "fichaProposta": "Marca: Sony\nProduto: Soundbar Sony HT-S100F 2.0 Canais\nTipo: Soundbar\nConfiguração: 2.0 Canais\nRecursos anunciados: Bluetooth\nModelo: HT-S100F\nBluetooth: 4.2 (receptor)\nCodec Bluetooth: SBC\nEntradas HDMI: 0\nSaída HDMI: 1 com ARC\nHDMI CEC: Sim\nEntrada óptica: Sim\nUSB: Tipo A",
+      "fontes": [
+        "https://www.sony.com/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-s100f/specifications"
+      ]
+    },
+    {
+      "id": 595,
+      "nome": "Soundbar JBL Bar 500 MK2 5.1 Canais",
+      "fichaAnterior": "Marca: JBL\nProduto: Soundbar JBL Bar 500 MK2 5.1 Canais\nTipo: Soundbar\nConfiguração: 5.1 Canais\nRecursos anunciados: Dolby Atmos",
+      "fichaProposta": "Marca: JBL\nProduto: Soundbar JBL Bar 500 MK2 5.1 Canais\nTipo: Soundbar\nConfiguração: 5.1 Canais\nRecursos anunciados: Dolby Atmos\nModelo: Bar 500MK2\nBluetooth: 5.3\nWi-Fi: 2,4 e 5 GHz (802.11 a/b/g/n/ac/ax)\nEntradas HDMI: 1\nSaída HDMI: 1 com eARC\nHDCP: 2.3\nSubwoofer: 10 polegadas (260 mm)\nResposta de frequência: 40 Hz a 20 kHz (-6 dB)\nPeso do subwoofer: 8,1 kg",
+      "fontes": [
+        "https://www.jbl.com.br/JBLBAR500M2BLKBR.html"
+      ]
+    },
+    {
+      "id": 593,
+      "nome": "Soundbar JBL Bar 1000 MK2 7.1.4 Canais",
+      "fichaAnterior": "Marca: JBL\nProduto: Soundbar JBL Bar 1000 MK2 7.1.4 Canais\nTipo: Soundbar\nConfiguração: 7.1.4 Canais\nRecursos anunciados: Dolby Atmos",
+      "fichaProposta": "Marca: JBL\nProduto: Soundbar JBL Bar 1000 MK2 7.1.4 Canais\nTipo: Soundbar\nConfiguração: 7.1.4 Canais\nRecursos anunciados: Dolby Atmos\nModelo: Bar 1000MK2\nBluetooth: 5.3\nWi-Fi: 2,4 e 5 GHz (802.11 a/b/g/n/ac/ax)\nEntradas HDMI: 3\nSaída HDMI: 1 com eARC\nHDCP: 2.3\nSubwoofer: 10 polegadas (260 mm)\nResposta de frequência: 33 Hz a 20 kHz (-6 dB)\nPeso do subwoofer: 9,1 kg",
+      "fontes": [
+        "https://www.jbl.com.br/BAR-1000MK2.html"
+      ]
+    }
+  ],
+  "base": "35bbcd36fb6f0b1d82e43a320698caf234e54931",
+  "origem": "034",
+  "limites": "Somente especificações do modelo. Não atribuir SKU regional, potência, tensão, USB das JBL ou HDR divergente."
+}
