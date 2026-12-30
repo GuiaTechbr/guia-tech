@@ -1,0 +1,140 @@
+{
+  "lote": "058",
+  "itens": [
+    {
+      "id": 563,
+      "nome": "Amazfit Balance 2 47mm",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit Balance 2 47mm\nDisplay: AMOLED\nRecursos anunciados: GPS",
+      "fichaProposta": "Marca: Amazfit\nModelo: Amazfit Balance 2 47mm\nDisplay: AMOLED\nRecursos anunciados: GPS\nTela anunciada: 1,5 polegada\nResolução: 480 × 480 pixels\nBrilho máximo: Até 2.000 nits\nDimensões: 47,4 × 47,4 × 12,3 mm sem a base do sensor cardíaco\nPeso: 43 g sem a pulseira\nBluetooth: 5.2 e BLE\nGPS: Banda dupla, com seis sistemas de posicionamento\nBateria: 658 mAh nominais\nAutonomia: Até 21 dias em uso típico e 10 dias em uso intenso\nCompatibilidade anunciada: Android 7.0 ou posterior e iOS 15.0 ou posterior\nVidro: Safira",
+      "fontes": [
+        "https://br.amazfit.com/products/balance-2"
+      ]
+    },
+    {
+      "id": 560,
+      "nome": "Amazfit Active 3 Premium",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit Active 3 Premium\nTela anunciada: 1.32\"\nDisplay: AMOLED\nRecursos anunciados: 5 ATM",
+      "fichaProposta": "Marca: Amazfit\nModelo: Amazfit Active 3 Premium\nTela anunciada: 1,32 polegada\nDisplay: AMOLED\nRecursos anunciados: 5 ATM\nResolução: 466 × 466 pixels\nBrilho máximo: Até 3.000 nits\nDimensões: 45 × 45 × 11 mm sem a base do sensor cardíaco\nPeso: 38 g sem a pulseira\nBluetooth: Sim, com BLE 5.3\nGPS: Integrado, com cinco sistemas de posicionamento\nBateria: 365 mAh nominais\nAutonomia: Até 12 dias em uso típico e 7 dias em uso intenso\nCompatibilidade anunciada: Android 7.0 ou posterior e iOS 14.0 ou posterior\nVidro: Safira",
+      "fontes": [
+        "https://br.amazfit.com/products/active-3-premium"
+      ]
+    },
+    {
+      "id": 557,
+      "nome": "Amazfit Active Max AMOLED 1,5 Polegadas",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit Active Max AMOLED 1,5 Polegadas\nTela anunciada: 1.5\"\nDisplay: AMOLED\nRecursos anunciados: GPS",
+      "fichaProposta": "Marca: Amazfit\nModelo: Amazfit Active Max AMOLED 1,5 Polegadas\nTela anunciada: 1,5 polegada\nDisplay: AMOLED\nRecursos anunciados: GPS\nResolução: 480 × 480 pixels\nBrilho máximo: Até 3.000 nits\nDimensões: 48,5 × 48,5 × 12,2 mm sem a base do sensor cardíaco\nPeso: 39,5 g sem a pulseira\nBluetooth: Sim, com BLE 5.3\nGPS: Integrado, com cinco sistemas de posicionamento\nBateria: 658 mAh nominais\nAutonomia: Até 25 dias em uso típico e 13 dias em uso intenso\nCompatibilidade anunciada: Android 7.0 ou posterior e iOS 14.0 ou posterior",
+      "fontes": [
+        "https://br.amazfit.com/collections/active/products/active-max"
+      ]
+    },
+    {
+      "id": 548,
+      "nome": "Huawei Band 11 Pro GNSS",
+      "fichaAnterior": "Marca: Huawei\nModelo: Huawei Band 11 Pro GNSS\nTela anunciada: 1,62\"\nDisplay: AMOLED\nRecursos anunciados: GNSS\nCompatibilidade anunciada: Android e iOS",
+      "fichaProposta": "Marca: Huawei\nModelo: Huawei Band 11 Pro GNSS\nTela anunciada: 1,62\"\nDisplay: AMOLED\nRecursos anunciados: GNSS\nCompatibilidade anunciada: Android 9.0 ou posterior e iOS 13.0 ou posterior\nResolução: 286 × 482 pixels\nDimensões: 43,5 × 28,2 × 8,99 mm no ponto mais fino, sem o sensor\nPeso: Aproximadamente 18 g sem a pulseira\nBluetooth: 6.0 e BLE",
+      "fontes": [
+        "https://consumer.huawei.com/br/wearables/band11-pro/specs/"
+      ]
+    },
+    {
+      "id": 544,
+      "nome": "Huawei Watch GT Runner 2 GPS",
+      "fichaAnterior": "Marca: Huawei\nModelo: Huawei Watch GT Runner 2 GPS\nRecursos anunciados: GPS\nCompatibilidade anunciada: Android e iOS",
+      "fichaProposta": "Marca: Huawei\nModelo: Huawei Watch GT Runner 2 GPS\nRecursos anunciados: GPS\nCompatibilidade anunciada: Android 9.0 ou posterior e iOS 13.0 ou posterior\nTela anunciada: 1,32 polegada\nDisplay: AMOLED\nResolução: 466 × 466 pixels\nDimensões: 43,5 × 43,5 × 10,7 mm\nPeso: Aproximadamente 34,5 g sem a pulseira\nBluetooth: 6.0 com BR e BLE\nGPS: Banda dupla L1 e L5",
+      "fontes": [
+        "https://consumer.huawei.com/br/wearables/watch-gt-runner-2/specs/"
+      ]
+    },
+    {
+      "id": 539,
+      "nome": "Huawei Watch D2 GPS",
+      "fichaAnterior": "Marca: Huawei\nModelo: Huawei Watch D2 GPS\nRecursos anunciados: GPS\nCompatibilidade anunciada: Android e iOS",
+      "fichaProposta": "Marca: Huawei\nModelo: Huawei Watch D2 GPS\nRecursos anunciados: GPS conforme anúncio. Constelações não detalhadas na ficha brasileira.\nCompatibilidade anunciada: Android 8.0 ou posterior e iOS 13.0 ou posterior\nTela anunciada: 1,82 polegada\nDisplay: AMOLED\nResolução: 480 × 408 pixels\nDimensões: 48 × 38 × 13,3 mm no ponto mais fino, sem o sensor\nPeso: Aproximadamente 40 g sem a pulseira\nBluetooth: 5.2 com BR e BLE\nResistência à água: IP68, sem indicação para natação",
+      "fontes": [
+        "https://consumer.huawei.com/br/wearables/watch-d2/specs/"
+      ]
+    },
+    {
+      "id": 562,
+      "nome": "Haylou Watch 4",
+      "fichaAnterior": "Marca: Haylou\nModelo: Haylou Watch 4",
+      "fichaProposta": "Marca: Haylou\nModelo: Haylou Watch 4\nGPS: Integrado, com registro do trajeto\nRecursos anunciados: Chamadas via Bluetooth e mais de 120 modos esportivos\nBluetooth: Permite fazer e receber chamadas com o celular conectado",
+      "fontes": [
+        "https://haylou.com/products/haylou-watch-4"
+      ]
+    },
+    {
+      "id": 553,
+      "nome": "Haylou Watch 4S",
+      "fichaAnterior": "Marca: Haylou\nModelo: Haylou Watch 4S",
+      "fichaProposta": "Marca: Haylou\nModelo: Haylou Watch 4S\nRecursos anunciados: Rastreamento por GPS e notificações inteligentes\nGPS: Sim\nAutonomia: Até 18 dias segundo a Haylou, sem perfil de uso especificado",
+      "fontes": [
+        "https://haylou.com/products/haylou-watch-4s"
+      ]
+    },
+    {
+      "id": 541,
+      "nome": "Haylou Solar Ultra",
+      "fichaAnterior": "Marca: Haylou\nModelo: Haylou Solar Ultra",
+      "fichaProposta": "Marca: Haylou\nModelo: Haylou Solar Ultra\nRecursos anunciados: Assistente de inteligência artificial\nAutonomia: Até 22 dias segundo a Haylou, sem perfil de uso especificado\nResistência à água: 5 ATM",
+      "fontes": [
+        "https://haylou.com/products/haylou-solar-ultra"
+      ]
+    },
+    {
+      "id": 552,
+      "nome": "Amazfit T-Rex 3 48mm GPS",
+      "fichaAnterior": "Marca: Amazfit\nModelo: Amazfit T-Rex 3 48mm GPS\nRecursos anunciados: GPS",
+      "fichaProposta": "Marca: Amazfit\nModelo: Amazfit T-Rex 3 48mm GPS\nRecursos anunciados: GPS\nTela anunciada: 1,5 polegada\nDisplay: AMOLED\nResolução: 480 × 480 pixels\nBrilho máximo: 2.000 nits\nVidro: Gorilla Glass\nDimensões: 48,5 × 48,5 × 13,75 mm sem a base do sensor cardíaco\nPeso: 68,3 g sem a pulseira\nBluetooth: 5.2 e BLE\nGPS: Banda dupla e seis sistemas de posicionamento\nBateria: 700 mAh nominais\nAutonomia: Até 27 dias em uso típico e 13 dias em uso intenso\nCompatibilidade anunciada: Android 7.0 ou posterior e iOS 14.0 ou posterior",
+      "fontes": [
+        "https://br.amazfit.com/products/amazfit-t-rex-3"
+      ]
+    }
+  ],
+  "asins": {
+    "539": "B0DJH2LQ1T",
+    "541": "B0GJSQLMP3",
+    "544": "B0GNGQFM6V",
+    "548": "B0GL9C7WJD",
+    "552": "B0DCZ9PRCP",
+    "553": "B0FMWKMFZ7",
+    "557": "B0GR4YCP3K",
+    "560": "B0H8378Z61",
+    "562": "B0F4NCJH3G",
+    "563": "B0FC2SMDFK"
+  },
+  "grupos": [
+    [
+      563,
+      560,
+      557
+    ],
+    [
+      548,
+      544,
+      539
+    ],
+    [
+      562,
+      553
+    ],
+    [
+      541,
+      552
+    ]
+  ],
+  "notas": "Dados dos modelos identificados nos títulos. Sem atribuir pulseiras ou acabamentos. Autonomias da Haylou são máximos publicitários sem perfil detalhado. Sem extrapolação de funções clínicas.",
+  "pendencias": {
+    "539": "O nome do anúncio indica GPS. As páginas brasileiras consultadas confirmam GNSS sem listar as constelações. Conferir pulseira e serviços NFC regionais.",
+    "541": "Faltam perfil de autonomia, capacidade, tela, versão Bluetooth e compatibilidade. Não usar especificações do carrossel de outros modelos.",
+    "544": "Capacidade em mAh e acabamento da unidade não confirmados. Não extrapolar autonomia moderada para treinos.",
+    "548": "Confirmar variante de pulseira. Capacidade em mAh e lista exata de constelações não confirmadas.",
+    "552": "Verificar se 48 mm é arredondamento no anúncio, excluindo Pro e outras versões. Não usar autonomia GPS econômica como modo preciso.",
+    "553": "Sem perfil de autonomia, resolução, tipo de painel, proteção e sistemas mínimos confirmados. Não reutilizar a ficha do Watch 4.",
+    "557": "Confirmar SKU e região. Não estender os 25 dias a uso com GPS contínuo.",
+    "560": "Validar edição Premium do anúncio antes da prévia. Não assumir pulseira ou acessórios específicos.",
+    "562": "Confirmar painel, resolução, autonomia, certificação e sistemas compatíveis no manual. Não copiar dados de outros relógios exibidos na página.",
+    "563": "Confirmar versão padrão e acessórios do SKU. Não transferir dados da edição XT."
+  }
+}
