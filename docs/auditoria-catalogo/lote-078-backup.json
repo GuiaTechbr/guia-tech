@@ -1,0 +1,58 @@
+{
+  "lote": "078",
+  "grupos": [
+    [
+      782,
+      778
+    ],
+    [
+      773,
+      781
+    ]
+  ],
+  "asins": {
+    "773": "B0F8H4RWB8",
+    "778": "B0F4YWXP2S",
+    "781": "B0CBL3HQ68",
+    "782": "B0F6NLT7M4"
+  },
+  "itens": [
+    {
+      "id": 782,
+      "nome": "Gigabyte Placa gráfica GeForce RTX 5060 WINDFORCE OC 8G - 8GB GDDR7, 128bit, PCI-E 5.0, 2512 MHz Core Clock, 3 x DisplayPort, 1 x HDMI, GV-N5060WF2OC-8GD",
+      "fichaAnterior": "Coprocessador Gráfico: GeForce RTX 5060\nMarca: GIGABYTE\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: DisplayPort",
+      "fichaProposta": "Coprocessador Gráfico: GeForce RTX 5060\nMarca: GIGABYTE\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: 3 DisplayPort 2.1b e 1 HDMI 2.1b\nModelo: GV-N5060WF2OC-8GD\nTipo de memória: GDDR7",
+      "fontes": [
+        "https://www.gigabyte.com/uk/Graphics-Card/GV-N5060WF2OC-8GD/sp"
+      ]
+    },
+    {
+      "id": 778,
+      "nome": "Gigabyte Placa de vídeo GeForce RTX 5060 Ti WINDFORCE 8G - 8GB GDDR7, 128bit, PCI-E 5.0, 2572MHz Core Clock, 3 x DisplayPort, 1 x HDMI, GV-N506TWF2-8GD",
+      "fichaAnterior": "Coprocessador Gráfico: GeForce RTX 5060 Ti\nMarca: GIGABYTE\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: DisplayPort",
+      "fichaProposta": "Coprocessador Gráfico: GeForce RTX 5060 Ti\nMarca: GIGABYTE\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: 3 DisplayPort 2.1b e 1 HDMI 2.1b\nModelo: GV-N506TWF2-8GD\nTipo de memória: GDDR7",
+      "fontes": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N506TWF2-8GD/sp"
+      ]
+    },
+    {
+      "id": 773,
+      "nome": "GAINWARD Placa gráfica RTX 5060 Ghost 8GB GDDR7 128bit 3-DP HDMI NE75060019P1-GB2063B VD9198",
+      "fichaAnterior": "Coprocessador Gráfico: NVIDIA GeForce RTX 5060\nMarca: Gainward\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: HDMI",
+      "fichaProposta": "Coprocessador Gráfico: NVIDIA GeForce RTX 5060\nMarca: Gainward\nTamanho da memória RAM da placa gráfica: 8 GB\nInterface de Saída de Vídeo: 3 DisplayPort 2.1b e 1 HDMI 2.1b\nModelo: NE75060019P1-GB2063B\nTipo de memória: GDDR7",
+      "fontes": [
+        "https://www.gainward.com/main/vgapro.php?id=1250&lang=kr&tab=sp"
+      ]
+    },
+    {
+      "id": 781,
+      "nome": "MSI Placa de vídeo para jogos GeForce GT 1030 4GB GDRR4 64-bit HDCP suporta DirectX 12 DP/HDMI ventilador único OC (GT 1030 4GD4 LP OC)",
+      "fichaAnterior": "Coprocessador Gráfico: NVIDIA GeForce GT 1030\nMarca: MSI\nTamanho da memória RAM da placa gráfica: 4 GB\nInterface de Saída de Vídeo: DisplayPort, HDMI",
+      "fichaProposta": "Coprocessador Gráfico: NVIDIA GeForce GT 1030\nMarca: MSI\nTamanho da memória RAM da placa gráfica: 4 GB\nInterface de Saída de Vídeo: 1 DisplayPort 1.4a e 1 HDMI 2.0b\nModelo: GT 1030 4GD4 LP OC\nTipo de memória: DDR4",
+      "fontes": [
+        "https://us.msi.com/Graphics-Card/GeForce-GT-1030-4GD4-LP-OC/Specification"
+      ]
+    }
+  ],
+  "notas": "Portas de vídeo e memória validadas pelo código da placa na documentação do fabricante."
+}
